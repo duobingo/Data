@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-28 08:51 ET
+# Alerts — watcher run 2026-11-28 09:53 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -98,46 +98,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-25 11:50 | 2 | NVDA | Analyst | Nvidia's $270 Wall Street upgrade has a surprising catch | [link](https://finnhub.io/api/news?id=7a26957d0c046609205cb8c6932856635ec25d5b89c2d93c6906e5eae23e2184) |
 | 11-25 11:50 | 1 | TSLA | Deal | Tesla and SpaceX stocks sink as merger concerns mount | [link](https://finnhub.io/api/news?id=a392977d129ab4f26f68aabba9a6c3bbb7b7794b067b8f680043a10b457168ce) |
 | 11-25 11:50 | 2 | MS | Analyst | Ambarella downgraded by BofA, Morgan Stanley as memory squeeze hits demand | [link](https://finnhub.io/api/news?id=08d5f4cb33d5366aa1f1d36379ff5e09da2a02f6fc076d1e28f9466c1a2b50e1) |
-| 11-25 09:43 | 1 | NVDA | Down 8.8% (regular) | NVDA -8.8% at 141.69 vs 155.38 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | AMZN | Down 5.6% (regular) | AMZN -5.6% at 238.23 vs 252.29 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | GOOGL | Down 5.7% (regular) | GOOGL -5.7% at 263.27 vs 279.05 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | AVGO | Down 7.0% (regular) | AVGO -7.0% at 280.09 vs 301.08 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | TSLA | Down 6.1% (regular) | TSLA -6.1% at 361.04 vs 384.68 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | ORCL | Down 8.9% (regular) | ORCL -8.9% at 99.81 vs 109.50 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | AMD | Down 8.9% (regular) | AMD -8.9% at 376.48 vs 413.27 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | CAT | Down 4.9% (regular) | CAT -4.9% at 514.21 vs 540.63 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | NOW | Down 5.1% (regular) | NOW -5.1% at 87.11 vs 91.74 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | ETN | Down 5.0% (regular) | ETN -5.0% at 303.20 vs 319.27 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | MU | Down 10.7% (regular) | MU -10.7% at 562.14 vs 629.79 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | LRCX | Down 9.9% (regular) | LRCX -9.9% at 176.66 vs 196.16 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | AMAT | Down 8.3% (regular) | AMAT -8.3% at 296.73 vs 323.76 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | KLAC | Down 8.0% (regular) | KLAC -8.0% at 122.89 vs 133.65 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | ANET | Down 6.9% (regular) | ANET -6.9% at 156.92 vs 168.56 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | PLTR | Down 5.2% (regular) | PLTR -5.2% at 152.82 vs 161.18 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | CRWD | Down 4.3% (regular) | CRWD -4.3% at 201.78 vs 210.86 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | SNOW | Down 7.1% (regular) | SNOW -7.1% at 251.88 vs 271.09 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | SHOP | Down 5.8% (regular) | SHOP -5.8% at 124.57 vs 132.31 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | HOOD | Down 5.8% (regular) | HOOD -5.8% at 61.83 vs 65.65 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | SOFI | Down 6.4% (regular) | SOFI -6.4% at 12.03 vs 12.86 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | COIN | Down 6.7% (regular) | COIN -6.7% at 95.53 vs 102.35 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | APP | Down 6.5% (regular) | APP -6.5% at 356.21 vs 381.11 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | HIMS | Down 7.8% (regular) | HIMS -7.8% at 13.58 vs 14.74 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | RKLB | Down 6.9% (regular) | RKLB -6.9% at 42.80 vs 45.98 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | IONQ | Down 8.7% (regular) | IONQ -8.7% at 20.46 vs 22.40 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | SMCI | Down 6.5% (regular) | SMCI -6.5% at 21.16 vs 22.62 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | ARM | Down 10.4% (regular) | ARM -10.4% at 144.77 vs 161.56 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | TSM | Down 7.1% (regular) | TSM -7.1% at 324.58 vs 349.20 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | ASML | Down 6.5% (regular) | ASML -6.5% at 1249.68 vs 1336.06 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | FIX | Down 5.7% (regular) | FIX -5.7% at 1034.29 vs 1096.56 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | EME | Down 4.0% (regular) | EME -4.0% at 606.40 vs 631.98 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | SPCX | Down 9.0% (regular) | SPCX -9.0% at 114.47 vs 125.81 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | BFLY | Down 8.4% (regular) | BFLY -8.4% at 5.13 vs 5.60 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | RIVN | Down 4.0% (regular) | RIVN -4.0% at 10.89 vs 11.35 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | LCID | Down 4.9% (regular) | LCID -4.9% at 2.51 vs 2.64 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | SOUN | Down 8.8% (regular) | SOUN -8.8% at 2.39 vs 2.62 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | ACHR | Down 6.8% (regular) | ACHR -6.8% at 2.68 vs 2.88 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | OKLO | Down 8.2% (regular) | OKLO -8.2% at 17.62 vs 19.20 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 1 | BMY | FDA/trial | Bristol-Myers Squibb Reports Mixed Phase 3 Trial Results for Sotyktu in Systemic Lupus Erythematosus | [link](https://finnhub.io/api/news?id=b6b79d76b856a0d76b620fb01b235a9b538d9769b56880b80b0a815155da3775) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -187,30 +147,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-25 11:50 | 2 | NTNX | Down 19.8% (regular) | NTNX -19.8% at 43.76 vs 54.59 close (regular, 11:50 ET) |  |
 | 11-25 11:50 | 2 | VICR | Down 8.1% (regular) | VICR -8.1% at 115.40 vs 125.55 close (regular, 11:50 ET) |  |
 | 11-25 11:50 | 2 | NXST | 8-K: 5.02 Executive/director change | 8-K - NEXSTAR MEDIA GROUP, INC. (0001142417) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1142417/000119312526477077/0001193125-26-477077-index.htm) |
-| 11-25 09:43 | 2 | BE | Down 11.1% (regular) | BE -11.1% at 138.98 vs 156.41 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | CIEN | Down 9.1% (regular) | CIEN -9.1% at 217.44 vs 239.27 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | COHR | Down 9.2% (regular) | COHR -9.2% at 178.21 vs 196.24 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | GLW | Down 8.4% (regular) | GLW -8.4% at 93.35 vs 101.87 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | HPQ | Up 8.0% (regular) | HPQ +8.0% at 30.18 vs 27.94 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | INTC | Down 8.6% (regular) | INTC -8.6% at 50.08 vs 54.80 close (regular, 09:44 ET) |  |
-| 11-25 09:43 | 2 | LITE | Down 10.6% (regular) | LITE -10.6% at 435.61 vs 487.12 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | MRVL | Down 8.8% (regular) | MRVL -8.8% at 120.01 vs 131.57 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | SNDK | Down 26.4% (regular) | SNDK -26.4% at 69.50 vs 94.39 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | STX | Down 8.8% (regular) | STX -8.8% at 440.11 vs 482.48 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | TER | Down 9.1% (regular) | TER -9.1% at 193.87 vs 213.22 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | DOCN | Down 9.3% (regular) | DOCN -9.3% at 67.15 vs 74.01 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | FORM | Down 10.4% (regular) | FORM -10.4% at 65.68 vs 73.30 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | LSCC | Down 9.8% (regular) | LSCC -9.8% at 90.52 vs 100.37 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | MTSI | Down 8.1% (regular) | MTSI -8.1% at 183.90 vs 200.20 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | NTNX | Down 21.1% (regular) | NTNX -21.1% at 43.06 vs 54.59 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | ONTO | Down 9.3% (regular) | ONTO -9.3% at 157.35 vs 173.48 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | RMBS | Down 8.9% (regular) | RMBS -8.9% at 62.62 vs 68.76 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | SITM | Down 9.5% (regular) | SITM -9.5% at 342.39 vs 378.29 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | SMTC | Down 8.3% (regular) | SMTC -8.3% at 79.25 vs 86.46 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | TTMI | Down 10.8% (regular) | TTMI -10.8% at 52.97 vs 59.42 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | VICR | Down 9.7% (regular) | VICR -9.7% at 113.40 vs 125.55 close (regular, 09:40 ET) |  |
-| 11-25 09:43 | 2 | IRT | 8-K: 5.02 Executive/director change | 8-K - INDEPENDENCE REALTY TRUST, INC. (0001466085) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1466085/000143774926038246/0001437749-26-038246-index.htm) |
-| 11-25 09:43 | 2 | WEX | 8-K: 1.01 Material agreement | 8-K - WEX Inc. (0001309108) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1309108/000114036126045592/0001140361-26-045592-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
