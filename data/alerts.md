@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-28 13:53 ET
+# Alerts — watcher run 2026-11-28 14:56 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -59,13 +59,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-25 16:59 | 1 | VRTX | Down 7.3% (after-hours) | VRTX -7.3% at 523.00 vs 564.12 close (after-hours, 16:50 ET) |  |
 | 11-25 16:59 | 1 | AXP | 8-K: 5.02 Executive/director change | 8-K - AMERICAN EXPRESS CO (0000004962) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/4962/000000496226000440/0000004962-26-000440-index.htm) |
 | 11-25 15:00 | 1 | MU | Down 5.0% (regular) | MU -5.0% at 598.40 vs 629.79 close (regular, 15:00 ET) |  |
-| 11-25 13:55 | 1 | NVDA | Down 4.6% (regular) | NVDA -4.6% at 148.21 vs 155.38 close (regular, 13:55 ET) |  |
-| 11-25 13:55 | 1 | IBM | Up 4.3% (regular) | IBM +4.3% at 245.74 vs 235.62 close (regular, 13:55 ET) |  |
-| 11-25 13:55 | 1 | DE | Up 5.1% (regular) | DE +5.1% at 645.33 vs 613.76 close (regular, 13:55 ET) |  |
-| 11-25 13:55 | 1 | AMAT | Down 5.6% (regular) | AMAT -5.6% at 305.60 vs 323.76 close (regular, 13:55 ET) |  |
-| 11-25 13:55 | 1 | ADI | Up 4.3% (regular) | ADI +4.3% at 326.36 vs 312.95 close (regular, 13:55 ET) |  |
-| 11-25 13:55 | 1 | IONQ | Up 5.2% (regular) | IONQ +5.2% at 23.56 vs 22.40 close (regular, 13:55 ET) |  |
-| 11-25 13:55 | 1 | ACHR | Up 7.3% (regular) | ACHR +7.3% at 3.09 vs 2.88 close (regular, 13:55 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -96,9 +89,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-25 16:59 | 2 | MDLZ | 8-K: 5.02 Executive/director change | 8-K - Mondelez International, Inc. (0001103982) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1103982/000162828026075952/0001628280-26-075952-index.htm) |
 | 11-25 15:00 | 2 | CAR | Up 8.1% (regular) | CAR +8.1% at 139.83 vs 129.38 close (regular, 15:00 ET) |  |
 | 11-25 15:00 | 2 | NTNX | Down 14.9% (regular) | NTNX -14.9% at 46.44 vs 54.59 close (regular, 15:00 ET) |  |
-| 11-25 13:55 | 2 | AXON | Up 8.1% (regular) | AXON +8.1% at 345.26 vs 319.32 close (regular, 13:55 ET) |  |
-| 11-25 13:55 | 2 | CHTR | Up 8.2% (regular) | CHTR +8.2% at 146.96 vs 135.87 close (regular, 13:55 ET) |  |
-| 11-25 13:55 | 2 | SNDK | Down 23.7% (regular) | SNDK -23.7% at 72.04 vs 94.39 close (regular, 13:55 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
