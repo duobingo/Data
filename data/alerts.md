@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-28 14:56 ET
+# Alerts — watcher run 2026-11-28 15:51 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -58,7 +58,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-25 16:59 | 1 | PANW | Down 5.1% (after-hours) | PANW -5.1% at 338.14 vs 356.14 close (after-hours, 16:55 ET) |  |
 | 11-25 16:59 | 1 | VRTX | Down 7.3% (after-hours) | VRTX -7.3% at 523.00 vs 564.12 close (after-hours, 16:50 ET) |  |
 | 11-25 16:59 | 1 | AXP | 8-K: 5.02 Executive/director change | 8-K - AMERICAN EXPRESS CO (0000004962) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/4962/000000496226000440/0000004962-26-000440-index.htm) |
-| 11-25 15:00 | 1 | MU | Down 5.0% (regular) | MU -5.0% at 598.40 vs 629.79 close (regular, 15:00 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -87,8 +86,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-25 16:59 | 2 | AXON | 8-K: 5.02 Executive/director change | 8-K - AXON ENTERPRISE, INC. (0001069183) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1069183/000162828026075976/0001628280-26-075976-index.htm) |
 | 11-25 16:59 | 2 | AMT | 8-K: 1.01 Material agreement | 8-K - AMERICAN TOWER CORP /MA/ (0001053507) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1053507/000119312526478472/0001193125-26-478472-index.htm) |
 | 11-25 16:59 | 2 | MDLZ | 8-K: 5.02 Executive/director change | 8-K - Mondelez International, Inc. (0001103982) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1103982/000162828026075952/0001628280-26-075952-index.htm) |
-| 11-25 15:00 | 2 | CAR | Up 8.1% (regular) | CAR +8.1% at 139.83 vs 129.38 close (regular, 15:00 ET) |  |
-| 11-25 15:00 | 2 | NTNX | Down 14.9% (regular) | NTNX -14.9% at 46.44 vs 54.59 close (regular, 15:00 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
