@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-28 17:47 ET
+# Alerts — watcher run 2026-11-28 18:45 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -53,7 +53,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-26 09:38 | 1 | VRTX | Down 7.3% (regular) | VRTX -7.3% at 523.14 vs 564.12 close (regular, 19:55 ET) |  |
 | 11-26 04:51 | 1 | VRTX | Down 7.3% (premarket) | VRTX -7.3% at 523.14 vs 564.12 close (premarket, 19:55 ET) |  |
 | 11-25 20:15 | 2 | MSFT | Restructuring | Microsoft's Green Card Filings Reveal A Striking Pattern After Mass Layoffs. Trump's New Rule Could Freeze Sponsorships For Two Years. | [link](https://finnhub.io/api/news?id=50a30bb11dcb9838d602bc541d5cb1ba3446c6f63216bea4dc6ea7009ee03417) |
-| 11-25 17:58 | 2 | PANW | Legal/regulatory | Palo Alto Networks sued over alleged accounting fraud claims | [link](https://finnhub.io/api/news?id=ebe3fe358eb1ebafced9cf502229aada72d7564b0b52a2ac901b66bf0d3bea01) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
