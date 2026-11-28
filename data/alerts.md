@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-28 10:50 ET
+# Alerts — watcher run 2026-11-28 11:52 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -77,27 +77,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-25 12:54 | 1 | ASML | Down 4.2% (regular) | ASML -4.2% at 1280.45 vs 1336.06 close (regular, 12:50 ET) |  |
 | 11-25 12:54 | 1 | BFLY | Down 4.1% (regular) | BFLY -4.1% at 5.37 vs 5.60 close (regular, 12:50 ET) |  |
 | 11-25 12:54 | 1 | ACHR | Up 4.5% (regular) | ACHR +4.5% at 3.01 vs 2.88 close (regular, 12:50 ET) |  |
-| 11-25 11:50 | 1 | TSLA | Down 5.6% (regular) | TSLA -5.6% at 363.28 vs 384.68 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | AMD | Down 9.5% (regular) | AMD -9.5% at 373.80 vs 413.27 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | QCOM | Down 4.3% (regular) | QCOM -4.3% at 157.93 vs 164.96 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | MU | Down 12.5% (regular) | MU -12.5% at 550.78 vs 629.79 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | LRCX | Down 12.1% (regular) | LRCX -12.1% at 172.38 vs 196.16 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | AMAT | Down 10.2% (regular) | AMAT -10.2% at 290.77 vs 323.76 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | CRWD | Down 6.1% (regular) | CRWD -6.1% at 197.99 vs 210.86 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | SNOW | Down 5.7% (regular) | SNOW -5.7% at 255.59 vs 271.09 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | COIN | Down 5.3% (regular) | COIN -5.3% at 96.90 vs 102.35 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | APP | Down 4.8% (regular) | APP -4.8% at 362.86 vs 381.11 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | HIMS | Down 5.9% (regular) | HIMS -5.9% at 13.87 vs 14.74 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | IONQ | Down 4.4% (regular) | IONQ -4.4% at 21.41 vs 22.40 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | SMCI | Down 5.2% (regular) | SMCI -5.2% at 21.45 vs 22.62 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | ARM | Down 8.4% (regular) | ARM -8.4% at 148.04 vs 161.56 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | CEG | Down 5.4% (regular) | CEG -5.4% at 231.71 vs 244.84 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | FIX | Down 6.6% (regular) | FIX -6.6% at 1024.10 vs 1096.56 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | SPCX | Down 6.2% (regular) | SPCX -6.2% at 117.97 vs 125.81 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 1 | LCID | Down 6.1% (regular) | LCID -6.1% at 2.48 vs 2.64 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 2 | NVDA | Analyst | Nvidia's $270 Wall Street upgrade has a surprising catch | [link](https://finnhub.io/api/news?id=7a26957d0c046609205cb8c6932856635ec25d5b89c2d93c6906e5eae23e2184) |
-| 11-25 11:50 | 1 | TSLA | Deal | Tesla and SpaceX stocks sink as merger concerns mount | [link](https://finnhub.io/api/news?id=a392977d129ab4f26f68aabba9a6c3bbb7b7794b067b8f680043a10b457168ce) |
-| 11-25 11:50 | 2 | MS | Analyst | Ambarella downgraded by BofA, Morgan Stanley as memory squeeze hits demand | [link](https://finnhub.io/api/news?id=08d5f4cb33d5366aa1f1d36379ff5e09da2a02f6fc076d1e28f9466c1a2b50e1) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -133,20 +112,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-25 13:55 | 2 | SNDK | Down 23.7% (regular) | SNDK -23.7% at 72.04 vs 94.39 close (regular, 13:55 ET) |  |
 | 11-25 12:54 | 2 | NTNX | Down 17.5% (regular) | NTNX -17.5% at 45.03 vs 54.59 close (regular, 12:50 ET) |  |
 | 11-25 12:54 | 2 | RH | Up 8.0% (regular) | RH +8.0% at 111.74 vs 103.45 close (regular, 12:50 ET) |  |
-| 11-25 11:50 | 2 | CIEN | Down 8.2% (regular) | CIEN -8.2% at 219.68 vs 239.27 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 2 | DDOG | Down 8.5% (regular) | DDOG -8.5% at 151.26 vs 165.38 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 2 | HPQ | Up 10.4% (regular) | HPQ +10.4% at 30.85 vs 27.94 close (regular, 11:51 ET) |  |
-| 11-25 11:50 | 2 | INTC | Down 9.6% (regular) | INTC -9.6% at 49.55 vs 54.80 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 2 | MRVL | Down 9.8% (regular) | MRVL -9.8% at 118.66 vs 131.57 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 2 | PWR | Down 8.3% (regular) | PWR -8.3% at 540.99 vs 589.64 close (regular, 11:51 ET) |  |
-| 11-25 11:50 | 2 | SNDK | Down 28.5% (regular) | SNDK -28.5% at 67.49 vs 94.39 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 2 | STX | Down 9.7% (regular) | STX -9.7% at 435.84 vs 482.48 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 2 | WDC | Down 10.1% (regular) | WDC -10.1% at 246.25 vs 273.95 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 2 | FN | Down 8.1% (regular) | FN -8.1% at 266.67 vs 290.12 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 2 | FORM | Down 8.3% (regular) | FORM -8.3% at 67.22 vs 73.30 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 2 | NTNX | Down 19.8% (regular) | NTNX -19.8% at 43.76 vs 54.59 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 2 | VICR | Down 8.1% (regular) | VICR -8.1% at 115.40 vs 125.55 close (regular, 11:50 ET) |  |
-| 11-25 11:50 | 2 | NXST | 8-K: 5.02 Executive/director change | 8-K - NEXSTAR MEDIA GROUP, INC. (0001142417) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1142417/000119312526477077/0001193125-26-477077-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
