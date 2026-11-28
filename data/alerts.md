@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-28 12:48 ET
+# Alerts — watcher run 2026-11-28 13:53 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -66,17 +66,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-25 13:55 | 1 | ADI | Up 4.3% (regular) | ADI +4.3% at 326.36 vs 312.95 close (regular, 13:55 ET) |  |
 | 11-25 13:55 | 1 | IONQ | Up 5.2% (regular) | IONQ +5.2% at 23.56 vs 22.40 close (regular, 13:55 ET) |  |
 | 11-25 13:55 | 1 | ACHR | Up 7.3% (regular) | ACHR +7.3% at 3.09 vs 2.88 close (regular, 13:55 ET) |  |
-| 11-25 12:54 | 1 | ORCL | Down 5.2% (regular) | ORCL -5.2% at 103.77 vs 109.50 close (regular, 12:50 ET) |  |
-| 11-25 12:54 | 1 | AMD | Down 5.5% (regular) | AMD -5.5% at 390.42 vs 413.27 close (regular, 12:50 ET) |  |
-| 11-25 12:54 | 1 | ACN | Up 4.8% (regular) | ACN +4.8% at 243.41 vs 232.32 close (regular, 12:50 ET) |  |
-| 11-25 12:54 | 1 | MU | Down 8.9% (regular) | MU -8.9% at 573.84 vs 629.79 close (regular, 12:50 ET) |  |
-| 11-25 12:54 | 1 | LRCX | Down 8.6% (regular) | LRCX -8.6% at 179.28 vs 196.16 close (regular, 12:50 ET) |  |
-| 11-25 12:54 | 1 | ANET | Down 5.5% (regular) | ANET -5.5% at 159.24 vs 168.56 close (regular, 12:50 ET) |  |
-| 11-25 12:54 | 1 | DASH | Up 5.5% (regular) | DASH +5.5% at 168.98 vs 160.13 close (regular, 12:50 ET) |  |
-| 11-25 12:54 | 1 | TSM | Down 4.2% (regular) | TSM -4.2% at 334.45 vs 349.20 close (regular, 12:50 ET) |  |
-| 11-25 12:54 | 1 | ASML | Down 4.2% (regular) | ASML -4.2% at 1280.45 vs 1336.06 close (regular, 12:50 ET) |  |
-| 11-25 12:54 | 1 | BFLY | Down 4.1% (regular) | BFLY -4.1% at 5.37 vs 5.60 close (regular, 12:50 ET) |  |
-| 11-25 12:54 | 1 | ACHR | Up 4.5% (regular) | ACHR +4.5% at 3.01 vs 2.88 close (regular, 12:50 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -110,15 +99,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-25 13:55 | 2 | AXON | Up 8.1% (regular) | AXON +8.1% at 345.26 vs 319.32 close (regular, 13:55 ET) |  |
 | 11-25 13:55 | 2 | CHTR | Up 8.2% (regular) | CHTR +8.2% at 146.96 vs 135.87 close (regular, 13:55 ET) |  |
 | 11-25 13:55 | 2 | SNDK | Down 23.7% (regular) | SNDK -23.7% at 72.04 vs 94.39 close (regular, 13:55 ET) |  |
-| 11-25 12:54 | 2 | NTNX | Down 17.5% (regular) | NTNX -17.5% at 45.03 vs 54.59 close (regular, 12:50 ET) |  |
-| 11-25 12:54 | 2 | RH | Up 8.0% (regular) | RH +8.0% at 111.74 vs 103.45 close (regular, 12:50 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
 | 11-26 07:04 | 2 | — | Policy/trade | How Trump's proposed tariffs for India compare with rival nations - Reuters | [link](https://news.google.com/rss/articles/CBMirAFBVV95cUxNazJTSjI3dk40ZnhoM2ZJR2N2eXp0NUFoaWUxNUI4NW9wV19YWEtpd24tS0t5YnFHV2YzSkRmSXdiTnR6cjRuMTROY1d1VlQ2NUR3UjNNMUJkeU5XQVBOeUQ1VnVTQmtQU3BVOUNndHdyeUhvWDcxdmRHMGtheVJCREs4UzdCWS1VVDQwcmdQYWtILXltMHRhN1UxeTVtdGhuMFhpemlOdDRkLTB5?oc=5) |
-| 11-25 12:54 | 2 | — | Market stress | Nvidia leads tech sell-off as Huang comeback rally fizzles and AI concerns return | [link](https://www.cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html) |
 
 ## Watcher health
 
