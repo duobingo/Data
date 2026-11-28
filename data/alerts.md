@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-28 16:49 ET
+# Alerts — watcher run 2026-11-28 17:47 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -54,10 +54,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-26 04:51 | 1 | VRTX | Down 7.3% (premarket) | VRTX -7.3% at 523.14 vs 564.12 close (premarket, 19:55 ET) |  |
 | 11-25 20:15 | 2 | MSFT | Restructuring | Microsoft's Green Card Filings Reveal A Striking Pattern After Mass Layoffs. Trump's New Rule Could Freeze Sponsorships For Two Years. | [link](https://finnhub.io/api/news?id=50a30bb11dcb9838d602bc541d5cb1ba3446c6f63216bea4dc6ea7009ee03417) |
 | 11-25 17:58 | 2 | PANW | Legal/regulatory | Palo Alto Networks sued over alleged accounting fraud claims | [link](https://finnhub.io/api/news?id=ebe3fe358eb1ebafced9cf502229aada72d7564b0b52a2ac901b66bf0d3bea01) |
-| 11-25 16:59 | 1 | GS | Down 4.5% (after-hours) | GS -4.5% at 765.02 vs 801.03 close (after-hours, 16:40 ET) |  |
-| 11-25 16:59 | 1 | PANW | Down 5.1% (after-hours) | PANW -5.1% at 338.14 vs 356.14 close (after-hours, 16:55 ET) |  |
-| 11-25 16:59 | 1 | VRTX | Down 7.3% (after-hours) | VRTX -7.3% at 523.00 vs 564.12 close (after-hours, 16:50 ET) |  |
-| 11-25 16:59 | 1 | AXP | 8-K: 5.02 Executive/director change | 8-K - AMERICAN EXPRESS CO (0000004962) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/4962/000000496226000440/0000004962-26-000440-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -82,10 +78,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-26 16:19 | 2 | SNDK | Down 18.8% (after-hours) | SNDK -18.8% at 76.68 vs 94.39 close (after-hours, 19:55 ET) |  |
 | 11-26 09:38 | 2 | SNDK | Down 18.8% (regular) | SNDK -18.8% at 76.68 vs 94.39 close (regular, 19:55 ET) |  |
 | 11-26 04:51 | 2 | SNDK | Down 18.8% (premarket) | SNDK -18.8% at 76.68 vs 94.39 close (premarket, 19:55 ET) |  |
-| 11-25 16:59 | 2 | NXPI | 8-K: 1.01 Material agreement | 8-K - NXP Semiconductors N.V. (0001413447) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1413447/000119312526478623/0001193125-26-478623-index.htm) |
-| 11-25 16:59 | 2 | AXON | 8-K: 5.02 Executive/director change | 8-K - AXON ENTERPRISE, INC. (0001069183) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1069183/000162828026075976/0001628280-26-075976-index.htm) |
-| 11-25 16:59 | 2 | AMT | 8-K: 1.01 Material agreement | 8-K - AMERICAN TOWER CORP /MA/ (0001053507) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1053507/000119312526478472/0001193125-26-478472-index.htm) |
-| 11-25 16:59 | 2 | MDLZ | 8-K: 5.02 Executive/director change | 8-K - Mondelez International, Inc. (0001103982) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1103982/000162828026075952/0001628280-26-075952-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
