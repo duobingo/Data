@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-29 06:36 ET
+# Alerts — watcher run 2026-11-29 07:39 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -77,9 +77,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 ## Market-wide news (Fed, data, policy)
 
-| First seen (ET) | Sev | Ticker | Type | What | Link |
-|---|---|---|---|---|---|
-| 11-26 07:04 | 2 | — | Policy/trade | How Trump's proposed tariffs for India compare with rival nations - Reuters | [link](https://news.google.com/rss/articles/CBMirAFBVV95cUxNazJTSjI3dk40ZnhoM2ZJR2N2eXp0NUFoaWUxNUI4NW9wV19YWEtpd24tS0t5YnFHV2YzSkRmSXdiTnR6cjRuMTROY1d1VlQ2NUR3UjNNMUJkeU5XQVBOeUQ1VnVTQmtQU3BVOUNndHdyeUhvWDcxdmRHMGtheVJCREs4UzdCWS1VVDQwcmdQYWtILXltMHRhN1UxeTVtdGhuMFhpemlOdDRkLTB5?oc=5) |
+- none
 
 ## Watcher health
 
