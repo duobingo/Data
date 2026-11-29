@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-29 16:51 ET
+# Alerts — watcher run 2026-11-29 17:51 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -48,7 +48,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 07:47 | 1 | UBER | Deal | Uber Secures 87.13% of Delivery Hero Shares in Takeover Bid | [link](https://finnhub.io/api/news?id=e8c1cbc232c57dc616939b9e8a47d2594911accf846bc4089c96d7f1fd9b7179) |
 | 11-27 05:28 | 2 | TXN | Analyst | Will Earnings Upgrades Change Texas Instruments Stock Narrative | [link](https://finnhub.io/api/news?id=c82bbbd71cd35becb0fa455de0b7e23d54bba7bb2e1849275d169154f6b13ac4) |
 | 11-27 04:10 | 1 | VRTX | Down 7.3% (premarket) | VRTX -7.3% at 523.14 vs 564.12 close (premarket, 19:55 ET) |  |
-| 11-26 17:24 | 1 | MO | Deal | Marlboro Maker Altria Eyes Takeover Of $34 Billion Tobacco Giant. It Has Until Christmas Eve To Decide. | [link](https://finnhub.io/api/news?id=4355ae7fdcd70424b9f9db65afa901b99c9dacdeb187b3c272f427994286de2f) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
