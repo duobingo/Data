@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-28 19:27 ET
+# Alerts — watcher run 2026-11-28 20:57 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -52,7 +52,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-26 16:19 | 1 | VRTX | Down 7.3% (after-hours) | VRTX -7.3% at 523.14 vs 564.12 close (after-hours, 19:55 ET) |  |
 | 11-26 09:38 | 1 | VRTX | Down 7.3% (regular) | VRTX -7.3% at 523.14 vs 564.12 close (regular, 19:55 ET) |  |
 | 11-26 04:51 | 1 | VRTX | Down 7.3% (premarket) | VRTX -7.3% at 523.14 vs 564.12 close (premarket, 19:55 ET) |  |
-| 11-25 20:15 | 2 | MSFT | Restructuring | Microsoft's Green Card Filings Reveal A Striking Pattern After Mass Layoffs. Trump's New Rule Could Freeze Sponsorships For Two Years. | [link](https://finnhub.io/api/news?id=50a30bb11dcb9838d602bc541d5cb1ba3446c6f63216bea4dc6ea7009ee03417) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
