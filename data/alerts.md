@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-29 08:53 ET
+# Alerts — watcher run 2026-11-29 09:53 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -50,7 +50,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 04:10 | 1 | VRTX | Down 7.3% (premarket) | VRTX -7.3% at 523.14 vs 564.12 close (premarket, 19:55 ET) |  |
 | 11-26 17:24 | 1 | MO | Deal | Marlboro Maker Altria Eyes Takeover Of $34 Billion Tobacco Giant. It Has Until Christmas Eve To Decide. | [link](https://finnhub.io/api/news?id=4355ae7fdcd70424b9f9db65afa901b99c9dacdeb187b3c272f427994286de2f) |
 | 11-26 16:19 | 1 | VRTX | Down 7.3% (after-hours) | VRTX -7.3% at 523.14 vs 564.12 close (after-hours, 19:55 ET) |  |
-| 11-26 09:38 | 1 | VRTX | Down 7.3% (regular) | VRTX -7.3% at 523.14 vs 564.12 close (regular, 19:55 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -73,7 +72,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 10:02 | 2 | SNDK | Down 15.4% (regular) | SNDK -15.4% at 79.89 vs 94.39 close (regular, 10:00 ET) |  |
 | 11-27 04:10 | 2 | SNDK | Down 18.8% (premarket) | SNDK -18.8% at 76.68 vs 94.39 close (premarket, 19:55 ET) |  |
 | 11-26 16:19 | 2 | SNDK | Down 18.8% (after-hours) | SNDK -18.8% at 76.68 vs 94.39 close (after-hours, 19:55 ET) |  |
-| 11-26 09:38 | 2 | SNDK | Down 18.8% (regular) | SNDK -18.8% at 76.68 vs 94.39 close (regular, 19:55 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
