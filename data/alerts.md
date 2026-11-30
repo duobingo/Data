@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-30 13:46 ET
+# Alerts — watcher run 2026-11-30 14:53 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 14:53 | 1 | DECK | Down 4.3% (regular) | DECK -4.3% at 83.18 vs 86.94 close (regular, 14:50 ET) |  |
 | 11-30 13:46 | 1 | GOOGL | Up 6.3% (regular) | GOOGL +6.3% at 292.34 vs 274.96 close (regular, 13:45 ET) |  |
 | 11-30 13:46 | 2 | META | Legal/regulatory | Meta Offers EU Fixes to Head Off a Possible DSA Fine | [link](https://finnhub.io/api/news?id=6609ccdafc9eb1110237b3d980812eb7032492f02719ffdf4373f5d083a885d9) |
 | 11-30 13:46 | 1 | TSLA | Deal | Tesla Shares Climbs as SpaceX Merger Deal Moves Closer | [link](https://finnhub.io/api/news?id=049b659a230492897eb3f98cf13e191ecdb1fce194a20889f6174f50ef08725c) |
@@ -48,16 +49,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 15:38 | 1 | ACHR | Up 6.1% (regular) | ACHR +6.1% at 3.23 vs 3.04 close (regular, 15:30 ET) |  |
 | 11-27 15:38 | 2 | AMD | Analyst | AMD Stocks Rise Despite Erste Group Downgrade on Valuation | [link](https://finnhub.io/api/news?id=098ee2c774d0732b0376ef4eca591c1e8716eb3a65f85b006d31879eb25ce692) |
 | 11-27 15:38 | 2 | RTX | Contract/customer | RTX Unit Pratt & Whitney Wins $2.5 Billion Navy Contract | [link](https://finnhub.io/api/news?id=104bab81f65ed881d267ac66227ad28bfce1b7eabc9ea0992a1aae01c13e327f) |
-| 11-27 14:27 | 1 | ACN | Down 6.2% (regular) | ACN -6.2% at 225.64 vs 240.49 close (regular, 13:55 ET) |  |
-| 11-27 14:27 | 1 | C | Up 4.1% (regular) | C +4.1% at 118.02 vs 113.33 close (regular, 14:05 ET) |  |
-| 11-27 14:27 | 1 | IONQ | Up 5.6% (regular) | IONQ +5.6% at 24.86 vs 23.54 close (regular, 14:20 ET) |  |
-| 11-27 14:27 | 1 | BFLY | Up 6.5% (regular) | BFLY +6.5% at 5.85 vs 5.49 close (regular, 13:20 ET) |  |
-| 11-27 14:27 | 1 | RIVN | Up 4.2% (regular) | RIVN +4.2% at 12.20 vs 11.71 close (regular, 14:20 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 14:53 | 2 | BBWI | Down 8.2% (regular) | BBWI -8.2% at 18.80 vs 20.47 close (regular, 14:54 ET) |  |
+| 11-30 14:53 | 2 | DKS | Down 8.4% (regular) | DKS -8.4% at 150.55 vs 164.41 close (regular, 14:50 ET) |  |
+| 11-30 14:53 | 2 | SHW | 8-K: 1.01 Material agreement | 8-K - SHERWIN WILLIAMS CO (0000089800) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/89800/000119312526481490/0001193125-26-481490-index.htm) |
 | 11-30 13:46 | 2 | FLEX | Up 8.1% (regular) | FLEX +8.1% at 75.39 vs 69.77 close (regular, 13:45 ET) |  |
 | 11-30 13:46 | 2 | LSCC | Up 10.6% (regular) | LSCC +10.6% at 114.62 vs 103.62 close (regular, 13:45 ET) |  |
 | 11-30 13:46 | 2 | VIAV | Up 8.5% (regular) | VIAV +8.5% at 30.54 vs 28.15 close (regular, 13:45 ET) |  |
@@ -85,8 +84,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 16:40 | 2 | VTRS | 8-K: 5.02 Executive/director change | 8-K - Viatris Inc (0001792044) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1792044/000114036126045892/0001140361-26-045892-index.htm) |
 | 11-27 15:38 | 2 | RVTY | Up 20.2% (regular) | RVTY +20.2% at 181.26 vs 150.82 close (regular, 14:15 ET) |  |
 | 11-27 15:38 | 2 | CDE | Up 8.3% (regular) | CDE +8.3% at 12.73 vs 11.75 close (regular, 15:35 ET) |  |
-| 11-27 14:27 | 2 | COHR | Up 14.8% (regular) | COHR +14.8% at 225.20 vs 196.19 close (regular, 14:25 ET) |  |
-| 11-27 14:27 | 2 | RDDT | Up 8.7% (regular) | RDDT +8.7% at 99.46 vs 91.51 close (regular, 14:05 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
