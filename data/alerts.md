@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-30 09:08 ET
+# Alerts — watcher run 2026-11-30 10:35 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 10:35 | 1 | GOOGL | Up 4.1% (regular) | GOOGL +4.1% at 286.31 vs 274.96 close (regular, 10:35 ET) |  |
+| 11-30 10:35 | 1 | MU | Up 5.4% (regular) | MU +5.4% at 681.88 vs 646.95 close (regular, 10:35 ET) |  |
+| 11-30 10:35 | 1 | PANW | Up 8.9% (regular) | PANW +8.9% at 399.51 vs 366.76 close (regular, 10:35 ET) |  |
+| 11-30 10:35 | 1 | CRWD | Up 5.7% (regular) | CRWD +5.7% at 229.68 vs 217.20 close (regular, 10:35 ET) |  |
+| 11-30 10:35 | 1 | SNOW | Up 4.5% (regular) | SNOW +4.5% at 288.64 vs 276.29 close (regular, 10:35 ET) |  |
+| 11-30 10:35 | 1 | SHOP | Down 4.6% (regular) | SHOP -4.6% at 135.23 vs 141.78 close (regular, 10:35 ET) |  |
+| 11-30 10:35 | 1 | RKLB | Up 5.4% (regular) | RKLB +5.4% at 53.62 vs 50.88 close (regular, 10:35 ET) |  |
+| 11-30 10:35 | 1 | IONQ | Up 4.3% (regular) | IONQ +4.3% at 26.05 vs 24.97 close (regular, 10:35 ET) |  |
+| 11-30 10:35 | 1 | NVDA | Legal/regulatory | NVIDIA Announces Expanded National Security and Export Controls Compliance Programs | [link](https://finnhub.io/api/news?id=b214c4a42330c90a90c12823b30b21e15b9ae6218e7962d77c039aa2bba3c99c) |
+| 11-30 10:35 | 1 | TSLA | Deal | Tesla stock rises, SpaceX shares slip as merger talks advance | [link](https://finnhub.io/api/news?id=857d6cad8b4e69bf1793553f20e0a5d2a1a2388b82263bdcbfa1fc877a97789e) |
 | 11-30 09:08 | 1 | SHOP | Down 4.3% (premarket) | SHOP -4.3% at 135.64 vs 141.78 close (premarket, 09:05 ET) |  |
 | 11-30 09:08 | 2 | RBLX | Analyst | RBLX Stock Upgraded: DA Davidson Says GTA VI Concerns 'Feel Well Understood,' Sees AI-Driven Growth Ahead | [link](https://finnhub.io/api/news?id=6ff162a0dfb5b43ba35d000aa18e804b9f21914fe0d419cbc0593abce41dce23) |
 | 11-30 09:08 | 2 | ASML | Buyback/dividend | ASML reports transactions under its current share buyback program | [link](https://finnhub.io/api/news?id=a232126cca1eb3b2a1c23c804f83a0a8c8ee147b8cecf736dff9397deb39e774) |
@@ -52,13 +62,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 11:06 | 1 | SOUN | Up 4.5% (regular) | SOUN +4.5% at 2.77 vs 2.64 close (regular, 11:05 ET) |  |
 | 11-27 11:06 | 1 | ACHR | Up 5.9% (regular) | ACHR +5.9% at 3.22 vs 3.04 close (regular, 11:05 ET) |  |
 | 11-27 11:06 | 1 | OKLO | Up 5.6% (regular) | OKLO +5.6% at 20.57 vs 19.47 close (regular, 11:05 ET) |  |
-| 11-27 10:02 | 1 | VRTX | Down 8.8% (regular) | VRTX -8.8% at 514.53 vs 564.12 close (regular, 10:00 ET) |  |
-| 11-27 10:02 | 1 | SHOP | Up 5.4% (regular) | SHOP +5.4% at 140.54 vs 133.40 close (regular, 10:00 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 10:35 | 2 | STX | Up 9.5% (regular) | STX +9.5% at 557.86 vs 509.66 close (regular, 10:35 ET) |  |
+| 11-30 10:35 | 2 | WDC | Up 8.5% (regular) | WDC +8.5% at 316.80 vs 292.11 close (regular, 10:35 ET) |  |
+| 11-30 10:35 | 2 | IESC | Up 8.2% (regular) | IESC +8.2% at 193.29 vs 178.64 close (regular, 10:37 ET) |  |
+| 11-30 10:35 | 2 | TRGP | 8-K: 1.01 Material agreement | 8-K - Targa Resources Corp. (0001389170) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1389170/000119312526481017/0001193125-26-481017-index.htm) |
+| 11-30 10:35 | 2 | ASH | 8-K: 1.01 Material agreement | 8-K - ASHLAND INC. (0001674862) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1674862/000119312526481015/0001193125-26-481015-index.htm) |
 | 11-30 09:08 | 2 | KDP | 8-K: 5.02 Executive/director change | 8-K - Keurig Dr Pepper Inc. (0001418135) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1418135/000141813526000069/0001418135-26-000069-index.htm) |
 | 11-30 09:08 | 2 | DT | 8-K: 5.02 Executive/director change | 8-K - Dynatrace, Inc. (0001773383) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1773383/000177338326000072/0001773383-26-000072-index.htm) |
 | 11-30 09:08 | 2 | APG | 8-K: 1.01 Material agreement | 8-K - APi Group Corp (0001796209) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1796209/000119312526480932/0001193125-26-480932-index.htm) |
@@ -78,7 +91,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 13:13 | 2 | CCL | 8-K: 5.02 Executive/director change | 8-K - Carnival Corp Ltd. (0000815097) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/815097/000081509726000117/0000815097-26-000117-index.htm) |
 | 11-27 11:06 | 2 | COHR | Up 10.6% (regular) | COHR +10.6% at 217.05 vs 196.19 close (regular, 11:05 ET) |  |
 | 11-27 11:06 | 2 | SNDK | Down 11.8% (regular) | SNDK -11.8% at 83.28 vs 94.39 close (regular, 11:05 ET) |  |
-| 11-27 10:02 | 2 | SNDK | Down 15.4% (regular) | SNDK -15.4% at 79.89 vs 94.39 close (regular, 10:00 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
