@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-30 04:54 ET
+# Alerts — watcher run 2026-11-30 06:16 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -49,7 +49,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 10:02 | 1 | SHOP | Up 5.4% (regular) | SHOP +5.4% at 140.54 vs 133.40 close (regular, 10:00 ET) |  |
 | 11-27 07:47 | 2 | AMD | Analyst | AMD Stock Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For Share Gains | [link](https://finnhub.io/api/news?id=aecdc45d18341b37d90e2f76ede6d5ba4b6b4cd088833dc2dba7f10042d71957) |
 | 11-27 07:47 | 1 | UBER | Deal | Uber Secures 87.13% of Delivery Hero Shares in Takeover Bid | [link](https://finnhub.io/api/news?id=e8c1cbc232c57dc616939b9e8a47d2594911accf846bc4089c96d7f1fd9b7179) |
-| 11-27 05:28 | 2 | TXN | Analyst | Will Earnings Upgrades Change Texas Instruments Stock Narrative | [link](https://finnhub.io/api/news?id=c82bbbd71cd35becb0fa455de0b7e23d54bba7bb2e1849275d169154f6b13ac4) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
