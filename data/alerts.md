@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-30 03:26 ET
+# Alerts — watcher run 2026-11-30 04:54 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 04:54 | 1 | MU | Up 4.2% (premarket) | MU +4.2% at 674.16 vs 646.95 close (premarket, 04:50 ET) |  |
+| 11-30 04:54 | 1 | FIX | Up 4.8% (premarket) | FIX +4.8% at 1182.33 vs 1128.64 close (premarket, 04:30 ET) |  |
 | 11-30 01:45 | 1 | NVDA | Leadership | Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock? | [link](https://finnhub.io/api/news?id=ec42e01546e6c6701f6b355e1aea90fccf109973ca63e6783648fa0d985444cb) |
 | 11-27 16:40 | 1 | ACN | Down 6.7% (after-hours) | ACN -6.7% at 225.64 vs 241.84 close (after-hours, 14:10 ET) |  |
 | 11-27 15:38 | 1 | ACHR | Up 6.1% (regular) | ACHR +6.1% at 3.23 vs 3.04 close (regular, 15:30 ET) |  |
@@ -48,7 +50,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 07:47 | 2 | AMD | Analyst | AMD Stock Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For Share Gains | [link](https://finnhub.io/api/news?id=aecdc45d18341b37d90e2f76ede6d5ba4b6b4cd088833dc2dba7f10042d71957) |
 | 11-27 07:47 | 1 | UBER | Deal | Uber Secures 87.13% of Delivery Hero Shares in Takeover Bid | [link](https://finnhub.io/api/news?id=e8c1cbc232c57dc616939b9e8a47d2594911accf846bc4089c96d7f1fd9b7179) |
 | 11-27 05:28 | 2 | TXN | Analyst | Will Earnings Upgrades Change Texas Instruments Stock Narrative | [link](https://finnhub.io/api/news?id=c82bbbd71cd35becb0fa455de0b7e23d54bba7bb2e1849275d169154f6b13ac4) |
-| 11-27 04:10 | 1 | VRTX | Down 7.3% (premarket) | VRTX -7.3% at 523.14 vs 564.12 close (premarket, 19:55 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -69,7 +70,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 11:06 | 2 | COHR | Up 10.6% (regular) | COHR +10.6% at 217.05 vs 196.19 close (regular, 11:05 ET) |  |
 | 11-27 11:06 | 2 | SNDK | Down 11.8% (regular) | SNDK -11.8% at 83.28 vs 94.39 close (regular, 11:05 ET) |  |
 | 11-27 10:02 | 2 | SNDK | Down 15.4% (regular) | SNDK -15.4% at 79.89 vs 94.39 close (regular, 10:00 ET) |  |
-| 11-27 04:10 | 2 | SNDK | Down 18.8% (premarket) | SNDK -18.8% at 76.68 vs 94.39 close (premarket, 19:55 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
