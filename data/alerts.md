@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-30 06:16 ET
+# Alerts — watcher run 2026-11-30 07:32 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 07:32 | 1 | TSLA | Deal | SpaceX and Tesla Could Reach All-Stock Merger Agreement by Year-End, WSJ Reports | [link](https://finnhub.io/api/news?id=43bdd3337b02b8f38334298033526517c2897d102008f1ecc8a87835527973e3) |
+| 11-30 07:32 | 1 | TSLA | Deal | SpaceX and Tesla edge toward the biggest merger of all time with Elon Musk locked out of the talks | [link](https://finnhub.io/api/news?id=e3d3ad21fcb001ad5e3d7ab641b0f84df2b4072029b890942bee15f2f95b8532) |
+| 11-30 07:32 | 1 | TSLA | Deal | Tesla And SpaceX Are ‘Speeding Towards A Merger,’ Says CLSA — Analyst Sees 35% Premium For TSLA Holders | [link](https://finnhub.io/api/news?id=67118f474728255bef39a6ca4614cad4829b1c553697e16e68d98c2c58e9c44d) |
+| 11-30 07:32 | 1 | HON | 8-K: 5.02 Executive/director change | 8-K - HONEYWELL INTERNATIONAL INC (0000773840) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/0000773840-26-000146-index.htm) |
 | 11-30 04:54 | 1 | MU | Up 4.2% (premarket) | MU +4.2% at 674.16 vs 646.95 close (premarket, 04:50 ET) |  |
 | 11-30 04:54 | 1 | FIX | Up 4.8% (premarket) | FIX +4.8% at 1182.33 vs 1128.64 close (premarket, 04:30 ET) |  |
 | 11-30 01:45 | 1 | NVDA | Leadership | Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock? | [link](https://finnhub.io/api/news?id=ec42e01546e6c6701f6b355e1aea90fccf109973ca63e6783648fa0d985444cb) |
@@ -54,6 +58,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 07:32 | 2 | STX | Up 8.7% (premarket) | STX +8.7% at 554.00 vs 509.66 close (premarket, 07:30 ET) |  |
+| 11-30 07:32 | 2 | MIDD | 8-K: 5.02 Executive/director change | 8-K - MIDDLEBY Corp (0000769520) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/769520/000110465926132613/0001104659-26-132613-index.htm) |
 | 11-27 16:40 | 2 | RVTY | Up 19.8% (after-hours) | RVTY +19.8% at 181.26 vs 151.27 close (after-hours, 14:15 ET) |  |
 | 11-27 16:40 | 2 | SLM | Down 9.8% (after-hours) | SLM -9.8% at 15.60 vs 17.30 close (after-hours, 14:15 ET) |  |
 | 11-27 16:40 | 2 | VTRS | 8-K: 5.02 Executive/director change | 8-K - Viatris Inc (0001792044) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1792044/000114036126045892/0001140361-26-045892-index.htm) |
