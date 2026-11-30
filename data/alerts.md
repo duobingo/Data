@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-30 15:52 ET
+# Alerts — watcher run 2026-11-30 17:00 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 17:00 | 1 | COIN | 8-K: 5.02 Executive/director change | 8-K - Coinbase Global, Inc. (0001679788) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/0001679788-26-000125-index.htm) |
 | 11-30 15:52 | 1 | BFLY | Up 4.1% (regular) | BFLY +4.1% at 6.03 vs 5.79 close (regular, 15:50 ET) |  |
 | 11-30 15:52 | 1 | ACHR | Up 4.5% (regular) | ACHR +4.5% at 3.37 vs 3.22 close (regular, 15:50 ET) |  |
 | 11-30 14:53 | 1 | DECK | Down 4.3% (regular) | DECK -4.3% at 83.18 vs 86.94 close (regular, 14:50 ET) |  |
@@ -47,12 +48,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-30 04:54 | 1 | MU | Up 4.2% (premarket) | MU +4.2% at 674.16 vs 646.95 close (premarket, 04:50 ET) |  |
 | 11-30 04:54 | 1 | FIX | Up 4.8% (premarket) | FIX +4.8% at 1182.33 vs 1128.64 close (premarket, 04:30 ET) |  |
 | 11-30 01:45 | 1 | NVDA | Leadership | Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock? | [link](https://finnhub.io/api/news?id=ec42e01546e6c6701f6b355e1aea90fccf109973ca63e6783648fa0d985444cb) |
-| 11-27 16:40 | 1 | ACN | Down 6.7% (after-hours) | ACN -6.7% at 225.64 vs 241.84 close (after-hours, 14:10 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 17:00 | 2 | VICR | Up 9.9% (after-hours) | VICR +9.9% at 152.00 vs 138.35 close (after-hours, 16:50 ET) |  |
+| 11-30 17:00 | 2 | NOC | 8-K: 5.02 Executive/director change | 8-K - NORTHROP GRUMMAN CORP /DE/ (0001133421) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1133421/000162828026076247/0001628280-26-076247-index.htm) |
+| 11-30 17:00 | 2 | TTMI | 8-K: 5.02 Executive/director change | 8-K - TTM TECHNOLOGIES INC (0001116942) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1116942/000119312526482098/0001193125-26-482098-index.htm) |
 | 11-30 15:52 | 2 | BE | Up 14.2% (regular) | BE +14.2% at 186.14 vs 163.02 close (regular, 15:50 ET) |  |
 | 11-30 15:52 | 2 | ENTG | Up 8.2% (regular) | ENTG +8.2% at 147.10 vs 135.99 close (regular, 15:50 ET) |  |
 | 11-30 14:53 | 2 | BBWI | Down 8.2% (regular) | BBWI -8.2% at 18.80 vs 20.47 close (regular, 14:54 ET) |  |
@@ -80,9 +83,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-30 09:08 | 2 | APG | 8-K: 1.01 Material agreement | 8-K - APi Group Corp (0001796209) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1796209/000119312526480932/0001193125-26-480932-index.htm) |
 | 11-30 07:32 | 2 | STX | Up 8.7% (premarket) | STX +8.7% at 554.00 vs 509.66 close (premarket, 07:30 ET) |  |
 | 11-30 07:32 | 2 | MIDD | 8-K: 5.02 Executive/director change | 8-K - MIDDLEBY Corp (0000769520) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/769520/000110465926132613/0001104659-26-132613-index.htm) |
-| 11-27 16:40 | 2 | RVTY | Up 19.8% (after-hours) | RVTY +19.8% at 181.26 vs 151.27 close (after-hours, 14:15 ET) |  |
-| 11-27 16:40 | 2 | SLM | Down 9.8% (after-hours) | SLM -9.8% at 15.60 vs 17.30 close (after-hours, 14:15 ET) |  |
-| 11-27 16:40 | 2 | VTRS | 8-K: 5.02 Executive/director change | 8-K - Viatris Inc (0001792044) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1792044/000114036126045892/0001140361-26-045892-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
