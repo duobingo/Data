@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-30 17:00 ET
+# Alerts — watcher run 2026-11-30 18:15 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 18:15 | 1 | HOOD | Up 4.2% (after-hours) | HOOD +4.2% at 72.19 vs 69.31 close (after-hours, 18:15 ET) |  |
+| 11-30 18:15 | 2 | NVDA | Buyback/dividend | NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth | [link](https://finnhub.io/api/news?id=de89546928ab6a23e9d80194d5008417acf1262f196175a23b72e622f44985ca) |
 | 11-30 17:00 | 1 | COIN | 8-K: 5.02 Executive/director change | 8-K - Coinbase Global, Inc. (0001679788) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/0001679788-26-000125-index.htm) |
 | 11-30 15:52 | 1 | BFLY | Up 4.1% (regular) | BFLY +4.1% at 6.03 vs 5.79 close (regular, 15:50 ET) |  |
 | 11-30 15:52 | 1 | ACHR | Up 4.5% (regular) | ACHR +4.5% at 3.37 vs 3.22 close (regular, 15:50 ET) |  |
@@ -53,6 +55,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 18:15 | 2 | BE | Up 9.1% (after-hours) | BE +9.1% at 209.91 vs 192.42 close (after-hours, 18:15 ET) |  |
+| 11-30 18:15 | 2 | NVST | 8-K: 1.01 Material agreement; 1.02 Agreement terminated | 8-K - Envista Holdings Corp (0001757073) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1757073/000121390026125036/0001213900-26-125036-index.htm) |
 | 11-30 17:00 | 2 | VICR | Up 9.9% (after-hours) | VICR +9.9% at 152.00 vs 138.35 close (after-hours, 16:50 ET) |  |
 | 11-30 17:00 | 2 | NOC | 8-K: 5.02 Executive/director change | 8-K - NORTHROP GRUMMAN CORP /DE/ (0001133421) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1133421/000162828026076247/0001628280-26-076247-index.htm) |
 | 11-30 17:00 | 2 | TTMI | 8-K: 5.02 Executive/director change | 8-K - TTM TECHNOLOGIES INC (0001116942) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1116942/000119312526482098/0001193125-26-482098-index.htm) |
