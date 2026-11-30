@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-30 11:42 ET
+# Alerts — watcher run 2026-11-30 12:46 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 12:46 | 1 | LRCX | Up 4.3% (regular) | LRCX +4.3% at 200.89 vs 192.69 close (regular, 12:45 ET) |  |
+| 11-30 12:46 | 1 | KLAC | Up 4.4% (regular) | KLAC +4.4% at 147.04 vs 140.86 close (regular, 12:47 ET) |  |
+| 11-30 12:46 | 1 | LULU | Down 4.1% (regular) | LULU -4.1% at 103.63 vs 108.01 close (regular, 12:45 ET) |  |
+| 11-30 12:46 | 1 | SNOW | Up 6.3% (regular) | SNOW +6.3% at 293.68 vs 276.29 close (regular, 12:45 ET) |  |
+| 11-30 12:46 | 1 | RKLB | Up 7.5% (regular) | RKLB +7.5% at 54.71 vs 50.88 close (regular, 12:45 ET) |  |
+| 11-30 12:46 | 1 | IONQ | Up 6.5% (regular) | IONQ +6.5% at 26.60 vs 24.97 close (regular, 12:45 ET) |  |
+| 11-30 12:46 | 1 | LCID | Up 4.0% (regular) | LCID +4.0% at 2.70 vs 2.60 close (regular, 12:45 ET) |  |
+| 11-30 12:46 | 1 | OKLO | Up 5.4% (regular) | OKLO +5.4% at 21.98 vs 20.85 close (regular, 12:45 ET) |  |
 | 11-30 11:42 | 1 | AVGO | Up 4.9% (regular) | AVGO +4.9% at 327.61 vs 312.34 close (regular, 11:40 ET) |  |
 | 11-30 11:42 | 1 | MU | Up 6.5% (regular) | MU +6.5% at 689.29 vs 646.95 close (regular, 11:40 ET) |  |
 | 11-30 11:42 | 1 | AMAT | Up 4.1% (regular) | AMAT +4.1% at 335.21 vs 322.04 close (regular, 11:40 ET) |  |
@@ -47,18 +55,17 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 13:13 | 1 | ARM | Up 6.2% (regular) | ARM +6.2% at 171.51 vs 161.51 close (regular, 13:05 ET) |  |
 | 11-27 13:13 | 1 | SPCX | Up 4.3% (regular) | SPCX +4.3% at 132.97 vs 127.44 close (regular, 13:10 ET) |  |
 | 11-27 13:13 | 1 | OKLO | Up 7.6% (regular) | OKLO +7.6% at 20.95 vs 19.47 close (regular, 13:10 ET) |  |
-| 11-27 12:14 | 1 | QCOM | Up 6.1% (regular) | QCOM +6.1% at 178.89 vs 168.66 close (regular, 12:15 ET) |  |
-| 11-27 12:14 | 1 | TXN | Up 4.1% (regular) | TXN +4.1% at 281.39 vs 270.19 close (regular, 12:15 ET) |  |
-| 11-27 12:14 | 1 | ANET | Up 6.4% (regular) | ANET +6.4% at 174.45 vs 163.99 close (regular, 12:15 ET) |  |
-| 11-27 12:14 | 1 | VRTX | Down 5.6% (regular) | VRTX -5.6% at 532.77 vs 564.12 close (regular, 12:15 ET) |  |
-| 11-27 12:14 | 1 | RKLB | Up 6.5% (regular) | RKLB +6.5% at 50.06 vs 47.02 close (regular, 12:15 ET) |  |
-| 11-27 12:14 | 1 | ARM | Up 4.3% (regular) | ARM +4.3% at 168.49 vs 161.51 close (regular, 12:15 ET) |  |
-| 11-27 12:14 | 1 | BFLY | Up 4.6% (regular) | BFLY +4.6% at 5.74 vs 5.49 close (regular, 12:10 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 12:46 | 2 | BE | Up 8.6% (regular) | BE +8.6% at 177.12 vs 163.02 close (regular, 12:45 ET) |  |
+| 11-30 12:46 | 2 | CIEN | Up 8.1% (regular) | CIEN +8.1% at 277.29 vs 256.58 close (regular, 12:45 ET) |  |
+| 11-30 12:46 | 2 | COHR | Up 9.2% (regular) | COHR +9.2% at 244.49 vs 223.79 close (regular, 12:45 ET) |  |
+| 11-30 12:46 | 2 | WDC | Up 9.7% (regular) | WDC +9.7% at 320.51 vs 292.11 close (regular, 12:45 ET) |  |
+| 11-30 12:46 | 2 | FORM | Up 9.2% (regular) | FORM +9.2% at 81.23 vs 74.39 close (regular, 12:45 ET) |  |
+| 11-30 12:46 | 2 | LSCC | Up 8.8% (regular) | LSCC +8.8% at 112.76 vs 103.62 close (regular, 12:45 ET) |  |
 | 11-30 11:42 | 2 | COHR | Up 8.5% (regular) | COHR +8.5% at 242.80 vs 223.79 close (regular, 11:40 ET) |  |
 | 11-30 11:42 | 2 | STX | Up 9.0% (regular) | STX +9.0% at 555.49 vs 509.66 close (regular, 11:40 ET) |  |
 | 11-30 11:42 | 2 | FORM | Up 8.4% (regular) | FORM +8.4% at 80.65 vs 74.39 close (regular, 11:40 ET) |  |
