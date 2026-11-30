@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-30 12:46 ET
+# Alerts — watcher run 2026-11-30 13:46 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 13:46 | 1 | GOOGL | Up 6.3% (regular) | GOOGL +6.3% at 292.34 vs 274.96 close (regular, 13:45 ET) |  |
+| 11-30 13:46 | 2 | META | Legal/regulatory | Meta Offers EU Fixes to Head Off a Possible DSA Fine | [link](https://finnhub.io/api/news?id=6609ccdafc9eb1110237b3d980812eb7032492f02719ffdf4373f5d083a885d9) |
+| 11-30 13:46 | 1 | TSLA | Deal | Tesla Shares Climbs as SpaceX Merger Deal Moves Closer | [link](https://finnhub.io/api/news?id=049b659a230492897eb3f98cf13e191ecdb1fce194a20889f6174f50ef08725c) |
 | 11-30 12:46 | 1 | LRCX | Up 4.3% (regular) | LRCX +4.3% at 200.89 vs 192.69 close (regular, 12:45 ET) |  |
 | 11-30 12:46 | 1 | KLAC | Up 4.4% (regular) | KLAC +4.4% at 147.04 vs 140.86 close (regular, 12:47 ET) |  |
 | 11-30 12:46 | 1 | LULU | Down 4.1% (regular) | LULU -4.1% at 103.63 vs 108.01 close (regular, 12:45 ET) |  |
@@ -50,16 +53,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 14:27 | 1 | IONQ | Up 5.6% (regular) | IONQ +5.6% at 24.86 vs 23.54 close (regular, 14:20 ET) |  |
 | 11-27 14:27 | 1 | BFLY | Up 6.5% (regular) | BFLY +6.5% at 5.85 vs 5.49 close (regular, 13:20 ET) |  |
 | 11-27 14:27 | 1 | RIVN | Up 4.2% (regular) | RIVN +4.2% at 12.20 vs 11.71 close (regular, 14:20 ET) |  |
-| 11-27 13:13 | 1 | AMD | Up 4.2% (regular) | AMD +4.2% at 423.00 vs 406.03 close (regular, 13:10 ET) |  |
-| 11-27 13:13 | 1 | KLAC | Up 4.9% (regular) | KLAC +4.9% at 140.73 vs 134.20 close (regular, 13:05 ET) |  |
-| 11-27 13:13 | 1 | ARM | Up 6.2% (regular) | ARM +6.2% at 171.51 vs 161.51 close (regular, 13:05 ET) |  |
-| 11-27 13:13 | 1 | SPCX | Up 4.3% (regular) | SPCX +4.3% at 132.97 vs 127.44 close (regular, 13:10 ET) |  |
-| 11-27 13:13 | 1 | OKLO | Up 7.6% (regular) | OKLO +7.6% at 20.95 vs 19.47 close (regular, 13:10 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 13:46 | 2 | FLEX | Up 8.1% (regular) | FLEX +8.1% at 75.39 vs 69.77 close (regular, 13:45 ET) |  |
+| 11-30 13:46 | 2 | LSCC | Up 10.6% (regular) | LSCC +10.6% at 114.62 vs 103.62 close (regular, 13:45 ET) |  |
+| 11-30 13:46 | 2 | VIAV | Up 8.5% (regular) | VIAV +8.5% at 30.54 vs 28.15 close (regular, 13:45 ET) |  |
 | 11-30 12:46 | 2 | BE | Up 8.6% (regular) | BE +8.6% at 177.12 vs 163.02 close (regular, 12:45 ET) |  |
 | 11-30 12:46 | 2 | CIEN | Up 8.1% (regular) | CIEN +8.1% at 277.29 vs 256.58 close (regular, 12:45 ET) |  |
 | 11-30 12:46 | 2 | COHR | Up 9.2% (regular) | COHR +9.2% at 244.49 vs 223.79 close (regular, 12:45 ET) |  |
@@ -86,11 +87,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 15:38 | 2 | CDE | Up 8.3% (regular) | CDE +8.3% at 12.73 vs 11.75 close (regular, 15:35 ET) |  |
 | 11-27 14:27 | 2 | COHR | Up 14.8% (regular) | COHR +14.8% at 225.20 vs 196.19 close (regular, 14:25 ET) |  |
 | 11-27 14:27 | 2 | RDDT | Up 8.7% (regular) | RDDT +8.7% at 99.46 vs 91.51 close (regular, 14:05 ET) |  |
-| 11-27 13:13 | 2 | COHR | Up 15.2% (regular) | COHR +15.2% at 226.00 vs 196.19 close (regular, 13:10 ET) |  |
-| 11-27 13:13 | 2 | LITE | Up 8.1% (regular) | LITE +8.1% at 515.01 vs 476.58 close (regular, 13:10 ET) |  |
-| 11-27 13:13 | 2 | MTSI | Up 8.7% (regular) | MTSI +8.7% at 217.34 vs 199.94 close (regular, 13:05 ET) |  |
-| 11-27 13:13 | 2 | TTMI | Up 8.7% (regular) | TTMI +8.7% at 63.26 vs 58.17 close (regular, 13:05 ET) |  |
-| 11-27 13:13 | 2 | CCL | 8-K: 5.02 Executive/director change | 8-K - Carnival Corp Ltd. (0000815097) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/815097/000081509726000117/0000815097-26-000117-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
