@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-30 07:32 ET
+# Alerts — watcher run 2026-11-30 09:08 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 09:08 | 1 | SHOP | Down 4.3% (premarket) | SHOP -4.3% at 135.64 vs 141.78 close (premarket, 09:05 ET) |  |
+| 11-30 09:08 | 2 | RBLX | Analyst | RBLX Stock Upgraded: DA Davidson Says GTA VI Concerns 'Feel Well Understood,' Sees AI-Driven Growth Ahead | [link](https://finnhub.io/api/news?id=6ff162a0dfb5b43ba35d000aa18e804b9f21914fe0d419cbc0593abce41dce23) |
+| 11-30 09:08 | 2 | ASML | Buyback/dividend | ASML reports transactions under its current share buyback program | [link](https://finnhub.io/api/news?id=a232126cca1eb3b2a1c23c804f83a0a8c8ee147b8cecf736dff9397deb39e774) |
 | 11-30 07:32 | 1 | TSLA | Deal | SpaceX and Tesla Could Reach All-Stock Merger Agreement by Year-End, WSJ Reports | [link](https://finnhub.io/api/news?id=43bdd3337b02b8f38334298033526517c2897d102008f1ecc8a87835527973e3) |
 | 11-30 07:32 | 1 | TSLA | Deal | SpaceX and Tesla edge toward the biggest merger of all time with Elon Musk locked out of the talks | [link](https://finnhub.io/api/news?id=e3d3ad21fcb001ad5e3d7ab641b0f84df2b4072029b890942bee15f2f95b8532) |
 | 11-30 07:32 | 1 | TSLA | Deal | Tesla And SpaceX Are ‘Speeding Towards A Merger,’ Says CLSA — Analyst Sees 35% Premium For TSLA Holders | [link](https://finnhub.io/api/news?id=67118f474728255bef39a6ca4614cad4829b1c553697e16e68d98c2c58e9c44d) |
@@ -51,13 +54,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 11:06 | 1 | OKLO | Up 5.6% (regular) | OKLO +5.6% at 20.57 vs 19.47 close (regular, 11:05 ET) |  |
 | 11-27 10:02 | 1 | VRTX | Down 8.8% (regular) | VRTX -8.8% at 514.53 vs 564.12 close (regular, 10:00 ET) |  |
 | 11-27 10:02 | 1 | SHOP | Up 5.4% (regular) | SHOP +5.4% at 140.54 vs 133.40 close (regular, 10:00 ET) |  |
-| 11-27 07:47 | 2 | AMD | Analyst | AMD Stock Gets A Downgrade From Erste Group – Analyst Flags Valuation Concerns, Low Potential For Share Gains | [link](https://finnhub.io/api/news?id=aecdc45d18341b37d90e2f76ede6d5ba4b6b4cd088833dc2dba7f10042d71957) |
-| 11-27 07:47 | 1 | UBER | Deal | Uber Secures 87.13% of Delivery Hero Shares in Takeover Bid | [link](https://finnhub.io/api/news?id=e8c1cbc232c57dc616939b9e8a47d2594911accf846bc4089c96d7f1fd9b7179) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 09:08 | 2 | KDP | 8-K: 5.02 Executive/director change | 8-K - Keurig Dr Pepper Inc. (0001418135) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1418135/000141813526000069/0001418135-26-000069-index.htm) |
+| 11-30 09:08 | 2 | DT | 8-K: 5.02 Executive/director change | 8-K - Dynatrace, Inc. (0001773383) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1773383/000177338326000072/0001773383-26-000072-index.htm) |
+| 11-30 09:08 | 2 | APG | 8-K: 1.01 Material agreement | 8-K - APi Group Corp (0001796209) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1796209/000119312526480932/0001193125-26-480932-index.htm) |
 | 11-30 07:32 | 2 | STX | Up 8.7% (premarket) | STX +8.7% at 554.00 vs 509.66 close (premarket, 07:30 ET) |  |
 | 11-30 07:32 | 2 | MIDD | 8-K: 5.02 Executive/director change | 8-K - MIDDLEBY Corp (0000769520) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/769520/000110465926132613/0001104659-26-132613-index.htm) |
 | 11-27 16:40 | 2 | RVTY | Up 19.8% (after-hours) | RVTY +19.8% at 181.26 vs 151.27 close (after-hours, 14:15 ET) |  |
