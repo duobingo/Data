@@ -1,7 +1,7 @@
 {
  "mode": "close",
- "generated_utc": "2026-11-30 21:28",
- "generated_et": "2026-11-30 16:28",
+ "generated_utc": "2026-11-30 21:46",
+ "generated_et": "2026-11-30 16:46",
  "since": "2026-11-26",
  "prices": {
   "AAPL": {
@@ -159,7 +159,7 @@
    "52w_high": 1475.25,
    "52w_low": 850.51,
    "from_52w_high_pct": -5.49,
-   "vol_vs_20d": 1.09,
+   "vol_vs_20d": 1.53,
    "finnhub_last": 1394.32,
    "finnhub_prev_close": 1392.38,
    "verified": true
@@ -239,7 +239,7 @@
    "52w_high": 188.5,
    "52w_low": 114.61,
    "from_52w_high_pct": -14.32,
-   "vol_vs_20d": 1.21,
+   "vol_vs_20d": 1.55,
    "finnhub_last": 161.5,
    "finnhub_prev_close": 160.18,
    "verified": true
@@ -255,7 +255,7 @@
    "52w_high": 250.25,
    "52w_low": 99.34,
    "from_52w_high_pct": -55.87,
-   "vol_vs_20d": 0.73,
+   "vol_vs_20d": 0.86,
    "finnhub_last": 110.44,
    "finnhub_prev_close": 107.13,
    "verified": true
@@ -319,7 +319,7 @@
    "52w_high": 174.56,
    "52w_low": 137.62,
    "from_52w_high_pct": -0.92,
-   "vol_vs_20d": 0.83,
+   "vol_vs_20d": 1.05,
    "finnhub_last": 172.96,
    "finnhub_prev_close": 172.86,
    "verified": true
@@ -367,7 +367,7 @@
    "52w_high": 302.98,
    "52w_low": 190.75,
    "from_52w_high_pct": -3.92,
-   "vol_vs_20d": 1.75,
+   "vol_vs_20d": 2.02,
    "finnhub_last": 291.1,
    "finnhub_prev_close": 291.88,
    "verified": true
@@ -431,7 +431,7 @@
    "52w_high": 156.92,
    "52w_low": 96.06,
    "from_52w_high_pct": -9.41,
-   "vol_vs_20d": 2.0,
+   "vol_vs_20d": 2.98,
    "finnhub_last": 142.16,
    "finnhub_prev_close": 141.32,
    "verified": true
@@ -447,7 +447,7 @@
    "52w_high": 236.48,
    "52w_low": 146.49,
    "from_52w_high_pct": -10.36,
-   "vol_vs_20d": 1.42,
+   "vol_vs_20d": 1.65,
    "finnhub_last": 211.99,
    "finnhub_prev_close": 212.45,
    "verified": true
@@ -607,7 +607,7 @@
    "52w_high": 97.76,
    "52w_low": 72.78,
    "from_52w_high_pct": -16.75,
-   "vol_vs_20d": 0.9,
+   "vol_vs_20d": 1.01,
    "finnhub_last": 81.39,
    "finnhub_prev_close": 82.28,
    "verified": true
@@ -671,7 +671,7 @@
    "52w_high": 128.72,
    "52w_low": 92.19,
    "from_52w_high_pct": -0.1,
-   "vol_vs_20d": 1.66,
+   "vol_vs_20d": 2.16,
    "finnhub_last": 128.59,
    "finnhub_prev_close": 127.24,
    "verified": true
@@ -831,7 +831,7 @@
    "52w_high": 232.25,
    "52w_low": 152.8,
    "from_52w_high_pct": -25.89,
-   "vol_vs_20d": 0.98,
+   "vol_vs_20d": 1.07,
    "finnhub_last": 172.13,
    "finnhub_prev_close": 170.88,
    "verified": true
@@ -879,7 +879,7 @@
    "52w_high": 31.44,
    "52w_low": 23.62,
    "from_52w_high_pct": -9.06,
-   "vol_vs_20d": 0.83,
+   "vol_vs_20d": 1.06,
    "finnhub_last": 28.59,
    "finnhub_prev_close": 28.52,
    "verified": true
@@ -911,7 +911,7 @@
    "52w_high": 29.44,
    "52w_low": 19.89,
    "from_52w_high_pct": -21.54,
-   "vol_vs_20d": 1.43,
+   "vol_vs_20d": 1.71,
    "finnhub_last": 23.1,
    "finnhub_prev_close": 23.21,
    "verified": true
@@ -943,7 +943,7 @@
    "52w_high": 387.49,
    "52w_low": 290.97,
    "from_52w_high_pct": -18.49,
-   "vol_vs_20d": 1.19,
+   "vol_vs_20d": 1.46,
    "finnhub_last": 315.85,
    "finnhub_prev_close": 316.4,
    "verified": true
@@ -959,7 +959,7 @@
    "52w_high": 293.06,
    "52w_low": 178.45,
    "from_52w_high_pct": -19.24,
-   "vol_vs_20d": 1.04,
+   "vol_vs_20d": 1.24,
    "finnhub_last": 236.67,
    "finnhub_prev_close": 236.46,
    "verified": true
@@ -1039,7 +1039,7 @@
    "52w_high": 389.33,
    "52w_low": 267.0,
    "from_52w_high_pct": -16.06,
-   "vol_vs_20d": 0.92,
+   "vol_vs_20d": 1.1,
    "finnhub_last": 326.8,
    "finnhub_prev_close": 334.27,
    "verified": true
@@ -1055,7 +1055,7 @@
    "52w_high": 153.35,
    "52w_low": 122.18,
    "from_52w_high_pct": -17.39,
-   "vol_vs_20d": 1.65,
+   "vol_vs_20d": 2.02,
    "finnhub_last": 126.68,
    "finnhub_prev_close": 126.95,
    "verified": true
@@ -1359,7 +1359,7 @@
    "52w_high": 79.97,
    "52w_low": 54.7,
    "from_52w_high_pct": -4.43,
-   "vol_vs_20d": 0.74,
+   "vol_vs_20d": 0.82,
    "finnhub_last": 76.43,
    "finnhub_prev_close": 76.89,
    "verified": true
@@ -1391,7 +1391,7 @@
    "52w_high": 147.96,
    "52w_low": 102.01,
    "from_52w_high_pct": -20.84,
-   "vol_vs_20d": 1.5,
+   "vol_vs_20d": 1.75,
    "finnhub_last": 117.12,
    "finnhub_prev_close": 115.59,
    "verified": true
@@ -1455,7 +1455,7 @@
    "52w_high": 170.0,
    "52w_low": 122.78,
    "from_52w_high_pct": -18.38,
-   "vol_vs_20d": 1.12,
+   "vol_vs_20d": 1.35,
    "finnhub_last": 138.75,
    "finnhub_prev_close": 143.77,
    "verified": true
@@ -1647,7 +1647,7 @@
    "52w_high": 99.98,
    "52w_low": 33.88,
    "from_52w_high_pct": -43.3,
-   "vol_vs_20d": 0.92,
+   "vol_vs_20d": 1.08,
    "finnhub_last": 56.69,
    "finnhub_prev_close": 57.38,
    "verified": true
@@ -1967,7 +1967,7 @@
    "52w_high": 165.14,
    "52w_low": 101.73,
    "from_52w_high_pct": -26.3,
-   "vol_vs_20d": 0.86,
+   "vol_vs_20d": 1.05,
    "finnhub_last": 121.71,
    "finnhub_prev_close": 121.96,
    "verified": true
@@ -2103,14 +2103,14 @@
   "SPY": {
    "ticker": "SPY",
    "close_date": "2026-11-30",
-   "close": 731.66,
-   "day_pct": 0.46,
-   "5d_pct": 6.07,
-   "1m_pct": -4.9,
-   "3m_pct": -4.61,
+   "close": 732.92,
+   "day_pct": 0.63,
+   "5d_pct": 6.25,
+   "1m_pct": -4.74,
+   "3m_pct": -4.45,
    "52w_high": 781.62,
    "52w_low": 629.28,
-   "from_52w_high_pct": -6.39,
+   "from_52w_high_pct": -6.23,
    "vol_vs_20d": 0.89,
    "finnhub_last": 732.92,
    "finnhub_prev_close": 728.32,
@@ -2145,6 +2145,30 @@
   "BRK-B": [],
   "LLY": [],
   "JPM": [
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026124959/ea0313798-01_424b2.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000191870426037597/form424b2.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000191870426037593/form424b2.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026124947/ea0313971-01_424b2.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
    {
     "form": "424B2",
     "date": "2026-11-30",
@@ -3787,6 +3811,42 @@
   "NFLX": [],
   "ABBV": [],
   "BAC": [
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000191870426037598/form424b2.htm",
+    "description": "424B2"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000191870426037596/form424b2.htm",
+    "description": "424B2"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000191870426037595/form424b2.htm",
+    "description": "424B2"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000191870426037594/form424b2.htm",
+    "description": "424B2"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000191870426037591/form424b2.htm",
+    "description": "424B2"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000191870426037590/form424b2.htm",
+    "description": "424B2"
+   },
    {
     "form": "424B2",
     "date": "2026-11-30",
@@ -5436,6 +5496,24 @@
    {
     "form": "424B2",
     "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/895421/000183988226058717/ms20146_424b2-40341.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT NO. 20,146"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/895421/000183988226058709/ms20165_424b2-40346.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT NO. 20,165"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/895421/000183988226058708/ms20181_424b2-40335.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT NO. 20,181"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
     "url": "https://www.sec.gov/Archives/edgar/data/895421/000183988226058707/ms20138_424b2-40330.htm",
     "description": "PRELIMINARY PRICING SUPPLEMENT NO. 20,138"
    },
@@ -6415,6 +6493,30 @@
    {
     "form": "424B2",
     "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/831001/000095010326018496/dp257869_424b2-26nir121653.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/831001/000191870426037592/form424b2.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/831001/000095010326018494/dp257865_424b2-26nir121651.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/831001/000095010326018491/dp257866_424b2-26nir121654.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-11-30",
     "url": "https://www.sec.gov/Archives/edgar/data/831001/000095010326018490/dp257862_424b2-26nir121647d.htm",
     "description": "PRELIMINARY PRICING SUPPLEMENT"
    },
@@ -7299,6 +7401,60 @@
   "ORLY": [
    {
     "form": "4",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/898173/000202912226000004/xslF345X06/form4-11302026_091110.xml",
+    "description": "",
+    "form4": {
+     "owner": "Kale Justin Christopher",
+     "role": "SVP CENTRAL STORE OPS & SALES",
+     "10b5_1_plan": false,
+     "transactions": [
+      {
+       "code": "M",
+       "type": "option exercise",
+       "shares": 7995.0,
+       "price": 16.71,
+       "value": 133596
+      },
+      {
+       "code": "S",
+       "type": "open-market sale",
+       "shares": 7995.0,
+       "price": 96.8303,
+       "value": 774158
+      }
+     ]
+    }
+   },
+   {
+    "form": "4",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/898173/000201070026000004/xslF345X06/form4-11302026_091117.xml",
+    "description": "",
+    "form4": {
+     "owner": "Reaves Shari Lynne",
+     "role": "SVP OF HR AND TRAINING",
+     "10b5_1_plan": false,
+     "transactions": [
+      {
+       "code": "M",
+       "type": "option exercise",
+       "shares": 1320.0,
+       "price": 16.71,
+       "value": 22057
+      },
+      {
+       "code": "S",
+       "type": "open-market sale",
+       "shares": 1320.0,
+       "price": 96.63,
+       "value": 127552
+      }
+     ]
+    }
+   },
+   {
+    "form": "4",
     "date": "2026-11-27",
     "url": "https://www.sec.gov/Archives/edgar/data/898173/000109522826000008/xslF345X06/form4-11272026_061105.xml",
     "description": "",
@@ -7406,10 +7562,41 @@
   "SHOP": [],
   "HOOD": [],
   "SOFI": [],
-  "COIN": [],
+  "COIN": [
+   {
+    "form": "8-K",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/coin-20261130.htm",
+    "description": "8-K",
+    "items": [
+     "5.02 Executive/director change"
+    ]
+   }
+  ],
   "APP": [],
   "TTWO": [],
-  "RBLX": [],
+  "RBLX": [
+   {
+    "form": "4",
+    "date": "2026-11-30",
+    "url": "https://www.sec.gov/Archives/edgar/data/1315098/000131509826000219/xslF345X06/wk-form4_1796075310.xml",
+    "description": "FORM 4",
+    "form4": {
+     "owner": "Rawlings Amy Marie",
+     "role": "Chief Accounting Officer",
+     "10b5_1_plan": true,
+     "transactions": [
+      {
+       "code": "S",
+       "type": "open-market sale",
+       "shares": 205.0,
+       "price": 53.27,
+       "value": 10920
+      }
+     ]
+    }
+   }
+  ],
   "DASH": [
    {
     "form": "4",
@@ -11283,6 +11470,12 @@
     "marketCapitalization": 162559.81
    },
    "news": [
+    {
+     "time": "11-30 11:29",
+     "source": "SeekingAlpha",
+     "headline": "Pfizer: Why I Remain Bullish",
+     "url": "https://finnhub.io/api/news?id=d79a7015132a9ebe146cbd7fc572c1a9e0549bc0e303036aeed543226d2f4062"
+    },
     {
      "time": "11-30 08:08",
      "source": "Yahoo",
@@ -16454,7 +16647,7 @@
    "short_pct": 0.0099
   },
   "MSFT": {
-   "fwd_pe": 20.109123,
+   "fwd_pe": 20.129105,
    "ttm_pe": 25.427977,
    "peg": 1.55,
    "target_mean": 636.17645,
@@ -16487,8 +16680,8 @@
    "short_pct": 0.010299999
   },
   "GOOGL": {
-   "fwd_pe": 19.294807,
-   "ttm_pe": 15.413055,
+   "fwd_pe": 19.15729,
+   "ttm_pe": 15.309128,
    "peg": 0.48,
    "target_mean": 394.33185,
    "target_low": 300.0,
@@ -16498,8 +16691,8 @@
    "short_pct": 0.0134000005
   },
   "META": {
-   "fwd_pe": 17.815128,
-   "ttm_pe": 20.899702,
+   "fwd_pe": 17.756613,
+   "ttm_pe": 21.612759,
    "peg": 1.3,
    "target_mean": 842.53656,
    "target_low": 650.0,
@@ -16509,7 +16702,7 @@
    "short_pct": 0.0271
   },
   "AVGO": {
-   "fwd_pe": 16.78005,
+   "fwd_pe": 16.774843,
    "ttm_pe": 41.41762,
    "peg": 0.91,
    "target_mean": 522.2168,
@@ -16520,7 +16713,7 @@
    "short_pct": 0.0123000005
   },
   "TSLA": {
-   "fwd_pe": 191.61087,
+   "fwd_pe": 191.20706,
    "ttm_pe": 454.64835,
    "peg": 37.47,
    "target_mean": 421.97684,
@@ -16564,7 +16757,7 @@
    "short_pct": 0.009
   },
   "V": {
-   "fwd_pe": 25.014002,
+   "fwd_pe": 25.02542,
    "ttm_pe": 34.801136,
    "peg": 2.03,
    "target_mean": 454.10422,
@@ -16619,8 +16812,8 @@
    "short_pct": 0.026800001
   },
   "COST": {
-   "fwd_pe": 43.114246,
-   "ttm_pe": 52.010113,
+   "fwd_pe": 43.085793,
+   "ttm_pe": 51.48927,
    "peg": 4.03,
    "target_mean": 1087.8611,
    "target_low": 770.0,
@@ -16630,8 +16823,8 @@
    "short_pct": 0.0212
   },
   "WMT": {
-   "fwd_pe": 40.278164,
-   "ttm_pe": 47.11232,
+   "fwd_pe": 40.298386,
+   "ttm_pe": 49.253784,
    "peg": 2.25,
    "target_mean": 136.80489,
    "target_low": 81.0,
@@ -16641,8 +16834,8 @@
    "short_pct": 0.0189
   },
   "HD": {
-   "fwd_pe": 22.662226,
-   "ttm_pe": 24.604572,
+   "fwd_pe": 22.603289,
+   "ttm_pe": 24.672918,
    "peg": 255.21,
    "target_mean": 375.34375,
    "target_low": 310.0,
@@ -16707,8 +16900,8 @@
    "short_pct": 0.0
   },
   "CRM": {
-   "fwd_pe": 12.0729685,
-   "ttm_pe": 17.709057,
+   "fwd_pe": 12.072014,
+   "ttm_pe": 17.612375,
    "peg": 0.52,
    "target_mean": 281.70624,
    "target_low": 165.0,
@@ -16729,8 +16922,8 @@
    "short_pct": 0.0139999995
   },
   "MRK": {
-   "fwd_pe": 15.857277,
-   "ttm_pe": 143.59596,
+   "fwd_pe": 15.873264,
+   "ttm_pe": 142.16,
    "peg": 10.5,
    "target_mean": 161.525,
    "target_low": 105.0,
@@ -16740,8 +16933,8 @@
    "short_pct": 0.011
   },
   "CVX": {
-   "fwd_pe": 12.868461,
-   "ttm_pe": 15.564611,
+   "fwd_pe": 12.862153,
+   "ttm_pe": 15.451166,
    "peg": 0.73,
    "target_mean": 242.29167,
    "target_low": 202.0,
@@ -16751,7 +16944,7 @@
    "short_pct": 0.0119
   },
   "AMD": {
-   "fwd_pe": 24.252972,
+   "fwd_pe": 24.296074,
    "ttm_pe": 91.40598,
    "peg": 11.47,
    "target_mean": 646.82446,
@@ -16784,7 +16977,7 @@
    "short_pct": 0.0521
   },
   "TMO": {
-   "fwd_pe": 24.756645,
+   "fwd_pe": 24.759613,
    "ttm_pe": 36.281647,
    "peg": 16.92,
    "target_mean": 755.1223,
@@ -16806,7 +16999,7 @@
    "short_pct": 0.0162
   },
   "CSCO": {
-   "fwd_pe": 16.20149,
+   "fwd_pe": 16.221579,
    "ttm_pe": 26.098404,
    "peg": 3.62,
    "target_mean": 129.04167,
@@ -16850,8 +17043,8 @@
    "short_pct": 0.0121
   },
   "WFC": {
-   "fwd_pe": 10.178062,
-   "ttm_pe": 11.288488,
+   "fwd_pe": 10.177057,
+   "ttm_pe": 11.479548,
    "peg": 1.05,
    "target_mean": 97.375,
    "target_low": 88.0,
@@ -16884,7 +17077,7 @@
   },
   "QCOM": {
    "fwd_pe": 14.0152855,
-   "ttm_pe": 13.443307,
+   "ttm_pe": 12.646667,
    "peg": 1.32,
    "target_mean": 185.25,
    "target_low": 100.0,
@@ -16916,8 +17109,8 @@
    "short_pct": 0.030299999
   },
   "INTU": {
-   "fwd_pe": 10.446084,
-   "ttm_pe": 15.389079,
+   "fwd_pe": 10.4675865,
+   "ttm_pe": 15.397838,
    "peg": 0.84,
    "target_mean": 356.20844,
    "target_low": 270.0,
@@ -16961,7 +17154,7 @@
   },
   "VZ": {
    "fwd_pe": 8.904728,
-   "ttm_pe": 12.053571,
+   "ttm_pe": 11.992386,
    "peg": 10.11,
    "target_mean": 50.10455,
    "target_low": 44.0,
@@ -16994,7 +17187,7 @@
   },
   "GS": {
    "fwd_pe": 11.170664,
-   "ttm_pe": 11.941481,
+   "ttm_pe": 11.767215,
    "peg": 4.16,
    "target_mean": 1031.1904,
    "target_low": 730.0,
@@ -17026,7 +17219,7 @@
    "short_pct": 0.0148
   },
   "UBER": {
-   "fwd_pe": 14.944344,
+   "fwd_pe": 14.937121,
    "ttm_pe": 38.72941,
    "peg": 0.81,
    "target_mean": 98.16174,
@@ -17037,7 +17230,7 @@
    "short_pct": 0.023699999
   },
   "PFE": {
-   "fwd_pe": 9.67814,
+   "fwd_pe": 9.6808605,
    "ttm_pe": 40.842857,
    "peg": 14.12,
    "target_mean": 30.22115,
@@ -17049,7 +17242,7 @@
   },
   "RTX": {
    "fwd_pe": 24.595787,
-   "ttm_pe": 32.360977,
+   "ttm_pe": 31.996786,
    "peg": 1.42,
    "target_mean": 227.875,
    "target_low": 200.0,
@@ -17081,8 +17274,8 @@
    "short_pct": 0.0211
   },
   "AXP": {
-   "fwd_pe": 15.623369,
-   "ttm_pe": 17.794367,
+   "fwd_pe": 15.624606,
+   "ttm_pe": 17.566742,
    "peg": 1.34,
    "target_mean": 363.915,
    "target_low": 329.0,
@@ -17169,7 +17362,7 @@
    "short_pct": 0.0209
   },
   "COP": {
-   "fwd_pe": 12.048654,
+   "fwd_pe": 12.220682,
    "ttm_pe": 14.592202,
    "peg": 0.62,
    "target_mean": 152.7037,
@@ -17180,8 +17373,8 @@
    "short_pct": 0.0154
   },
   "DE": {
-   "fwd_pe": 28.762096,
-   "ttm_pe": 36.629242,
+   "fwd_pe": 24.827993,
+   "ttm_pe": 35.969433,
    "peg": 42.33,
    "target_mean": 700.92523,
    "target_low": 590.0,
@@ -17236,7 +17429,7 @@
   },
   "KLAC": {
    "fwd_pe": 20.590242,
-   "ttm_pe": 31.801743,
+   "ttm_pe": 36.58396,
    "peg": 1.89,
    "target_mean": 216.15385,
    "target_low": 145.0,
@@ -17258,7 +17451,7 @@
   },
   "ANET": {
    "fwd_pe": 30.168959,
-   "ttm_pe": 48.82842,
+   "ttm_pe": 45.876575,
    "peg": 1.02,
    "target_mean": 248.61214,
    "target_low": 201.73,
@@ -17279,8 +17472,8 @@
    "short_pct": 0.0225
   },
   "REGN": {
-   "fwd_pe": 13.430629,
-   "ttm_pe": 21.43236,
+   "fwd_pe": 13.431692,
+   "ttm_pe": 21.211988,
    "peg": 7.02,
    "target_mean": 993.7407,
    "target_low": 812.0,
@@ -17301,7 +17494,7 @@
    "short_pct": 0.025899999
   },
   "GILD": {
-   "fwd_pe": 17.24882,
+   "fwd_pe": 17.293787,
    "target_mean": 175.92308,
    "target_low": 131.0,
    "target_high": 200.0,
@@ -17321,8 +17514,8 @@
    "short_pct": 0.0231
   },
   "MDT": {
-   "fwd_pe": 15.023119,
-   "ttm_pe": 18.360466,
+   "fwd_pe": 14.789398,
+   "ttm_pe": 23.27764,
    "peg": 2.19,
    "target_mean": 107.73077,
    "target_low": 95.0,
@@ -17355,7 +17548,7 @@
   },
   "ELV": {
    "fwd_pe": 12.888234,
-   "ttm_pe": 16.574947,
+   "ttm_pe": 16.428452,
    "peg": 15.34,
    "target_mean": 482.38095,
    "target_low": 406.0,
@@ -17365,7 +17558,7 @@
    "short_pct": 0.0253
   },
   "MO": {
-   "fwd_pe": 12.87652,
+   "fwd_pe": 12.856074,
    "ttm_pe": 15.629857,
    "peg": 0.59,
    "target_mean": 73.57143,
@@ -17432,7 +17625,7 @@
   },
   "TJX": {
    "fwd_pe": 24.353556,
-   "ttm_pe": 25.59963,
+   "ttm_pe": 25.181488,
    "peg": 1.31,
    "target_mean": 165.4,
    "target_low": 135.0,
@@ -17453,8 +17646,8 @@
    "short_pct": 0.030299999
   },
   "MCK": {
-   "fwd_pe": 20.52402,
-   "ttm_pe": 27.769926,
+   "fwd_pe": 20.487164,
+   "ttm_pe": 27.81297,
    "peg": 1.42,
    "target_mean": 1174.2858,
    "target_low": 965.0,
@@ -17465,7 +17658,7 @@
   },
   "PLTR": {
    "fwd_pe": 66.16763,
-   "ttm_pe": 113.01342,
+   "ttm_pe": 118.58451,
    "peg": 1.11,
    "target_mean": 221.92654,
    "target_low": 80.0,
@@ -17516,7 +17709,7 @@
    "short_pct": 0.0468
   },
   "SOFI": {
-   "fwd_pe": 15.055059,
+   "fwd_pe": 14.984271,
    "ttm_pe": 24.50909,
    "peg": 5.11,
    "target_mean": 20.55909,
@@ -17527,7 +17720,7 @@
    "short_pct": 0.15689999
   },
   "COIN": {
-   "fwd_pe": 41.04454,
+   "fwd_pe": 40.795574,
    "target_mean": 187.74055,
    "target_low": 110.0,
    "target_high": 280.0,
@@ -17547,7 +17740,7 @@
    "short_pct": 0.0444
   },
   "TTWO": {
-   "fwd_pe": 23.550459,
+   "fwd_pe": 23.296515,
    "target_mean": 286.6869,
    "target_low": 170.0,
    "target_high": 350.0,
@@ -17556,7 +17749,7 @@
    "short_pct": 0.0506
   },
   "RBLX": {
-   "fwd_pe": -44.503235,
+   "fwd_pe": -44.408062,
    "target_mean": 51.18059,
    "target_low": 33.0,
    "target_high": 80.0,
@@ -17588,11 +17781,11 @@
   },
   "NVO": {
    "fwd_pe": 11.712652,
-   "ttm_pe": 10.388888,
+   "ttm_pe": 10.3627205,
    "peg": 0.5,
-   "target_mean": 45.340286,
-   "target_low": 39.061382,
-   "target_high": 63.47478,
+   "target_mean": 45.346695,
+   "target_low": 39.066902,
+   "target_high": 63.48375,
    "rating": "hold",
    "n_analysts": 12,
    "short_pct": 0.0128
@@ -17627,7 +17820,7 @@
   },
   "SMCI": {
    "fwd_pe": 3.4240167,
-   "ttm_pe": 4.9233956,
+   "ttm_pe": 5.016878,
    "peg": 0.06,
    "target_mean": 43.6,
    "target_low": 18.0,
@@ -17637,8 +17830,8 @@
    "short_pct": 0.1409
   },
   "ARM": {
-   "fwd_pe": 55.499046,
-   "ttm_pe": 196.91954,
+   "fwd_pe": 55.35559,
+   "ttm_pe": 186.21739,
    "peg": 18.75,
    "target_mean": 267.41953,
    "target_low": 125.0,
@@ -17659,12 +17852,12 @@
    "short_pct": 0.0069
   },
   "ASML": {
-   "fwd_pe": 20.573183,
-   "ttm_pe": 31.829021,
+   "fwd_pe": 20.759382,
+   "ttm_pe": 32.38509,
    "peg": 1.49,
-   "target_mean": 2075.9976,
-   "target_low": 842.1946,
-   "target_high": 2842.4438,
+   "target_mean": 2076.2239,
+   "target_low": 842.2864,
+   "target_high": 2842.7537,
    "rating": "strong_buy",
    "n_analysts": 16,
    "short_pct": 0.004
@@ -17693,7 +17886,7 @@
   },
   "FIX": {
    "fwd_pe": 17.134064,
-   "ttm_pe": 24.90324,
+   "ttm_pe": 24.26389,
    "peg": 0.38,
    "target_mean": 1772.2727,
    "target_low": 1050.0,
@@ -17704,7 +17897,7 @@
   },
   "DECK": {
    "fwd_pe": 10.177651,
-   "ttm_pe": 10.876141,
+   "ttm_pe": 11.049006,
    "peg": 0.47,
    "target_mean": 96.98261,
    "target_low": 70.0,
@@ -17726,7 +17919,7 @@
   },
   "TMUS": {
    "fwd_pe": 11.861931,
-   "ttm_pe": 16.306654,
+   "ttm_pe": 15.922788,
    "peg": 0.51,
    "target_mean": 224.72,
    "target_low": 169.0,
@@ -17736,8 +17929,8 @@
    "short_pct": 0.0398
   },
   "SPCX": {
-   "fwd_pe": 47.322987,
-   "ttm_pe": 574.6667,
+   "fwd_pe": 50.292995,
+   "ttm_pe": 599.65216,
    "target_mean": 255.19263,
    "target_low": 70.0,
    "target_high": 800.0,
@@ -17769,7 +17962,7 @@
   },
   "BX": {
    "fwd_pe": 16.534641,
-   "ttm_pe": 26.458696,
+   "ttm_pe": 27.106905,
    "peg": 1.27,
    "target_mean": 139.04349,
    "target_low": 118.0,

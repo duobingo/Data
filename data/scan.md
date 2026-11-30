@@ -1,5 +1,5 @@
-# Short-term scan — 2026-11-30 16:44 ET
-Universe: S&P 500 + S&P 400 (903 names, 908 priced). Filters: price ≥ $10, avg daily dollar volume ≥ $20M, no semiconductors, no names from the tracked list. These are candidates; check news, catalysts and the trading rules before proposing a trade.
+# Short-term scan — 2026-11-30 17:02 ET
+Universe: S&P 500 + S&P 400 (903 names, 909 priced). Filters: price ≥ $10, avg daily dollar volume ≥ $20M, no semiconductors, no names from the tracked list. These are candidates; check news, catalysts and the trading rules before proposing a trade.
 
 ## Market regime
 - **RISK-OFF** · SPY 732.92 (-3.13% vs 50-day, -0.09% vs 200-day) · VIX 21.96
@@ -12,8 +12,8 @@ Universe: S&P 500 + S&P 400 (903 names, 908 priced). Filters: price ≥ $10, avg
 ## 2. Breakouts (new 52-week high on ≥1.8× volume, closed near the high, above 50- and 200-day)
 | Ticker | Company | Close | Day % | Vol × | 1m % | 3m % | RSI | ATR | Day low |
 |---|---|---|---|---|---|---|---|---|---|
-| VRSN | Verisign · Information Technology | 323.26 | 0.96 | 2.28 | 5.66 | 12.13 | 67.4 | 7.55 | 312.46 |
-| MSI | Motorola Solutions · Information Technology | 546.75 | 0.35 | 2.18 | 11.11 | 12.66 | 75.8 | 10.74 | 537.93 |
+| VRSN | Verisign · Information Technology | 323.26 | 0.96 | 2.29 | 5.66 | 12.13 | 67.4 | 7.55 | 312.46 |
+| MSI | Motorola Solutions · Information Technology | 546.75 | 0.35 | 2.19 | 11.11 | 12.66 | 75.8 | 10.74 | 537.93 |
 
 ## 3. Oversold in an uptrend (down ≥8% in 3 days, RSI ≤ 30, still above the 200-day)
 | Ticker | Company | Close | 3d % | Day % | RSI | Vol × | vs 200-day % | ATR |
@@ -68,27 +68,27 @@ How to use: for each loser, find the reason. If it's fear, a sector selloff or a
 |---|---|---|---|---|---|---|---|---|---|
 | BBWI | Bath & Body Works, Inc. · Consumer Discretionary | -8.65 | -2.05 | 1.85 | -17.91 | -25.00 | 41.9 | -4.74 |  |
 | DKS | Dick's Sporting Goods · Consumer Discretionary | -8.43 | -1.0 | 2.96 | 6.02 | -38.40 | 53.4 | -19.32 |  |
-| UTHR | United Therapeutics · Health Care | -7.26 | 0.38 | 1.22 | -6.60 | -9.70 | 43.4 | 2.21 |  |
-| VFC | VF Corporation · Consumer Discretionary | -6.52 | 0.72 | 1.32 | 13.48 | -7.20 | 57.5 | 22.35 |  |
-| LULU | Lululemon Athletica · Consumer Discretionary | -6.43 | -1.55 | 1.1 | -7.98 | -55.30 | 43.7 | -19.96 | Tracked |
-| RLI | RLI Corp. · Financials | -6.07 | -4.44 | 1.49 | 4.09 | -7.80 | 46.7 | 12.85 |  |
+| UTHR | United Therapeutics · Health Care | -7.26 | 0.22 | 1.23 | -6.60 | -9.70 | 43.4 | 2.21 |  |
+| VFC | VF Corporation · Consumer Discretionary | -6.52 | 0.72 | 1.33 | 13.48 | -7.20 | 57.5 | 22.35 |  |
+| LULU | Lululemon Athletica · Consumer Discretionary | -6.43 | -1.81 | 1.11 | -7.98 | -55.30 | 43.7 | -19.96 | Tracked |
+| RLI | RLI Corp. · Financials | -6.07 | -4.44 | 1.5 | 4.09 | -7.80 | 46.7 | 12.85 |  |
 | LVS | Las Vegas Sands · Consumer Discretionary | -5.78 | -2.99 | 1.81 | 4.67 | -45.00 | 47.3 | -17.79 |  |
-| SLM | SLM Corp · Financials | -5.55 | -0.64 | 1.34 | -10.47 | -47.40 | 38.6 | -27.51 |  |
+| SLM | SLM Corp · Financials | -5.55 | 0.81 | 1.34 | -10.47 | -47.40 | 38.6 | -27.51 |  |
 | RH | RH · Consumer Discretionary | -5.51 | 0.0 | 1.26 | -30.38 | -56.10 | 35.8 | -27.35 |  |
-| OLED | Universal Display · Information Technology | -5.13 | 0.53 | 1.05 | -3.30 | -39.00 | 45.7 | -7.35 | Semi |
+| OLED | Universal Display · Information Technology | -5.13 | 0.49 | 1.05 | -3.30 | -39.00 | 45.7 | -7.35 | Semi |
 
 **Gainers**
 | Ticker | Company | Day % | Gap % | Vol × | 1m % | From 52w high % | RSI | vs 200-day % | Flags |
 |---|---|---|---|---|---|---|---|---|---|
-| BE | Bloom Energy · Industrials | 18.03 | 3.15 | 1.3 | -13.44 | -45.20 | 50.8 | -14.23 |  |
-| STX | Seagate Technology · Information Technology | 10.58 | 6.54 | 1.15 | -19.54 | -50.80 | 50.0 | -20.09 |  |
+| BE | Bloom Energy · Industrials | 18.03 | 3.15 | 1.45 | -13.44 | -45.20 | 50.8 | -14.23 |  |
+| STX | Seagate Technology · Information Technology | 10.58 | 6.4 | 1.17 | -19.54 | -50.80 | 50.0 | -20.09 |  |
 | LSCC | Lattice Semiconductor · Information Technology | 10.41 | 2.77 | 1.54 | 11.08 | -27.10 | 53.7 | -2.99 | Semi |
-| PANW | Palo Alto Networks · Information Technology | 10.14 | 3.34 | 1.82 | 6.15 | -6.60 | 65.2 | 41.02 | Tracked |
-| WDC | Western Digital · Information Technology | 10.11 | 6.4 | 1.66 | -18.66 | -59.80 | 51.4 | -23.91 |  |
+| PANW | Palo Alto Networks · Information Technology | 10.14 | 3.34 | 1.83 | 6.15 | -6.60 | 65.2 | 41.02 | Tracked |
+| WDC | Western Digital · Information Technology | 10.11 | 6.4 | 1.71 | -18.66 | -59.80 | 51.4 | -23.91 |  |
 | COHR | Coherent Corp. · Information Technology | 8.42 | 3.67 | 1.49 | 2.28 | -44.90 | 55.3 | -18.09 |  |
-| CRWD | CrowdStrike · Information Technology | 8.31 | 2.39 | 1.7 | -9.92 | -18.00 | 52.1 | 31.39 | Tracked |
+| CRWD | CrowdStrike · Information Technology | 8.31 | 2.39 | 1.71 | -9.92 | -18.00 | 52.1 | 31.39 | Tracked |
 | FORM | FormFactor · Information Technology | 8.31 | 3.45 | 0.86 | -17.33 | -49.70 | 44.4 | -29.52 | Semi |
-| VIAV | Viavi Solutions · Information Technology | 8.13 | 2.91 | 1.0 | -8.64 | -49.60 | 49.1 | -22.72 |  |
+| VIAV | Viavi Solutions · Information Technology | 8.13 | 2.91 | 1.01 | -8.64 | -49.60 | 49.1 | -22.72 |  |
 | FLEX | Flex Ltd. · Information Technology | 7.88 | 3.45 | 0.98 | -19.13 | -54.90 | 46.8 | -27.72 |  |
 
 ## Data quality
