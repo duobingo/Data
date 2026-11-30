@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-30 10:35 ET
+# Alerts — watcher run 2026-11-30 11:42 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 11:42 | 1 | AVGO | Up 4.9% (regular) | AVGO +4.9% at 327.61 vs 312.34 close (regular, 11:40 ET) |  |
+| 11-30 11:42 | 1 | MU | Up 6.5% (regular) | MU +6.5% at 689.29 vs 646.95 close (regular, 11:40 ET) |  |
+| 11-30 11:42 | 1 | AMAT | Up 4.1% (regular) | AMAT +4.1% at 335.21 vs 322.04 close (regular, 11:40 ET) |  |
+| 11-30 11:42 | 1 | PANW | Up 10.8% (regular) | PANW +10.8% at 406.47 vs 366.76 close (regular, 11:40 ET) |  |
+| 11-30 11:42 | 1 | ANET | Up 4.5% (regular) | ANET +4.5% at 182.60 vs 174.73 close (regular, 11:40 ET) |  |
+| 11-30 11:42 | 1 | CRWD | Up 7.2% (regular) | CRWD +7.2% at 232.77 vs 217.20 close (regular, 11:40 ET) |  |
+| 11-30 11:42 | 1 | APP | Up 5.1% (regular) | APP +5.1% at 419.60 vs 399.21 close (regular, 11:40 ET) |  |
 | 11-30 10:35 | 1 | GOOGL | Up 4.1% (regular) | GOOGL +4.1% at 286.31 vs 274.96 close (regular, 10:35 ET) |  |
 | 11-30 10:35 | 1 | MU | Up 5.4% (regular) | MU +5.4% at 681.88 vs 646.95 close (regular, 10:35 ET) |  |
 | 11-30 10:35 | 1 | PANW | Up 8.9% (regular) | PANW +8.9% at 399.51 vs 366.76 close (regular, 10:35 ET) |  |
@@ -47,26 +54,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 12:14 | 1 | RKLB | Up 6.5% (regular) | RKLB +6.5% at 50.06 vs 47.02 close (regular, 12:15 ET) |  |
 | 11-27 12:14 | 1 | ARM | Up 4.3% (regular) | ARM +4.3% at 168.49 vs 161.51 close (regular, 12:15 ET) |  |
 | 11-27 12:14 | 1 | BFLY | Up 4.6% (regular) | BFLY +4.6% at 5.74 vs 5.49 close (regular, 12:10 ET) |  |
-| 11-27 11:06 | 1 | AMZN | Up 4.0% (regular) | AMZN +4.0% at 254.28 vs 244.43 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | TSLA | Up 4.9% (regular) | TSLA +4.9% at 398.77 vs 380.14 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | QCOM | Up 4.6% (regular) | QCOM +4.6% at 176.38 vs 168.66 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | MU | Up 6.3% (regular) | MU +6.3% at 638.84 vs 601.25 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | ANET | Up 5.5% (regular) | ANET +5.5% at 173.00 vs 163.99 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | PLTR | Up 4.5% (regular) | PLTR +4.5% at 170.91 vs 163.59 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | SHOP | Up 6.4% (regular) | SHOP +6.4% at 141.94 vs 133.40 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | APP | Up 5.1% (regular) | APP +5.1% at 398.16 vs 378.95 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | RBLX | Up 5.2% (regular) | RBLX +5.2% at 58.55 vs 55.63 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | RKLB | Up 6.0% (regular) | RKLB +6.0% at 49.84 vs 47.02 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | IONQ | Up 7.0% (regular) | IONQ +7.0% at 25.18 vs 23.54 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | MELI | Up 4.3% (regular) | MELI +4.3% at 1530.75 vs 1467.30 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | SOUN | Up 4.5% (regular) | SOUN +4.5% at 2.77 vs 2.64 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | ACHR | Up 5.9% (regular) | ACHR +5.9% at 3.22 vs 3.04 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 1 | OKLO | Up 5.6% (regular) | OKLO +5.6% at 20.57 vs 19.47 close (regular, 11:05 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 11:42 | 2 | COHR | Up 8.5% (regular) | COHR +8.5% at 242.80 vs 223.79 close (regular, 11:40 ET) |  |
+| 11-30 11:42 | 2 | STX | Up 9.0% (regular) | STX +9.0% at 555.49 vs 509.66 close (regular, 11:40 ET) |  |
+| 11-30 11:42 | 2 | FORM | Up 8.4% (regular) | FORM +8.4% at 80.65 vs 74.39 close (regular, 11:40 ET) |  |
 | 11-30 10:35 | 2 | STX | Up 9.5% (regular) | STX +9.5% at 557.86 vs 509.66 close (regular, 10:35 ET) |  |
 | 11-30 10:35 | 2 | WDC | Up 8.5% (regular) | WDC +8.5% at 316.80 vs 292.11 close (regular, 10:35 ET) |  |
 | 11-30 10:35 | 2 | IESC | Up 8.2% (regular) | IESC +8.2% at 193.29 vs 178.64 close (regular, 10:37 ET) |  |
@@ -89,12 +84,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-27 13:13 | 2 | MTSI | Up 8.7% (regular) | MTSI +8.7% at 217.34 vs 199.94 close (regular, 13:05 ET) |  |
 | 11-27 13:13 | 2 | TTMI | Up 8.7% (regular) | TTMI +8.7% at 63.26 vs 58.17 close (regular, 13:05 ET) |  |
 | 11-27 13:13 | 2 | CCL | 8-K: 5.02 Executive/director change | 8-K - Carnival Corp Ltd. (0000815097) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/815097/000081509726000117/0000815097-26-000117-index.htm) |
-| 11-27 11:06 | 2 | COHR | Up 10.6% (regular) | COHR +10.6% at 217.05 vs 196.19 close (regular, 11:05 ET) |  |
-| 11-27 11:06 | 2 | SNDK | Down 11.8% (regular) | SNDK -11.8% at 83.28 vs 94.39 close (regular, 11:05 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
-- none
+| First seen (ET) | Sev | Ticker | Type | What | Link |
+|---|---|---|---|---|---|
+| 11-30 11:42 | 2 | — | Policy/trade | Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress | [link](https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html) |
 
 ## Watcher health
 
