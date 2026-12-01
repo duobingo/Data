@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-01 01:59 ET
+# Alerts — watcher run 2026-12-01 04:44 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 04:44 | 1 | HOOD | Up 6.9% (premarket) | HOOD +6.9% at 74.10 vs 69.31 close (premarket, 04:40 ET) |  |
+| 12-01 04:44 | 1 | COIN | Up 6.7% (premarket) | COIN +6.7% at 110.92 vs 103.91 close (premarket, 04:40 ET) |  |
+| 12-01 04:44 | 1 | KKR | Deal | KKR to acquire majority stake in packaging manufacturer Logoplaste | [link](https://finnhub.io/api/news?id=cb6f9f4abad2a021b3f47db7828bb144d5311171a3e02643c3975ee9320b06d2) |
 | 11-30 18:15 | 1 | HOOD | Up 4.2% (after-hours) | HOOD +4.2% at 72.19 vs 69.31 close (after-hours, 18:15 ET) |  |
 | 11-30 18:15 | 2 | NVDA | Buyback/dividend | NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth | [link](https://finnhub.io/api/news?id=de89546928ab6a23e9d80194d5008417acf1262f196175a23b72e622f44985ca) |
 | 11-30 17:00 | 1 | COIN | 8-K: 5.02 Executive/director change | 8-K - Coinbase Global, Inc. (0001679788) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/0001679788-26-000125-index.htm) |
@@ -55,6 +58,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 04:44 | 2 | VICR | Up 8.4% (premarket) | VICR +8.4% at 150.00 vs 138.35 close (premarket, 04:15 ET) |  |
 | 11-30 19:16 | 2 | BE | Up 8.1% (after-hours) | BE +8.1% at 208.06 vs 192.42 close (after-hours, 19:15 ET) |  |
 | 11-30 18:15 | 2 | BE | Up 9.1% (after-hours) | BE +9.1% at 209.91 vs 192.42 close (after-hours, 18:15 ET) |  |
 | 11-30 18:15 | 2 | NVST | 8-K: 1.01 Material agreement; 1.02 Agreement terminated | 8-K - Envista Holdings Corp (0001757073) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1757073/000121390026125036/0001213900-26-125036-index.htm) |
