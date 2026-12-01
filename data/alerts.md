@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-01 13:24 ET
+# Alerts — watcher run 2026-12-01 15:37 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,25 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 15:37 | 1 | AMD | Up 9.1% (regular) | AMD +9.1% at 466.90 vs 427.78 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 1 | ETN | Up 6.6% (regular) | ETN +6.6% at 352.20 vs 330.46 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 1 | MU | Up 6.9% (regular) | MU +6.9% at 737.78 vs 690.46 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 1 | LRCX | Up 5.0% (regular) | LRCX +5.0% at 208.07 vs 198.08 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 1 | AMAT | Up 4.2% (regular) | AMAT +4.2% at 345.57 vs 331.63 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 1 | KLAC | Up 5.3% (regular) | KLAC +5.3% at 153.65 vs 145.97 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 1 | ANET | Up 7.6% (regular) | ANET +7.6% at 196.01 vs 182.13 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 1 | SNOW | Up 4.9% (regular) | SNOW +4.9% at 305.55 vs 291.21 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 1 | VST | Up 4.1% (regular) | VST +4.1% at 132.08 vs 126.87 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 1 | FIX | Up 6.1% (regular) | FIX +6.1% at 1223.59 vs 1153.02 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | AAPL | Legal/regulatory | Apple Stocks Move Lower as OpenAI Lawsuit Expands to 481 Trade Secrets | [link](https://finnhub.io/api/news?id=1764cd90cc33261fd1bf1ececf3ef9abe1ed05f8ccfa90ce565f6d9c565faa13) |
+| 12-01 15:37 | 1 | NVDA | Leadership | Nvidia's Huang Says Affair Didn't Compromise National Security | [link](https://finnhub.io/api/news?id=9f990d29f8ef855d8f2ef1a078aa73d04128a574825be7c1edc04ddbe6d315bc) |
+| 12-01 15:37 | 1 | TSLA | Deal | Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA | [link](https://finnhub.io/api/news?id=50e5b6c006d893262481f1a552abdccea548b868d88d27c0d3bf7b1b4c01a0bc) |
+| 12-01 15:37 | 1 | TSLA | Deal | Tesla-SpaceX merger as potential upside for shareholders, says Bank of America | [link](https://finnhub.io/api/news?id=f2f17e5abb9ae9733011efefbbae703a851345bf1f7ab39ae38f3753978c867f) |
+| 12-01 15:37 | 2 | BAC | Deal | Tesla-SpaceX merger as potential upside for shareholders, says Bank of America | [link](https://finnhub.io/api/news?id=f2f17e5abb9ae9733011efefbbae703a851345bf1f7ab39ae38f3753978c867f) |
+| 12-01 15:37 | 1 | ACN | Deal | Volkswagen sells stake in German engineering and software unit to Accenture | [link](https://finnhub.io/api/news?id=ad70556ac19895895a443f09ceb39d818892bf9526d4c0849d3e0540711e48e2) |
+| 12-01 15:37 | 1 | ABT | FDA/trial | Is Abbott Laboratories (ABT) Cheap After Its New FDA Approval? | [link](https://finnhub.io/api/news?id=ef46705f3f541f9fd9e8afe8eb9432dc14585a00c921fbca88f8c6dda8638db1) |
+| 12-01 15:37 | 1 | VZ | Deal | Verizon quietly pursues billion-dollar acquisition of rival | [link](https://finnhub.io/api/news?id=95a9fa0b0789faace4fe8bd1ddc0aa660b62c7ebf9a6f71aaccd72afb8cac94c) |
+| 12-01 15:37 | 2 | MU | Buyback/dividend | Micron Stocks Gain 2.14% as $35 Billion Buyback Window Nears | [link](https://finnhub.io/api/news?id=1f53be04eefb7ff6caf6b36b2e8191e276809c4d40f56006c4b30381f1b7de9b) |
 | 12-01 13:24 | 1 | AVGO | Up 6.1% (regular) | AVGO +6.1% at 344.14 vs 324.30 close (regular, 13:20 ET) |  |
 | 12-01 13:24 | 1 | ACN | Down 4.5% (regular) | ACN -4.5% at 227.74 vs 238.35 close (regular, 13:20 ET) |  |
 | 12-01 13:24 | 1 | MU | Up 4.4% (regular) | MU +4.4% at 721.17 vs 690.46 close (regular, 13:20 ET) |  |
@@ -102,6 +121,21 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 15:37 | 2 | BE | Up 19.8% (regular) | BE +19.8% at 230.55 vs 192.42 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | CIEN | Up 8.2% (regular) | CIEN +8.2% at 299.21 vs 276.41 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | GLW | Up 9.4% (regular) | GLW +9.4% at 118.79 vs 108.60 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | DDOG | Up 8.2% (regular) | DDOG +8.2% at 184.79 vs 170.86 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | FLEX | Up 8.5% (regular) | FLEX +8.5% at 81.64 vs 75.27 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | MPWR | Up 8.9% (regular) | MPWR +8.9% at 1432.44 vs 1315.85 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | NCLH | Up 8.5% (regular) | NCLH +8.5% at 19.01 vs 17.52 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | PWR | Up 9.8% (regular) | PWR +9.8% at 654.90 vs 596.25 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | VRT | Up 8.4% (regular) | VRT +8.4% at 203.49 vs 187.74 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | ALGM | Up 8.7% (regular) | ALGM +8.7% at 31.68 vs 29.16 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | BHF | Up 8.9% (regular) | BHF +8.9% at 43.71 vs 40.13 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | FN | Up 12.7% (regular) | FN +12.7% at 367.64 vs 326.07 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | MTZ | Up 13.8% (regular) | MTZ +13.8% at 181.58 vs 159.63 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | SANM | Up 9.3% (regular) | SANM +9.3% at 165.55 vs 151.45 close (regular, 15:35 ET) |  |
+| 12-01 15:37 | 2 | STRL | Up 11.0% (regular) | STRL +11.0% at 312.87 vs 281.88 close (regular, 15:35 ET) |  |
 | 12-01 13:24 | 2 | COHR | Up 10.0% (regular) | COHR +10.0% at 266.90 vs 242.64 close (regular, 13:20 ET) |  |
 | 12-01 13:24 | 2 | DOCN | Up 9.8% (regular) | DOCN +9.8% at 84.46 vs 76.93 close (regular, 13:25 ET) |  |
 | 12-01 13:24 | 2 | FN | Up 8.5% (regular) | FN +8.5% at 353.65 vs 326.07 close (regular, 13:25 ET) |  |
