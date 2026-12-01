@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-11-30 18:15 ET
+# Alerts — watcher run 2026-11-30 19:16 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -55,6 +55,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 11-30 19:16 | 2 | BE | Up 8.1% (after-hours) | BE +8.1% at 208.06 vs 192.42 close (after-hours, 19:15 ET) |  |
 | 11-30 18:15 | 2 | BE | Up 9.1% (after-hours) | BE +9.1% at 209.91 vs 192.42 close (after-hours, 18:15 ET) |  |
 | 11-30 18:15 | 2 | NVST | 8-K: 1.01 Material agreement; 1.02 Agreement terminated | 8-K - Envista Holdings Corp (0001757073) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1757073/000121390026125036/0001213900-26-125036-index.htm) |
 | 11-30 17:00 | 2 | VICR | Up 9.9% (after-hours) | VICR +9.9% at 152.00 vs 138.35 close (after-hours, 16:50 ET) |  |
