@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-01 06:55 ET
+# Alerts — watcher run 2026-12-01 09:08 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 09:08 | 2 | TTWO | Analyst | Take-Two Gets Double Analyst Upgrade -- GTA 6 Could Deliver Another Big Win in 2027 | [link](https://finnhub.io/api/news?id=501698aca29ada4423ae9e478dd7ac8f7a664d5fa0993f4ce8fbdc6f204474d2) |
 | 12-01 06:55 | 1 | NVDA | Up 4.4% (premarket) | NVDA +4.4% at 159.31 vs 152.55 close (premarket, 06:55 ET) |  |
 | 12-01 04:44 | 1 | HOOD | Up 6.9% (premarket) | HOOD +6.9% at 74.10 vs 69.31 close (premarket, 04:40 ET) |  |
 | 12-01 04:44 | 1 | COIN | Up 6.7% (premarket) | COIN +6.7% at 110.92 vs 103.91 close (premarket, 04:40 ET) |  |
@@ -59,6 +60,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 09:08 | 2 | VICR | Up 18.9% (premarket) | VICR +18.9% at 164.53 vs 138.35 close (premarket, 09:05 ET) |  |
+| 12-01 09:08 | 2 | CBRE | 8-K: 5.02 Executive/director change | 8-K - CBRE GROUP, INC. (0001138118) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1138118/000119312526483068/0001193125-26-483068-index.htm) |
+| 12-01 09:08 | 2 | J | 8-K: 5.02 Executive/director change | 8-K - JACOBS SOLUTIONS INC. (0000052988) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/52988/000119312526482986/0001193125-26-482986-index.htm) |
 | 12-01 06:55 | 2 | BE | Up 9.1% (premarket) | BE +9.1% at 209.97 vs 192.42 close (premarket, 06:55 ET) |  |
 | 12-01 06:55 | 2 | VICR | Up 13.5% (premarket) | VICR +13.5% at 157.00 vs 138.35 close (premarket, 06:40 ET) |  |
 | 12-01 06:55 | 2 | CPRT | 8-K: 2.02 Earnings results | 8-K - COPART INC (0000900075) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/0001193125-26-482831-index.htm) |
