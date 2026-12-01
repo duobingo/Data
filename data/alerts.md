@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-01 09:08 ET
+# Alerts — watcher run 2026-12-01 11:25 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,28 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 11:25 | 1 | AVGO | Up 5.5% (regular) | AVGO +5.5% at 342.08 vs 324.30 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | AMD | Up 7.3% (regular) | AMD +7.3% at 459.04 vs 427.78 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | ETN | Up 5.0% (regular) | ETN +5.0% at 346.86 vs 330.46 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | ANET | Up 5.2% (regular) | ANET +5.2% at 191.54 vs 182.13 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | PLTR | Up 6.6% (regular) | PLTR +6.6% at 179.42 vs 168.39 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | HOOD | Up 7.6% (regular) | HOOD +7.6% at 74.58 vs 69.31 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | COIN | Up 7.3% (regular) | COIN +7.3% at 111.48 vs 103.91 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | APP | Up 6.8% (regular) | APP +6.8% at 436.86 vs 408.90 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | RKLB | Up 5.8% (regular) | RKLB +5.8% at 57.40 vs 54.27 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | IONQ | Up 4.8% (regular) | IONQ +4.8% at 27.51 vs 26.26 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | SMCI | Up 6.8% (regular) | SMCI +6.8% at 25.40 vs 23.78 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | CEG | Up 4.2% (regular) | CEG +4.2% at 249.74 vs 239.70 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | BFLY | Up 6.0% (regular) | BFLY +6.0% at 6.38 vs 6.02 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | SOUN | Up 5.1% (regular) | SOUN +5.1% at 2.97 vs 2.83 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | ACHR | Up 5.9% (regular) | ACHR +5.9% at 3.53 vs 3.33 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | OKLO | Up 4.1% (regular) | OKLO +4.1% at 22.52 vs 21.64 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 1 | NVDA | Deal | Trump Admin is Reportedly Considering Acquiring a Stake in Nvidia. Its Stock is Climbing. | [link](https://finnhub.io/api/news?id=1f59a78ce7b0bf169a19b572bf9f923e4dacb9ce753b8ecd1b3db211407be5c5) |
+| 12-01 11:25 | 1 | META | Deal | Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, Meta Holds Steady | [link](https://finnhub.io/api/news?id=02db59012da330d1916d2ff491bd8616548d73c5e9bbf83c68b3f0ad026d2e54) |
+| 12-01 11:25 | 1 | TSLA | Deal | SpaceX-Tesla Merger Rumors Heat Up Ahead of a Key December Shareholder Meeting | [link](https://finnhub.io/api/news?id=45d0f4d990691f78804f7930685ce9bcab7e93cd6fd7fe694b65739171553e77) |
+| 12-01 11:25 | 1 | ABBV | FDA/trial | AbbVie Announces Positive Phase 3 UBRELVY® (ubrogepant) Results Addressing an Important Unmet Need in Menstrual Migraine | [link](https://finnhub.io/api/news?id=c3aa60d58ef608cc2d3e1dc56c64c8fe1ebdbf0386ceffb08c0de1c5ea8de816) |
+| 12-01 11:25 | 1 | ABT | FDA/trial | Abbott receives FDA approval for next-generation Amulet™ 360 device to treat people with atrial fibrillation at risk of stroke | [link](https://finnhub.io/api/news?id=bd7282c2185576aed23934dc8a70f01e7bcfdf779b7a8e40786982590c79b49b) |
+| 12-01 11:25 | 2 | INTU | Buyback/dividend | Is Intuit (INTU) A Bargain Following FY2027 Guidance And Its Dividend Raise? | [link](https://finnhub.io/api/news?id=51429a78bc18afa211eced3ac57c64eef2a71f5bdc56948316cdbcbeb0394909) |
 | 12-01 09:08 | 2 | TTWO | Analyst | Take-Two Gets Double Analyst Upgrade -- GTA 6 Could Deliver Another Big Win in 2027 | [link](https://finnhub.io/api/news?id=501698aca29ada4423ae9e478dd7ac8f7a664d5fa0993f4ce8fbdc6f204474d2) |
 | 12-01 06:55 | 1 | NVDA | Up 4.4% (premarket) | NVDA +4.4% at 159.31 vs 152.55 close (premarket, 06:55 ET) |  |
 | 12-01 04:44 | 1 | HOOD | Up 6.9% (premarket) | HOOD +6.9% at 74.10 vs 69.31 close (premarket, 04:40 ET) |  |
@@ -60,6 +82,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 11:25 | 2 | BE | Up 16.2% (regular) | BE +16.2% at 223.62 vs 192.42 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 2 | COHR | Up 8.4% (regular) | COHR +8.4% at 263.03 vs 242.64 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 2 | DOCN | Up 8.5% (regular) | DOCN +8.5% at 83.50 vs 76.93 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 2 | VICR | Up 10.3% (regular) | VICR +10.3% at 152.56 vs 138.35 close (regular, 11:25 ET) |  |
+| 12-01 11:25 | 2 | LPX | 8-K: 5.02 Executive/director change | 8-K - LOUISIANA-PACIFIC CORP (0000060519) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/60519/000006051926000047/0000060519-26-000047-index.htm) |
+| 12-01 11:25 | 2 | TREX | 8-K: 2.02 Earnings results | 8-K/A - TREX CO INC (0001069878) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1069878/000119312526483137/0001193125-26-483137-index.htm) |
 | 12-01 09:08 | 2 | VICR | Up 18.9% (premarket) | VICR +18.9% at 164.53 vs 138.35 close (premarket, 09:05 ET) |  |
 | 12-01 09:08 | 2 | CBRE | 8-K: 5.02 Executive/director change | 8-K - CBRE GROUP, INC. (0001138118) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1138118/000119312526483068/0001193125-26-483068-index.htm) |
 | 12-01 09:08 | 2 | J | 8-K: 5.02 Executive/director change | 8-K - JACOBS SOLUTIONS INC. (0000052988) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/52988/000119312526482986/0001193125-26-482986-index.htm) |
