@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-01 15:37 ET
+# Alerts — watcher run 2026-12-01 17:22 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 17:22 | 1 | HD | Down 5.5% (after-hours) | HD -5.5% at 335.79 vs 355.28 close (after-hours, 16:57 ET) |  |
+| 12-01 17:22 | 1 | NVDA | Deal | Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company | [link](https://finnhub.io/api/news?id=2f1b8ea3ac2b09436585b5c068ddb7ebeb52b591f31cef188af1eb56d5c950e9) |
+| 12-01 17:22 | 2 | AMZN | Restructuring | Amazon's Job Cuts Continue. Fresh Layoffs Hit Kindle, Books And Other Business Units as its Stock Rise. | [link](https://finnhub.io/api/news?id=4175cf7474a1ef75208a6fe1bd25922b145d2d083074ae3a9691d29af59132ce) |
+| 12-01 17:22 | 1 | TSLA | Deal | Tesla stock closes at a 5-month high, fueled by SpaceX merger talk | [link](https://finnhub.io/api/news?id=785f1c50e1826bced5b5f9d1c3182d46bd7fb7793fa0d4aacde81726e9c59c86) |
+| 12-01 17:22 | 2 | MA | Buyback/dividend | Mastercard Board of Directors Announces Quarterly Dividend and $16 Billion Share Repurchase Program | [link](https://finnhub.io/api/news?id=96324f484c197b0da136fae2e9ed35645642f18f0bf27ce602fe5febdc6de1ec) |
+| 12-01 17:22 | 1 | MDT | Deal | Medtronic recommends rejection of below-market mini-tender offer by New York Stock and Bond LLC | [link](https://finnhub.io/api/news?id=7a5f146ffa9193aceb6513e947d88195a0b85b45b6944a3ab256c07361db5395) |
+| 12-01 17:22 | 1 | ADBE | 8-K: 5.02 Executive/director change | 8-K/A - ADOBE INC. (0000796343) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/796343/000079634326000175/0000796343-26-000175-index.htm) |
+| 12-01 17:22 | 2 | LIN | 8-K: 1.01 Material agreement | 8-K - LINDE PLC (0001707925) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/0001193125-26-483696-index.htm) |
 | 12-01 15:37 | 1 | AMD | Up 9.1% (regular) | AMD +9.1% at 466.90 vs 427.78 close (regular, 15:35 ET) |  |
 | 12-01 15:37 | 1 | ETN | Up 6.6% (regular) | ETN +6.6% at 352.20 vs 330.46 close (regular, 15:35 ET) |  |
 | 12-01 15:37 | 1 | MU | Up 6.9% (regular) | MU +6.9% at 737.78 vs 690.46 close (regular, 15:35 ET) |  |
@@ -121,6 +129,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 17:22 | 2 | OKTA | Down 8.6% (after-hours) | OKTA -8.6% at 188.60 vs 206.28 close (after-hours, 17:20 ET) |  |
+| 12-01 17:22 | 2 | MTZ | 8-K: 1.01 Material agreement | 8-K - MASTEC INC (0000015615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/15615/000119312526483788/0001193125-26-483788-index.htm) |
+| 12-01 17:22 | 2 | ROK | 8-K: 1.01 Material agreement | 8-K - ROCKWELL AUTOMATION, INC (0001024478) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1024478/000119312526483761/0001193125-26-483761-index.htm) |
+| 12-01 17:22 | 2 | EGP | 8-K: 5.02 Executive/director change | 8-K - EASTGROUP PROPERTIES INC (0000049600) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/49600/000162828026076467/0001628280-26-076467-index.htm) |
+| 12-01 17:22 | 2 | DRI | 8-K: 5.02 Executive/director change | 8-K - DARDEN RESTAURANTS INC (0000940944) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/940944/000094094426000063/0000940944-26-000063-index.htm) |
+| 12-01 17:22 | 2 | MRVL | 8-K: 2.02 Earnings results | 8-K - Marvell Technology, Inc. (0001835632) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.htm) |
+| 12-01 17:22 | 2 | NTAP | 8-K: 2.02 Earnings results | 8-K - NetApp, Inc. (0001002047) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/0001193125-26-483686-index.htm) |
+| 12-01 17:22 | 2 | OKTA | 8-K: 2.02 Earnings results | 8-K - Okta, Inc. (0001660134) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/0001660134-26-000086-index.htm) |
+| 12-01 17:22 | 2 | HQY | 8-K: 2.02 Earnings results | 8-K - HEALTHEQUITY, INC. (0001428336) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1428336/000142833626000048/0001428336-26-000048-index.htm) |
 | 12-01 15:37 | 2 | BE | Up 19.8% (regular) | BE +19.8% at 230.55 vs 192.42 close (regular, 15:35 ET) |  |
 | 12-01 15:37 | 2 | CIEN | Up 8.2% (regular) | CIEN +8.2% at 299.21 vs 276.41 close (regular, 15:35 ET) |  |
 | 12-01 15:37 | 2 | GLW | Up 9.4% (regular) | GLW +9.4% at 118.79 vs 108.60 close (regular, 15:35 ET) |  |
