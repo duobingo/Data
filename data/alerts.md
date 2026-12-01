@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-01 11:25 ET
+# Alerts — watcher run 2026-12-01 13:24 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,26 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 13:24 | 1 | AVGO | Up 6.1% (regular) | AVGO +6.1% at 344.14 vs 324.30 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | ACN | Down 4.5% (regular) | ACN -4.5% at 227.74 vs 238.35 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | MU | Up 4.4% (regular) | MU +4.4% at 721.17 vs 690.46 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | ADI | Up 4.9% (regular) | ADI +4.9% at 368.16 vs 350.87 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | APP | Up 4.5% (regular) | APP +4.5% at 427.29 vs 408.90 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | RKLB | Up 6.3% (regular) | RKLB +6.3% at 57.69 vs 54.27 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | IONQ | Up 6.6% (regular) | IONQ +6.6% at 27.99 vs 26.26 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | ARM | Up 5.3% (regular) | ARM +5.3% at 180.38 vs 171.32 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | FIX | Up 4.1% (regular) | FIX +4.1% at 1199.96 vs 1153.02 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | LCID | Up 4.2% (regular) | LCID +4.2% at 2.87 vs 2.75 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | SOUN | Up 6.0% (regular) | SOUN +6.0% at 3.00 vs 2.83 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | ACHR | Up 6.1% (regular) | ACHR +6.1% at 3.53 vs 3.33 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | OKLO | Up 7.2% (regular) | OKLO +7.2% at 23.19 vs 21.64 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 1 | NVDA | Deal | Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst | [link](https://finnhub.io/api/news?id=01f41496aeca1fe57d83754b07917d7427a055628e30586d31480e1bbeec9514) |
+| 12-01 13:24 | 1 | AMZN | Financing/distress | Update: Amazon Plans $13 Billion Convertible Notes Offering Due 2030 | [link](https://finnhub.io/api/news?id=7f5a92f34b67248e634db73697f50698a48ff583002c16f0fdd87a6b61f2164a) |
+| 12-01 13:24 | 1 | AMZN | Financing/distress | Amazon Stocks Edge Lower After $13 Billion Convertible Note Offering | [link](https://finnhub.io/api/news?id=d94ef5f38cfaf6e9822d51c0a93b49a844662a77a72be6b65978d4964e5a0832) |
+| 12-01 13:24 | 1 | AMZN | Financing/distress | Amazon Turns to a $13 Billion Convertible as AI Spending Outruns Cash Flow | [link](https://finnhub.io/api/news?id=3d4b493ad3e44c9ba3bd600859b610dbe4eb891bc96af990b58e4ea9aaf232c6) |
+| 12-01 13:24 | 1 | NFLX | Financing/distress | What Would A Short Seller Say About Netflix Stock? | [link](https://finnhub.io/api/news?id=0e085d6db88078f8e7ca377f8b9fd330479f153bbe15e875a0ba78577ff56e41) |
+| 12-01 13:24 | 2 | BLK | Analyst | Why BlackRock Is Bullish on U.S. Stocks Again—Just 7 Weeks After It Downgraded Them | [link](https://finnhub.io/api/news?id=5179c5a9dd406e7bb1f997be9262f2b1c8db096e90ed0a0c8f21441b0729d031) |
+| 12-01 13:24 | 2 | MU | Buyback/dividend | Micron Technology Sees Tighter Memory Supply Through 2028, Plans Buyback Restart | [link](https://finnhub.io/api/news?id=88a8ae1df7ac5703334bedc4de5cb202d67ab1a496ebf7262b10d42e557cd4f1) |
 | 12-01 11:25 | 1 | AVGO | Up 5.5% (regular) | AVGO +5.5% at 342.08 vs 324.30 close (regular, 11:25 ET) |  |
 | 12-01 11:25 | 1 | AMD | Up 7.3% (regular) | AMD +7.3% at 459.04 vs 427.78 close (regular, 11:25 ET) |  |
 | 12-01 11:25 | 1 | ETN | Up 5.0% (regular) | ETN +5.0% at 346.86 vs 330.46 close (regular, 11:25 ET) |  |
@@ -82,6 +102,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 13:24 | 2 | COHR | Up 10.0% (regular) | COHR +10.0% at 266.90 vs 242.64 close (regular, 13:20 ET) |  |
+| 12-01 13:24 | 2 | DOCN | Up 9.8% (regular) | DOCN +9.8% at 84.46 vs 76.93 close (regular, 13:25 ET) |  |
+| 12-01 13:24 | 2 | FN | Up 8.5% (regular) | FN +8.5% at 353.65 vs 326.07 close (regular, 13:25 ET) |  |
+| 12-01 13:24 | 2 | STRL | Up 8.9% (regular) | STRL +8.9% at 307.08 vs 281.88 close (regular, 13:25 ET) |  |
+| 12-01 13:24 | 2 | TTMI | Up 8.4% (regular) | TTMI +8.4% at 72.64 vs 67.03 close (regular, 13:25 ET) |  |
+| 12-01 13:24 | 2 | VIAV | Up 8.1% (regular) | VIAV +8.1% at 32.91 vs 30.44 close (regular, 13:25 ET) |  |
 | 12-01 11:25 | 2 | BE | Up 16.2% (regular) | BE +16.2% at 223.62 vs 192.42 close (regular, 11:25 ET) |  |
 | 12-01 11:25 | 2 | COHR | Up 8.4% (regular) | COHR +8.4% at 263.03 vs 242.64 close (regular, 11:25 ET) |  |
 | 12-01 11:25 | 2 | DOCN | Up 8.5% (regular) | DOCN +8.5% at 83.50 vs 76.93 close (regular, 11:25 ET) |  |
