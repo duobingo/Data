@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-01 04:44 ET
+# Alerts — watcher run 2026-12-01 06:55 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 06:55 | 1 | NVDA | Up 4.4% (premarket) | NVDA +4.4% at 159.31 vs 152.55 close (premarket, 06:55 ET) |  |
 | 12-01 04:44 | 1 | HOOD | Up 6.9% (premarket) | HOOD +6.9% at 74.10 vs 69.31 close (premarket, 04:40 ET) |  |
 | 12-01 04:44 | 1 | COIN | Up 6.7% (premarket) | COIN +6.7% at 110.92 vs 103.91 close (premarket, 04:40 ET) |  |
 | 12-01 04:44 | 1 | KKR | Deal | KKR to acquire majority stake in packaging manufacturer Logoplaste | [link](https://finnhub.io/api/news?id=cb6f9f4abad2a021b3f47db7828bb144d5311171a3e02643c3975ee9320b06d2) |
@@ -58,6 +59,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-01 06:55 | 2 | BE | Up 9.1% (premarket) | BE +9.1% at 209.97 vs 192.42 close (premarket, 06:55 ET) |  |
+| 12-01 06:55 | 2 | VICR | Up 13.5% (premarket) | VICR +13.5% at 157.00 vs 138.35 close (premarket, 06:40 ET) |  |
+| 12-01 06:55 | 2 | CPRT | 8-K: 2.02 Earnings results | 8-K - COPART INC (0000900075) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/0001193125-26-482831-index.htm) |
+| 12-01 06:55 | 2 | CDP | 8-K: 5.02 Executive/director change | 8-K - COPT DEFENSE PROPERTIES (0000860546) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/860546/000086054626000052/0000860546-26-000052-index.htm) |
 | 12-01 04:44 | 2 | VICR | Up 8.4% (premarket) | VICR +8.4% at 150.00 vs 138.35 close (premarket, 04:15 ET) |  |
 | 11-30 19:16 | 2 | BE | Up 8.1% (after-hours) | BE +8.1% at 208.06 vs 192.42 close (after-hours, 19:15 ET) |  |
 | 11-30 18:15 | 2 | BE | Up 9.1% (after-hours) | BE +9.1% at 209.91 vs 192.42 close (after-hours, 18:15 ET) |  |
