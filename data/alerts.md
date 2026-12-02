@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-01 23:39 ET
+# Alerts — watcher run 2026-12-02 01:53 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 01:53 | 1 | NVDA | Legal/regulatory | Nvidia reportedly subpoenaed by DOJ as lawmakers flag ’robust’ investigation | [link](https://finnhub.io/api/news?id=bf4f42afca2c17f0a4057f18a74aade025d3245eaeb6c003e9c6b4d618ee16e0) |
+| 12-02 01:53 | 1 | NVDA | Deal | Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? | [link](https://finnhub.io/api/news?id=ce8dfd1d12419ab42f370250e2c91f9f534738be66338e1e74333f9b8f6fddc4) |
+| 12-02 01:53 | 1 | TSLA | Deal | Cathie Wood’s ARK Sells Tesla And Buys SpaceX — Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock | [link](https://finnhub.io/api/news?id=65ec874711f6ff4bac0d7b292f55a8b33a2a3da70fd3b6cf6188718569d83eb1) |
 | 12-01 17:22 | 1 | HD | Down 5.5% (after-hours) | HD -5.5% at 335.79 vs 355.28 close (after-hours, 16:57 ET) |  |
 | 12-01 17:22 | 1 | NVDA | Deal | Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company | [link](https://finnhub.io/api/news?id=2f1b8ea3ac2b09436585b5c068ddb7ebeb52b591f31cef188af1eb56d5c950e9) |
 | 12-01 17:22 | 2 | AMZN | Restructuring | Amazon's Job Cuts Continue. Fresh Layoffs Hit Kindle, Books And Other Business Units as its Stock Rise. | [link](https://finnhub.io/api/news?id=4175cf7474a1ef75208a6fe1bd25922b145d2d083074ae3a9691d29af59132ce) |
