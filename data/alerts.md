@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-02 06:58 ET
+# Alerts — watcher run 2026-12-02 09:12 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 09:12 | 1 | ACHR | 8-K: 1.01 Material agreement; 2.01 Acquisition/disposition completed; 5.02 Executive/director change | 8-K - Archer Aviation Inc. (0001824502) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/0001104659-26-133615-index.htm) |
 | 12-02 06:58 | 1 | NVDA | Deal | Trump Says He “Stopped A Market Collapse” By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia | [link](https://finnhub.io/api/news?id=e531328fbcd5e19b2dd8e5ff0464daea93bb04c1fbcedf7d876b1e46dafa06e3) |
 | 12-02 04:37 | 1 | RKLB | Down 4.2% (premarket) | RKLB -4.2% at 55.76 vs 58.19 close (premarket, 04:36 ET) |  |
 | 12-02 04:37 | 1 | ARM | Down 4.2% (premarket) | ARM -4.2% at 171.96 vs 179.48 close (premarket, 04:25 ET) |  |
@@ -137,6 +138,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 09:12 | 2 | NTAP | Down 9.9% (premarket) | NTAP -9.9% at 162.00 vs 179.74 close (premarket, 09:10 ET) |  |
+| 12-02 09:12 | 2 | TTEK | Up 8.1% (premarket) | TTEK +8.1% at 39.70 vs 36.73 close (premarket, 08:05 ET) |  |
+| 12-02 09:12 | 2 | M | 8-K: 2.02 Earnings results | 8-K - Macy's, Inc. (0000794367) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/0001628280-26-076604-index.htm) |
 | 12-02 06:58 | 2 | HAL | 8-K: 5.02 Executive/director change | 8-K - HALLIBURTON CO (0000045012) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/45012/000004501226000077/0000045012-26-000077-index.htm) |
 | 12-02 04:37 | 2 | OKTA | Down 9.5% (premarket) | OKTA -9.5% at 186.60 vs 206.28 close (premarket, 04:29 ET) |  |
 | 12-01 17:22 | 2 | OKTA | Down 8.6% (after-hours) | OKTA -8.6% at 188.60 vs 206.28 close (after-hours, 17:20 ET) |  |
@@ -221,6 +225,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 09:12 | 2 | — | Inflation/jobs | Private companies added 76,000 jobs in November, close to expectations | [link](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html) |
 | 11-30 15:52 | 2 | — | Policy/trade | Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties | [link](https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html) |
 | 11-30 11:42 | 2 | — | Policy/trade | Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress | [link](https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html) |
 
