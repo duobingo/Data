@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-02 15:49 ET
+# Alerts — watcher run 2026-12-02 17:53 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 17:53 | 1 | CRM | Down 10.7% (after-hours) | CRM -10.7% at 171.84 vs 192.37 close (after-hours, 17:50 ET) |  |
+| 12-02 17:53 | 1 | SNOW | Up 7.1% (after-hours) | SNOW +7.1% at 320.05 vs 298.75 close (after-hours, 17:50 ET) |  |
+| 12-02 17:53 | 1 | TSLA | Deal | Investors Watch For Tesla, SpaceX Merger | [link](https://finnhub.io/api/news?id=33b49c1e14d980b3d43125e3dacd4483b020300d41e13b24f008c29288788f4a) |
+| 12-02 17:53 | 1 | SNOW | 8-K: 5.02 Executive/director change | 8-K - Snowflake Inc. (0001640147) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/0001628280-26-076732-index.htm) |
+| 12-02 17:53 | 2 | SNOW | 8-K: 2.02 Earnings results | 8-K - Snowflake Inc. (0001640147) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/0001640147-26-000046-index.htm) |
+| 12-02 17:53 | 2 | CRM | 8-K: 2.02 Earnings results | 8-K - Salesforce, Inc. (0001108524) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/0001108524-26-000258-index.htm) |
 | 12-02 15:49 | 1 | TMO | Up 4.1% (regular) | TMO +4.1% at 704.53 vs 676.96 close (regular, 15:45 ET) |  |
 | 12-02 15:49 | 1 | ADI | Down 4.1% (regular) | ADI -4.1% at 354.19 vs 369.19 close (regular, 15:45 ET) |  |
 | 12-02 15:49 | 1 | VRTX | Up 4.2% (regular) | VRTX +4.2% at 541.80 vs 519.73 close (regular, 15:45 ET) |  |
@@ -150,17 +156,19 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-30 10:35 | 1 | TSLA | Deal | Tesla stock rises, SpaceX shares slip as merger talks advance | [link](https://finnhub.io/api/news?id=857d6cad8b4e69bf1793553f20e0a5d2a1a2388b82263bdcbfa1fc877a97789e) |
 | 11-30 09:08 | 1 | SHOP | Down 4.3% (premarket) | SHOP -4.3% at 135.64 vs 141.78 close (premarket, 09:05 ET) |  |
 | 11-30 09:08 | 2 | RBLX | Analyst | RBLX Stock Upgraded: DA Davidson Says GTA VI Concerns 'Feel Well Understood,' Sees AI-Driven Growth Ahead | [link](https://finnhub.io/api/news?id=6ff162a0dfb5b43ba35d000aa18e804b9f21914fe0d419cbc0593abce41dce23) |
-| 11-30 09:08 | 2 | ASML | Buyback/dividend | ASML reports transactions under its current share buyback program | [link](https://finnhub.io/api/news?id=a232126cca1eb3b2a1c23c804f83a0a8c8ee147b8cecf736dff9397deb39e774) |
-| 11-30 07:32 | 1 | TSLA | Deal | SpaceX and Tesla Could Reach All-Stock Merger Agreement by Year-End, WSJ Reports | [link](https://finnhub.io/api/news?id=43bdd3337b02b8f38334298033526517c2897d102008f1ecc8a87835527973e3) |
-| 11-30 07:32 | 1 | TSLA | Deal | SpaceX and Tesla edge toward the biggest merger of all time with Elon Musk locked out of the talks | [link](https://finnhub.io/api/news?id=e3d3ad21fcb001ad5e3d7ab641b0f84df2b4072029b890942bee15f2f95b8532) |
-| 11-30 07:32 | 1 | TSLA | Deal | Tesla And SpaceX Are ‘Speeding Towards A Merger,’ Says CLSA — Analyst Sees 35% Premium For TSLA Holders | [link](https://finnhub.io/api/news?id=67118f474728255bef39a6ca4614cad4829b1c553697e16e68d98c2c58e9c44d) |
-| 11-30 07:32 | 1 | HON | 8-K: 5.02 Executive/director change | 8-K - HONEYWELL INTERNATIONAL INC (0000773840) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/0000773840-26-000146-index.htm) |
-| 11-30 04:54 | 1 | MU | Up 4.2% (premarket) | MU +4.2% at 674.16 vs 646.95 close (premarket, 04:50 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 17:53 | 2 | CLF | 8-K: 5.02 Executive/director change | 8-K - CLEVELAND-CLIFFS INC. (0000764065) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119-index.htm) |
+| 12-02 17:53 | 2 | ORA | 8-K: 1.01 Material agreement | 8-K - ORMAT TECHNOLOGIES, INC. (0001296445) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/0001437749-26-038675-index.htm) |
+| 12-02 17:53 | 2 | NJR | 8-K: 1.01 Material agreement | 8-K - NEW JERSEY RESOURCES CORP (0000356309) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/356309/000114036126046631/0001140361-26-046631-index.htm) |
+| 12-02 17:53 | 2 | SWX | 8-K: 1.01 Material agreement | 8-K - Southwest Gas Holdings, Inc. (0001692115) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1692115/000119312526485260/0001193125-26-485260-index.htm) |
+| 12-02 17:53 | 2 | SPXC | 8-K: 5.02 Executive/director change | 8-K - SPX Technologies, Inc. (0000088205) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/88205/000110465926133783/0001104659-26-133783-index.htm) |
+| 12-02 17:53 | 2 | FIVE | 8-K: 2.02 Earnings results | 8-K - FIVE BELOW, INC (0001177609) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1177609/000117760926000083/0001177609-26-000083-index.htm) |
+| 12-02 17:53 | 2 | COKE | 8-K: 5.02 Executive/director change | 8-K - Coca-Cola Consolidated, Inc. (0000317540) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/317540/000162828026076724/0001628280-26-076724-index.htm) |
+| 12-02 17:53 | 2 | IRM | 8-K: 1.01 Material agreement | 8-K - IRON MOUNTAIN INC (0001020569) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1020569/000102056926000090/0001020569-26-000090-index.htm) |
 | 12-02 15:49 | 2 | M | Down 15.0% (regular) | M -15.0% at 21.06 vs 24.78 close (regular, 15:50 ET) |  |
 | 12-02 13:38 | 2 | ARE | Down 10.1% (regular) | ARE -10.1% at 39.51 vs 43.95 close (regular, 13:35 ET) |  |
 | 12-02 13:38 | 2 | SWKS | Down 10.4% (regular) | SWKS -10.4% at 75.60 vs 84.35 close (regular, 13:39 ET) |  |
