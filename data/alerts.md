@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-02 09:12 ET
+# Alerts — watcher run 2026-12-02 11:37 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,20 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 11:37 | 1 | AMAT | Down 4.0% (regular) | AMAT -4.0% at 331.71 vs 345.56 close (regular, 11:35 ET) |  |
+| 12-02 11:37 | 1 | LCID | Down 4.8% (regular) | LCID -4.8% at 2.69 vs 2.83 close (regular, 11:35 ET) |  |
+| 12-02 11:37 | 2 | AAPL | Buyback/dividend | Michael Burry Takes a Bearish Position on Apple, One of the Market’s “Generals.” Here’s What Its Buyback Shows | [link](https://finnhub.io/api/news?id=0023fa941daaea80aede4e27584c97391804f941a054bf77e7ceac206d4f5a7f) |
+| 12-02 11:37 | 2 | NVDA | Legal/regulatory | Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines | [link](https://finnhub.io/api/news?id=f11dad0329dc8d0c023110b4130e44848bad9be39b9612cdc2cb2b622af02fc4) |
+| 12-02 11:37 | 2 | NVDA | Legal/regulatory | Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of “Willful Blindness” | [link](https://finnhub.io/api/news?id=414cfae3684ab1cea60d38ff5166bd95312f7dd67b140560e6b07ff501c5ecc5) |
+| 12-02 11:37 | 1 | AMZN | Financing/distress | Amazon Is Selling Its First Convertible Bonds Since the Dot-Com Era | [link](https://finnhub.io/api/news?id=a43ef5e43c6997cd3159dbb92d01968e3c4b1704ac5c63d6abcdeaa7350f6c0c) |
+| 12-02 11:37 | 1 | AMZN | Financing/distress | Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway | [link](https://finnhub.io/api/news?id=43552e119a49a4df8b04178c5bdaf10de32d6745218ae2dbe03bc03f911d1654) |
+| 12-02 11:37 | 1 | TSLA | Deal | SpaceX-Tesla Merger May Be Surprisingly Easy to Pull Off, Merger Expert Says | [link](https://finnhub.io/api/news?id=035c87b1ef85ea092be47d42547ba33c0ae556014bf5300bc4e48241580af59b) |
+| 12-02 11:37 | 1 | LLY | FDA/trial | Illumina secures expanded FDA approval for TruSight™ Oncology Comprehensive as a Companion Diagnostic for Eli Lilly's Retevmo® | [link](https://finnhub.io/api/news?id=ca4da333d4451e91807c08c823dca5dd7bc28e0d578515b72ee2d8f34826d91f) |
+| 12-02 11:37 | 2 | AMD | Legal/regulatory | NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips | [link](https://finnhub.io/api/news?id=5d77f0c16a0cfb03db6762d6805819dbfa7b16ae580d6d06d1c83f3d1f332e7b) |
+| 12-02 11:37 | 2 | AMGN | Analyst | Target downgraded, Amgen upgraded: Wall Street's top analyst calls | [link](https://finnhub.io/api/news?id=80547ea64a098b42fb95acaa585c11cf1a7a3cc9c5c046c4e2df042bc5889081) |
+| 12-02 11:37 | 1 | UBER | Deal | Uber rival Bolt to acquire Bird and Spin assets in North American expansion | [link](https://finnhub.io/api/news?id=f24db2ceb4254c6b00d59ad10ef63f269e77ea5c822f629b38e645ee86628904) |
+| 12-02 11:37 | 1 | MU | Legal/regulatory | SanDisk Falls 5%, Micron Dips 2% as DOJ’s NVIDIA Subpoena in China Smuggling Probes Hits AI Chip Stocks; Seagate Slides 3% | [link](https://finnhub.io/api/news?id=78e48e36896802513d8d69a4bee5e2b40366621b50ff73db28d9a2eb1db73a9b) |
+| 12-02 11:37 | 1 | ACHR | Deal | Archer Aviation Inc. Closes Acquisition of Wisk, SkyGrid and Insitu from The Boeing Company | [link](https://finnhub.io/api/news?id=d26584f5c884802f6cce808b69b31c23098628cf7b34d3e98956f5cfe2116f8b) |
 | 12-02 09:12 | 1 | ACHR | 8-K: 1.01 Material agreement; 2.01 Acquisition/disposition completed; 5.02 Executive/director change | 8-K - Archer Aviation Inc. (0001824502) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/0001104659-26-133615-index.htm) |
 | 12-02 06:58 | 1 | NVDA | Deal | Trump Says He “Stopped A Market Collapse” By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia | [link](https://finnhub.io/api/news?id=e531328fbcd5e19b2dd8e5ff0464daea93bb04c1fbcedf7d876b1e46dafa06e3) |
 | 12-02 04:37 | 1 | RKLB | Down 4.2% (premarket) | RKLB -4.2% at 55.76 vs 58.19 close (premarket, 04:36 ET) |  |
@@ -138,6 +152,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 11:37 | 2 | ARE | Down 8.5% (regular) | ARE -8.5% at 40.22 vs 43.95 close (regular, 11:35 ET) |  |
+| 12-02 11:37 | 2 | DCI | Up 8.2% (regular) | DCI +8.2% at 92.50 vs 85.51 close (regular, 11:35 ET) |  |
+| 12-02 11:37 | 2 | M | Down 13.6% (regular) | M -13.6% at 21.42 vs 24.78 close (regular, 11:35 ET) |  |
+| 12-02 11:37 | 2 | VC | Up 8.0% (regular) | VC +8.0% at 89.96 vs 83.28 close (regular, 11:35 ET) |  |
+| 12-02 11:37 | 2 | TECH | 8-K: 1.02 Agreement terminated; 2.01 Acquisition/disposition completed; 3.01 Delisting notice; 5.01 Change in control; 5.02 Executive/director change | 8-K - BIO-TECHNE Corp (0000842023) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/842023/000114036126046493/0001140361-26-046493-index.htm) |
+| 12-02 11:37 | 2 | AES | 8-K: 2.01 Acquisition/disposition completed; 3.01 Delisting notice; 5.01 Change in control; 5.02 Executive/director change | 8-K - AES CORP (0000874761) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/0001140361-26-046489-index.htm) |
+| 12-02 11:37 | 2 | CSL | 8-K: 5.02 Executive/director change | 8-K - CARLISLE COMPANIES INC (0000790051) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/790051/000079005126000059/0000790051-26-000059-index.htm) |
 | 12-02 09:12 | 2 | NTAP | Down 9.9% (premarket) | NTAP -9.9% at 162.00 vs 179.74 close (premarket, 09:10 ET) |  |
 | 12-02 09:12 | 2 | TTEK | Up 8.1% (premarket) | TTEK +8.1% at 39.70 vs 36.73 close (premarket, 08:05 ET) |  |
 | 12-02 09:12 | 2 | M | 8-K: 2.02 Earnings results | 8-K - Macy's, Inc. (0000794367) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/0001628280-26-076604-index.htm) |
