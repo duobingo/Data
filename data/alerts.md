@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-02 13:38 ET
+# Alerts — watcher run 2026-12-02 15:49 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 15:49 | 1 | TMO | Up 4.1% (regular) | TMO +4.1% at 704.53 vs 676.96 close (regular, 15:45 ET) |  |
+| 12-02 15:49 | 1 | ADI | Down 4.1% (regular) | ADI -4.1% at 354.19 vs 369.19 close (regular, 15:45 ET) |  |
+| 12-02 15:49 | 1 | VRTX | Up 4.2% (regular) | VRTX +4.2% at 541.80 vs 519.73 close (regular, 15:45 ET) |  |
+| 12-02 15:49 | 1 | IONQ | Up 4.7% (regular) | IONQ +4.7% at 29.19 vs 27.89 close (regular, 15:45 ET) |  |
+| 12-02 15:49 | 1 | SOUN | Up 4.1% (regular) | SOUN +4.1% at 3.18 vs 3.06 close (regular, 15:45 ET) |  |
+| 12-02 15:49 | 1 | AMZN | Financing/distress | Amazon Taps $13 Billion in Convertible Debt as Zoltan Pozsar Warns AI Boom Is Financing Its Own Collapse | [link](https://finnhub.io/api/news?id=8b3799684b64267748957c15f9a02d1906c2c8a67bb2300312ba97bafbc06ace) |
+| 12-02 15:49 | 1 | TSLA | Deal | A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way | [link](https://finnhub.io/api/news?id=fd2fe394a548ba42c04f4bf3e825565dfaaabb04dc9252a4e23253c5092cc5ac) |
+| 12-02 15:49 | 2 | AMD | Contract/customer | Waymo signs multiyear AMD deal for autonomous driving compute | [link](https://finnhub.io/api/news?id=f4867e78f9654ff62f20afca386a5c49716e97dcd03879be657831a4a801dcc2) |
 | 12-02 13:38 | 1 | NVDA | Leadership | Nvidia scandal shows investors can’t afford to ignore CEO succession planning, says BMO | [link](https://finnhub.io/api/news?id=221790c981d9e370f80acf014d151a04922caebf2548b70a9372d0899126b494) |
 | 12-02 13:38 | 1 | TSLA | Deal | Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced | [link](https://finnhub.io/api/news?id=554adfb9bfd607cd725117a628b25287c536a88bf65105de9a42d97a039d31a4) |
 | 12-02 13:38 | 2 | AMGN | Analyst | Amgen Stocks Rise 3.64% After Wells Fargo Upgrade and $550 Target | [link](https://finnhub.io/api/news?id=7580e0d43017ff5f724c7e21d50cf29edf5421351b6c6c7962f9879416aeec3d) |
@@ -148,13 +156,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-30 07:32 | 1 | TSLA | Deal | Tesla And SpaceX Are ‘Speeding Towards A Merger,’ Says CLSA — Analyst Sees 35% Premium For TSLA Holders | [link](https://finnhub.io/api/news?id=67118f474728255bef39a6ca4614cad4829b1c553697e16e68d98c2c58e9c44d) |
 | 11-30 07:32 | 1 | HON | 8-K: 5.02 Executive/director change | 8-K - HONEYWELL INTERNATIONAL INC (0000773840) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/773840/000077384026000146/0000773840-26-000146-index.htm) |
 | 11-30 04:54 | 1 | MU | Up 4.2% (premarket) | MU +4.2% at 674.16 vs 646.95 close (premarket, 04:50 ET) |  |
-| 11-30 04:54 | 1 | FIX | Up 4.8% (premarket) | FIX +4.8% at 1182.33 vs 1128.64 close (premarket, 04:30 ET) |  |
-| 11-30 01:45 | 1 | NVDA | Leadership | Anthropic’s Unique Corporate Governance Structure Insulates the Company From a Leadership Crisis Like Nvidia Had With Jensen Huang. Is That Reason Alone to Buy the Stock? | [link](https://finnhub.io/api/news?id=ec42e01546e6c6701f6b355e1aea90fccf109973ca63e6783648fa0d985444cb) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 15:49 | 2 | M | Down 15.0% (regular) | M -15.0% at 21.06 vs 24.78 close (regular, 15:50 ET) |  |
 | 12-02 13:38 | 2 | ARE | Down 10.1% (regular) | ARE -10.1% at 39.51 vs 43.95 close (regular, 13:35 ET) |  |
 | 12-02 13:38 | 2 | SWKS | Down 10.4% (regular) | SWKS -10.4% at 75.60 vs 84.35 close (regular, 13:39 ET) |  |
 | 12-02 13:38 | 2 | GLW | 8-K: 5.02 Executive/director change | 8-K - CORNING INC /NY (0000024741) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/24741/000120677426000621/0001206774-26-000621-index.htm) |
