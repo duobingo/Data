@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-02 11:37 ET
+# Alerts — watcher run 2026-12-02 13:38 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 13:38 | 1 | NVDA | Leadership | Nvidia scandal shows investors can’t afford to ignore CEO succession planning, says BMO | [link](https://finnhub.io/api/news?id=221790c981d9e370f80acf014d151a04922caebf2548b70a9372d0899126b494) |
+| 12-02 13:38 | 1 | TSLA | Deal | Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced | [link](https://finnhub.io/api/news?id=554adfb9bfd607cd725117a628b25287c536a88bf65105de9a42d97a039d31a4) |
+| 12-02 13:38 | 2 | AMGN | Analyst | Amgen Stocks Rise 3.64% After Wells Fargo Upgrade and $550 Target | [link](https://finnhub.io/api/news?id=7580e0d43017ff5f724c7e21d50cf29edf5421351b6c6c7962f9879416aeec3d) |
 | 12-02 11:37 | 1 | AMAT | Down 4.0% (regular) | AMAT -4.0% at 331.71 vs 345.56 close (regular, 11:35 ET) |  |
 | 12-02 11:37 | 1 | LCID | Down 4.8% (regular) | LCID -4.8% at 2.69 vs 2.83 close (regular, 11:35 ET) |  |
 | 12-02 11:37 | 2 | AAPL | Buyback/dividend | Michael Burry Takes a Bearish Position on Apple, One of the Market’s “Generals.” Here’s What Its Buyback Shows | [link](https://finnhub.io/api/news?id=0023fa941daaea80aede4e27584c97391804f941a054bf77e7ceac206d4f5a7f) |
@@ -152,6 +155,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 13:38 | 2 | ARE | Down 10.1% (regular) | ARE -10.1% at 39.51 vs 43.95 close (regular, 13:35 ET) |  |
+| 12-02 13:38 | 2 | SWKS | Down 10.4% (regular) | SWKS -10.4% at 75.60 vs 84.35 close (regular, 13:39 ET) |  |
+| 12-02 13:38 | 2 | GLW | 8-K: 5.02 Executive/director change | 8-K - CORNING INC /NY (0000024741) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/24741/000120677426000621/0001206774-26-000621-index.htm) |
 | 12-02 11:37 | 2 | ARE | Down 8.5% (regular) | ARE -8.5% at 40.22 vs 43.95 close (regular, 11:35 ET) |  |
 | 12-02 11:37 | 2 | DCI | Up 8.2% (regular) | DCI +8.2% at 92.50 vs 85.51 close (regular, 11:35 ET) |  |
 | 12-02 11:37 | 2 | M | Down 13.6% (regular) | M -13.6% at 21.42 vs 24.78 close (regular, 11:35 ET) |  |
