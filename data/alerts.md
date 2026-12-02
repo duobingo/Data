@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-02 01:53 ET
+# Alerts — watcher run 2026-12-02 04:37 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 04:37 | 1 | RKLB | Down 4.2% (premarket) | RKLB -4.2% at 55.76 vs 58.19 close (premarket, 04:36 ET) |  |
+| 12-02 04:37 | 1 | ARM | Down 4.2% (premarket) | ARM -4.2% at 171.96 vs 179.48 close (premarket, 04:25 ET) |  |
+| 12-02 04:37 | 1 | TSLA | Deal | Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal. | [link](https://finnhub.io/api/news?id=a45da7798a1f844795b2be5c21047778e256c52a113e186291d4ca714f92f459) |
+| 12-02 04:37 | 2 | SMCI | Legal/regulatory | NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probes | [link](https://finnhub.io/api/news?id=2bf6f2b411401969f116a953001d39d3bdbc1c2f4faf208013252c327c622a01) |
 | 12-02 01:53 | 1 | NVDA | Legal/regulatory | Nvidia reportedly subpoenaed by DOJ as lawmakers flag ’robust’ investigation | [link](https://finnhub.io/api/news?id=bf4f42afca2c17f0a4057f18a74aade025d3245eaeb6c003e9c6b4d618ee16e0) |
 | 12-02 01:53 | 1 | NVDA | Deal | Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? | [link](https://finnhub.io/api/news?id=ce8dfd1d12419ab42f370250e2c91f9f534738be66338e1e74333f9b8f6fddc4) |
 | 12-02 01:53 | 1 | TSLA | Deal | Cathie Wood’s ARK Sells Tesla And Buys SpaceX — Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock | [link](https://finnhub.io/api/news?id=65ec874711f6ff4bac0d7b292f55a8b33a2a3da70fd3b6cf6188718569d83eb1) |
@@ -132,6 +136,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 04:37 | 2 | OKTA | Down 9.5% (premarket) | OKTA -9.5% at 186.60 vs 206.28 close (premarket, 04:29 ET) |  |
 | 12-01 17:22 | 2 | OKTA | Down 8.6% (after-hours) | OKTA -8.6% at 188.60 vs 206.28 close (after-hours, 17:20 ET) |  |
 | 12-01 17:22 | 2 | MTZ | 8-K: 1.01 Material agreement | 8-K - MASTEC INC (0000015615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/15615/000119312526483788/0001193125-26-483788-index.htm) |
 | 12-01 17:22 | 2 | ROK | 8-K: 1.01 Material agreement | 8-K - ROCKWELL AUTOMATION, INC (0001024478) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1024478/000119312526483761/0001193125-26-483761-index.htm) |
