@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-02 04:37 ET
+# Alerts — watcher run 2026-12-02 06:58 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 06:58 | 1 | NVDA | Deal | Trump Says He “Stopped A Market Collapse” By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia | [link](https://finnhub.io/api/news?id=e531328fbcd5e19b2dd8e5ff0464daea93bb04c1fbcedf7d876b1e46dafa06e3) |
 | 12-02 04:37 | 1 | RKLB | Down 4.2% (premarket) | RKLB -4.2% at 55.76 vs 58.19 close (premarket, 04:36 ET) |  |
 | 12-02 04:37 | 1 | ARM | Down 4.2% (premarket) | ARM -4.2% at 171.96 vs 179.48 close (premarket, 04:25 ET) |  |
 | 12-02 04:37 | 1 | TSLA | Deal | Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal. | [link](https://finnhub.io/api/news?id=a45da7798a1f844795b2be5c21047778e256c52a113e186291d4ca714f92f459) |
@@ -136,6 +137,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 06:58 | 2 | HAL | 8-K: 5.02 Executive/director change | 8-K - HALLIBURTON CO (0000045012) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/45012/000004501226000077/0000045012-26-000077-index.htm) |
 | 12-02 04:37 | 2 | OKTA | Down 9.5% (premarket) | OKTA -9.5% at 186.60 vs 206.28 close (premarket, 04:29 ET) |  |
 | 12-01 17:22 | 2 | OKTA | Down 8.6% (after-hours) | OKTA -8.6% at 188.60 vs 206.28 close (after-hours, 17:20 ET) |  |
 | 12-01 17:22 | 2 | MTZ | 8-K: 1.01 Material agreement | 8-K - MASTEC INC (0000015615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/15615/000119312526483788/0001193125-26-483788-index.htm) |
