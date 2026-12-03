@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-03 08:33 ET
+# Alerts — watcher run 2026-12-03 11:11 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,27 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 11:11 | 1 | CRM | Down 9.4% (regular) | CRM -9.4% at 174.32 vs 192.37 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | AMD | Up 6.9% (regular) | AMD +6.9% at 489.23 vs 457.75 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | CSCO | Up 7.9% (regular) | CSCO +7.9% at 109.50 vs 101.44 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | ABT | Down 4.5% (regular) | ABT -4.5% at 101.25 vs 106.08 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | IBM | Up 8.0% (regular) | IBM +8.0% at 272.77 vs 252.66 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | NOW | Down 4.4% (regular) | NOW -4.4% at 86.11 vs 90.04 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | MU | Up 7.1% (regular) | MU +7.1% at 770.66 vs 719.51 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | LRCX | Up 7.1% (regular) | LRCX +7.1% at 213.31 vs 199.11 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | AMAT | Up 5.3% (regular) | AMAT +5.3% at 348.64 vs 331.23 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | KLAC | Up 6.3% (regular) | KLAC +6.3% at 156.19 vs 146.96 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | PANW | Up 15.6% (regular) | PANW +15.6% at 467.71 vs 404.58 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | CRWD | Up 14.3% (regular) | CRWD +14.3% at 273.42 vs 239.25 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | SNOW | Down 5.0% (regular) | SNOW -5.0% at 283.73 vs 298.75 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | COIN | Down 6.7% (regular) | COIN -6.7% at 100.81 vs 108.10 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | TTWO | Down 4.6% (regular) | TTWO -4.6% at 229.24 vs 240.29 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | IONQ | Up 17.0% (regular) | IONQ +17.0% at 33.69 vs 28.79 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | ARM | Up 6.7% (regular) | ARM +6.7% at 185.52 vs 173.82 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | ASML | Up 4.9% (regular) | ASML +4.9% at 1375.43 vs 1311.45 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 1 | NVDA | Legal/regulatory | Jensen Huang Promises to Be “a Better CEO the Second Time Around.” A DOJ Subpoena Keeps Nvidia’s Discount in Place | [link](https://finnhub.io/api/news?id=83e896210fb259920b8105e5f42d3d46b71ab543c443c177231596a05b6a51f6) |
+| 12-03 11:11 | 1 | TSLA | Deal | Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weigh a Merger | [link](https://finnhub.io/api/news?id=07d7ed95560c33b2fd4302424f18848b5a8cd5b7927efe1047317b0e80b3eeb2) |
+| 12-03 11:11 | 1 | BFLY | 8-K: 5.02 Executive/director change | 8-K - Butterfly Network, Inc. (0001804176) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1804176/000180417626000046/0001804176-26-000046-index.htm) |
 | 12-03 08:33 | 1 | CSCO | Up 4.8% (premarket) | CSCO +4.8% at 106.35 vs 101.44 close (premarket, 08:30 ET) |  |
 | 12-03 08:33 | 1 | COIN | Down 10.9% (premarket) | COIN -10.9% at 96.31 vs 108.10 close (premarket, 08:30 ET) |  |
 | 12-03 08:33 | 2 | AAPL | Analyst | Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats | [link](https://finnhub.io/api/news?id=4d4c81007b531bfca8ac22c4287b9399f41248fb742b5cacac32b724800df629) |
@@ -135,32 +156,26 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 11:25 | 1 | ABBV | FDA/trial | AbbVie Announces Positive Phase 3 UBRELVY® (ubrogepant) Results Addressing an Important Unmet Need in Menstrual Migraine | [link](https://finnhub.io/api/news?id=c3aa60d58ef608cc2d3e1dc56c64c8fe1ebdbf0386ceffb08c0de1c5ea8de816) |
 | 12-01 11:25 | 1 | ABT | FDA/trial | Abbott receives FDA approval for next-generation Amulet™ 360 device to treat people with atrial fibrillation at risk of stroke | [link](https://finnhub.io/api/news?id=bd7282c2185576aed23934dc8a70f01e7bcfdf779b7a8e40786982590c79b49b) |
 | 12-01 11:25 | 2 | INTU | Buyback/dividend | Is Intuit (INTU) A Bargain Following FY2027 Guidance And Its Dividend Raise? | [link](https://finnhub.io/api/news?id=51429a78bc18afa211eced3ac57c64eef2a71f5bdc56948316cdbcbeb0394909) |
-| 12-01 09:08 | 2 | TTWO | Analyst | Take-Two Gets Double Analyst Upgrade -- GTA 6 Could Deliver Another Big Win in 2027 | [link](https://finnhub.io/api/news?id=501698aca29ada4423ae9e478dd7ac8f7a664d5fa0993f4ce8fbdc6f204474d2) |
-| 12-01 06:55 | 1 | NVDA | Up 4.4% (premarket) | NVDA +4.4% at 159.31 vs 152.55 close (premarket, 06:55 ET) |  |
-| 12-01 04:44 | 1 | HOOD | Up 6.9% (premarket) | HOOD +6.9% at 74.10 vs 69.31 close (premarket, 04:40 ET) |  |
-| 12-01 04:44 | 1 | COIN | Up 6.7% (premarket) | COIN +6.7% at 110.92 vs 103.91 close (premarket, 04:40 ET) |  |
-| 12-01 04:44 | 1 | KKR | Deal | KKR to acquire majority stake in packaging manufacturer Logoplaste | [link](https://finnhub.io/api/news?id=cb6f9f4abad2a021b3f47db7828bb144d5311171a3e02643c3975ee9320b06d2) |
-| 11-30 18:15 | 1 | HOOD | Up 4.2% (after-hours) | HOOD +4.2% at 72.19 vs 69.31 close (after-hours, 18:15 ET) |  |
-| 11-30 18:15 | 2 | NVDA | Buyback/dividend | NVIDIA (NVDA) Is Expanding Its Buyback Program as AI Spending Drives Revenue Growth | [link](https://finnhub.io/api/news?id=de89546928ab6a23e9d80194d5008417acf1262f196175a23b72e622f44985ca) |
-| 11-30 17:00 | 1 | COIN | 8-K: 5.02 Executive/director change | 8-K - Coinbase Global, Inc. (0001679788) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1679788/000167978826000125/0001679788-26-000125-index.htm) |
-| 11-30 15:52 | 1 | BFLY | Up 4.1% (regular) | BFLY +4.1% at 6.03 vs 5.79 close (regular, 15:50 ET) |  |
-| 11-30 15:52 | 1 | ACHR | Up 4.5% (regular) | ACHR +4.5% at 3.37 vs 3.22 close (regular, 15:50 ET) |  |
-| 11-30 14:53 | 1 | DECK | Down 4.3% (regular) | DECK -4.3% at 83.18 vs 86.94 close (regular, 14:50 ET) |  |
-| 11-30 13:46 | 1 | GOOGL | Up 6.3% (regular) | GOOGL +6.3% at 292.34 vs 274.96 close (regular, 13:45 ET) |  |
-| 11-30 13:46 | 2 | META | Legal/regulatory | Meta Offers EU Fixes to Head Off a Possible DSA Fine | [link](https://finnhub.io/api/news?id=6609ccdafc9eb1110237b3d980812eb7032492f02719ffdf4373f5d083a885d9) |
-| 11-30 13:46 | 1 | TSLA | Deal | Tesla Shares Climbs as SpaceX Merger Deal Moves Closer | [link](https://finnhub.io/api/news?id=049b659a230492897eb3f98cf13e191ecdb1fce194a20889f6174f50ef08725c) |
-| 11-30 12:46 | 1 | LRCX | Up 4.3% (regular) | LRCX +4.3% at 200.89 vs 192.69 close (regular, 12:45 ET) |  |
-| 11-30 12:46 | 1 | KLAC | Up 4.4% (regular) | KLAC +4.4% at 147.04 vs 140.86 close (regular, 12:47 ET) |  |
-| 11-30 12:46 | 1 | LULU | Down 4.1% (regular) | LULU -4.1% at 103.63 vs 108.01 close (regular, 12:45 ET) |  |
-| 11-30 12:46 | 1 | SNOW | Up 6.3% (regular) | SNOW +6.3% at 293.68 vs 276.29 close (regular, 12:45 ET) |  |
-| 11-30 12:46 | 1 | RKLB | Up 7.5% (regular) | RKLB +7.5% at 54.71 vs 50.88 close (regular, 12:45 ET) |  |
-| 11-30 12:46 | 1 | IONQ | Up 6.5% (regular) | IONQ +6.5% at 26.60 vs 24.97 close (regular, 12:45 ET) |  |
-| 11-30 12:46 | 1 | LCID | Up 4.0% (regular) | LCID +4.0% at 2.70 vs 2.60 close (regular, 12:45 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 11:11 | 2 | AKAM | Up 8.7% (regular) | AKAM +8.7% at 103.25 vs 94.97 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | BIIB | Up 15.3% (regular) | BIIB +15.3% at 299.45 vs 259.67 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | DXCM | Down 13.7% (regular) | DXCM -13.7% at 73.45 vs 85.09 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | FFIV | Up 17.3% (regular) | FFIV +17.3% at 388.98 vs 331.72 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | FTNT | Up 13.8% (regular) | FTNT +13.8% at 168.29 vs 147.84 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | HRL | Down 13.9% (regular) | HRL -13.9% at 19.01 vs 22.07 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | OKTA | Up 14.9% (regular) | OKTA +14.9% at 241.59 vs 210.34 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | BAH | Up 11.0% (regular) | BAH +11.0% at 97.76 vs 88.07 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | CVLT | Up 9.4% (regular) | CVLT +9.4% at 177.54 vs 162.29 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | ENTG | Up 9.3% (regular) | ENTG +9.3% at 167.98 vs 153.67 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | FIVE | Up 8.7% (regular) | FIVE +8.7% at 225.37 vs 207.26 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | FORM | Up 8.2% (regular) | FORM +8.2% at 87.90 vs 81.24 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | LSCC | Up 26.9% (regular) | LSCC +26.9% at 154.74 vs 121.92 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | QLYS | Up 13.9% (regular) | QLYS +13.9% at 240.50 vs 211.24 close (regular, 11:10 ET) |  |
+| 12-03 11:11 | 2 | SAIC | Up 17.0% (regular) | SAIC +17.0% at 175.45 vs 150.01 close (regular, 11:10 ET) |  |
 | 12-03 08:33 | 2 | DXCM | Down 12.3% (premarket) | DXCM -12.3% at 74.66 vs 85.09 close (premarket, 08:30 ET) |  |
 | 12-03 08:33 | 2 | FFIV | Up 8.5% (premarket) | FFIV +8.5% at 360.00 vs 331.72 close (premarket, 08:25 ET) |  |
 | 12-03 08:33 | 2 | CNM | Up 13.0% (premarket) | CNM +13.0% at 48.41 vs 42.84 close (premarket, 07:30 ET) |  |
@@ -264,14 +279,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-30 11:42 | 2 | COHR | Up 8.5% (regular) | COHR +8.5% at 242.80 vs 223.79 close (regular, 11:40 ET) |  |
 | 11-30 11:42 | 2 | STX | Up 9.0% (regular) | STX +9.0% at 555.49 vs 509.66 close (regular, 11:40 ET) |  |
 | 11-30 11:42 | 2 | FORM | Up 8.4% (regular) | FORM +8.4% at 80.65 vs 74.39 close (regular, 11:40 ET) |  |
-| 11-30 10:35 | 2 | STX | Up 9.5% (regular) | STX +9.5% at 557.86 vs 509.66 close (regular, 10:35 ET) |  |
-| 11-30 10:35 | 2 | WDC | Up 8.5% (regular) | WDC +8.5% at 316.80 vs 292.11 close (regular, 10:35 ET) |  |
-| 11-30 10:35 | 2 | IESC | Up 8.2% (regular) | IESC +8.2% at 193.29 vs 178.64 close (regular, 10:37 ET) |  |
-| 11-30 10:35 | 2 | TRGP | 8-K: 1.01 Material agreement | 8-K - Targa Resources Corp. (0001389170) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1389170/000119312526481017/0001193125-26-481017-index.htm) |
-| 11-30 10:35 | 2 | ASH | 8-K: 1.01 Material agreement | 8-K - ASHLAND INC. (0001674862) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1674862/000119312526481015/0001193125-26-481015-index.htm) |
-| 11-30 09:08 | 2 | KDP | 8-K: 5.02 Executive/director change | 8-K - Keurig Dr Pepper Inc. (0001418135) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1418135/000141813526000069/0001418135-26-000069-index.htm) |
-| 11-30 09:08 | 2 | DT | 8-K: 5.02 Executive/director change | 8-K - Dynatrace, Inc. (0001773383) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1773383/000177338326000072/0001773383-26-000072-index.htm) |
-| 11-30 09:08 | 2 | APG | 8-K: 1.01 Material agreement | 8-K - APi Group Corp (0001796209) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1796209/000119312526480932/0001193125-26-480932-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
