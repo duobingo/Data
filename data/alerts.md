@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-03 03:32 ET
+# Alerts — watcher run 2026-12-03 06:11 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 06:11 | 1 | CRM | Down 10.3% (premarket) | CRM -10.3% at 172.65 vs 192.37 close (premarket, 06:10 ET) |  |
+| 12-03 06:11 | 1 | IBM | Up 5.3% (premarket) | IBM +5.3% at 266.00 vs 252.66 close (premarket, 06:05 ET) |  |
+| 12-03 06:11 | 1 | PANW | Up 8.6% (premarket) | PANW +8.6% at 439.26 vs 404.58 close (premarket, 06:10 ET) |  |
+| 12-03 06:11 | 1 | CRWD | Up 7.2% (premarket) | CRWD +7.2% at 256.50 vs 239.25 close (premarket, 06:10 ET) |  |
+| 12-03 06:11 | 1 | SNOW | Up 7.2% (premarket) | SNOW +7.2% at 320.22 vs 298.75 close (premarket, 06:05 ET) |  |
+| 12-03 06:11 | 1 | HOOD | Down 8.7% (premarket) | HOOD -8.7% at 68.86 vs 75.42 close (premarket, 06:10 ET) |  |
+| 12-03 06:11 | 1 | COIN | Down 13.0% (premarket) | COIN -13.0% at 94.07 vs 108.10 close (premarket, 06:10 ET) |  |
+| 12-03 06:11 | 1 | IONQ | Up 8.4% (premarket) | IONQ +8.4% at 31.20 vs 28.79 close (premarket, 06:10 ET) |  |
 | 12-02 20:03 | 1 | NVDA | Legal/regulatory | China's Tech Giants Rethink Billions in Nvidia Spending After New US Export Curbs | [link](https://finnhub.io/api/news?id=ddd30ea3a09d89688fa400a798e55d6349a987d023ad37df6bbb61b6f9b7ec9e) |
 | 12-02 20:03 | 1 | TSLA | Deal | SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock. | [link](https://finnhub.io/api/news?id=d20006584d9219572ed2d314a6ea22b1d2fd738ad0fe3fa1bb4d27432276fbb0) |
 | 12-02 20:03 | 1 | SNOW | Guidance | Snowflake (NYSE:SNOW) Posts Accelerating Product Revenue and Raises Guidance Despite EPS Miss | [link](https://finnhub.io/api/news?id=288273ba1a0299c7894cdbcbbee43db86e3797d2190b87c25ed6e3f54a834937) |
@@ -148,19 +156,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-30 11:42 | 1 | ANET | Up 4.5% (regular) | ANET +4.5% at 182.60 vs 174.73 close (regular, 11:40 ET) |  |
 | 11-30 11:42 | 1 | CRWD | Up 7.2% (regular) | CRWD +7.2% at 232.77 vs 217.20 close (regular, 11:40 ET) |  |
 | 11-30 11:42 | 1 | APP | Up 5.1% (regular) | APP +5.1% at 419.60 vs 399.21 close (regular, 11:40 ET) |  |
-| 11-30 10:35 | 1 | GOOGL | Up 4.1% (regular) | GOOGL +4.1% at 286.31 vs 274.96 close (regular, 10:35 ET) |  |
-| 11-30 10:35 | 1 | MU | Up 5.4% (regular) | MU +5.4% at 681.88 vs 646.95 close (regular, 10:35 ET) |  |
-| 11-30 10:35 | 1 | PANW | Up 8.9% (regular) | PANW +8.9% at 399.51 vs 366.76 close (regular, 10:35 ET) |  |
-| 11-30 10:35 | 1 | CRWD | Up 5.7% (regular) | CRWD +5.7% at 229.68 vs 217.20 close (regular, 10:35 ET) |  |
-| 11-30 10:35 | 1 | SNOW | Up 4.5% (regular) | SNOW +4.5% at 288.64 vs 276.29 close (regular, 10:35 ET) |  |
-| 11-30 10:35 | 1 | SHOP | Down 4.6% (regular) | SHOP -4.6% at 135.23 vs 141.78 close (regular, 10:35 ET) |  |
-| 11-30 10:35 | 1 | RKLB | Up 5.4% (regular) | RKLB +5.4% at 53.62 vs 50.88 close (regular, 10:35 ET) |  |
-| 11-30 10:35 | 1 | IONQ | Up 4.3% (regular) | IONQ +4.3% at 26.05 vs 24.97 close (regular, 10:35 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 06:11 | 2 | FIVE | Up 8.8% (premarket) | FIVE +8.8% at 225.60 vs 207.26 close (premarket, 05:25 ET) |  |
+| 12-03 06:11 | 2 | LSCC | Up 9.8% (premarket) | LSCC +9.8% at 133.82 vs 121.92 close (premarket, 06:05 ET) |  |
+| 12-03 06:11 | 2 | RMBS | Up 9.8% (premarket) | RMBS +9.8% at 86.00 vs 78.31 close (premarket, 06:10 ET) |  |
 | 12-02 17:53 | 2 | CLF | 8-K: 5.02 Executive/director change | 8-K - CLEVELAND-CLIFFS INC. (0000764065) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119-index.htm) |
 | 12-02 17:53 | 2 | ORA | 8-K: 1.01 Material agreement | 8-K - ORMAT TECHNOLOGIES, INC. (0001296445) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/0001437749-26-038675-index.htm) |
 | 12-02 17:53 | 2 | NJR | 8-K: 1.01 Material agreement | 8-K - NEW JERSEY RESOURCES CORP (0000356309) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/356309/000114036126046631/0001140361-26-046631-index.htm) |
