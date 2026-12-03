@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-03 11:11 ET
+# Alerts — watcher run 2026-12-03 13:26 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,17 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 13:26 | 1 | CRM | Down 6.8% (regular) | CRM -6.8% at 179.20 vs 192.37 close (regular, 13:25 ET) |  |
+| 12-03 13:26 | 1 | ACN | Up 5.3% (regular) | ACN +5.3% at 247.81 vs 235.43 close (regular, 13:25 ET) |  |
+| 12-03 13:26 | 1 | LRCX | Up 5.6% (regular) | LRCX +5.6% at 210.24 vs 199.11 close (regular, 13:25 ET) |  |
+| 12-03 13:26 | 1 | KLAC | Up 4.8% (regular) | KLAC +4.8% at 154.00 vs 146.96 close (regular, 13:25 ET) |  |
+| 12-03 13:26 | 1 | CRWD | Up 15.3% (regular) | CRWD +15.3% at 275.91 vs 239.25 close (regular, 13:25 ET) |  |
+| 12-03 13:26 | 1 | COIN | Down 10.0% (regular) | COIN -10.0% at 97.24 vs 108.10 close (regular, 13:25 ET) |  |
+| 12-03 13:26 | 1 | APP | Down 4.3% (regular) | APP -4.3% at 404.17 vs 422.37 close (regular, 13:25 ET) |  |
+| 12-03 13:26 | 1 | IONQ | Up 18.6% (regular) | IONQ +18.6% at 34.15 vs 28.79 close (regular, 13:25 ET) |  |
+| 12-03 13:26 | 1 | GOOGL | Financing/distress | Alphabet (GOOGL): Initiating 6.25% Convertible Preferred for Yield and Equity Upside | [link](https://finnhub.io/api/news?id=ff292807a81967c60a5504943f8f8133ea130686549062d2df4c3a28d0ec95f6) |
+| 12-03 13:26 | 2 | MU | Analyst | SK hynix Soars 8% as IDC Sees Memory Shortage Through 2027, Goldman Upgrades Micron | [link](https://finnhub.io/api/news?id=e1102a1c4367b7d16cadcd04a8ad64b55f125c8b0497fb80ce8e3b18b56b8a60) |
+| 12-03 13:26 | 2 | MU | Analyst | Micron Stocks Rise 3.74% After Goldman Sachs Upgrade to Buy | [link](https://finnhub.io/api/news?id=5f2fbf156671bca67850b0c792a0c4117a323c8cb7b4def7de0f621593a0c19b) |
 | 12-03 11:11 | 1 | CRM | Down 9.4% (regular) | CRM -9.4% at 174.32 vs 192.37 close (regular, 11:10 ET) |  |
 | 12-03 11:11 | 1 | AMD | Up 6.9% (regular) | AMD +6.9% at 489.23 vs 457.75 close (regular, 11:10 ET) |  |
 | 12-03 11:11 | 1 | CSCO | Up 7.9% (regular) | CSCO +7.9% at 109.50 vs 101.44 close (regular, 11:10 ET) |  |
@@ -145,22 +156,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 11:25 | 1 | RKLB | Up 5.8% (regular) | RKLB +5.8% at 57.40 vs 54.27 close (regular, 11:25 ET) |  |
 | 12-01 11:25 | 1 | IONQ | Up 4.8% (regular) | IONQ +4.8% at 27.51 vs 26.26 close (regular, 11:25 ET) |  |
 | 12-01 11:25 | 1 | SMCI | Up 6.8% (regular) | SMCI +6.8% at 25.40 vs 23.78 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | CEG | Up 4.2% (regular) | CEG +4.2% at 249.74 vs 239.70 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | BFLY | Up 6.0% (regular) | BFLY +6.0% at 6.38 vs 6.02 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | SOUN | Up 5.1% (regular) | SOUN +5.1% at 2.97 vs 2.83 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | ACHR | Up 5.9% (regular) | ACHR +5.9% at 3.53 vs 3.33 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | OKLO | Up 4.1% (regular) | OKLO +4.1% at 22.52 vs 21.64 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | NVDA | Deal | Trump Admin is Reportedly Considering Acquiring a Stake in Nvidia. Its Stock is Climbing. | [link](https://finnhub.io/api/news?id=1f59a78ce7b0bf169a19b572bf9f923e4dacb9ce753b8ecd1b3db211407be5c5) |
-| 12-01 11:25 | 1 | META | Deal | Trump Media Rises 9% After Retiring $883.5 Million in Notes Ahead of TAE Merger Vote; Rumble Gains 4%, Meta Holds Steady | [link](https://finnhub.io/api/news?id=02db59012da330d1916d2ff491bd8616548d73c5e9bbf83c68b3f0ad026d2e54) |
-| 12-01 11:25 | 1 | TSLA | Deal | SpaceX-Tesla Merger Rumors Heat Up Ahead of a Key December Shareholder Meeting | [link](https://finnhub.io/api/news?id=45d0f4d990691f78804f7930685ce9bcab7e93cd6fd7fe694b65739171553e77) |
-| 12-01 11:25 | 1 | ABBV | FDA/trial | AbbVie Announces Positive Phase 3 UBRELVY® (ubrogepant) Results Addressing an Important Unmet Need in Menstrual Migraine | [link](https://finnhub.io/api/news?id=c3aa60d58ef608cc2d3e1dc56c64c8fe1ebdbf0386ceffb08c0de1c5ea8de816) |
-| 12-01 11:25 | 1 | ABT | FDA/trial | Abbott receives FDA approval for next-generation Amulet™ 360 device to treat people with atrial fibrillation at risk of stroke | [link](https://finnhub.io/api/news?id=bd7282c2185576aed23934dc8a70f01e7bcfdf779b7a8e40786982590c79b49b) |
-| 12-01 11:25 | 2 | INTU | Buyback/dividend | Is Intuit (INTU) A Bargain Following FY2027 Guidance And Its Dividend Raise? | [link](https://finnhub.io/api/news?id=51429a78bc18afa211eced3ac57c64eef2a71f5bdc56948316cdbcbeb0394909) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 13:26 | 2 | OKTA | Up 11.6% (regular) | OKTA +11.6% at 234.74 vs 210.34 close (regular, 13:25 ET) |  |
+| 12-03 13:26 | 2 | CVLT | Up 8.4% (regular) | CVLT +8.4% at 175.96 vs 162.29 close (regular, 13:25 ET) |  |
+| 12-03 13:26 | 2 | ENTG | Up 9.0% (regular) | ENTG +9.0% at 167.48 vs 153.67 close (regular, 13:25 ET) |  |
+| 12-03 13:26 | 2 | LSCC | Up 16.8% (regular) | LSCC +16.8% at 142.35 vs 121.92 close (regular, 13:25 ET) |  |
+| 12-03 13:26 | 2 | SAIC | Up 13.4% (regular) | SAIC +13.4% at 170.18 vs 150.01 close (regular, 13:25 ET) |  |
 | 12-03 11:11 | 2 | AKAM | Up 8.7% (regular) | AKAM +8.7% at 103.25 vs 94.97 close (regular, 11:10 ET) |  |
 | 12-03 11:11 | 2 | BIIB | Up 15.3% (regular) | BIIB +15.3% at 299.45 vs 259.67 close (regular, 11:10 ET) |  |
 | 12-03 11:11 | 2 | DXCM | Down 13.7% (regular) | DXCM -13.7% at 73.45 vs 85.09 close (regular, 11:10 ET) |  |
@@ -270,15 +275,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-30 13:46 | 2 | FLEX | Up 8.1% (regular) | FLEX +8.1% at 75.39 vs 69.77 close (regular, 13:45 ET) |  |
 | 11-30 13:46 | 2 | LSCC | Up 10.6% (regular) | LSCC +10.6% at 114.62 vs 103.62 close (regular, 13:45 ET) |  |
 | 11-30 13:46 | 2 | VIAV | Up 8.5% (regular) | VIAV +8.5% at 30.54 vs 28.15 close (regular, 13:45 ET) |  |
-| 11-30 12:46 | 2 | BE | Up 8.6% (regular) | BE +8.6% at 177.12 vs 163.02 close (regular, 12:45 ET) |  |
-| 11-30 12:46 | 2 | CIEN | Up 8.1% (regular) | CIEN +8.1% at 277.29 vs 256.58 close (regular, 12:45 ET) |  |
-| 11-30 12:46 | 2 | COHR | Up 9.2% (regular) | COHR +9.2% at 244.49 vs 223.79 close (regular, 12:45 ET) |  |
-| 11-30 12:46 | 2 | WDC | Up 9.7% (regular) | WDC +9.7% at 320.51 vs 292.11 close (regular, 12:45 ET) |  |
-| 11-30 12:46 | 2 | FORM | Up 9.2% (regular) | FORM +9.2% at 81.23 vs 74.39 close (regular, 12:45 ET) |  |
-| 11-30 12:46 | 2 | LSCC | Up 8.8% (regular) | LSCC +8.8% at 112.76 vs 103.62 close (regular, 12:45 ET) |  |
-| 11-30 11:42 | 2 | COHR | Up 8.5% (regular) | COHR +8.5% at 242.80 vs 223.79 close (regular, 11:40 ET) |  |
-| 11-30 11:42 | 2 | STX | Up 9.0% (regular) | STX +9.0% at 555.49 vs 509.66 close (regular, 11:40 ET) |  |
-| 11-30 11:42 | 2 | FORM | Up 8.4% (regular) | FORM +8.4% at 80.65 vs 74.39 close (regular, 11:40 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -286,7 +282,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 |---|---|---|---|---|---|
 | 12-02 09:12 | 2 | — | Inflation/jobs | Private companies added 76,000 jobs in November, close to expectations | [link](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html) |
 | 11-30 15:52 | 2 | — | Policy/trade | Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties | [link](https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html) |
-| 11-30 11:42 | 2 | — | Policy/trade | Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress | [link](https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html) |
 
 ## Watcher health
 
