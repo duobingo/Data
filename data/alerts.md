@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-03 06:11 ET
+# Alerts — watcher run 2026-12-03 08:33 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 08:33 | 1 | CSCO | Up 4.8% (premarket) | CSCO +4.8% at 106.35 vs 101.44 close (premarket, 08:30 ET) |  |
+| 12-03 08:33 | 1 | COIN | Down 10.9% (premarket) | COIN -10.9% at 96.31 vs 108.10 close (premarket, 08:30 ET) |  |
+| 12-03 08:33 | 2 | AAPL | Analyst | Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats | [link](https://finnhub.io/api/news?id=4d4c81007b531bfca8ac22c4287b9399f41248fb742b5cacac32b724800df629) |
+| 12-03 08:33 | 2 | GOOGL | Analyst | Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats | [link](https://finnhub.io/api/news?id=4d4c81007b531bfca8ac22c4287b9399f41248fb742b5cacac32b724800df629) |
+| 12-03 08:33 | 1 | CRM | Guidance | Salesforce raises full-year revenue outlook after strong Q3 growth | [link](https://finnhub.io/api/news?id=474aad4452fb6b7dad3d653819d5846218738c62c012a8b57a13bbb54eaed84d) |
+| 12-03 08:33 | 1 | NVO | FDA/trial | Novo Nordisk A/S Announces FDA Approval of Ozempic Pill 25 mg Dose | [link](https://finnhub.io/api/news?id=4d72726eb9e389497e9a537544a0c5e5d9ca1f2adb79b56b7b6ed6a9b530993b) |
+| 12-03 08:33 | 1 | AXP | 8-K: 5.02 Executive/director change | 8-K - AMERICAN EXPRESS CO (0000004962) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/4962/000000496226000443/0000004962-26-000443-index.htm) |
+| 12-03 08:33 | 2 | MCK | 8-K: 1.01 Material agreement | 8-K - MCKESSON CORP (0000927653) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/0000927653-26-000295-index.htm) |
 | 12-03 06:11 | 1 | CRM | Down 10.3% (premarket) | CRM -10.3% at 172.65 vs 192.37 close (premarket, 06:10 ET) |  |
 | 12-03 06:11 | 1 | IBM | Up 5.3% (premarket) | IBM +5.3% at 266.00 vs 252.66 close (premarket, 06:05 ET) |  |
 | 12-03 06:11 | 1 | PANW | Up 8.6% (premarket) | PANW +8.6% at 439.26 vs 404.58 close (premarket, 06:10 ET) |  |
@@ -148,19 +156,20 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-30 12:46 | 1 | RKLB | Up 7.5% (regular) | RKLB +7.5% at 54.71 vs 50.88 close (regular, 12:45 ET) |  |
 | 11-30 12:46 | 1 | IONQ | Up 6.5% (regular) | IONQ +6.5% at 26.60 vs 24.97 close (regular, 12:45 ET) |  |
 | 11-30 12:46 | 1 | LCID | Up 4.0% (regular) | LCID +4.0% at 2.70 vs 2.60 close (regular, 12:45 ET) |  |
-| 11-30 12:46 | 1 | OKLO | Up 5.4% (regular) | OKLO +5.4% at 21.98 vs 20.85 close (regular, 12:45 ET) |  |
-| 11-30 11:42 | 1 | AVGO | Up 4.9% (regular) | AVGO +4.9% at 327.61 vs 312.34 close (regular, 11:40 ET) |  |
-| 11-30 11:42 | 1 | MU | Up 6.5% (regular) | MU +6.5% at 689.29 vs 646.95 close (regular, 11:40 ET) |  |
-| 11-30 11:42 | 1 | AMAT | Up 4.1% (regular) | AMAT +4.1% at 335.21 vs 322.04 close (regular, 11:40 ET) |  |
-| 11-30 11:42 | 1 | PANW | Up 10.8% (regular) | PANW +10.8% at 406.47 vs 366.76 close (regular, 11:40 ET) |  |
-| 11-30 11:42 | 1 | ANET | Up 4.5% (regular) | ANET +4.5% at 182.60 vs 174.73 close (regular, 11:40 ET) |  |
-| 11-30 11:42 | 1 | CRWD | Up 7.2% (regular) | CRWD +7.2% at 232.77 vs 217.20 close (regular, 11:40 ET) |  |
-| 11-30 11:42 | 1 | APP | Up 5.1% (regular) | APP +5.1% at 419.60 vs 399.21 close (regular, 11:40 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 08:33 | 2 | DXCM | Down 12.3% (premarket) | DXCM -12.3% at 74.66 vs 85.09 close (premarket, 08:30 ET) |  |
+| 12-03 08:33 | 2 | FFIV | Up 8.5% (premarket) | FFIV +8.5% at 360.00 vs 331.72 close (premarket, 08:25 ET) |  |
+| 12-03 08:33 | 2 | CNM | Up 13.0% (premarket) | CNM +13.0% at 48.41 vs 42.84 close (premarket, 07:30 ET) |  |
+| 12-03 08:33 | 2 | CNM | 8-K: 1.01 Material agreement | 8-K - Core & Main, Inc. (0001856525) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1856525/000119312526485974/0001193125-26-485974-index.htm) |
+| 12-03 08:33 | 2 | HSY | 8-K: 1.01 Material agreement | 8-K - HERSHEY CO (0000047111) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/0001628280-26-076897-index.htm) |
+| 12-03 08:33 | 2 | KR | 8-K: 2.02 Earnings results | 8-K - KROGER CO (0000056873) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/0001104659-26-134087-index.htm) |
+| 12-03 08:33 | 2 | PVH | 8-K: 2.02 Earnings results | 8-K - PVH CORP. /DE/ (0000078239) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/78239/000007823926000063/0000078239-26-000063-index.htm) |
+| 12-03 08:33 | 2 | SAIC | 8-K: 2.02 Earnings results | 8-K - Science Applications International Corp (0001571123) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/0001571123-26-000154-index.htm) |
+| 12-03 08:33 | 2 | DG | 8-K: 2.02 Earnings results; 5.02 Executive/director change | 8-K - DOLLAR GENERAL CORP (0000029534) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/0001104659-26-134075-index.htm) |
 | 12-03 06:11 | 2 | FIVE | Up 8.8% (premarket) | FIVE +8.8% at 225.60 vs 207.26 close (premarket, 05:25 ET) |  |
 | 12-03 06:11 | 2 | LSCC | Up 9.8% (premarket) | LSCC +9.8% at 133.82 vs 121.92 close (premarket, 06:05 ET) |  |
 | 12-03 06:11 | 2 | RMBS | Up 9.8% (premarket) | RMBS +9.8% at 86.00 vs 78.31 close (premarket, 06:10 ET) |  |
@@ -263,8 +272,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-30 09:08 | 2 | KDP | 8-K: 5.02 Executive/director change | 8-K - Keurig Dr Pepper Inc. (0001418135) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1418135/000141813526000069/0001418135-26-000069-index.htm) |
 | 11-30 09:08 | 2 | DT | 8-K: 5.02 Executive/director change | 8-K - Dynatrace, Inc. (0001773383) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1773383/000177338326000072/0001773383-26-000072-index.htm) |
 | 11-30 09:08 | 2 | APG | 8-K: 1.01 Material agreement | 8-K - APi Group Corp (0001796209) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1796209/000119312526480932/0001193125-26-480932-index.htm) |
-| 11-30 07:32 | 2 | STX | Up 8.7% (premarket) | STX +8.7% at 554.00 vs 509.66 close (premarket, 07:30 ET) |  |
-| 11-30 07:32 | 2 | MIDD | 8-K: 5.02 Executive/director change | 8-K - MIDDLEBY Corp (0000769520) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/769520/000110465926132613/0001104659-26-132613-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
