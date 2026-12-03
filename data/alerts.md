@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-03 15:36 ET
+# Alerts — watcher run 2026-12-03 17:24 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,11 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 17:24 | 1 | TSLA | Deal | Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’ | [link](https://finnhub.io/api/news?id=20ff35261536f65f30b8ca81bd6b1fbac5bafad26cdec6d740cb86d218cac706) |
+| 12-03 17:24 | 1 | TSLA | Deal | No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close | [link](https://finnhub.io/api/news?id=21cbbe0acc966131fe55b03c86bebfdbc406598e2563d49912ee1546823b8f99) |
+| 12-03 17:24 | 1 | MRK | Deal | Merck (MRK) Completes $11.3 Billion Acquisition Of Bio Techne | [link](https://finnhub.io/api/news?id=bc60b044e2304a8649c7e5740df1b15513edb716f69f99eafbe1654831d4ef8a) |
+| 12-03 17:24 | 1 | DIS | 8-K: 5.02 Executive/director change | 8-K/A - Walt Disney Co (0001744489) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000074/0001744489-26-000074-index.htm) |
+| 12-03 17:24 | 1 | DIS | 8-K: 5.02 Executive/director change | 8-K - Walt Disney Co (0001744489) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/0001744489-26-000073-index.htm) |
 | 12-03 15:36 | 1 | CRM | Down 5.7% (regular) | CRM -5.7% at 181.38 vs 192.37 close (regular, 15:35 ET) |  |
 | 12-03 15:36 | 1 | IBM | Up 9.7% (regular) | IBM +9.7% at 277.23 vs 252.66 close (regular, 15:35 ET) |  |
 | 12-03 15:36 | 1 | MU | Up 5.5% (regular) | MU +5.5% at 759.38 vs 719.51 close (regular, 15:35 ET) |  |
@@ -151,16 +156,23 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 13:24 | 1 | NVDA | Deal | Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst | [link](https://finnhub.io/api/news?id=01f41496aeca1fe57d83754b07917d7427a055628e30586d31480e1bbeec9514) |
 | 12-01 13:24 | 1 | AMZN | Financing/distress | Update: Amazon Plans $13 Billion Convertible Notes Offering Due 2030 | [link](https://finnhub.io/api/news?id=7f5a92f34b67248e634db73697f50698a48ff583002c16f0fdd87a6b61f2164a) |
 | 12-01 13:24 | 1 | AMZN | Financing/distress | Amazon Stocks Edge Lower After $13 Billion Convertible Note Offering | [link](https://finnhub.io/api/news?id=d94ef5f38cfaf6e9822d51c0a93b49a844662a77a72be6b65978d4964e5a0832) |
-| 12-01 13:24 | 1 | AMZN | Financing/distress | Amazon Turns to a $13 Billion Convertible as AI Spending Outruns Cash Flow | [link](https://finnhub.io/api/news?id=3d4b493ad3e44c9ba3bd600859b610dbe4eb891bc96af990b58e4ea9aaf232c6) |
-| 12-01 13:24 | 1 | NFLX | Financing/distress | What Would A Short Seller Say About Netflix Stock? | [link](https://finnhub.io/api/news?id=0e085d6db88078f8e7ca377f8b9fd330479f153bbe15e875a0ba78577ff56e41) |
-| 12-01 13:24 | 2 | BLK | Analyst | Why BlackRock Is Bullish on U.S. Stocks Again—Just 7 Weeks After It Downgraded Them | [link](https://finnhub.io/api/news?id=5179c5a9dd406e7bb1f997be9262f2b1c8db096e90ed0a0c8f21441b0729d031) |
-| 12-01 13:24 | 2 | MU | Buyback/dividend | Micron Technology Sees Tighter Memory Supply Through 2028, Plans Buyback Restart | [link](https://finnhub.io/api/news?id=88a8ae1df7ac5703334bedc4de5cb202d67ab1a496ebf7262b10d42e557cd4f1) |
-| 12-01 11:25 | 1 | AVGO | Up 5.5% (regular) | AVGO +5.5% at 342.08 vs 324.30 close (regular, 11:25 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 17:24 | 2 | VEEV | Down 9.0% (after-hours) | VEEV -9.0% at 243.50 vs 267.48 close (after-hours, 17:20 ET) |  |
+| 12-03 17:24 | 2 | GWRE | Down 11.6% (after-hours) | GWRE -11.6% at 133.50 vs 151.10 close (after-hours, 17:20 ET) |  |
+| 12-03 17:24 | 2 | PATH | Down 10.2% (after-hours) | PATH -10.2% at 10.25 vs 11.41 close (after-hours, 17:20 ET) |  |
+| 12-03 17:24 | 2 | BRO | 8-K: 5.02 Executive/director change | 8-K - BROWN & BROWN, INC. (0000079282) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/79282/000119312526487151/0001193125-26-487151-index.htm) |
+| 12-03 17:24 | 2 | COO | 8-K: 2.02 Earnings results | 8-K - COOPER COMPANIES, INC. (0000711404) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/0001628280-26-077124-index.htm) |
+| 12-03 17:24 | 2 | PATH | 8-K: 2.02 Earnings results | 8-K - UiPath, Inc. (0001734722) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/0001734722-26-000053-index.htm) |
+| 12-03 17:24 | 2 | ATR | 8-K: 5.02 Executive/director change | 8-K - APTARGROUP, INC. (0000896622) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/896622/000110465926134328/0001104659-26-134328-index.htm) |
+| 12-03 17:24 | 2 | GWRE | 8-K: 2.02 Earnings results | 8-K - Guidewire Software, Inc. (0001528396) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/0001528396-26-000080-index.htm) |
+| 12-03 17:24 | 2 | CTAS | 8-K: 5.02 Executive/director change | 8-K - CINTAS CORP (0000723254) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/723254/000095010326018810/0000950103-26-018810-index.htm) |
+| 12-03 17:24 | 2 | ULTA | 8-K: 2.02 Earnings results | 8-K - Ulta Beauty, Inc. (0001403568) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/0001104659-26-134325-index.htm) |
+| 12-03 17:24 | 2 | DOCU | 8-K: 2.02 Earnings results | 8-K - DOCUSIGN, INC. (0001261333) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/0001261333-26-000108-index.htm) |
+| 12-03 17:24 | 2 | VEEV | 8-K: 2.02 Earnings results | 8-K - VEEVA SYSTEMS INC (0001393052) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/0001393052-26-000046-index.htm) |
 | 12-03 15:36 | 2 | DXCM | Down 16.0% (regular) | DXCM -16.0% at 71.51 vs 85.09 close (regular, 15:35 ET) |  |
 | 12-03 15:36 | 2 | FFIV | Up 18.7% (regular) | FFIV +18.7% at 393.82 vs 331.72 close (regular, 15:37 ET) |  |
 | 12-03 15:36 | 2 | HRL | Down 11.9% (regular) | HRL -11.9% at 19.43 vs 22.07 close (regular, 15:35 ET) |  |
@@ -269,18 +281,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-30 19:16 | 2 | BE | Up 8.1% (after-hours) | BE +8.1% at 208.06 vs 192.42 close (after-hours, 19:15 ET) |  |
 | 11-30 18:15 | 2 | BE | Up 9.1% (after-hours) | BE +9.1% at 209.91 vs 192.42 close (after-hours, 18:15 ET) |  |
 | 11-30 18:15 | 2 | NVST | 8-K: 1.01 Material agreement; 1.02 Agreement terminated | 8-K - Envista Holdings Corp (0001757073) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1757073/000121390026125036/0001213900-26-125036-index.htm) |
-| 11-30 17:00 | 2 | VICR | Up 9.9% (after-hours) | VICR +9.9% at 152.00 vs 138.35 close (after-hours, 16:50 ET) |  |
-| 11-30 17:00 | 2 | NOC | 8-K: 5.02 Executive/director change | 8-K - NORTHROP GRUMMAN CORP /DE/ (0001133421) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1133421/000162828026076247/0001628280-26-076247-index.htm) |
-| 11-30 17:00 | 2 | TTMI | 8-K: 5.02 Executive/director change | 8-K - TTM TECHNOLOGIES INC (0001116942) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1116942/000119312526482098/0001193125-26-482098-index.htm) |
-| 11-30 15:52 | 2 | BE | Up 14.2% (regular) | BE +14.2% at 186.14 vs 163.02 close (regular, 15:50 ET) |  |
-| 11-30 15:52 | 2 | ENTG | Up 8.2% (regular) | ENTG +8.2% at 147.10 vs 135.99 close (regular, 15:50 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
 | 12-02 09:12 | 2 | — | Inflation/jobs | Private companies added 76,000 jobs in November, close to expectations | [link](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html) |
-| 11-30 15:52 | 2 | — | Policy/trade | Law firm that beat Trump's 'liberation day' tariffs weighs suit against new proposed duties | [link](https://www.cnbc.com/2026/11/30/trump-tariffs-lawsuit-section-301.html) |
 
 ## Watcher health
 
