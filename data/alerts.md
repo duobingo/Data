@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-03 13:26 ET
+# Alerts — watcher run 2026-12-03 15:36 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 15:36 | 1 | CRM | Down 5.7% (regular) | CRM -5.7% at 181.38 vs 192.37 close (regular, 15:35 ET) |  |
+| 12-03 15:36 | 1 | IBM | Up 9.7% (regular) | IBM +9.7% at 277.23 vs 252.66 close (regular, 15:35 ET) |  |
+| 12-03 15:36 | 1 | MU | Up 5.5% (regular) | MU +5.5% at 759.38 vs 719.51 close (regular, 15:35 ET) |  |
+| 12-03 15:36 | 1 | PANW | Up 14.9% (regular) | PANW +14.9% at 465.05 vs 404.58 close (regular, 15:35 ET) |  |
+| 12-03 15:36 | 1 | NVDA | Leadership, Legal/regulatory | Update: Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Despite US Megaspeed Probe, No-Sell Designation | [link](https://finnhub.io/api/news?id=553806f00c52caacffb9446fd0bb50a638c07eb6bc802927aaab58f1907fe1d6) |
+| 12-03 15:36 | 1 | NVDA | Leadership | Nvidia CEO Huang Faced a Grilling Over His Affair With a Suspected Chinese Spy. The Stock Dropped. | [link](https://finnhub.io/api/news?id=42c91426eb06e0c9270df7325ca09ae325b7961be19a1c1554fb90a6808ee123) |
+| 12-03 15:36 | 1 | TSLA | Deal | Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behaving Differently. | [link](https://finnhub.io/api/news?id=3025b783544d204fefb72d1a81df0eedf1b2731a6afa0891f35d51e3e192cd3b) |
+| 12-03 15:36 | 1 | TSLA | Deal | How Many SpaceX Shares Could Tesla Investors Get in a Merger? | [link](https://finnhub.io/api/news?id=23f7cb9eccf0d53d4171275ed0fd632fb5ef88295e7a4be0320c5d7791b312ca) |
+| 12-03 15:36 | 2 | GS | Analyst | Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment” | [link](https://finnhub.io/api/news?id=275b8d08e1529b139517207d850e5ab7909448ff2414102afb0c5d223aa67e01) |
+| 12-03 15:36 | 2 | MU | Analyst | Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment” | [link](https://finnhub.io/api/news?id=275b8d08e1529b139517207d850e5ab7909448ff2414102afb0c5d223aa67e01) |
 | 12-03 13:26 | 1 | CRM | Down 6.8% (regular) | CRM -6.8% at 179.20 vs 192.37 close (regular, 13:25 ET) |  |
 | 12-03 13:26 | 1 | ACN | Up 5.3% (regular) | ACN +5.3% at 247.81 vs 235.43 close (regular, 13:25 ET) |  |
 | 12-03 13:26 | 1 | LRCX | Up 5.6% (regular) | LRCX +5.6% at 210.24 vs 199.11 close (regular, 13:25 ET) |  |
@@ -146,21 +156,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 13:24 | 2 | BLK | Analyst | Why BlackRock Is Bullish on U.S. Stocks Again—Just 7 Weeks After It Downgraded Them | [link](https://finnhub.io/api/news?id=5179c5a9dd406e7bb1f997be9262f2b1c8db096e90ed0a0c8f21441b0729d031) |
 | 12-01 13:24 | 2 | MU | Buyback/dividend | Micron Technology Sees Tighter Memory Supply Through 2028, Plans Buyback Restart | [link](https://finnhub.io/api/news?id=88a8ae1df7ac5703334bedc4de5cb202d67ab1a496ebf7262b10d42e557cd4f1) |
 | 12-01 11:25 | 1 | AVGO | Up 5.5% (regular) | AVGO +5.5% at 342.08 vs 324.30 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | AMD | Up 7.3% (regular) | AMD +7.3% at 459.04 vs 427.78 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | ETN | Up 5.0% (regular) | ETN +5.0% at 346.86 vs 330.46 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | ANET | Up 5.2% (regular) | ANET +5.2% at 191.54 vs 182.13 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | PLTR | Up 6.6% (regular) | PLTR +6.6% at 179.42 vs 168.39 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | HOOD | Up 7.6% (regular) | HOOD +7.6% at 74.58 vs 69.31 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | COIN | Up 7.3% (regular) | COIN +7.3% at 111.48 vs 103.91 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | APP | Up 6.8% (regular) | APP +6.8% at 436.86 vs 408.90 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | RKLB | Up 5.8% (regular) | RKLB +5.8% at 57.40 vs 54.27 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | IONQ | Up 4.8% (regular) | IONQ +4.8% at 27.51 vs 26.26 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 1 | SMCI | Up 6.8% (regular) | SMCI +6.8% at 25.40 vs 23.78 close (regular, 11:25 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 15:36 | 2 | DXCM | Down 16.0% (regular) | DXCM -16.0% at 71.51 vs 85.09 close (regular, 15:35 ET) |  |
+| 12-03 15:36 | 2 | FFIV | Up 18.7% (regular) | FFIV +18.7% at 393.82 vs 331.72 close (regular, 15:37 ET) |  |
+| 12-03 15:36 | 2 | HRL | Down 11.9% (regular) | HRL -11.9% at 19.43 vs 22.07 close (regular, 15:35 ET) |  |
+| 12-03 15:36 | 2 | CRS | Up 8.1% (regular) | CRS +8.1% at 321.33 vs 297.29 close (regular, 15:35 ET) |  |
+| 12-03 15:36 | 2 | QLYS | Up 15.9% (regular) | QLYS +15.9% at 244.75 vs 211.24 close (regular, 15:35 ET) |  |
 | 12-03 13:26 | 2 | OKTA | Up 11.6% (regular) | OKTA +11.6% at 234.74 vs 210.34 close (regular, 13:25 ET) |  |
 | 12-03 13:26 | 2 | CVLT | Up 8.4% (regular) | CVLT +8.4% at 175.96 vs 162.29 close (regular, 13:25 ET) |  |
 | 12-03 13:26 | 2 | ENTG | Up 9.0% (regular) | ENTG +9.0% at 167.48 vs 153.67 close (regular, 13:25 ET) |  |
@@ -269,12 +274,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-30 17:00 | 2 | TTMI | 8-K: 5.02 Executive/director change | 8-K - TTM TECHNOLOGIES INC (0001116942) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1116942/000119312526482098/0001193125-26-482098-index.htm) |
 | 11-30 15:52 | 2 | BE | Up 14.2% (regular) | BE +14.2% at 186.14 vs 163.02 close (regular, 15:50 ET) |  |
 | 11-30 15:52 | 2 | ENTG | Up 8.2% (regular) | ENTG +8.2% at 147.10 vs 135.99 close (regular, 15:50 ET) |  |
-| 11-30 14:53 | 2 | BBWI | Down 8.2% (regular) | BBWI -8.2% at 18.80 vs 20.47 close (regular, 14:54 ET) |  |
-| 11-30 14:53 | 2 | DKS | Down 8.4% (regular) | DKS -8.4% at 150.55 vs 164.41 close (regular, 14:50 ET) |  |
-| 11-30 14:53 | 2 | SHW | 8-K: 1.01 Material agreement | 8-K - SHERWIN WILLIAMS CO (0000089800) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/89800/000119312526481490/0001193125-26-481490-index.htm) |
-| 11-30 13:46 | 2 | FLEX | Up 8.1% (regular) | FLEX +8.1% at 75.39 vs 69.77 close (regular, 13:45 ET) |  |
-| 11-30 13:46 | 2 | LSCC | Up 10.6% (regular) | LSCC +10.6% at 114.62 vs 103.62 close (regular, 13:45 ET) |  |
-| 11-30 13:46 | 2 | VIAV | Up 8.5% (regular) | VIAV +8.5% at 30.54 vs 28.15 close (regular, 13:45 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
