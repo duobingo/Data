@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-02 17:53 ET
+# Alerts — watcher run 2026-12-02 20:03 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-02 20:03 | 1 | NVDA | Legal/regulatory | China's Tech Giants Rethink Billions in Nvidia Spending After New US Export Curbs | [link](https://finnhub.io/api/news?id=ddd30ea3a09d89688fa400a798e55d6349a987d023ad37df6bbb61b6f9b7ec9e) |
+| 12-02 20:03 | 1 | TSLA | Deal | SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock. | [link](https://finnhub.io/api/news?id=d20006584d9219572ed2d314a6ea22b1d2fd738ad0fe3fa1bb4d27432276fbb0) |
+| 12-02 20:03 | 1 | SNOW | Guidance | Snowflake (NYSE:SNOW) Posts Accelerating Product Revenue and Raises Guidance Despite EPS Miss | [link](https://finnhub.io/api/news?id=288273ba1a0299c7894cdbcbbee43db86e3797d2190b87c25ed6e3f54a834937) |
+| 12-02 20:03 | 1 | SNOW | Leadership | Snowflake Inc. Announces CFO Succession | [link](https://finnhub.io/api/news?id=195c6133b55f4b679ad4cabe8544c60ca087184a4c873a916698c81f457f0e7d) |
 | 12-02 17:53 | 1 | CRM | Down 10.7% (after-hours) | CRM -10.7% at 171.84 vs 192.37 close (after-hours, 17:50 ET) |  |
 | 12-02 17:53 | 1 | SNOW | Up 7.1% (after-hours) | SNOW +7.1% at 320.05 vs 298.75 close (after-hours, 17:50 ET) |  |
 | 12-02 17:53 | 1 | TSLA | Deal | Investors Watch For Tesla, SpaceX Merger | [link](https://finnhub.io/api/news?id=33b49c1e14d980b3d43125e3dacd4483b020300d41e13b24f008c29288788f4a) |
@@ -152,10 +156,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 11-30 10:35 | 1 | SHOP | Down 4.6% (regular) | SHOP -4.6% at 135.23 vs 141.78 close (regular, 10:35 ET) |  |
 | 11-30 10:35 | 1 | RKLB | Up 5.4% (regular) | RKLB +5.4% at 53.62 vs 50.88 close (regular, 10:35 ET) |  |
 | 11-30 10:35 | 1 | IONQ | Up 4.3% (regular) | IONQ +4.3% at 26.05 vs 24.97 close (regular, 10:35 ET) |  |
-| 11-30 10:35 | 1 | NVDA | Legal/regulatory | NVIDIA Announces Expanded National Security and Export Controls Compliance Programs | [link](https://finnhub.io/api/news?id=b214c4a42330c90a90c12823b30b21e15b9ae6218e7962d77c039aa2bba3c99c) |
-| 11-30 10:35 | 1 | TSLA | Deal | Tesla stock rises, SpaceX shares slip as merger talks advance | [link](https://finnhub.io/api/news?id=857d6cad8b4e69bf1793553f20e0a5d2a1a2388b82263bdcbfa1fc877a97789e) |
-| 11-30 09:08 | 1 | SHOP | Down 4.3% (premarket) | SHOP -4.3% at 135.64 vs 141.78 close (premarket, 09:05 ET) |  |
-| 11-30 09:08 | 2 | RBLX | Analyst | RBLX Stock Upgraded: DA Davidson Says GTA VI Concerns 'Feel Well Understood,' Sees AI-Driven Growth Ahead | [link](https://finnhub.io/api/news?id=6ff162a0dfb5b43ba35d000aa18e804b9f21914fe0d419cbc0593abce41dce23) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 

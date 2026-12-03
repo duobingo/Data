@@ -1,21 +1,6 @@
 {
  "alerts": [
   {
-   "id": "7711d958bdddb4c5",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "PANW",
-   "name": "Palo Alto Networks",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Legal/regulatory",
-   "title": "Palo Alto Networks sued over alleged accounting fraud claims",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=ebe3fe358eb1ebafced9cf502229aada72d7564b0b52a2ac901b66bf0d3bea01",
-   "published": "2026-11-25 16:51",
-   "first_seen": "2026-11-25T17:58-05:00"
-  },
-  {
    "id": "cfe047c2843f18ce",
    "kind": "news",
    "group": "tracked",
@@ -4696,8 +4681,68 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1020569/000102056926000090/0001020569-26-000090-index.htm",
    "published": "2026-12-02 16:02",
    "first_seen": "2026-12-02T17:53-05:00"
+  },
+  {
+   "id": "b35f0df1f1b309b8",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "sector": "Information Technology",
+   "severity": 1,
+   "category": "Legal/regulatory",
+   "title": "China's Tech Giants Rethink Billions in Nvidia Spending After New US Export Curbs",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=ddd30ea3a09d89688fa400a798e55d6349a987d023ad37df6bbb61b6f9b7ec9e",
+   "published": "2026-12-02 18:13",
+   "first_seen": "2026-12-02T20:03-05:00"
+  },
+  {
+   "id": "3b275a343e9ef402",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "sector": "Consumer Discretionary",
+   "severity": 1,
+   "category": "Deal",
+   "title": "SpaceX and Tesla Could Announce a Merger Soon. Here\u2019s What I\u2019m Doing With SpaceX's Stock.",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=d20006584d9219572ed2d314a6ea22b1d2fd738ad0fe3fa1bb4d27432276fbb0",
+   "published": "2026-12-02 18:06",
+   "first_seen": "2026-12-02T20:03-05:00"
+  },
+  {
+   "id": "b8ce6a69e00ac6d5",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "SNOW",
+   "name": "",
+   "sector": "",
+   "severity": 1,
+   "category": "Guidance",
+   "title": "Snowflake (NYSE:SNOW) Posts Accelerating Product Revenue and Raises Guidance Despite EPS Miss",
+   "source": "ChartMill",
+   "url": "https://finnhub.io/api/news?id=288273ba1a0299c7894cdbcbbee43db86e3797d2190b87c25ed6e3f54a834937",
+   "published": "2026-12-02 18:20",
+   "first_seen": "2026-12-02T20:03-05:00"
+  },
+  {
+   "id": "958a40e2d52ba533",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "SNOW",
+   "name": "",
+   "sector": "",
+   "severity": 1,
+   "category": "Leadership",
+   "title": "Snowflake Inc. Announces CFO Succession",
+   "source": "Fintel",
+   "url": "https://finnhub.io/api/news?id=195c6133b55f4b679ad4cabe8544c60ca087184a4c873a916698c81f457f0e7d",
+   "published": "2026-12-02 17:48",
+   "first_seen": "2026-12-02T20:03-05:00"
   }
  ],
- "last_run": "2026-12-02T17:53-05:00",
+ "last_run": "2026-12-02T20:03-05:00",
  "errors": []
 }
