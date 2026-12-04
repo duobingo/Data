@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 07:54 ET
+# Alerts — watcher run 2026-12-04 09:24 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 09:24 | 1 | NVDA | Down 7.4% (premarket) | NVDA -7.4% at 139.41 vs 150.57 close (premarket, 09:20 ET) |  |
+| 12-04 09:24 | 1 | ORCL | Down 6.3% (premarket) | ORCL -6.3% at 100.93 vs 107.69 close (premarket, 09:20 ET) |  |
+| 12-04 09:24 | 1 | QCOM | Down 4.2% (premarket) | QCOM -4.2% at 161.94 vs 169.03 close (premarket, 09:20 ET) |  |
+| 12-04 09:24 | 1 | TXN | Down 4.2% (premarket) | TXN -4.2% at 282.22 vs 294.63 close (premarket, 09:20 ET) |  |
+| 12-04 09:24 | 1 | LRCX | Down 6.1% (premarket) | LRCX -6.1% at 198.14 vs 210.94 close (premarket, 09:20 ET) |  |
+| 12-04 09:24 | 1 | ADI | Down 4.5% (premarket) | ADI -4.5% at 349.40 vs 365.89 close (premarket, 09:20 ET) |  |
+| 12-04 09:24 | 2 | RIVN | Analyst | Rivian’s R2 SUV Demand Drives Morgan Stanley Upgrade – Analyst Raises FY2027 R2 Delivery Estimate By 50% | [link](https://finnhub.io/api/news?id=e8069e13aa212c56bf18ae9a633aed3bd1f28ba2ca6ddb7b79f57abccb09be3c) |
+| 12-04 09:24 | 1 | ACHR | 8-K: 2.05 Restructuring/exit costs | 8-K - Archer Aviation Inc. (0001824502) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1824502/000182450226000092/0001824502-26-000092-index.htm) |
 | 12-04 07:54 | 2 | MU | Analyst | Micron Stock Gets Stunning Upgrade at Goldman Sachs | [link](https://finnhub.io/api/news?id=c1ab108c3fde1a3ee0ca9986d7fc773f4b67f89bb3b10e82ede03e7fffe2e0fc) |
 | 12-04 06:45 | 1 | AMD | Down 5.6% (premarket) | AMD -5.6% at 462.91 vs 490.43 close (premarket, 06:45 ET) |  |
 | 12-04 05:41 | 2 | ASML | Restructuring | Update: Market Chatter: ASML Reduces Planned Job Cuts at Dutch Tech Unit | [link](https://finnhub.io/api/news?id=219c014eb6bf68aaa2e56c85963ee4045019c4e800fa4fafcd6dc6f3e01e1089) |
@@ -148,19 +156,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 15:37 | 1 | AMAT | Up 4.2% (regular) | AMAT +4.2% at 345.57 vs 331.63 close (regular, 15:35 ET) |  |
 | 12-01 15:37 | 1 | KLAC | Up 5.3% (regular) | KLAC +5.3% at 153.65 vs 145.97 close (regular, 15:35 ET) |  |
 | 12-01 15:37 | 1 | ANET | Up 7.6% (regular) | ANET +7.6% at 196.01 vs 182.13 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 1 | SNOW | Up 4.9% (regular) | SNOW +4.9% at 305.55 vs 291.21 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 1 | VST | Up 4.1% (regular) | VST +4.1% at 132.08 vs 126.87 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 1 | FIX | Up 6.1% (regular) | FIX +6.1% at 1223.59 vs 1153.02 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | AAPL | Legal/regulatory | Apple Stocks Move Lower as OpenAI Lawsuit Expands to 481 Trade Secrets | [link](https://finnhub.io/api/news?id=1764cd90cc33261fd1bf1ececf3ef9abe1ed05f8ccfa90ce565f6d9c565faa13) |
-| 12-01 15:37 | 1 | NVDA | Leadership | Nvidia's Huang Says Affair Didn't Compromise National Security | [link](https://finnhub.io/api/news?id=9f990d29f8ef855d8f2ef1a078aa73d04128a574825be7c1edc04ddbe6d315bc) |
-| 12-01 15:37 | 1 | TSLA | Deal | Robotaxi Fleet 'Key Reason' Tesla Will Command Premium In SpaceX Merger: BofA | [link](https://finnhub.io/api/news?id=50e5b6c006d893262481f1a552abdccea548b868d88d27c0d3bf7b1b4c01a0bc) |
-| 12-01 15:37 | 1 | TSLA | Deal | Tesla-SpaceX merger as potential upside for shareholders, says Bank of America | [link](https://finnhub.io/api/news?id=f2f17e5abb9ae9733011efefbbae703a851345bf1f7ab39ae38f3753978c867f) |
-| 12-01 15:37 | 2 | BAC | Deal | Tesla-SpaceX merger as potential upside for shareholders, says Bank of America | [link](https://finnhub.io/api/news?id=f2f17e5abb9ae9733011efefbbae703a851345bf1f7ab39ae38f3753978c867f) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 09:24 | 2 | COHR | Down 8.5% (premarket) | COHR -8.5% at 247.04 vs 270.04 close (premarket, 09:20 ET) |  |
+| 12-04 09:24 | 2 | DOCU | Up 11.7% (premarket) | DOCU +11.7% at 85.70 vs 76.72 close (premarket, 09:20 ET) |  |
+| 12-04 09:24 | 2 | APD | 8-K: 5.02 Executive/director change | 8-K - Air Products & Chemicals, Inc. (0000002969) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/2969/000119312526487753/0001193125-26-487753-index.htm) |
+| 12-04 09:24 | 2 | AMT | 8-K: 5.02 Executive/director change | 8-K - AMERICAN TOWER CORP /MA/ (0001053507) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/0001053507-26-000175-index.htm) |
+| 12-04 09:24 | 2 | IDCC | 8-K: 1.01 Material agreement | 8-K - InterDigital, Inc. (0001405495) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1405495/000140549526000082/0001405495-26-000082-index.htm) |
 | 12-04 07:54 | 2 | SHC | 8-K: 5.02 Executive/director change | 8-K - Sotera Health Co (0001822479) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1822479/000110465926134573/0001104659-26-134573-index.htm) |
 | 12-04 05:41 | 2 | GWRE | Down 11.5% (premarket) | GWRE -11.5% at 133.66 vs 151.10 close (premarket, 04:40 ET) |  |
 | 12-04 04:42 | 2 | VEEV | Down 8.7% (premarket) | VEEV -8.7% at 244.08 vs 267.48 close (premarket, 04:10 ET) |  |
@@ -278,9 +283,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 11:25 | 2 | VICR | Up 10.3% (regular) | VICR +10.3% at 152.56 vs 138.35 close (regular, 11:25 ET) |  |
 | 12-01 11:25 | 2 | LPX | 8-K: 5.02 Executive/director change | 8-K - LOUISIANA-PACIFIC CORP (0000060519) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/60519/000006051926000047/0000060519-26-000047-index.htm) |
 | 12-01 11:25 | 2 | TREX | 8-K: 2.02 Earnings results | 8-K/A - TREX CO INC (0001069878) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1069878/000119312526483137/0001193125-26-483137-index.htm) |
-| 12-01 09:08 | 2 | VICR | Up 18.9% (premarket) | VICR +18.9% at 164.53 vs 138.35 close (premarket, 09:05 ET) |  |
-| 12-01 09:08 | 2 | CBRE | 8-K: 5.02 Executive/director change | 8-K - CBRE GROUP, INC. (0001138118) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1138118/000119312526483068/0001193125-26-483068-index.htm) |
-| 12-01 09:08 | 2 | J | 8-K: 5.02 Executive/director change | 8-K - JACOBS SOLUTIONS INC. (0000052988) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/52988/000119312526482986/0001193125-26-482986-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
