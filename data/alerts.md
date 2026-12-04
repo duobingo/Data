@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-03 19:14 ET
+# Alerts — watcher run 2026-12-03 21:49 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -280,7 +280,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 06:55 | 2 | CPRT | 8-K: 2.02 Earnings results | 8-K - COPART INC (0000900075) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/0001193125-26-482831-index.htm) |
 | 12-01 06:55 | 2 | CDP | 8-K: 5.02 Executive/director change | 8-K - COPT DEFENSE PROPERTIES (0000860546) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/860546/000086054626000052/0000860546-26-000052-index.htm) |
 | 12-01 04:44 | 2 | VICR | Up 8.4% (premarket) | VICR +8.4% at 150.00 vs 138.35 close (premarket, 04:15 ET) |  |
-| 11-30 19:16 | 2 | BE | Up 8.1% (after-hours) | BE +8.1% at 208.06 vs 192.42 close (after-hours, 19:15 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
