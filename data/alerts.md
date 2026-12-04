@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 05:41 ET
+# Alerts — watcher run 2026-12-04 06:45 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 06:45 | 1 | AMD | Down 5.6% (premarket) | AMD -5.6% at 462.91 vs 490.43 close (premarket, 06:45 ET) |  |
 | 12-04 05:41 | 2 | ASML | Restructuring | Update: Market Chatter: ASML Reduces Planned Job Cuts at Dutch Tech Unit | [link](https://finnhub.io/api/news?id=219c014eb6bf68aaa2e56c85963ee4045019c4e800fa4fafcd6dc6f3e01e1089) |
 | 12-04 04:42 | 1 | NVDA | Down 4.0% (premarket) | NVDA -4.0% at 144.48 vs 150.57 close (premarket, 04:40 ET) |  |
 | 12-04 04:42 | 1 | AVGO | Down 4.2% (premarket) | AVGO -4.2% at 329.55 vs 344.08 close (premarket, 04:42 ET) |  |
@@ -155,7 +156,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 15:37 | 1 | TSLA | Deal | Tesla-SpaceX merger as potential upside for shareholders, says Bank of America | [link](https://finnhub.io/api/news?id=f2f17e5abb9ae9733011efefbbae703a851345bf1f7ab39ae38f3753978c867f) |
 | 12-01 15:37 | 2 | BAC | Deal | Tesla-SpaceX merger as potential upside for shareholders, says Bank of America | [link](https://finnhub.io/api/news?id=f2f17e5abb9ae9733011efefbbae703a851345bf1f7ab39ae38f3753978c867f) |
 | 12-01 15:37 | 1 | ACN | Deal | Volkswagen sells stake in German engineering and software unit to Accenture | [link](https://finnhub.io/api/news?id=ad70556ac19895895a443f09ceb39d818892bf9526d4c0849d3e0540711e48e2) |
-| 12-01 15:37 | 1 | ABT | FDA/trial | Is Abbott Laboratories (ABT) Cheap After Its New FDA Approval? | [link](https://finnhub.io/api/news?id=ef46705f3f541f9fd9e8afe8eb9432dc14585a00c921fbca88f8c6dda8638db1) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
