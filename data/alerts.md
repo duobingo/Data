@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-03 17:24 ET
+# Alerts — watcher run 2026-12-03 19:14 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -161,6 +161,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-03 19:14 | 2 | GWRE | Down 12.1% (after-hours) | GWRE -12.1% at 132.80 vs 151.10 close (after-hours, 19:10 ET) |  |
+| 12-03 19:14 | 2 | PATH | Down 12.5% (after-hours) | PATH -12.5% at 9.98 vs 11.41 close (after-hours, 19:10 ET) |  |
 | 12-03 17:24 | 2 | VEEV | Down 9.0% (after-hours) | VEEV -9.0% at 243.50 vs 267.48 close (after-hours, 17:20 ET) |  |
 | 12-03 17:24 | 2 | GWRE | Down 11.6% (after-hours) | GWRE -11.6% at 133.50 vs 151.10 close (after-hours, 17:20 ET) |  |
 | 12-03 17:24 | 2 | PATH | Down 10.2% (after-hours) | PATH -10.2% at 10.25 vs 11.41 close (after-hours, 17:20 ET) |  |
@@ -279,8 +281,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 06:55 | 2 | CDP | 8-K: 5.02 Executive/director change | 8-K - COPT DEFENSE PROPERTIES (0000860546) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/860546/000086054626000052/0000860546-26-000052-index.htm) |
 | 12-01 04:44 | 2 | VICR | Up 8.4% (premarket) | VICR +8.4% at 150.00 vs 138.35 close (premarket, 04:15 ET) |  |
 | 11-30 19:16 | 2 | BE | Up 8.1% (after-hours) | BE +8.1% at 208.06 vs 192.42 close (after-hours, 19:15 ET) |  |
-| 11-30 18:15 | 2 | BE | Up 9.1% (after-hours) | BE +9.1% at 209.91 vs 192.42 close (after-hours, 18:15 ET) |  |
-| 11-30 18:15 | 2 | NVST | 8-K: 1.01 Material agreement; 1.02 Agreement terminated | 8-K - Envista Holdings Corp (0001757073) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1757073/000121390026125036/0001213900-26-125036-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
