@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 03:16 ET
+# Alerts — watcher run 2026-12-04 04:42 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,22 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 04:42 | 1 | NVDA | Down 4.0% (premarket) | NVDA -4.0% at 144.48 vs 150.57 close (premarket, 04:40 ET) |  |
+| 12-04 04:42 | 1 | AVGO | Down 4.2% (premarket) | AVGO -4.2% at 329.55 vs 344.08 close (premarket, 04:42 ET) |  |
+| 12-04 04:42 | 1 | ORCL | Down 5.2% (premarket) | ORCL -5.2% at 102.11 vs 107.69 close (premarket, 04:40 ET) |  |
+| 12-04 04:42 | 1 | AMD | Down 6.1% (premarket) | AMD -6.1% at 460.50 vs 490.43 close (premarket, 04:40 ET) |  |
+| 12-04 04:42 | 1 | MU | Down 4.3% (premarket) | MU -4.3% at 728.02 vs 761.10 close (premarket, 04:40 ET) |  |
+| 12-04 04:42 | 1 | LRCX | Down 5.2% (premarket) | LRCX -5.2% at 199.98 vs 210.94 close (premarket, 04:37 ET) |  |
+| 12-04 04:42 | 1 | AMAT | Down 4.9% (premarket) | AMAT -4.9% at 327.28 vs 344.08 close (premarket, 04:35 ET) |  |
+| 12-04 04:42 | 1 | KLAC | Down 5.0% (premarket) | KLAC -5.0% at 146.56 vs 154.29 close (premarket, 04:38 ET) |  |
+| 12-04 04:42 | 1 | ANET | Down 4.6% (premarket) | ANET -4.6% at 191.97 vs 201.15 close (premarket, 04:27 ET) |  |
+| 12-04 04:42 | 1 | RKLB | Down 4.0% (premarket) | RKLB -4.0% at 57.71 vs 60.13 close (premarket, 04:40 ET) |  |
+| 12-04 04:42 | 1 | IONQ | Down 5.4% (premarket) | IONQ -5.4% at 32.77 vs 34.64 close (premarket, 04:40 ET) |  |
+| 12-04 04:42 | 1 | SMCI | Down 4.5% (premarket) | SMCI -4.5% at 24.76 vs 25.93 close (premarket, 04:40 ET) |  |
+| 12-04 04:42 | 1 | ARM | Down 7.0% (premarket) | ARM -7.0% at 167.00 vs 179.63 close (premarket, 04:40 ET) |  |
+| 12-04 04:42 | 1 | TSM | Down 4.0% (premarket) | TSM -4.0% at 361.00 vs 376.05 close (premarket, 04:40 ET) |  |
+| 12-04 04:42 | 1 | FIX | Down 4.3% (premarket) | FIX -4.3% at 1197.49 vs 1250.67 close (premarket, 04:19 ET) |  |
+| 12-04 04:42 | 1 | OKLO | Down 4.9% (premarket) | OKLO -4.9% at 21.60 vs 22.72 close (premarket, 04:35 ET) |  |
 | 12-04 01:44 | 1 | COIN | Deal | Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day | [link](https://finnhub.io/api/news?id=3c6056ff98a60bee8dd9265428549d088ffe1c428395263efe3cb7c9be0fdfb7) |
 | 12-03 17:24 | 1 | TSLA | Deal | Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’ | [link](https://finnhub.io/api/news?id=20ff35261536f65f30b8ca81bd6b1fbac5bafad26cdec6d740cb86d218cac706) |
 | 12-03 17:24 | 1 | TSLA | Deal | No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close | [link](https://finnhub.io/api/news?id=21cbbe0acc966131fe55b03c86bebfdbc406598e2563d49912ee1546823b8f99) |
@@ -140,27 +156,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 15:37 | 1 | ACN | Deal | Volkswagen sells stake in German engineering and software unit to Accenture | [link](https://finnhub.io/api/news?id=ad70556ac19895895a443f09ceb39d818892bf9526d4c0849d3e0540711e48e2) |
 | 12-01 15:37 | 1 | ABT | FDA/trial | Is Abbott Laboratories (ABT) Cheap After Its New FDA Approval? | [link](https://finnhub.io/api/news?id=ef46705f3f541f9fd9e8afe8eb9432dc14585a00c921fbca88f8c6dda8638db1) |
 | 12-01 15:37 | 1 | VZ | Deal | Verizon quietly pursues billion-dollar acquisition of rival | [link](https://finnhub.io/api/news?id=95a9fa0b0789faace4fe8bd1ddc0aa660b62c7ebf9a6f71aaccd72afb8cac94c) |
-| 12-01 15:37 | 2 | MU | Buyback/dividend | Micron Stocks Gain 2.14% as $35 Billion Buyback Window Nears | [link](https://finnhub.io/api/news?id=1f53be04eefb7ff6caf6b36b2e8191e276809c4d40f56006c4b30381f1b7de9b) |
-| 12-01 13:24 | 1 | AVGO | Up 6.1% (regular) | AVGO +6.1% at 344.14 vs 324.30 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | ACN | Down 4.5% (regular) | ACN -4.5% at 227.74 vs 238.35 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | MU | Up 4.4% (regular) | MU +4.4% at 721.17 vs 690.46 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | ADI | Up 4.9% (regular) | ADI +4.9% at 368.16 vs 350.87 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | APP | Up 4.5% (regular) | APP +4.5% at 427.29 vs 408.90 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | RKLB | Up 6.3% (regular) | RKLB +6.3% at 57.69 vs 54.27 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | IONQ | Up 6.6% (regular) | IONQ +6.6% at 27.99 vs 26.26 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | ARM | Up 5.3% (regular) | ARM +5.3% at 180.38 vs 171.32 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | FIX | Up 4.1% (regular) | FIX +4.1% at 1199.96 vs 1153.02 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | LCID | Up 4.2% (regular) | LCID +4.2% at 2.87 vs 2.75 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | SOUN | Up 6.0% (regular) | SOUN +6.0% at 3.00 vs 2.83 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | ACHR | Up 6.1% (regular) | ACHR +6.1% at 3.53 vs 3.33 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | OKLO | Up 7.2% (regular) | OKLO +7.2% at 23.19 vs 21.64 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 1 | NVDA | Deal | Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst | [link](https://finnhub.io/api/news?id=01f41496aeca1fe57d83754b07917d7427a055628e30586d31480e1bbeec9514) |
-| 12-01 13:24 | 1 | AMZN | Financing/distress | Update: Amazon Plans $13 Billion Convertible Notes Offering Due 2030 | [link](https://finnhub.io/api/news?id=7f5a92f34b67248e634db73697f50698a48ff583002c16f0fdd87a6b61f2164a) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 04:42 | 2 | VEEV | Down 8.7% (premarket) | VEEV -8.7% at 244.08 vs 267.48 close (premarket, 04:10 ET) |  |
+| 12-04 04:42 | 2 | GWRE | Down 13.0% (premarket) | GWRE -13.0% at 131.50 vs 151.10 close (premarket, 04:00 ET) |  |
+| 12-04 04:42 | 2 | PATH | Down 11.5% (premarket) | PATH -11.5% at 10.10 vs 11.41 close (premarket, 04:40 ET) |  |
+| 12-04 04:42 | 2 | SMTC | Down 8.6% (premarket) | SMTC -8.6% at 103.63 vs 113.37 close (premarket, 04:20 ET) |  |
 | 12-03 19:14 | 2 | GWRE | Down 12.1% (after-hours) | GWRE -12.1% at 132.80 vs 151.10 close (after-hours, 19:10 ET) |  |
 | 12-03 19:14 | 2 | PATH | Down 12.5% (after-hours) | PATH -12.5% at 9.98 vs 11.41 close (after-hours, 19:10 ET) |  |
 | 12-03 17:24 | 2 | VEEV | Down 9.0% (after-hours) | VEEV -9.0% at 243.50 vs 267.48 close (after-hours, 17:20 ET) |  |
