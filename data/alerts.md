@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 04:42 ET
+# Alerts — watcher run 2026-12-04 05:41 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 05:41 | 2 | ASML | Restructuring | Update: Market Chatter: ASML Reduces Planned Job Cuts at Dutch Tech Unit | [link](https://finnhub.io/api/news?id=219c014eb6bf68aaa2e56c85963ee4045019c4e800fa4fafcd6dc6f3e01e1089) |
 | 12-04 04:42 | 1 | NVDA | Down 4.0% (premarket) | NVDA -4.0% at 144.48 vs 150.57 close (premarket, 04:40 ET) |  |
 | 12-04 04:42 | 1 | AVGO | Down 4.2% (premarket) | AVGO -4.2% at 329.55 vs 344.08 close (premarket, 04:42 ET) |  |
 | 12-04 04:42 | 1 | ORCL | Down 5.2% (premarket) | ORCL -5.2% at 102.11 vs 107.69 close (premarket, 04:40 ET) |  |
@@ -155,12 +156,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 15:37 | 2 | BAC | Deal | Tesla-SpaceX merger as potential upside for shareholders, says Bank of America | [link](https://finnhub.io/api/news?id=f2f17e5abb9ae9733011efefbbae703a851345bf1f7ab39ae38f3753978c867f) |
 | 12-01 15:37 | 1 | ACN | Deal | Volkswagen sells stake in German engineering and software unit to Accenture | [link](https://finnhub.io/api/news?id=ad70556ac19895895a443f09ceb39d818892bf9526d4c0849d3e0540711e48e2) |
 | 12-01 15:37 | 1 | ABT | FDA/trial | Is Abbott Laboratories (ABT) Cheap After Its New FDA Approval? | [link](https://finnhub.io/api/news?id=ef46705f3f541f9fd9e8afe8eb9432dc14585a00c921fbca88f8c6dda8638db1) |
-| 12-01 15:37 | 1 | VZ | Deal | Verizon quietly pursues billion-dollar acquisition of rival | [link](https://finnhub.io/api/news?id=95a9fa0b0789faace4fe8bd1ddc0aa660b62c7ebf9a6f71aaccd72afb8cac94c) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 05:41 | 2 | GWRE | Down 11.5% (premarket) | GWRE -11.5% at 133.66 vs 151.10 close (premarket, 04:40 ET) |  |
 | 12-04 04:42 | 2 | VEEV | Down 8.7% (premarket) | VEEV -8.7% at 244.08 vs 267.48 close (premarket, 04:10 ET) |  |
 | 12-04 04:42 | 2 | GWRE | Down 13.0% (premarket) | GWRE -13.0% at 131.50 vs 151.10 close (premarket, 04:00 ET) |  |
 | 12-04 04:42 | 2 | PATH | Down 11.5% (premarket) | PATH -11.5% at 10.10 vs 11.41 close (premarket, 04:40 ET) |  |
@@ -283,12 +284,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 06:55 | 2 | VICR | Up 13.5% (premarket) | VICR +13.5% at 157.00 vs 138.35 close (premarket, 06:40 ET) |  |
 | 12-01 06:55 | 2 | CPRT | 8-K: 2.02 Earnings results | 8-K - COPART INC (0000900075) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/900075/000119312526482831/0001193125-26-482831-index.htm) |
 | 12-01 06:55 | 2 | CDP | 8-K: 5.02 Executive/director change | 8-K - COPT DEFENSE PROPERTIES (0000860546) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/860546/000086054626000052/0000860546-26-000052-index.htm) |
-| 12-01 04:44 | 2 | VICR | Up 8.4% (premarket) | VICR +8.4% at 150.00 vs 138.35 close (premarket, 04:15 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 05:41 | 2 | — | Fed/rates | Treasury yields move lower as investors await jobs data | [link](https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html) |
 | 12-02 09:12 | 2 | — | Inflation/jobs | Private companies added 76,000 jobs in November, close to expectations | [link](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html) |
 
 ## Watcher health

@@ -1,21 +1,6 @@
 {
  "alerts": [
   {
-   "id": "bd7b4bf890c5be13",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "TXN",
-   "name": "Texas Instruments",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Analyst",
-   "title": "Will Earnings Upgrades Change Texas Instruments Stock Narrative",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=c82bbbd71cd35becb0fa455de0b7e23d54bba7bb2e1849275d169154f6b13ac4",
-   "published": "2026-11-27 04:10",
-   "first_seen": "2026-11-27T05:28-05:00"
-  },
-  {
    "id": "ef71b596323de86e",
    "kind": "news",
    "group": "tracked",
@@ -6493,8 +6478,52 @@
    "url": "",
    "move_pct": -8.59,
    "first_seen": "2026-12-04T04:42-05:00"
+  },
+  {
+   "id": "244e3ca4261b0c3d",
+   "kind": "price",
+   "group": "universe",
+   "ticker": "GWRE",
+   "name": "Guidewire Software",
+   "sector": "Information Technology",
+   "severity": 2,
+   "category": "Down 11.5% (premarket)",
+   "title": "GWRE -11.5% at 133.66 vs 151.10 close (premarket, 04:40 ET)",
+   "url": "",
+   "move_pct": -11.54,
+   "first_seen": "2026-12-04T05:41-05:00"
+  },
+  {
+   "id": "e1beab7710d3d7c4",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "ASML",
+   "name": "",
+   "sector": "",
+   "severity": 2,
+   "category": "Restructuring",
+   "title": "Update: Market Chatter: ASML Reduces Planned Job Cuts at Dutch Tech Unit",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=219c014eb6bf68aaa2e56c85963ee4045019c4e800fa4fafcd6dc6f3e01e1089",
+   "published": "2026-12-04 04:40",
+   "first_seen": "2026-12-04T05:41-05:00"
+  },
+  {
+   "id": "52bf8499e3ffa885",
+   "kind": "macro",
+   "group": "market",
+   "ticker": "",
+   "name": "",
+   "sector": "",
+   "severity": 2,
+   "category": "Fed/rates",
+   "title": "Treasury yields move lower as investors await jobs data",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+   "published": "2026-12-04 04:51",
+   "first_seen": "2026-12-04T05:41-05:00"
   }
  ],
- "last_run": "2026-12-04T04:42-05:00",
+ "last_run": "2026-12-04T05:41-05:00",
  "errors": []
 }
