@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 09:24 ET
+# Alerts — watcher run 2026-12-04 10:34 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,31 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 10:34 | 1 | NVDA | Down 9.0% (regular) | NVDA -9.0% at 136.97 vs 150.57 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | AVGO | Down 8.9% (regular) | AVGO -8.9% at 313.45 vs 344.08 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | ORCL | Down 8.3% (regular) | ORCL -8.3% at 98.76 vs 107.69 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | AMD | Down 9.4% (regular) | AMD -9.4% at 444.43 vs 490.43 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | ACN | Up 5.1% (regular) | ACN +5.1% at 262.54 vs 249.70 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | INTU | Up 5.0% (regular) | INTU +5.0% at 286.10 vs 272.51 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | MU | Down 6.6% (regular) | MU -6.6% at 711.24 vs 761.10 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | LRCX | Down 7.5% (regular) | LRCX -7.5% at 195.12 vs 210.94 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | AMAT | Down 7.1% (regular) | AMAT -7.1% at 319.55 vs 344.08 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | KLAC | Down 6.6% (regular) | KLAC -6.6% at 144.18 vs 154.29 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | ANET | Down 4.5% (regular) | ANET -4.5% at 192.10 vs 201.15 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | HOOD | Down 4.8% (regular) | HOOD -4.8% at 69.65 vs 73.20 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | COIN | Down 5.0% (regular) | COIN -5.0% at 92.55 vs 97.38 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | APP | Down 4.5% (regular) | APP -4.5% at 382.74 vs 400.83 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | RKLB | Down 6.1% (regular) | RKLB -6.1% at 56.49 vs 60.13 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | SMCI | Down 7.6% (regular) | SMCI -7.6% at 23.95 vs 25.93 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | ARM | Down 10.4% (regular) | ARM -10.4% at 161.03 vs 179.63 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | TSM | Down 4.8% (regular) | TSM -4.8% at 357.82 vs 376.05 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | CEG | Down 5.1% (regular) | CEG -5.1% at 250.01 vs 263.50 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | FIX | Down 6.7% (regular) | FIX -6.7% at 1167.38 vs 1250.67 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | EME | Down 4.3% (regular) | EME -4.3% at 661.83 vs 691.78 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | SPCX | Down 5.7% (regular) | SPCX -5.7% at 130.80 vs 138.74 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | LCID | Down 4.4% (regular) | LCID -4.4% at 2.69 vs 2.82 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | SOUN | Down 6.0% (regular) | SOUN -6.0% at 3.07 vs 3.26 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 1 | OKLO | Down 8.3% (regular) | OKLO -8.3% at 20.83 vs 22.72 close (regular, 10:30 ET) |  |
 | 12-04 09:24 | 1 | NVDA | Down 7.4% (premarket) | NVDA -7.4% at 139.41 vs 150.57 close (premarket, 09:20 ET) |  |
 | 12-04 09:24 | 1 | ORCL | Down 6.3% (premarket) | ORCL -6.3% at 100.93 vs 107.69 close (premarket, 09:20 ET) |  |
 | 12-04 09:24 | 1 | QCOM | Down 4.2% (premarket) | QCOM -4.2% at 161.94 vs 169.03 close (premarket, 09:20 ET) |  |
@@ -131,36 +156,33 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 11:37 | 2 | AMGN | Analyst | Target downgraded, Amgen upgraded: Wall Street's top analyst calls | [link](https://finnhub.io/api/news?id=80547ea64a098b42fb95acaa585c11cf1a7a3cc9c5c046c4e2df042bc5889081) |
 | 12-02 11:37 | 1 | UBER | Deal | Uber rival Bolt to acquire Bird and Spin assets in North American expansion | [link](https://finnhub.io/api/news?id=f24db2ceb4254c6b00d59ad10ef63f269e77ea5c822f629b38e645ee86628904) |
 | 12-02 11:37 | 1 | MU | Legal/regulatory | SanDisk Falls 5%, Micron Dips 2% as DOJ’s NVIDIA Subpoena in China Smuggling Probes Hits AI Chip Stocks; Seagate Slides 3% | [link](https://finnhub.io/api/news?id=78e48e36896802513d8d69a4bee5e2b40366621b50ff73db28d9a2eb1db73a9b) |
-| 12-02 11:37 | 1 | ACHR | Deal | Archer Aviation Inc. Closes Acquisition of Wisk, SkyGrid and Insitu from The Boeing Company | [link](https://finnhub.io/api/news?id=d26584f5c884802f6cce808b69b31c23098628cf7b34d3e98956f5cfe2116f8b) |
-| 12-02 09:12 | 1 | ACHR | 8-K: 1.01 Material agreement; 2.01 Acquisition/disposition completed; 5.02 Executive/director change | 8-K - Archer Aviation Inc. (0001824502) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1824502/000110465926133615/0001104659-26-133615-index.htm) |
-| 12-02 06:58 | 1 | NVDA | Deal | Trump Says He “Stopped A Market Collapse” By Stepping In For Jensen Huang. Now The White House Is Reportedly Serious About A U.S. Government Stake In Nvidia | [link](https://finnhub.io/api/news?id=e531328fbcd5e19b2dd8e5ff0464daea93bb04c1fbcedf7d876b1e46dafa06e3) |
-| 12-02 04:37 | 1 | RKLB | Down 4.2% (premarket) | RKLB -4.2% at 55.76 vs 58.19 close (premarket, 04:36 ET) |  |
-| 12-02 04:37 | 1 | ARM | Down 4.2% (premarket) | ARM -4.2% at 171.96 vs 179.48 close (premarket, 04:25 ET) |  |
-| 12-02 04:37 | 1 | TSLA | Deal | Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal. | [link](https://finnhub.io/api/news?id=a45da7798a1f844795b2be5c21047778e256c52a113e186291d4ca714f92f459) |
-| 12-02 04:37 | 2 | SMCI | Legal/regulatory | NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ’s Move To Subpoena Nvidia In China Chip-Smuggling Probes | [link](https://finnhub.io/api/news?id=2bf6f2b411401969f116a953001d39d3bdbc1c2f4faf208013252c327c622a01) |
-| 12-02 01:53 | 1 | NVDA | Legal/regulatory | Nvidia reportedly subpoenaed by DOJ as lawmakers flag ’robust’ investigation | [link](https://finnhub.io/api/news?id=bf4f42afca2c17f0a4057f18a74aade025d3245eaeb6c003e9c6b4d618ee16e0) |
-| 12-02 01:53 | 1 | NVDA | Deal | Is Nvidia Stock a Buy as the White House Reportedly Eyes a Stake in the Company? | [link](https://finnhub.io/api/news?id=ce8dfd1d12419ab42f370250e2c91f9f534738be66338e1e74333f9b8f6fddc4) |
-| 12-02 01:53 | 1 | TSLA | Deal | Cathie Wood’s ARK Sells Tesla And Buys SpaceX — Tesla Influencer Says A Merger Could Put 5 Musk Bets In One Stock | [link](https://finnhub.io/api/news?id=65ec874711f6ff4bac0d7b292f55a8b33a2a3da70fd3b6cf6188718569d83eb1) |
-| 12-01 17:22 | 1 | HD | Down 5.5% (after-hours) | HD -5.5% at 335.79 vs 355.28 close (after-hours, 16:57 ET) |  |
-| 12-01 17:22 | 1 | NVDA | Deal | Stocks Climb Buoyed By AI Trade as Nvidia Gains on Report of Trump Admin Considering a Stake in the Company | [link](https://finnhub.io/api/news?id=2f1b8ea3ac2b09436585b5c068ddb7ebeb52b591f31cef188af1eb56d5c950e9) |
-| 12-01 17:22 | 2 | AMZN | Restructuring | Amazon's Job Cuts Continue. Fresh Layoffs Hit Kindle, Books And Other Business Units as its Stock Rise. | [link](https://finnhub.io/api/news?id=4175cf7474a1ef75208a6fe1bd25922b145d2d083074ae3a9691d29af59132ce) |
-| 12-01 17:22 | 1 | TSLA | Deal | Tesla stock closes at a 5-month high, fueled by SpaceX merger talk | [link](https://finnhub.io/api/news?id=785f1c50e1826bced5b5f9d1c3182d46bd7fb7793fa0d4aacde81726e9c59c86) |
-| 12-01 17:22 | 2 | MA | Buyback/dividend | Mastercard Board of Directors Announces Quarterly Dividend and $16 Billion Share Repurchase Program | [link](https://finnhub.io/api/news?id=96324f484c197b0da136fae2e9ed35645642f18f0bf27ce602fe5febdc6de1ec) |
-| 12-01 17:22 | 1 | MDT | Deal | Medtronic recommends rejection of below-market mini-tender offer by New York Stock and Bond LLC | [link](https://finnhub.io/api/news?id=7a5f146ffa9193aceb6513e947d88195a0b85b45b6944a3ab256c07361db5395) |
-| 12-01 17:22 | 1 | ADBE | 8-K: 5.02 Executive/director change | 8-K/A - ADOBE INC. (0000796343) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/796343/000079634326000175/0000796343-26-000175-index.htm) |
-| 12-01 17:22 | 2 | LIN | 8-K: 1.01 Material agreement | 8-K - LINDE PLC (0001707925) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1707925/000119312526483696/0001193125-26-483696-index.htm) |
-| 12-01 15:37 | 1 | AMD | Up 9.1% (regular) | AMD +9.1% at 466.90 vs 427.78 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 1 | ETN | Up 6.6% (regular) | ETN +6.6% at 352.20 vs 330.46 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 1 | MU | Up 6.9% (regular) | MU +6.9% at 737.78 vs 690.46 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 1 | LRCX | Up 5.0% (regular) | LRCX +5.0% at 208.07 vs 198.08 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 1 | AMAT | Up 4.2% (regular) | AMAT +4.2% at 345.57 vs 331.63 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 1 | KLAC | Up 5.3% (regular) | KLAC +5.3% at 153.65 vs 145.97 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 1 | ANET | Up 7.6% (regular) | ANET +7.6% at 196.01 vs 182.13 close (regular, 15:35 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 10:34 | 2 | CIEN | Down 8.0% (regular) | CIEN -8.0% at 269.80 vs 293.40 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 2 | COHR | Down 10.6% (regular) | COHR -10.6% at 241.47 vs 270.04 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 2 | FLEX | Down 8.4% (regular) | FLEX -8.4% at 73.42 vs 80.14 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 2 | MPWR | Down 8.7% (regular) | MPWR -8.7% at 1330.84 vs 1458.09 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 2 | STX | Down 9.1% (regular) | STX -9.1% at 528.61 vs 581.69 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 2 | TER | Down 8.4% (regular) | TER -8.4% at 233.44 vs 254.92 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 2 | VRT | Down 8.2% (regular) | VRT -8.2% at 188.59 vs 205.54 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 2 | AAON | Down 11.0% (regular) | AAON -11.0% at 75.23 vs 84.53 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 2 | ALGM | Down 8.4% (regular) | ALGM -8.4% at 30.76 vs 33.57 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 2 | DOCU | Up 16.7% (regular) | DOCU +16.7% at 89.50 vs 76.72 close (regular, 10:35 ET) |  |
+| 12-04 10:34 | 2 | FN | Down 9.9% (regular) | FN -9.9% at 325.24 vs 360.91 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 2 | FORM | Down 9.3% (regular) | FORM -9.3% at 78.57 vs 86.63 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 2 | MP | Down 8.7% (regular) | MP -8.7% at 38.19 vs 41.82 close (regular, 10:35 ET) |  |
+| 12-04 10:34 | 2 | MTSI | Down 8.8% (regular) | MTSI -8.8% at 226.15 vs 247.85 close (regular, 10:35 ET) |  |
+| 12-04 10:34 | 2 | ONTO | Down 8.9% (regular) | ONTO -8.9% at 185.14 vs 203.13 close (regular, 10:30 ET) |  |
+| 12-04 10:34 | 2 | RMBS | Down 9.2% (regular) | RMBS -9.2% at 76.33 vs 84.07 close (regular, 10:35 ET) |  |
+| 12-04 10:34 | 2 | SITM | Down 8.6% (regular) | SITM -8.6% at 431.90 vs 472.50 close (regular, 10:35 ET) |  |
+| 12-04 10:34 | 2 | SMTC | Down 9.2% (regular) | SMTC -9.2% at 102.94 vs 113.37 close (regular, 10:35 ET) |  |
+| 12-04 10:34 | 2 | STRL | Down 9.8% (regular) | STRL -9.8% at 293.33 vs 325.08 close (regular, 10:35 ET) |  |
+| 12-04 10:34 | 2 | TTMI | Down 10.6% (regular) | TTMI -10.6% at 65.72 vs 73.48 close (regular, 10:35 ET) |  |
+| 12-04 10:34 | 2 | VICR | Down 10.5% (regular) | VICR -10.5% at 140.44 vs 156.99 close (regular, 10:35 ET) |  |
+| 12-04 10:34 | 2 | WHR | Down 8.5% (regular) | WHR -8.5% at 24.80 vs 27.09 close (regular, 10:35 ET) |  |
 | 12-04 09:24 | 2 | COHR | Down 8.5% (premarket) | COHR -8.5% at 247.04 vs 270.04 close (premarket, 09:20 ET) |  |
 | 12-04 09:24 | 2 | DOCU | Up 11.7% (premarket) | DOCU +11.7% at 85.70 vs 76.72 close (premarket, 09:20 ET) |  |
 | 12-04 09:24 | 2 | APD | 8-K: 5.02 Executive/director change | 8-K - Air Products & Chemicals, Inc. (0000002969) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/2969/000119312526487753/0001193125-26-487753-index.htm) |
@@ -288,6 +310,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 10:34 | 2 | — | Policy/trade | Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters | [link](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5) |
+| 12-04 10:34 | 2 | — | Inflation/jobs | Our top 10 things to watch in the stock market Friday | [link](https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html) |
 | 12-04 05:41 | 2 | — | Fed/rates | Treasury yields move lower as investors await jobs data | [link](https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html) |
 | 12-02 09:12 | 2 | — | Inflation/jobs | Private companies added 76,000 jobs in November, close to expectations | [link](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html) |
 
