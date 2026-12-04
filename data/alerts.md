@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 14:54 ET
+# Alerts — watcher run 2026-12-04 15:56 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 15:56 | 1 | QCOM | Down 4.1% (regular) | QCOM -4.1% at 162.09 vs 169.03 close (regular, 15:55 ET) |  |
+| 12-04 15:56 | 1 | TXN | Down 4.4% (regular) | TXN -4.4% at 281.70 vs 294.63 close (regular, 15:55 ET) |  |
+| 12-04 15:56 | 1 | ADI | Down 4.3% (regular) | ADI -4.3% at 350.17 vs 365.89 close (regular, 15:55 ET) |  |
+| 12-04 15:56 | 1 | COIN | Down 6.4% (regular) | COIN -6.4% at 91.18 vs 97.38 close (regular, 15:55 ET) |  |
+| 12-04 15:56 | 1 | RBLX | Up 4.7% (regular) | RBLX +4.7% at 59.79 vs 57.10 close (regular, 15:55 ET) |  |
+| 12-04 15:56 | 1 | IONQ | Down 10.8% (regular) | IONQ -10.8% at 30.91 vs 34.64 close (regular, 15:55 ET) |  |
+| 12-04 15:56 | 1 | ACHR | Down 4.6% (regular) | ACHR -4.6% at 3.38 vs 3.55 close (regular, 15:55 ET) |  |
+| 12-04 15:56 | 1 | OKLO | Down 13.3% (regular) | OKLO -13.3% at 19.70 vs 22.72 close (regular, 15:55 ET) |  |
 | 12-04 14:54 | 1 | OKLO | Down 9.5% (regular) | OKLO -9.5% at 20.56 vs 22.72 close (regular, 14:50 ET) |  |
 | 12-04 13:44 | 1 | MSFT | Down 4.0% (regular) | MSFT -4.0% at 448.22 vs 467.11 close (regular, 13:40 ET) |  |
 | 12-04 13:44 | 1 | ARM | Down 8.9% (regular) | ARM -8.9% at 163.60 vs 179.63 close (regular, 13:40 ET) |  |
@@ -148,19 +156,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 17:53 | 1 | SNOW | Up 7.1% (after-hours) | SNOW +7.1% at 320.05 vs 298.75 close (after-hours, 17:50 ET) |  |
 | 12-02 17:53 | 1 | TSLA | Deal | Investors Watch For Tesla, SpaceX Merger | [link](https://finnhub.io/api/news?id=33b49c1e14d980b3d43125e3dacd4483b020300d41e13b24f008c29288788f4a) |
 | 12-02 17:53 | 1 | SNOW | 8-K: 5.02 Executive/director change | 8-K - Snowflake Inc. (0001640147) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/0001628280-26-076732-index.htm) |
-| 12-02 17:53 | 2 | SNOW | 8-K: 2.02 Earnings results | 8-K - Snowflake Inc. (0001640147) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1640147/000164014726000046/0001640147-26-000046-index.htm) |
-| 12-02 17:53 | 2 | CRM | 8-K: 2.02 Earnings results | 8-K - Salesforce, Inc. (0001108524) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/0001108524-26-000258-index.htm) |
-| 12-02 15:49 | 1 | TMO | Up 4.1% (regular) | TMO +4.1% at 704.53 vs 676.96 close (regular, 15:45 ET) |  |
-| 12-02 15:49 | 1 | ADI | Down 4.1% (regular) | ADI -4.1% at 354.19 vs 369.19 close (regular, 15:45 ET) |  |
-| 12-02 15:49 | 1 | VRTX | Up 4.2% (regular) | VRTX +4.2% at 541.80 vs 519.73 close (regular, 15:45 ET) |  |
-| 12-02 15:49 | 1 | IONQ | Up 4.7% (regular) | IONQ +4.7% at 29.19 vs 27.89 close (regular, 15:45 ET) |  |
-| 12-02 15:49 | 1 | SOUN | Up 4.1% (regular) | SOUN +4.1% at 3.18 vs 3.06 close (regular, 15:45 ET) |  |
-| 12-02 15:49 | 1 | AMZN | Financing/distress | Amazon Taps $13 Billion in Convertible Debt as Zoltan Pozsar Warns AI Boom Is Financing Its Own Collapse | [link](https://finnhub.io/api/news?id=8b3799684b64267748957c15f9a02d1906c2c8a67bb2300312ba97bafbc06ace) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 15:56 | 2 | FTNT | Up 8.7% (regular) | FTNT +8.7% at 178.89 vs 164.58 close (regular, 15:55 ET) |  |
+| 12-04 15:56 | 2 | AMKR | Down 8.2% (regular) | AMKR -8.2% at 33.28 vs 36.24 close (regular, 15:55 ET) |  |
+| 12-04 15:56 | 2 | FORM | Down 8.0% (regular) | FORM -8.0% at 79.69 vs 86.63 close (regular, 15:55 ET) |  |
+| 12-04 15:56 | 2 | SITM | Down 10.2% (regular) | SITM -10.2% at 424.22 vs 472.50 close (regular, 15:55 ET) |  |
 | 12-04 14:54 | 2 | DOCU | Up 14.4% (regular) | DOCU +14.4% at 87.80 vs 76.72 close (regular, 14:55 ET) |  |
 | 12-04 14:54 | 2 | GWRE | Down 9.4% (regular) | GWRE -9.4% at 136.88 vs 151.10 close (regular, 14:55 ET) |  |
 | 12-04 14:54 | 2 | PATH | Down 9.2% (regular) | PATH -9.2% at 10.35 vs 11.41 close (regular, 14:55 ET) |  |
@@ -287,21 +291,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 17:22 | 2 | NTAP | 8-K: 2.02 Earnings results | 8-K - NetApp, Inc. (0001002047) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/0001193125-26-483686-index.htm) |
 | 12-01 17:22 | 2 | OKTA | 8-K: 2.02 Earnings results | 8-K - Okta, Inc. (0001660134) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/0001660134-26-000086-index.htm) |
 | 12-01 17:22 | 2 | HQY | 8-K: 2.02 Earnings results | 8-K - HEALTHEQUITY, INC. (0001428336) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1428336/000142833626000048/0001428336-26-000048-index.htm) |
-| 12-01 15:37 | 2 | BE | Up 19.8% (regular) | BE +19.8% at 230.55 vs 192.42 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | CIEN | Up 8.2% (regular) | CIEN +8.2% at 299.21 vs 276.41 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | GLW | Up 9.4% (regular) | GLW +9.4% at 118.79 vs 108.60 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | DDOG | Up 8.2% (regular) | DDOG +8.2% at 184.79 vs 170.86 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | FLEX | Up 8.5% (regular) | FLEX +8.5% at 81.64 vs 75.27 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | MPWR | Up 8.9% (regular) | MPWR +8.9% at 1432.44 vs 1315.85 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | NCLH | Up 8.5% (regular) | NCLH +8.5% at 19.01 vs 17.52 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | PWR | Up 9.8% (regular) | PWR +9.8% at 654.90 vs 596.25 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | VRT | Up 8.4% (regular) | VRT +8.4% at 203.49 vs 187.74 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | ALGM | Up 8.7% (regular) | ALGM +8.7% at 31.68 vs 29.16 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | BHF | Up 8.9% (regular) | BHF +8.9% at 43.71 vs 40.13 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | FN | Up 12.7% (regular) | FN +12.7% at 367.64 vs 326.07 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | MTZ | Up 13.8% (regular) | MTZ +13.8% at 181.58 vs 159.63 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | SANM | Up 9.3% (regular) | SANM +9.3% at 165.55 vs 151.45 close (regular, 15:35 ET) |  |
-| 12-01 15:37 | 2 | STRL | Up 11.0% (regular) | STRL +11.0% at 312.87 vs 281.88 close (regular, 15:35 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
