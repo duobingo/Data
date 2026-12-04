@@ -1,7 +1,7 @@
 {
  "mode": "close",
- "generated_utc": "2026-12-04 21:26",
- "generated_et": "2026-12-04 16:26",
+ "generated_utc": "2026-12-04 21:44",
+ "generated_et": "2026-12-04 16:44",
  "since": "2026-12-02",
  "prices": {
   "AAPL": {
@@ -159,7 +159,7 @@
    "52w_high": 1475.25,
    "52w_low": 850.51,
    "from_52w_high_pct": -3.47,
-   "vol_vs_20d": 0.84,
+   "vol_vs_20d": 0.92,
    "finnhub_last": 1424.07,
    "finnhub_prev_close": 1390.95,
    "verified": true
@@ -239,7 +239,7 @@
    "52w_high": 188.5,
    "52w_low": 114.61,
    "from_52w_high_pct": -13.9,
-   "vol_vs_20d": 0.64,
+   "vol_vs_20d": 0.73,
    "finnhub_last": 162.3,
    "finnhub_prev_close": 161.37,
    "verified": true
@@ -255,7 +255,7 @@
    "52w_high": 250.25,
    "52w_low": 96.66,
    "from_52w_high_pct": -61.03,
-   "vol_vs_20d": 1.83,
+   "vol_vs_20d": 1.84,
    "finnhub_last": 97.52,
    "finnhub_prev_close": 107.69,
    "verified": true
@@ -319,7 +319,7 @@
    "52w_high": 178.24,
    "52w_low": 137.62,
    "from_52w_high_pct": -1.32,
-   "vol_vs_20d": 0.73,
+   "vol_vs_20d": 0.79,
    "finnhub_last": 175.88,
    "finnhub_prev_close": 175.15,
    "verified": true
@@ -367,7 +367,7 @@
    "52w_high": 302.98,
    "52w_low": 190.75,
    "from_52w_high_pct": -4.43,
-   "vol_vs_20d": 0.95,
+   "vol_vs_20d": 1.04,
    "finnhub_last": 289.55,
    "finnhub_prev_close": 285.6,
    "verified": true
@@ -431,7 +431,7 @@
    "52w_high": 156.92,
    "52w_low": 96.06,
    "from_52w_high_pct": -7.88,
-   "vol_vs_20d": 0.71,
+   "vol_vs_20d": 0.9,
    "finnhub_last": 144.56,
    "finnhub_prev_close": 142.75,
    "verified": true
@@ -447,7 +447,7 @@
    "52w_high": 236.48,
    "52w_low": 146.49,
    "from_52w_high_pct": -10.22,
-   "vol_vs_20d": 0.56,
+   "vol_vs_20d": 0.6,
    "finnhub_last": 212.31,
    "finnhub_prev_close": 212.33,
    "verified": true
@@ -591,7 +591,7 @@
    "52w_high": 129.64,
    "52w_low": 81.97,
    "from_52w_high_pct": -19.92,
-   "vol_vs_20d": 0.92,
+   "vol_vs_20d": 0.95,
    "finnhub_last": 103.81,
    "finnhub_prev_close": 102.11,
    "verified": true
@@ -607,7 +607,7 @@
    "52w_high": 97.76,
    "52w_low": 72.78,
    "from_52w_high_pct": -17.56,
-   "vol_vs_20d": 1.0,
+   "vol_vs_20d": 1.05,
    "finnhub_last": 80.59,
    "finnhub_prev_close": 81.06,
    "verified": true
@@ -671,7 +671,7 @@
    "52w_high": 131.64,
    "52w_low": 92.19,
    "from_52w_high_pct": -1.22,
-   "vol_vs_20d": 0.68,
+   "vol_vs_20d": 0.76,
    "finnhub_last": 130.03,
    "finnhub_prev_close": 129.95,
    "verified": true
@@ -831,7 +831,7 @@
    "52w_high": 232.25,
    "52w_low": 152.8,
    "from_52w_high_pct": -26.85,
-   "vol_vs_20d": 0.8,
+   "vol_vs_20d": 0.84,
    "finnhub_last": 169.9,
    "finnhub_prev_close": 173.73,
    "verified": true
@@ -879,7 +879,7 @@
    "52w_high": 31.44,
    "52w_low": 23.62,
    "from_52w_high_pct": -8.21,
-   "vol_vs_20d": 0.92,
+   "vol_vs_20d": 0.96,
    "finnhub_last": 28.86,
    "finnhub_prev_close": 28.32,
    "verified": true
@@ -911,7 +911,7 @@
    "52w_high": 29.44,
    "52w_low": 19.89,
    "from_52w_high_pct": -22.21,
-   "vol_vs_20d": 0.81,
+   "vol_vs_20d": 0.85,
    "finnhub_last": 22.9,
    "finnhub_prev_close": 22.89,
    "verified": true
@@ -943,7 +943,7 @@
    "52w_high": 387.49,
    "52w_low": 290.97,
    "from_52w_high_pct": -20.25,
-   "vol_vs_20d": 0.9,
+   "vol_vs_20d": 0.95,
    "finnhub_last": 309.04,
    "finnhub_prev_close": 313.06,
    "verified": true
@@ -1039,7 +1039,7 @@
    "52w_high": 389.33,
    "52w_low": 267.0,
    "from_52w_high_pct": -18.76,
-   "vol_vs_20d": 0.74,
+   "vol_vs_20d": 0.77,
    "finnhub_last": 316.29,
    "finnhub_prev_close": 313.65,
    "verified": true
@@ -1055,7 +1055,7 @@
    "52w_high": 153.35,
    "52w_low": 122.18,
    "from_52w_high_pct": -16.29,
-   "vol_vs_20d": 0.67,
+   "vol_vs_20d": 0.74,
    "finnhub_last": 128.37,
    "finnhub_prev_close": 127.94,
    "verified": true
@@ -1359,7 +1359,7 @@
    "52w_high": 79.97,
    "52w_low": 54.7,
    "from_52w_high_pct": -0.86,
-   "vol_vs_20d": 1.09,
+   "vol_vs_20d": 1.12,
    "finnhub_last": 79.28,
    "finnhub_prev_close": 77.13,
    "verified": true
@@ -1455,7 +1455,7 @@
    "52w_high": 170.0,
    "52w_low": 122.78,
    "from_52w_high_pct": -18.34,
-   "vol_vs_20d": 0.8,
+   "vol_vs_20d": 0.89,
    "finnhub_last": 138.83,
    "finnhub_prev_close": 137.53,
    "verified": true
@@ -1647,7 +1647,7 @@
    "52w_high": 99.98,
    "52w_low": 33.88,
    "from_52w_high_pct": -40.25,
-   "vol_vs_20d": 1.0,
+   "vol_vs_20d": 1.02,
    "finnhub_last": 59.74,
    "finnhub_prev_close": 57.1,
    "verified": true
@@ -1967,7 +1967,7 @@
    "52w_high": 165.14,
    "52w_low": 101.73,
    "from_52w_high_pct": -26.2,
-   "vol_vs_20d": 0.71,
+   "vol_vs_20d": 0.75,
    "finnhub_last": 121.88,
    "finnhub_prev_close": 124.05,
    "verified": true
@@ -2157,7 +2157,28 @@
    }
   ],
   "MSFT": [],
-  "NVDA": [],
+  "NVDA": [
+   {
+    "form": "4",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1045810/000119764726000015/xslF345X06/wk-form4_1796419973.xml",
+    "description": "FORM 4",
+    "form4": {
+     "owner": "Coxe Tench",
+     "role": "Director",
+     "10b5_1_plan": true,
+     "transactions": [
+      {
+       "code": "G",
+       "type": "gift",
+       "shares": 500000.0,
+       "price": 0.0,
+       "value": 0
+      }
+     ]
+    }
+   }
+  ],
   "AMZN": [
    {
     "form": "4",
@@ -2329,6 +2350,42 @@
    }
   ],
   "JPM": [
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026126911/ea0314607-01_424b2.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026126909/ea0314593-01_424b2.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000191870426038494/form424b2.htm",
+    "description": "PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000191870426038493/form424b2.htm",
+    "description": "PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026126903/ea0314579-01_424b2.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026126897/ea0314603-01_424b2.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
    {
     "form": "424B2",
     "date": "2026-12-04",
@@ -4085,6 +4142,60 @@
   "V": [
    {
     "form": "4",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000170/xslF345X06/form4.xml",
+    "description": "PRIMARY DOCUMENT",
+    "form4": {
+     "owner": "Fabara Paul D",
+     "role": "CHIEF RISK & CLIENT SVCS OFC",
+     "10b5_1_plan": true,
+     "transactions": [
+      {
+       "code": "S",
+       "type": "open-market sale",
+       "shares": 6902.0,
+       "price": 423.99,
+       "value": 2926379
+      }
+     ]
+    }
+   },
+   {
+    "form": "4",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000169/xslF345X06/form4.xml",
+    "description": "PRIMARY DOCUMENT",
+    "form4": {
+     "owner": "Taneja Rajat",
+     "role": "PRESIDENT, TECHNOLOGY",
+     "10b5_1_plan": true,
+     "transactions": [
+      {
+       "code": "S",
+       "type": "open-market sale",
+       "shares": 10880.0,
+       "price": 424.03,
+       "value": 4613446
+      },
+      {
+       "code": "S",
+       "type": "open-market sale",
+       "shares": 4187.0,
+       "price": 426.28,
+       "value": 1784834
+      },
+      {
+       "code": "S",
+       "type": "open-market sale",
+       "shares": 4172.0,
+       "price": 426.87,
+       "value": 1780902
+      }
+     ]
+    }
+   },
+   {
+    "form": "4",
     "date": "2026-12-02",
     "url": "https://www.sec.gov/Archives/edgar/data/1403161/000140316126000168/xslF345X06/form4.xml",
     "description": "PRIMARY DOCUMENT",
@@ -4542,6 +4653,18 @@
   ],
   "ABBV": [],
   "BAC": [
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000191870426038498/form424b2.htm",
+    "description": "424B2"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000191870426038495/form424b2.htm",
+    "description": "424B2"
+   },
    {
     "form": "424B2",
     "date": "2026-12-04",
@@ -6365,6 +6488,24 @@
    {
     "form": "424B2",
     "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526488483/gs-20261204.htm",
+    "description": "424B2"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526488481/gts_no._17746.htm",
+    "description": "424B2"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526488453/gs-20261204.htm",
+    "description": "424B2"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
     "url": "https://www.sec.gov/Archives/edgar/data/886982/000119312526488392/gs-20261204.htm",
     "description": "424B2"
    },
@@ -8097,6 +8238,40 @@
   "COP": [
    {
     "form": "4",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526488401/xslF345X06/ownership.xml",
+    "description": "4",
+    "form4": {
+     "owner": "Kinney Shannon Browning",
+     "role": "SVP & General Counsel",
+     "10b5_1_plan": false,
+     "transactions": [
+      {
+       "code": "S",
+       "type": "open-market sale",
+       "shares": 139.0,
+       "price": 138.16,
+       "value": 19204
+      },
+      {
+       "code": "S",
+       "type": "open-market sale",
+       "shares": 21.0,
+       "price": 138.16,
+       "value": 2901
+      },
+      {
+       "code": "S",
+       "type": "open-market sale",
+       "shares": 22.0,
+       "price": 138.16,
+       "value": 3040
+      }
+     ]
+    }
+   },
+   {
+    "form": "4",
     "date": "2026-12-03",
     "url": "https://www.sec.gov/Archives/edgar/data/1163165/000119312526487149/xslF345X06/ownership.xml",
     "description": "4",
@@ -8859,6 +9034,18 @@
   "MO": [],
   "SCHW": [],
   "C": [
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/831001/000191870426038497/form424b2.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-04",
+    "url": "https://www.sec.gov/Archives/edgar/data/831001/000191870426038496/form424b2.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT"
+   },
    {
     "form": "424B2",
     "date": "2026-12-04",
@@ -17894,45 +18081,7 @@
     "netProfitMarginTTM": -19.78861,
     "beta": 2.3178267,
     "marketCapitalization": 17884.242
-   },
-   "news": [
-    {
-     "time": "12-03 11:44",
-     "source": "Yahoo",
-     "headline": "SoFi vs. Block: Which Fintech Stock is the Smarter Buy Right Now?",
-     "url": "https://finnhub.io/api/news?id=f9a7a93a8ebe2418142465269d092c05d4253a18acdf4771badb64c8fd3b359d"
-    },
-    {
-     "time": "12-03 10:54",
-     "source": "Yahoo",
-     "headline": "Bitcoin Just Crashed Below $54,000 as the NSA Raises Alarms Over the Technology That Keeps It Secure",
-     "url": "https://finnhub.io/api/news?id=f334b917c49b1f9446bea1941c020d696f9f5695911dbcacf526605c1305bf75"
-    },
-    {
-     "time": "12-03 10:04",
-     "source": "Yahoo",
-     "headline": "VIX Today: What Wall Street\u2019s Fear Gauge Is Telling Investors After the Opening Bell",
-     "url": "https://finnhub.io/api/news?id=717477dd1d9e4acfd126f09ebcb76f085acff1cc3715cf349df788254a97454a"
-    },
-    {
-     "time": "12-03 10:01",
-     "source": "Yahoo",
-     "headline": "S&P 500 Today: What Investors Need to Know After the Stock Market Opened",
-     "url": "https://finnhub.io/api/news?id=89259a0546bf2fc65c61cce631569d22d68805969185ec9a4a164427f6567565"
-    },
-    {
-     "time": "12-03 09:58",
-     "source": "Yahoo",
-     "headline": "Anthropic Climbs 5% as It Backs Post-Quantum Encryption Push; CrowdStrike and Cloudflare Surge 12%",
-     "url": "https://finnhub.io/api/news?id=a56ff550a31311298cb2adc5fd2fdfdf3fbdbe012b2ece414635abc9dd3e744b"
-    },
-    {
-     "time": "12-03 09:47",
-     "source": "Yahoo",
-     "headline": "How Long Did Bitcoin Take to Recover From Its Last 3 Bear Market Lows?",
-     "url": "https://finnhub.io/api/news?id=75294815e9189d7c271325888e62177755f92345d8a19c668230a108159dff6e"
-    }
-   ]
+   }
   },
   "COIN": {
    "next_earnings": {
@@ -18493,21 +18642,6 @@
    ]
   },
   "RKLB": {
-   "next_earnings": {
-    "date": "2027-02-24",
-    "hour": "amc",
-    "quarter": "2026Q4",
-    "eps_est": -0.04,
-    "rev_est": 287438233
-   },
-   "last_earnings": {
-    "date": "2026-11-09",
-    "quarter": "2026Q3",
-    "eps_actual": -0.08,
-    "eps_est": -0.07,
-    "rev_actual": 267834000,
-    "rev_est": 260822761
-   },
    "analysts": {
     "period": "2026-12-01",
     "strongBuy": 8,
@@ -19385,23 +19519,6 @@
    ]
   },
   "ADP": {
-   "next_earnings": {
-    "date": "2027-01-26",
-    "hour": "",
-    "quarter": "2027Q2",
-    "eps_est": 2.95,
-    "rev_est": 5736781456
-   },
-   "analysts": {
-    "period": "2026-12-01",
-    "strongBuy": 5,
-    "buy": 4,
-    "hold": 14,
-    "sell": 1,
-    "strongSell": 1,
-    "buy_change_vs_prior_month": 2,
-    "sell_change_vs_prior_month": 0
-   },
    "metrics": {
     "peTTM": 27.1733,
     "peExclExtraTTM": 27.1733,
@@ -20685,12 +20802,6 @@
    "days_of_history": 17,
    "eps_rev_7d_pct": -25.0
   },
-  "RKLB": {
-   "quarter": "2026Q4",
-   "eps_est": -0.04,
-   "days_of_history": 17,
-   "eps_rev_7d_pct": 0.0
-  },
   "IONQ": {
    "quarter": "2026Q4",
    "eps_est": -0.42,
@@ -20755,12 +20866,6 @@
    "quarter": "2026Q4",
    "eps_est": 2.79,
    "days_of_history": 16,
-   "eps_rev_7d_pct": 0.0
-  },
-  "ADP": {
-   "quarter": "2027Q2",
-   "eps_est": 2.95,
-   "days_of_history": 17,
    "eps_rev_7d_pct": 0.0
   },
   "PGR": {
@@ -21066,7 +21171,7 @@
    "short_pct": 0.0099
   },
   "MSFT": {
-   "fwd_pe": 18.592152,
+   "fwd_pe": 18.573696,
    "ttm_pe": 23.486431,
    "peg": 1.51,
    "target_mean": 636.17645,
@@ -21099,8 +21204,8 @@
    "short_pct": 0.010299999
   },
   "GOOGL": {
-   "fwd_pe": 18.52317,
-   "ttm_pe": 14.802386,
+   "fwd_pe": 18.656136,
+   "ttm_pe": 14.902873,
    "peg": 0.51,
    "target_mean": 394.38742,
    "target_low": 300.0,
@@ -21110,8 +21215,8 @@
    "short_pct": 0.0134000005
   },
   "META": {
-   "fwd_pe": 17.538815,
-   "ttm_pe": 21.347664,
+   "fwd_pe": 17.596613,
+   "ttm_pe": 20.643353,
    "peg": 1.38,
    "target_mean": 844.2607,
    "target_low": 685.0,
@@ -21121,8 +21226,8 @@
    "short_pct": 0.0271
   },
   "AVGO": {
-   "fwd_pe": 16.406551,
-   "ttm_pe": 40.5083,
+   "fwd_pe": 16.428988,
+   "ttm_pe": 38.44606,
    "peg": 1.03,
    "target_mean": 519.17426,
    "target_low": 398.4699,
@@ -21132,7 +21237,7 @@
    "short_pct": 0.0123000005
   },
   "TSLA": {
-   "fwd_pe": 189.78362,
+   "fwd_pe": 190.18442,
    "ttm_pe": 451.2637,
    "peg": 41.85,
    "target_mean": 421.97684,
@@ -21176,7 +21281,7 @@
    "short_pct": 0.009
   },
   "V": {
-   "fwd_pe": 25.154997,
+   "fwd_pe": 25.14352,
    "ttm_pe": 34.98133,
    "peg": 2.07,
    "target_mean": 456.23578,
@@ -21187,8 +21292,8 @@
    "short_pct": 0.0126
   },
   "MA": {
-   "fwd_pe": 28.808777,
-   "ttm_pe": 35.087185,
+   "fwd_pe": 28.84424,
+   "ttm_pe": 34.95866,
    "peg": 1.89,
    "target_mean": 727.4103,
    "target_low": 550.0,
@@ -21232,7 +21337,7 @@
   },
   "COST": {
    "fwd_pe": 44.09577,
-   "ttm_pe": 52.696236,
+   "ttm_pe": 53.357803,
    "peg": 4.04,
    "target_mean": 1095.5834,
    "target_low": 770.0,
@@ -21242,8 +21347,8 @@
    "short_pct": 0.0212
   },
   "WMT": {
-   "fwd_pe": 39.28496,
-   "ttm_pe": 48.015152,
+   "fwd_pe": 39.265247,
+   "ttm_pe": 45.927536,
    "peg": 2.16,
    "target_mean": 136.80489,
    "target_low": 81.0,
@@ -21254,7 +21359,7 @@
   },
   "HD": {
    "fwd_pe": 22.757904,
-   "ttm_pe": 24.777084,
+   "ttm_pe": 24.70845,
    "peg": 251.73,
    "target_mean": 375.65625,
    "target_low": 310.0,
@@ -21319,8 +21424,8 @@
    "short_pct": 0.0
   },
   "CRM": {
-   "fwd_pe": 11.2406435,
-   "ttm_pe": 16.399454,
+   "fwd_pe": 11.241533,
+   "ttm_pe": 16.489477,
    "peg": 0.39,
    "target_mean": 255.3086,
    "target_low": 165.0,
@@ -21341,8 +21446,8 @@
    "short_pct": 0.0139999995
   },
   "MRK": {
-   "fwd_pe": 16.141241,
-   "ttm_pe": 144.56,
+   "fwd_pe": 16.124985,
+   "ttm_pe": 146.0202,
    "peg": 10.68,
    "target_mean": 161.56346,
    "target_low": 105.0,
@@ -21352,8 +21457,8 @@
    "short_pct": 0.011
   },
   "CVX": {
-   "fwd_pe": 12.881568,
-   "ttm_pe": 15.474489,
+   "fwd_pe": 12.822348,
+   "ttm_pe": 15.832214,
    "peg": 0.74,
    "target_mean": 243.0,
    "target_low": 202.0,
@@ -21363,7 +21468,7 @@
    "short_pct": 0.0119
   },
   "AMD": {
-   "fwd_pe": 25.622822,
+   "fwd_pe": 25.577368,
    "ttm_pe": 96.397446,
    "peg": 12.93,
    "target_mean": 646.82446,
@@ -21396,7 +21501,7 @@
    "short_pct": 0.0521
   },
   "TMO": {
-   "fwd_pe": 25.408205,
+   "fwd_pe": 25.40516,
    "ttm_pe": 37.232067,
    "peg": 17.34,
    "target_mean": 755.1223,
@@ -21418,7 +21523,7 @@
    "short_pct": 0.0162
   },
   "CSCO": {
-   "fwd_pe": 18.094507,
+   "fwd_pe": 18.0721,
    "ttm_pe": 29.111702,
    "peg": 3.89,
    "target_mean": 129.04167,
@@ -21528,7 +21633,7 @@
    "short_pct": 0.030299999
   },
   "INTU": {
-   "fwd_pe": 10.70399,
+   "fwd_pe": 10.680906,
    "ttm_pe": 15.745589,
    "peg": 0.86,
    "target_mean": 356.20844,
@@ -21573,7 +21678,7 @@
   },
   "VZ": {
    "fwd_pe": 9.130879,
-   "ttm_pe": 12.296954,
+   "ttm_pe": 12.359694,
    "peg": 10.23,
    "target_mean": 50.10455,
    "target_low": 44.0,
@@ -21606,7 +21711,7 @@
   },
   "GS": {
    "fwd_pe": 11.022309,
-   "ttm_pe": 11.610938,
+   "ttm_pe": 11.782889,
    "peg": 4.4,
    "target_mean": 1022.6667,
    "target_low": 730.0,
@@ -21638,7 +21743,7 @@
    "short_pct": 0.0148
   },
   "UBER": {
-   "fwd_pe": 14.6467285,
+   "fwd_pe": 14.6606655,
    "ttm_pe": 37.976467,
    "peg": 0.8,
    "target_mean": 98.16174,
@@ -21649,8 +21754,8 @@
    "short_pct": 0.023699999
   },
   "PFE": {
-   "fwd_pe": 9.772285,
-   "ttm_pe": 41.228573,
+   "fwd_pe": 9.775695,
+   "ttm_pe": 41.826088,
    "peg": 14.19,
    "target_mean": 30.25962,
    "target_low": 25.0,
@@ -21661,7 +21766,7 @@
   },
   "RTX": {
    "fwd_pe": 25.490538,
-   "ttm_pe": 33.267742,
+   "ttm_pe": 32.73968,
    "peg": 1.47,
    "target_mean": 227.875,
    "target_low": 200.0,
@@ -21693,8 +21798,8 @@
    "short_pct": 0.0211
   },
   "AXP": {
-   "fwd_pe": 15.295201,
-   "ttm_pe": 17.822376,
+   "fwd_pe": 15.286515,
+   "ttm_pe": 17.410706,
    "peg": 1.38,
    "target_mean": 364.33167,
    "target_low": 329.0,
@@ -21705,7 +21810,7 @@
   },
   "LOW": {
    "fwd_pe": 18.812857,
-   "ttm_pe": 20.094799,
+   "ttm_pe": 19.960833,
    "peg": 31.36,
    "target_mean": 249.90909,
    "target_low": 190.0,
@@ -21748,7 +21853,7 @@
    "short_pct": 0.0164
   },
   "NEE": {
-   "fwd_pe": 19.977108,
+   "fwd_pe": 20.010895,
    "ttm_pe": 15.754955,
    "peg": 0.44,
    "target_mean": 94.31053,
@@ -21781,7 +21886,7 @@
    "short_pct": 0.0209
   },
   "COP": {
-   "fwd_pe": 12.026405,
+   "fwd_pe": 11.948597,
    "ttm_pe": 14.471023,
    "peg": 0.64,
    "target_mean": 153.33333,
@@ -21792,8 +21897,8 @@
    "short_pct": 0.0154
   },
   "DE": {
-   "fwd_pe": 25.24998,
-   "ttm_pe": 36.580784,
+   "fwd_pe": 29.250948,
+   "ttm_pe": 37.251804,
    "peg": 42.63,
    "target_mean": 701.36,
    "target_low": 590.0,
@@ -21848,7 +21953,7 @@
   },
   "KLAC": {
    "fwd_pe": 20.545103,
-   "ttm_pe": 36.503757,
+   "ttm_pe": 31.732023,
    "peg": 2.07,
    "target_mean": 215.0,
    "target_low": 145.0,
@@ -21891,7 +21996,7 @@
    "short_pct": 0.0225
   },
   "REGN": {
-   "fwd_pe": 14.113806,
+   "fwd_pe": 14.112689,
    "ttm_pe": 22.520779,
    "peg": 7.14,
    "target_mean": 996.96295,
@@ -21913,7 +22018,7 @@
    "short_pct": 0.025899999
   },
   "GILD": {
-   "fwd_pe": 17.279957,
+   "fwd_pe": 17.235025,
    "target_mean": 175.92308,
    "target_low": 131.0,
    "target_high": 200.0,
@@ -21933,8 +22038,8 @@
    "short_pct": 0.0231
   },
   "MDT": {
-   "fwd_pe": 14.683247,
-   "ttm_pe": 23.110563,
+   "fwd_pe": 14.91529,
+   "ttm_pe": 18.228682,
    "peg": 2.16,
    "target_mean": 108.0,
    "target_low": 95.0,
@@ -21967,7 +22072,7 @@
   },
   "ELV": {
    "fwd_pe": 12.842669,
-   "ttm_pe": 16.370369,
+   "ttm_pe": 16.787224,
    "peg": 15.12,
    "target_mean": 482.38095,
    "target_low": 406.0,
@@ -22011,7 +22116,7 @@
   },
   "SBUX": {
    "fwd_pe": 29.345318,
-   "ttm_pe": 49.71364,
+   "ttm_pe": 49.48869,
    "peg": 5.36,
    "target_mean": 111.58065,
    "target_low": 82.0,
@@ -22065,8 +22170,8 @@
    "short_pct": 0.030299999
   },
   "MCK": {
-   "fwd_pe": 20.433123,
-   "ttm_pe": 27.739605,
+   "fwd_pe": 20.469881,
+   "ttm_pe": 27.696674,
    "peg": 1.4,
    "target_mean": 1174.2858,
    "target_low": 965.0,
@@ -22076,8 +22181,8 @@
    "short_pct": 0.0165
   },
   "PLTR": {
-   "fwd_pe": 69.333435,
-   "ttm_pe": 117.052635,
+   "fwd_pe": 69.91238,
+   "ttm_pe": 119.40939,
    "peg": 1.24,
    "target_mean": 223.06032,
    "target_low": 80.0,
@@ -22128,8 +22233,8 @@
    "short_pct": 0.0468
   },
   "SOFI": {
-   "fwd_pe": 14.417185,
-   "ttm_pe": 23.962961,
+   "fwd_pe": 14.451963,
+   "ttm_pe": 23.527271,
    "peg": 5.39,
    "target_mean": 20.51364,
    "target_low": 12.0,
@@ -22139,7 +22244,7 @@
    "short_pct": 0.15689999
   },
   "COIN": {
-   "fwd_pe": 35.852676,
+   "fwd_pe": 36.07148,
    "target_mean": 187.74055,
    "target_low": 110.0,
    "target_high": 280.0,
@@ -22159,7 +22264,7 @@
    "short_pct": 0.0444
   },
   "TTWO": {
-   "fwd_pe": 22.78374,
+   "fwd_pe": 22.183887,
    "target_mean": 287.64,
    "target_low": 170.0,
    "target_high": 350.0,
@@ -22168,7 +22273,7 @@
    "short_pct": 0.0506
   },
   "RBLX": {
-   "fwd_pe": -46.79728,
+   "fwd_pe": -46.89757,
    "target_mean": 51.18059,
    "target_low": 33.0,
    "target_high": 80.0,
@@ -22200,11 +22305,11 @@
   },
   "NVO": {
    "fwd_pe": 11.738276,
-   "ttm_pe": 10.38539,
+   "ttm_pe": 10.411616,
    "peg": 0.5,
-   "target_mean": 44.575443,
-   "target_low": 38.863,
-   "target_high": 63.15241,
+   "target_mean": 44.572342,
+   "target_low": 38.8603,
+   "target_high": 63.148018,
    "rating": "hold",
    "n_analysts": 13,
    "short_pct": 0.0128
@@ -22250,7 +22355,7 @@
   },
   "ARM": {
    "fwd_pe": 52.147083,
-   "ttm_pe": 175.4239,
+   "ttm_pe": 185.50575,
    "peg": 20.18,
    "target_mean": 267.41953,
    "target_low": 125.0,
@@ -22271,12 +22376,12 @@
    "short_pct": 0.0069
   },
   "ASML": {
-   "fwd_pe": 20.873262,
+   "fwd_pe": 20.672735,
    "ttm_pe": 32.562744,
    "peg": 1.5,
-   "target_mean": 2072.0796,
-   "target_low": 837.90753,
-   "target_high": 2847.8523,
+   "target_mean": 2071.855,
+   "target_low": 837.8168,
+   "target_high": 2847.544,
    "rating": "strong_buy",
    "n_analysts": 16,
    "short_pct": 0.004
@@ -22305,7 +22410,7 @@
   },
   "FIX": {
    "fwd_pe": 17.582098,
-   "ttm_pe": 25.406271,
+   "ttm_pe": 25.554428,
    "peg": 0.43,
    "target_mean": 1738.5834,
    "target_low": 1050.0,
@@ -22348,8 +22453,8 @@
    "short_pct": 0.0398
   },
   "SPCX": {
-   "fwd_pe": 48.137894,
-   "ttm_pe": 573.9565,
+   "fwd_pe": 45.29515,
+   "ttm_pe": 550.0416,
    "target_mean": 255.19263,
    "target_low": 70.0,
    "target_high": 800.0,
@@ -22381,7 +22486,7 @@
   },
   "BX": {
    "fwd_pe": 16.557735,
-   "ttm_pe": 27.144768,
+   "ttm_pe": 26.495651,
    "peg": 1.31,
    "target_mean": 139.04349,
    "target_low": 118.0,
@@ -22458,7 +22563,7 @@
    "short_pct": 0.16309999
   },
   "OKLO": {
-   "fwd_pe": -17.387327,
+   "fwd_pe": -16.984846,
    "target_mean": 55.42857,
    "target_low": 14.0,
    "target_high": 100.0,
@@ -22467,5 +22572,10 @@
    "short_pct": 0.2336
   }
  },
- "errors": []
+ "errors": [
+  "finnhub/earnings/ADP: HTTP 429 https://finnhub.io/api/v1/calendar/earnings",
+  "finnhub/recs/ADP: HTTP 429 https://finnhub.io/api/v1/stock/recommendation",
+  "finnhub/news/SOFI: HTTP 429 https://finnhub.io/api/v1/company-news",
+  "finnhub/earnings/RKLB: HTTP 429 https://finnhub.io/api/v1/calendar/earnings"
+ ]
 }

@@ -1,5 +1,5 @@
-# Short-term scan — 2026-12-04 16:42 ET
-Universe: S&P 500 + S&P 400 (903 names, 907 priced). Filters: price ≥ $10, avg daily dollar volume ≥ $20M, no semiconductors, no names from the tracked list. These are candidates; check news, catalysts and the trading rules before proposing a trade.
+# Short-term scan — 2026-12-04 17:01 ET
+Universe: S&P 500 + S&P 400 (903 names, 906 priced). Filters: price ≥ $10, avg daily dollar volume ≥ $20M, no semiconductors, no names from the tracked list. These are candidates; check news, catalysts and the trading rules before proposing a trade.
 
 ## Market regime
 - **RISK-OFF** · SPY 728.08 (-3.42% vs 50-day, -0.89% vs 200-day) · VIX 21.67
@@ -68,19 +68,19 @@ How to use: for each loser, find the reason. If it's fear, a sector selloff or a
 | SITM | SiTime · Information Technology | -10.2 | -6.67 | 1.12 | 5.22 | -52.90 | 46.8 | -23.17 | Semi |
 | WHR | Whirlpool Corporation · Consumer Discretionary | -10.04 | -3.99 | 1.71 | -25.36 | -74.30 | 36.7 | -41.47 |  |
 | COHR | Coherent Corp. · Information Technology | -9.53 | -8.99 | 1.05 | 25.22 | -44.50 | 53.2 | -17.73 |  |
-| ORCL | Oracle Corporation · Information Technology | -9.44 | -5.77 | 1.6 | -21.18 | -61.00 | 35.2 | -35.39 | Tracked |
+| ORCL | Oracle Corporation · Information Technology | -9.44 | -5.77 | 1.61 | -21.18 | -61.00 | 35.2 | -35.39 | Tracked |
 | ALGM | Allegro MicroSystems · Information Technology | -8.67 | -5.33 | 0.83 | -1.89 | -57.30 | 50.3 | -23.22 | Semi |
-| MTSI | MACOM Technology Solutions · Information Technology | -8.67 | -5.66 | 0.82 | -2.91 | -46.00 | 48.4 | -19.99 | Semi |
-| PATH | UiPath · Information Technology | -8.5 | -6.22 | 2.85 | -22.72 | -47.40 | 31.2 | -15.19 |  |
+| MTSI | MACOM Technology Solutions · Information Technology | -8.67 | -5.66 | 0.94 | -2.91 | -46.00 | 48.4 | -19.99 | Semi |
+| PATH | UiPath · Information Technology | -8.5 | -6.22 | 2.86 | -22.72 | -47.40 | 31.2 | -15.19 |  |
 
 **Gainers**
 | Ticker | Company | Day % | Gap % | Vol × | 1m % | From 52w high % | RSI | vs 200-day % | Flags |
 |---|---|---|---|---|---|---|---|---|---|
-| DOCU | Docusign · Information Technology | 15.07 | 14.3 | 3.96 | 9.66 | -5.40 | 64.9 | 52.29 |  |
-| FTNT | Fortinet · Information Technology | 8.31 | 4.0 | 1.87 | 37.76 | -9.60 | 73.2 | 32.34 |  |
-| AKAM | Akamai Technologies · Information Technology | 7.28 | 3.66 | 1.36 | 26.64 | -34.20 | 69.0 | -2.37 |  |
+| DOCU | Docusign · Information Technology | 15.07 | 14.3 | 3.97 | 9.66 | -5.40 | 64.9 | 52.29 |  |
+| FTNT | Fortinet · Information Technology | 8.31 | 4.0 | 1.88 | 37.76 | -9.60 | 73.2 | 32.34 |  |
+| AKAM | Akamai Technologies · Information Technology | 7.28 | 3.58 | 1.36 | 26.64 | -34.20 | 69.0 | -2.37 |  |
 | ULTA | Ulta Beauty · Consumer Discretionary | 5.88 | 2.33 | 2.46 | 2.00 | -5.70 | 62.9 | 22.60 |  |
-| F | Ford Motor Company · Consumer Discretionary | 5.83 | 2.03 | 1.68 | -5.45 | -32.60 | 50.3 | -8.76 |  |
+| F | Ford Motor Company · Consumer Discretionary | 5.83 | 2.03 | 1.69 | -5.45 | -32.60 | 50.3 | -8.76 |  |
 | COO | Cooper Companies (The) · Health Care | 5.68 | 2.15 | 1.54 | -5.22 | -32.00 | 51.6 | -8.15 |  |
 | HRB | H&R Block · Consumer Discretionary | 5.05 | 2.1 | 1.41 | -11.52 | -16.30 | 54.9 | 20.62 |  |
 | CMC | Commercial Metals · Materials | 4.73 | 0.3 | 0.83 | -7.00 | -27.20 | 53.5 | -7.72 |  |
