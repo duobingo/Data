@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 12:44 ET
+# Alerts — watcher run 2026-12-04 13:44 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 13:44 | 1 | MSFT | Down 4.0% (regular) | MSFT -4.0% at 448.22 vs 467.11 close (regular, 13:40 ET) |  |
+| 12-04 13:44 | 1 | ARM | Down 8.9% (regular) | ARM -8.9% at 163.60 vs 179.63 close (regular, 13:40 ET) |  |
+| 12-04 13:44 | 2 | BAC | Analyst | Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade | [link](https://finnhub.io/api/news?id=36dbed6b92d637421307f17a4deb6abd9f45475ca2983324438f8151218c465c) |
 | 12-04 12:44 | 1 | ORCL | Down 9.5% (regular) | ORCL -9.5% at 97.46 vs 107.69 close (regular, 12:40 ET) |  |
 | 12-04 12:44 | 1 | RKLB | Down 4.2% (regular) | RKLB -4.2% at 57.62 vs 60.13 close (regular, 12:40 ET) |  |
 | 12-04 12:44 | 1 | SOUN | Down 7.1% (regular) | SOUN -7.1% at 3.03 vs 3.26 close (regular, 12:40 ET) |  |
@@ -153,9 +156,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 15:49 | 1 | SOUN | Up 4.1% (regular) | SOUN +4.1% at 3.18 vs 3.06 close (regular, 15:45 ET) |  |
 | 12-02 15:49 | 1 | AMZN | Financing/distress | Amazon Taps $13 Billion in Convertible Debt as Zoltan Pozsar Warns AI Boom Is Financing Its Own Collapse | [link](https://finnhub.io/api/news?id=8b3799684b64267748957c15f9a02d1906c2c8a67bb2300312ba97bafbc06ace) |
 | 12-02 15:49 | 1 | TSLA | Deal | A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way | [link](https://finnhub.io/api/news?id=fd2fe394a548ba42c04f4bf3e825565dfaaabb04dc9252a4e23253c5092cc5ac) |
-| 12-02 15:49 | 2 | AMD | Contract/customer | Waymo signs multiyear AMD deal for autonomous driving compute | [link](https://finnhub.io/api/news?id=f4867e78f9654ff62f20afca386a5c49716e97dcd03879be657831a4a801dcc2) |
-| 12-02 13:38 | 1 | NVDA | Leadership | Nvidia scandal shows investors can’t afford to ignore CEO succession planning, says BMO | [link](https://finnhub.io/api/news?id=221790c981d9e370f80acf014d151a04922caebf2548b70a9372d0899126b494) |
-| 12-02 13:38 | 1 | TSLA | Deal | Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced | [link](https://finnhub.io/api/news?id=554adfb9bfd607cd725117a628b25287c536a88bf65105de9a42d97a039d31a4) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -298,17 +298,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 15:37 | 2 | MTZ | Up 13.8% (regular) | MTZ +13.8% at 181.58 vs 159.63 close (regular, 15:35 ET) |  |
 | 12-01 15:37 | 2 | SANM | Up 9.3% (regular) | SANM +9.3% at 165.55 vs 151.45 close (regular, 15:35 ET) |  |
 | 12-01 15:37 | 2 | STRL | Up 11.0% (regular) | STRL +11.0% at 312.87 vs 281.88 close (regular, 15:35 ET) |  |
-| 12-01 13:24 | 2 | COHR | Up 10.0% (regular) | COHR +10.0% at 266.90 vs 242.64 close (regular, 13:20 ET) |  |
-| 12-01 13:24 | 2 | DOCN | Up 9.8% (regular) | DOCN +9.8% at 84.46 vs 76.93 close (regular, 13:25 ET) |  |
-| 12-01 13:24 | 2 | FN | Up 8.5% (regular) | FN +8.5% at 353.65 vs 326.07 close (regular, 13:25 ET) |  |
-| 12-01 13:24 | 2 | STRL | Up 8.9% (regular) | STRL +8.9% at 307.08 vs 281.88 close (regular, 13:25 ET) |  |
-| 12-01 13:24 | 2 | TTMI | Up 8.4% (regular) | TTMI +8.4% at 72.64 vs 67.03 close (regular, 13:25 ET) |  |
-| 12-01 13:24 | 2 | VIAV | Up 8.1% (regular) | VIAV +8.1% at 32.91 vs 30.44 close (regular, 13:25 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 13:44 | 2 | — | Policy/trade | Government shutdown threat could derail holiday travel | [link](https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html) |
 | 12-04 10:34 | 2 | — | Policy/trade | Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters | [link](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5) |
 | 12-04 10:34 | 2 | — | Inflation/jobs | Our top 10 things to watch in the stock market Friday | [link](https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html) |
 | 12-04 05:41 | 2 | — | Fed/rates | Treasury yields move lower as investors await jobs data | [link](https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html) |
