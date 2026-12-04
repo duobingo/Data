@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 15:56 ET
+# Alerts — watcher run 2026-12-04 16:56 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 16:56 | 1 | MRK | 8-K: 5.02 Executive/director change | 8-K - Merck & Co., Inc. (0000310158) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/0000310158-26-000257-index.htm) |
 | 12-04 15:56 | 1 | QCOM | Down 4.1% (regular) | QCOM -4.1% at 162.09 vs 169.03 close (regular, 15:55 ET) |  |
 | 12-04 15:56 | 1 | TXN | Down 4.4% (regular) | TXN -4.4% at 281.70 vs 294.63 close (regular, 15:55 ET) |  |
 | 12-04 15:56 | 1 | ADI | Down 4.3% (regular) | ADI -4.3% at 350.17 vs 365.89 close (regular, 15:55 ET) |  |
@@ -155,12 +156,20 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 17:53 | 1 | CRM | Down 10.7% (after-hours) | CRM -10.7% at 171.84 vs 192.37 close (after-hours, 17:50 ET) |  |
 | 12-02 17:53 | 1 | SNOW | Up 7.1% (after-hours) | SNOW +7.1% at 320.05 vs 298.75 close (after-hours, 17:50 ET) |  |
 | 12-02 17:53 | 1 | TSLA | Deal | Investors Watch For Tesla, SpaceX Merger | [link](https://finnhub.io/api/news?id=33b49c1e14d980b3d43125e3dacd4483b020300d41e13b24f008c29288788f4a) |
-| 12-02 17:53 | 1 | SNOW | 8-K: 5.02 Executive/director change | 8-K - Snowflake Inc. (0001640147) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1640147/000162828026076732/0001628280-26-076732-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 16:56 | 2 | GD | 8-K: 5.02 Executive/director change | 8-K/A - GENERAL DYNAMICS CORP (0000040533) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/40533/000119312526488476/0001193125-26-488476-index.htm) |
+| 12-04 16:56 | 2 | XRAY | 8-K: 5.02 Executive/director change | 8-K - DENTSPLY SIRONA Inc. (0000818479) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/818479/000114036126047041/0001140361-26-047041-index.htm) |
+| 12-04 16:56 | 2 | KBR | 8-K: 1.01 Material agreement | 8-K - KBR, INC. (0001357615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1357615/000114036126047039/0001140361-26-047039-index.htm) |
+| 12-04 16:56 | 2 | LOPE | 8-K: 5.02 Executive/director change | 8-K - Grand Canyon Education, Inc. (0001434588) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1434588/000110465926134822/0001104659-26-134822-index.htm) |
+| 12-04 16:56 | 2 | POR | 8-K: 5.02 Executive/director change | 8-K - PORTLAND GENERAL ELECTRIC CO /OR/ (0000784977) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/784977/000119312526488376/0001193125-26-488376-index.htm) |
+| 12-04 16:56 | 2 | UAL | 8-K: 1.01 Material agreement | 8-K - United Airlines Holdings, Inc. (0000100517) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/100517/000114036126047026/0001140361-26-047026-index.htm) |
+| 12-04 16:56 | 2 | PCTY | 8-K: 5.02 Executive/director change | 8-K - Paylocity Holding Corp (0001591698) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1591698/000159169826000187/0001591698-26-000187-index.htm) |
+| 12-04 16:56 | 2 | ITT | 8-K: 1.01 Material agreement | 8-K - ITT INC. (0000216228) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/216228/000021622826000085/0000216228-26-000085-index.htm) |
+| 12-04 16:56 | 2 | SYNA | 8-K: 5.02 Executive/director change | 8-K - SYNAPTICS Inc (0000817720) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/817720/000081772026000116/0000817720-26-000116-index.htm) |
 | 12-04 15:56 | 2 | FTNT | Up 8.7% (regular) | FTNT +8.7% at 178.89 vs 164.58 close (regular, 15:55 ET) |  |
 | 12-04 15:56 | 2 | AMKR | Down 8.2% (regular) | AMKR -8.2% at 33.28 vs 36.24 close (regular, 15:55 ET) |  |
 | 12-04 15:56 | 2 | FORM | Down 8.0% (regular) | FORM -8.0% at 79.69 vs 86.63 close (regular, 15:55 ET) |  |
