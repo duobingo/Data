@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 13:44 ET
+# Alerts — watcher run 2026-12-04 14:54 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 14:54 | 1 | OKLO | Down 9.5% (regular) | OKLO -9.5% at 20.56 vs 22.72 close (regular, 14:50 ET) |  |
 | 12-04 13:44 | 1 | MSFT | Down 4.0% (regular) | MSFT -4.0% at 448.22 vs 467.11 close (regular, 13:40 ET) |  |
 | 12-04 13:44 | 1 | ARM | Down 8.9% (regular) | ARM -8.9% at 163.60 vs 179.63 close (regular, 13:40 ET) |  |
 | 12-04 13:44 | 2 | BAC | Analyst | Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade | [link](https://finnhub.io/api/news?id=36dbed6b92d637421307f17a4deb6abd9f45475ca2983324438f8151218c465c) |
@@ -155,12 +156,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 15:49 | 1 | IONQ | Up 4.7% (regular) | IONQ +4.7% at 29.19 vs 27.89 close (regular, 15:45 ET) |  |
 | 12-02 15:49 | 1 | SOUN | Up 4.1% (regular) | SOUN +4.1% at 3.18 vs 3.06 close (regular, 15:45 ET) |  |
 | 12-02 15:49 | 1 | AMZN | Financing/distress | Amazon Taps $13 Billion in Convertible Debt as Zoltan Pozsar Warns AI Boom Is Financing Its Own Collapse | [link](https://finnhub.io/api/news?id=8b3799684b64267748957c15f9a02d1906c2c8a67bb2300312ba97bafbc06ace) |
-| 12-02 15:49 | 1 | TSLA | Deal | A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way | [link](https://finnhub.io/api/news?id=fd2fe394a548ba42c04f4bf3e825565dfaaabb04dc9252a4e23253c5092cc5ac) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 14:54 | 2 | DOCU | Up 14.4% (regular) | DOCU +14.4% at 87.80 vs 76.72 close (regular, 14:55 ET) |  |
+| 12-04 14:54 | 2 | GWRE | Down 9.4% (regular) | GWRE -9.4% at 136.88 vs 151.10 close (regular, 14:55 ET) |  |
+| 12-04 14:54 | 2 | PATH | Down 9.2% (regular) | PATH -9.2% at 10.35 vs 11.41 close (regular, 14:55 ET) |  |
+| 12-04 14:54 | 2 | WHR | Down 12.5% (regular) | WHR -12.5% at 23.70 vs 27.09 close (regular, 14:55 ET) |  |
 | 12-04 12:44 | 2 | FN | Down 8.3% (regular) | FN -8.3% at 331.06 vs 360.91 close (regular, 12:40 ET) |  |
 | 12-04 12:44 | 2 | PATH | Down 8.1% (regular) | PATH -8.1% at 10.48 vs 11.41 close (regular, 12:40 ET) |  |
 | 12-04 11:42 | 2 | STRL | Down 8.6% (regular) | STRL -8.6% at 297.00 vs 325.08 close (regular, 11:40 ET) |  |
