@@ -7365,8 +7365,50 @@
    "url": "https://www.sec.gov/Archives/edgar/data/817720/000081772026000116/0000817720-26-000116-index.htm",
    "published": "2026-12-04 16:03",
    "first_seen": "2026-12-04T16:56-05:00"
+  },
+  {
+   "id": "e32d2a8fd60a320d",
+   "kind": "filing",
+   "group": "universe",
+   "ticker": "CRL",
+   "name": "Charles River Laboratories",
+   "sector": "",
+   "severity": 2,
+   "category": "8-K: 1.01 Material agreement",
+   "title": "8-K - CHARLES RIVER LABORATORIES INTERNATIONAL, INC. (0001100682) (Filer)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/0000950103-26-018875-index.htm",
+   "published": "2026-12-04 17:23",
+   "first_seen": "2026-12-04T17:58-05:00"
+  },
+  {
+   "id": "92d504a0e1c88a41",
+   "kind": "filing",
+   "group": "universe",
+   "ticker": "ATO",
+   "name": "Atmos Energy",
+   "sector": "",
+   "severity": 2,
+   "category": "8-K: 5.02 Executive/director change",
+   "title": "8-K - ATMOS ENERGY CORP (0000731802) (Filer)",
+   "url": "https://www.sec.gov/Archives/edgar/data/731802/000119312526488536/0001193125-26-488536-index.htm",
+   "published": "2026-12-04 17:15",
+   "first_seen": "2026-12-04T17:58-05:00"
+  },
+  {
+   "id": "a79950c8099bf39a",
+   "kind": "filing",
+   "group": "universe",
+   "ticker": "HUBB",
+   "name": "Hubbell Incorporated",
+   "sector": "",
+   "severity": 2,
+   "category": "8-K: 5.02 Executive/director change",
+   "title": "8-K - HUBBELL INC (0000048898) (Filer)",
+   "url": "https://www.sec.gov/Archives/edgar/data/48898/000119312526488507/0001193125-26-488507-index.htm",
+   "published": "2026-12-04 17:00",
+   "first_seen": "2026-12-04T17:58-05:00"
   }
  ],
- "last_run": "2026-12-04T16:56-05:00",
+ "last_run": "2026-12-04T17:58-05:00",
  "errors": []
 }

@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 16:56 ET
+# Alerts — watcher run 2026-12-04 17:58 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -161,6 +161,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 17:58 | 2 | CRL | 8-K: 1.01 Material agreement | 8-K - CHARLES RIVER LABORATORIES INTERNATIONAL, INC. (0001100682) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/0000950103-26-018875-index.htm) |
+| 12-04 17:58 | 2 | ATO | 8-K: 5.02 Executive/director change | 8-K - ATMOS ENERGY CORP (0000731802) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/731802/000119312526488536/0001193125-26-488536-index.htm) |
+| 12-04 17:58 | 2 | HUBB | 8-K: 5.02 Executive/director change | 8-K - HUBBELL INC (0000048898) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/48898/000119312526488507/0001193125-26-488507-index.htm) |
 | 12-04 16:56 | 2 | GD | 8-K: 5.02 Executive/director change | 8-K/A - GENERAL DYNAMICS CORP (0000040533) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/40533/000119312526488476/0001193125-26-488476-index.htm) |
 | 12-04 16:56 | 2 | XRAY | 8-K: 5.02 Executive/director change | 8-K - DENTSPLY SIRONA Inc. (0000818479) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/818479/000114036126047041/0001140361-26-047041-index.htm) |
 | 12-04 16:56 | 2 | KBR | 8-K: 1.01 Material agreement | 8-K - KBR, INC. (0001357615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1357615/000114036126047039/0001140361-26-047039-index.htm) |
@@ -291,15 +294,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 09:12 | 2 | M | 8-K: 2.02 Earnings results | 8-K - Macy's, Inc. (0000794367) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/0001628280-26-076604-index.htm) |
 | 12-02 06:58 | 2 | HAL | 8-K: 5.02 Executive/director change | 8-K - HALLIBURTON CO (0000045012) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/45012/000004501226000077/0000045012-26-000077-index.htm) |
 | 12-02 04:37 | 2 | OKTA | Down 9.5% (premarket) | OKTA -9.5% at 186.60 vs 206.28 close (premarket, 04:29 ET) |  |
-| 12-01 17:22 | 2 | OKTA | Down 8.6% (after-hours) | OKTA -8.6% at 188.60 vs 206.28 close (after-hours, 17:20 ET) |  |
-| 12-01 17:22 | 2 | MTZ | 8-K: 1.01 Material agreement | 8-K - MASTEC INC (0000015615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/15615/000119312526483788/0001193125-26-483788-index.htm) |
-| 12-01 17:22 | 2 | ROK | 8-K: 1.01 Material agreement | 8-K - ROCKWELL AUTOMATION, INC (0001024478) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1024478/000119312526483761/0001193125-26-483761-index.htm) |
-| 12-01 17:22 | 2 | EGP | 8-K: 5.02 Executive/director change | 8-K - EASTGROUP PROPERTIES INC (0000049600) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/49600/000162828026076467/0001628280-26-076467-index.htm) |
-| 12-01 17:22 | 2 | DRI | 8-K: 5.02 Executive/director change | 8-K - DARDEN RESTAURANTS INC (0000940944) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/940944/000094094426000063/0000940944-26-000063-index.htm) |
-| 12-01 17:22 | 2 | MRVL | 8-K: 2.02 Earnings results | 8-K - Marvell Technology, Inc. (0001835632) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1835632/000110465926133339/0001104659-26-133339-index.htm) |
-| 12-01 17:22 | 2 | NTAP | 8-K: 2.02 Earnings results | 8-K - NetApp, Inc. (0001002047) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1002047/000119312526483686/0001193125-26-483686-index.htm) |
-| 12-01 17:22 | 2 | OKTA | 8-K: 2.02 Earnings results | 8-K - Okta, Inc. (0001660134) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1660134/000166013426000086/0001660134-26-000086-index.htm) |
-| 12-01 17:22 | 2 | HQY | 8-K: 2.02 Earnings results | 8-K - HEALTHEQUITY, INC. (0001428336) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1428336/000142833626000048/0001428336-26-000048-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
