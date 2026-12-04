@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 11:42 ET
+# Alerts — watcher run 2026-12-04 12:44 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 12:44 | 1 | ORCL | Down 9.5% (regular) | ORCL -9.5% at 97.46 vs 107.69 close (regular, 12:40 ET) |  |
+| 12-04 12:44 | 1 | RKLB | Down 4.2% (regular) | RKLB -4.2% at 57.62 vs 60.13 close (regular, 12:40 ET) |  |
+| 12-04 12:44 | 1 | SOUN | Down 7.1% (regular) | SOUN -7.1% at 3.03 vs 3.26 close (regular, 12:40 ET) |  |
 | 12-04 11:42 | 1 | NVDA | Down 7.8% (regular) | NVDA -7.8% at 138.77 vs 150.57 close (regular, 11:40 ET) |  |
 | 12-04 11:42 | 1 | AMD | Down 7.9% (regular) | AMD -7.9% at 451.56 vs 490.43 close (regular, 11:40 ET) |  |
 | 12-04 11:42 | 1 | INTU | Up 6.2% (regular) | INTU +6.2% at 289.33 vs 272.51 close (regular, 11:40 ET) |  |
@@ -153,14 +156,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 15:49 | 2 | AMD | Contract/customer | Waymo signs multiyear AMD deal for autonomous driving compute | [link](https://finnhub.io/api/news?id=f4867e78f9654ff62f20afca386a5c49716e97dcd03879be657831a4a801dcc2) |
 | 12-02 13:38 | 1 | NVDA | Leadership | Nvidia scandal shows investors can’t afford to ignore CEO succession planning, says BMO | [link](https://finnhub.io/api/news?id=221790c981d9e370f80acf014d151a04922caebf2548b70a9372d0899126b494) |
 | 12-02 13:38 | 1 | TSLA | Deal | Prediction: This Is What Tesla Stock Will Do the Day a SpaceX Merger Is Announced | [link](https://finnhub.io/api/news?id=554adfb9bfd607cd725117a628b25287c536a88bf65105de9a42d97a039d31a4) |
-| 12-02 13:38 | 2 | AMGN | Analyst | Amgen Stocks Rise 3.64% After Wells Fargo Upgrade and $550 Target | [link](https://finnhub.io/api/news?id=7580e0d43017ff5f724c7e21d50cf29edf5421351b6c6c7962f9879416aeec3d) |
-| 12-02 11:37 | 1 | AMAT | Down 4.0% (regular) | AMAT -4.0% at 331.71 vs 345.56 close (regular, 11:35 ET) |  |
-| 12-02 11:37 | 1 | LCID | Down 4.8% (regular) | LCID -4.8% at 2.69 vs 2.83 close (regular, 11:35 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 12:44 | 2 | FN | Down 8.3% (regular) | FN -8.3% at 331.06 vs 360.91 close (regular, 12:40 ET) |  |
+| 12-04 12:44 | 2 | PATH | Down 8.1% (regular) | PATH -8.1% at 10.48 vs 11.41 close (regular, 12:40 ET) |  |
 | 12-04 11:42 | 2 | STRL | Down 8.6% (regular) | STRL -8.6% at 297.00 vs 325.08 close (regular, 11:40 ET) |  |
 | 12-04 11:42 | 2 | VICR | Down 8.8% (regular) | VICR -8.8% at 143.21 vs 156.99 close (regular, 11:40 ET) |  |
 | 12-04 11:42 | 2 | WHR | Down 11.2% (regular) | WHR -11.2% at 24.06 vs 27.09 close (regular, 11:40 ET) |  |
