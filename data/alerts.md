@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 10:34 ET
+# Alerts — watcher run 2026-12-04 11:42 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,17 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 11:42 | 1 | NVDA | Down 7.8% (regular) | NVDA -7.8% at 138.77 vs 150.57 close (regular, 11:40 ET) |  |
+| 12-04 11:42 | 1 | AMD | Down 7.9% (regular) | AMD -7.9% at 451.56 vs 490.43 close (regular, 11:40 ET) |  |
+| 12-04 11:42 | 1 | INTU | Up 6.2% (regular) | INTU +6.2% at 289.33 vs 272.51 close (regular, 11:40 ET) |  |
+| 12-04 11:42 | 1 | MU | Down 4.2% (regular) | MU -4.2% at 728.82 vs 761.10 close (regular, 11:40 ET) |  |
+| 12-04 11:42 | 1 | LRCX | Down 6.0% (regular) | LRCX -6.0% at 198.36 vs 210.94 close (regular, 11:40 ET) |  |
+| 12-04 11:42 | 1 | AMAT | Down 5.6% (regular) | AMAT -5.6% at 324.80 vs 344.08 close (regular, 11:40 ET) |  |
+| 12-04 11:42 | 1 | KLAC | Down 5.0% (regular) | KLAC -5.0% at 146.55 vs 154.29 close (regular, 11:40 ET) |  |
+| 12-04 11:42 | 1 | SNOW | Up 6.0% (regular) | SNOW +6.0% at 300.59 vs 283.61 close (regular, 11:40 ET) |  |
+| 12-04 11:42 | 1 | SMCI | Down 4.8% (regular) | SMCI -4.8% at 24.69 vs 25.93 close (regular, 11:40 ET) |  |
+| 12-04 11:42 | 1 | FIX | Down 5.6% (regular) | FIX -5.6% at 1180.02 vs 1250.67 close (regular, 11:40 ET) |  |
+| 12-04 11:42 | 1 | TSLA | Deal | Tesla’s Chair Just Threw Cold Water on a Tesla-SpaceX Merger by Christmas | [link](https://finnhub.io/api/news?id=8face61c72427e27d322e2e8f05e6b2e2dc2f8b6780cc34b37f2238f3bc28f71) |
 | 12-04 10:34 | 1 | NVDA | Down 9.0% (regular) | NVDA -9.0% at 136.97 vs 150.57 close (regular, 10:30 ET) |  |
 | 12-04 10:34 | 1 | AVGO | Down 8.9% (regular) | AVGO -8.9% at 313.45 vs 344.08 close (regular, 10:30 ET) |  |
 | 12-04 10:34 | 1 | ORCL | Down 8.3% (regular) | ORCL -8.3% at 98.76 vs 107.69 close (regular, 10:30 ET) |  |
@@ -145,22 +156,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 13:38 | 2 | AMGN | Analyst | Amgen Stocks Rise 3.64% After Wells Fargo Upgrade and $550 Target | [link](https://finnhub.io/api/news?id=7580e0d43017ff5f724c7e21d50cf29edf5421351b6c6c7962f9879416aeec3d) |
 | 12-02 11:37 | 1 | AMAT | Down 4.0% (regular) | AMAT -4.0% at 331.71 vs 345.56 close (regular, 11:35 ET) |  |
 | 12-02 11:37 | 1 | LCID | Down 4.8% (regular) | LCID -4.8% at 2.69 vs 2.83 close (regular, 11:35 ET) |  |
-| 12-02 11:37 | 2 | AAPL | Buyback/dividend | Michael Burry Takes a Bearish Position on Apple, One of the Market’s “Generals.” Here’s What Its Buyback Shows | [link](https://finnhub.io/api/news?id=0023fa941daaea80aede4e27584c97391804f941a054bf77e7ceac206d4f5a7f) |
-| 12-02 11:37 | 2 | NVDA | Legal/regulatory | Intel Sinks 5% as Chip Stocks Retreat on Nvidia’s China Probe Headlines | [link](https://finnhub.io/api/news?id=f11dad0329dc8d0c023110b4130e44848bad9be39b9612cdc2cb2b622af02fc4) |
-| 12-02 11:37 | 2 | NVDA | Legal/regulatory | Sandisk Sinks 8% as Nvidia China Probe Hits AI Stocks: Lawmakers Accuse Huang of “Willful Blindness” | [link](https://finnhub.io/api/news?id=414cfae3684ab1cea60d38ff5166bd95312f7dd67b140560e6b07ff501c5ecc5) |
-| 12-02 11:37 | 1 | AMZN | Financing/distress | Amazon Is Selling Its First Convertible Bonds Since the Dot-Com Era | [link](https://finnhub.io/api/news?id=a43ef5e43c6997cd3159dbb92d01968e3c4b1704ac5c63d6abcdeaa7350f6c0c) |
-| 12-02 11:37 | 1 | AMZN | Financing/distress | Amazon Prices a $13 Billion Convertible After a “Third Consecutive Quarter of Negative Cash Flow,” per Scott Galloway | [link](https://finnhub.io/api/news?id=43552e119a49a4df8b04178c5bdaf10de32d6745218ae2dbe03bc03f911d1654) |
-| 12-02 11:37 | 1 | TSLA | Deal | SpaceX-Tesla Merger May Be Surprisingly Easy to Pull Off, Merger Expert Says | [link](https://finnhub.io/api/news?id=035c87b1ef85ea092be47d42547ba33c0ae556014bf5300bc4e48241580af59b) |
-| 12-02 11:37 | 1 | LLY | FDA/trial | Illumina secures expanded FDA approval for TruSight™ Oncology Comprehensive as a Companion Diagnostic for Eli Lilly's Retevmo® | [link](https://finnhub.io/api/news?id=ca4da333d4451e91807c08c823dca5dd7bc28e0d578515b72ee2d8f34826d91f) |
-| 12-02 11:37 | 2 | AMD | Legal/regulatory | NVIDIA Falls 3% as DOJ Subpoenas It in China Chip-Smuggling Probes; Intel Slips 3% Despite Topping a $5B Custom Chip Run Rate, AMD Dips | [link](https://finnhub.io/api/news?id=5d77f0c16a0cfb03db6762d6805819dbfa7b16ae580d6d06d1c83f3d1f332e7b) |
-| 12-02 11:37 | 2 | AMGN | Analyst | Target downgraded, Amgen upgraded: Wall Street's top analyst calls | [link](https://finnhub.io/api/news?id=80547ea64a098b42fb95acaa585c11cf1a7a3cc9c5c046c4e2df042bc5889081) |
-| 12-02 11:37 | 1 | UBER | Deal | Uber rival Bolt to acquire Bird and Spin assets in North American expansion | [link](https://finnhub.io/api/news?id=f24db2ceb4254c6b00d59ad10ef63f269e77ea5c822f629b38e645ee86628904) |
-| 12-02 11:37 | 1 | MU | Legal/regulatory | SanDisk Falls 5%, Micron Dips 2% as DOJ’s NVIDIA Subpoena in China Smuggling Probes Hits AI Chip Stocks; Seagate Slides 3% | [link](https://finnhub.io/api/news?id=78e48e36896802513d8d69a4bee5e2b40366621b50ff73db28d9a2eb1db73a9b) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 11:42 | 2 | STRL | Down 8.6% (regular) | STRL -8.6% at 297.00 vs 325.08 close (regular, 11:40 ET) |  |
+| 12-04 11:42 | 2 | VICR | Down 8.8% (regular) | VICR -8.8% at 143.21 vs 156.99 close (regular, 11:40 ET) |  |
+| 12-04 11:42 | 2 | WHR | Down 11.2% (regular) | WHR -11.2% at 24.06 vs 27.09 close (regular, 11:40 ET) |  |
 | 12-04 10:34 | 2 | CIEN | Down 8.0% (regular) | CIEN -8.0% at 269.80 vs 293.40 close (regular, 10:30 ET) |  |
 | 12-04 10:34 | 2 | COHR | Down 10.6% (regular) | COHR -10.6% at 241.47 vs 270.04 close (regular, 10:30 ET) |  |
 | 12-04 10:34 | 2 | FLEX | Down 8.4% (regular) | FLEX -8.4% at 73.42 vs 80.14 close (regular, 10:30 ET) |  |
@@ -299,12 +302,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 13:24 | 2 | STRL | Up 8.9% (regular) | STRL +8.9% at 307.08 vs 281.88 close (regular, 13:25 ET) |  |
 | 12-01 13:24 | 2 | TTMI | Up 8.4% (regular) | TTMI +8.4% at 72.64 vs 67.03 close (regular, 13:25 ET) |  |
 | 12-01 13:24 | 2 | VIAV | Up 8.1% (regular) | VIAV +8.1% at 32.91 vs 30.44 close (regular, 13:25 ET) |  |
-| 12-01 11:25 | 2 | BE | Up 16.2% (regular) | BE +16.2% at 223.62 vs 192.42 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 2 | COHR | Up 8.4% (regular) | COHR +8.4% at 263.03 vs 242.64 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 2 | DOCN | Up 8.5% (regular) | DOCN +8.5% at 83.50 vs 76.93 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 2 | VICR | Up 10.3% (regular) | VICR +10.3% at 152.56 vs 138.35 close (regular, 11:25 ET) |  |
-| 12-01 11:25 | 2 | LPX | 8-K: 5.02 Executive/director change | 8-K - LOUISIANA-PACIFIC CORP (0000060519) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/60519/000006051926000047/0000060519-26-000047-index.htm) |
-| 12-01 11:25 | 2 | TREX | 8-K: 2.02 Earnings results | 8-K/A - TREX CO INC (0001069878) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1069878/000119312526483137/0001193125-26-483137-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
