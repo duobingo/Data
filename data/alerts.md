@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-04 00:38 ET
+# Alerts — watcher run 2026-12-04 01:44 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-04 01:44 | 1 | COIN | Deal | Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day | [link](https://finnhub.io/api/news?id=3c6056ff98a60bee8dd9265428549d088ffe1c428395263efe3cb7c9be0fdfb7) |
 | 12-03 17:24 | 1 | TSLA | Deal | Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’ | [link](https://finnhub.io/api/news?id=20ff35261536f65f30b8ca81bd6b1fbac5bafad26cdec6d740cb86d218cac706) |
 | 12-03 17:24 | 1 | TSLA | Deal | No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close | [link](https://finnhub.io/api/news?id=21cbbe0acc966131fe55b03c86bebfdbc406598e2563d49912ee1546823b8f99) |
 | 12-03 17:24 | 1 | MRK | Deal | Merck (MRK) Completes $11.3 Billion Acquisition Of Bio Techne | [link](https://finnhub.io/api/news?id=bc60b044e2304a8649c7e5740df1b15513edb716f69f99eafbe1654831d4ef8a) |
@@ -155,7 +156,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-01 13:24 | 1 | OKLO | Up 7.2% (regular) | OKLO +7.2% at 23.19 vs 21.64 close (regular, 13:20 ET) |  |
 | 12-01 13:24 | 1 | NVDA | Deal | Why the government taking a stake in Jensen Huang's Nvidia 'makes sense,' according to an analyst | [link](https://finnhub.io/api/news?id=01f41496aeca1fe57d83754b07917d7427a055628e30586d31480e1bbeec9514) |
 | 12-01 13:24 | 1 | AMZN | Financing/distress | Update: Amazon Plans $13 Billion Convertible Notes Offering Due 2030 | [link](https://finnhub.io/api/news?id=7f5a92f34b67248e634db73697f50698a48ff583002c16f0fdd87a6b61f2164a) |
-| 12-01 13:24 | 1 | AMZN | Financing/distress | Amazon Stocks Edge Lower After $13 Billion Convertible Note Offering | [link](https://finnhub.io/api/news?id=d94ef5f38cfaf6e9822d51c0a93b49a844662a77a72be6b65978d4964e5a0832) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 

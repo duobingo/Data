@@ -6226,8 +6226,23 @@
    "url": "",
    "move_pct": -12.53,
    "first_seen": "2026-12-03T19:14-05:00"
+  },
+  {
+   "id": "ef207f98fc7b224b",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "severity": 1,
+   "category": "Deal",
+   "title": "Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3c6056ff98a60bee8dd9265428549d088ffe1c428395263efe3cb7c9be0fdfb7",
+   "published": "2026-12-04 00:33",
+   "first_seen": "2026-12-04T01:44-05:00"
   }
  ],
- "last_run": "2026-12-04T00:38-05:00",
+ "last_run": "2026-12-04T01:44-05:00",
  "errors": []
 }
