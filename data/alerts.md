@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-05 11:14 ET
+# Alerts — watcher run 2026-12-05 12:15 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -282,13 +282,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 13:38 | 2 | ARE | Down 10.1% (regular) | ARE -10.1% at 39.51 vs 43.95 close (regular, 13:35 ET) |  |
 | 12-02 13:38 | 2 | SWKS | Down 10.4% (regular) | SWKS -10.4% at 75.60 vs 84.35 close (regular, 13:39 ET) |  |
 | 12-02 13:38 | 2 | GLW | 8-K: 5.02 Executive/director change | 8-K - CORNING INC /NY (0000024741) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/24741/000120677426000621/0001206774-26-000621-index.htm) |
-| 12-02 11:37 | 2 | ARE | Down 8.5% (regular) | ARE -8.5% at 40.22 vs 43.95 close (regular, 11:35 ET) |  |
-| 12-02 11:37 | 2 | DCI | Up 8.2% (regular) | DCI +8.2% at 92.50 vs 85.51 close (regular, 11:35 ET) |  |
-| 12-02 11:37 | 2 | M | Down 13.6% (regular) | M -13.6% at 21.42 vs 24.78 close (regular, 11:35 ET) |  |
-| 12-02 11:37 | 2 | VC | Up 8.0% (regular) | VC +8.0% at 89.96 vs 83.28 close (regular, 11:35 ET) |  |
-| 12-02 11:37 | 2 | TECH | 8-K: 1.02 Agreement terminated; 2.01 Acquisition/disposition completed; 3.01 Delisting notice; 5.01 Change in control; 5.02 Executive/director change | 8-K - BIO-TECHNE Corp (0000842023) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/842023/000114036126046493/0001140361-26-046493-index.htm) |
-| 12-02 11:37 | 2 | AES | 8-K: 2.01 Acquisition/disposition completed; 3.01 Delisting notice; 5.01 Change in control; 5.02 Executive/director change | 8-K - AES CORP (0000874761) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/0001140361-26-046489-index.htm) |
-| 12-02 11:37 | 2 | CSL | 8-K: 5.02 Executive/director change | 8-K - CARLISLE COMPANIES INC (0000790051) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/790051/000079005126000059/0000790051-26-000059-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
