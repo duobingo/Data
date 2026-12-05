@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-05 17:13 ET
+# Alerts — watcher run 2026-12-05 18:09 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -153,9 +153,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 20:03 | 1 | TSLA | Deal | SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock. | [link](https://finnhub.io/api/news?id=d20006584d9219572ed2d314a6ea22b1d2fd738ad0fe3fa1bb4d27432276fbb0) |
 | 12-02 20:03 | 1 | SNOW | Guidance | Snowflake (NYSE:SNOW) Posts Accelerating Product Revenue and Raises Guidance Despite EPS Miss | [link](https://finnhub.io/api/news?id=288273ba1a0299c7894cdbcbbee43db86e3797d2190b87c25ed6e3f54a834937) |
 | 12-02 20:03 | 1 | SNOW | Leadership | Snowflake Inc. Announces CFO Succession | [link](https://finnhub.io/api/news?id=195c6133b55f4b679ad4cabe8544c60ca087184a4c873a916698c81f457f0e7d) |
-| 12-02 17:53 | 1 | CRM | Down 10.7% (after-hours) | CRM -10.7% at 171.84 vs 192.37 close (after-hours, 17:50 ET) |  |
-| 12-02 17:53 | 1 | SNOW | Up 7.1% (after-hours) | SNOW +7.1% at 320.05 vs 298.75 close (after-hours, 17:50 ET) |  |
-| 12-02 17:53 | 1 | TSLA | Deal | Investors Watch For Tesla, SpaceX Merger | [link](https://finnhub.io/api/news?id=33b49c1e14d980b3d43125e3dacd4483b020300d41e13b24f008c29288788f4a) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -270,14 +267,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-03 06:11 | 2 | FIVE | Up 8.8% (premarket) | FIVE +8.8% at 225.60 vs 207.26 close (premarket, 05:25 ET) |  |
 | 12-03 06:11 | 2 | LSCC | Up 9.8% (premarket) | LSCC +9.8% at 133.82 vs 121.92 close (premarket, 06:05 ET) |  |
 | 12-03 06:11 | 2 | RMBS | Up 9.8% (premarket) | RMBS +9.8% at 86.00 vs 78.31 close (premarket, 06:10 ET) |  |
-| 12-02 17:53 | 2 | CLF | 8-K: 5.02 Executive/director change | 8-K - CLEVELAND-CLIFFS INC. (0000764065) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764065/000076406526000119/0000764065-26-000119-index.htm) |
-| 12-02 17:53 | 2 | ORA | 8-K: 1.01 Material agreement | 8-K - ORMAT TECHNOLOGIES, INC. (0001296445) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1296445/000143774926038675/0001437749-26-038675-index.htm) |
-| 12-02 17:53 | 2 | NJR | 8-K: 1.01 Material agreement | 8-K - NEW JERSEY RESOURCES CORP (0000356309) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/356309/000114036126046631/0001140361-26-046631-index.htm) |
-| 12-02 17:53 | 2 | SWX | 8-K: 1.01 Material agreement | 8-K - Southwest Gas Holdings, Inc. (0001692115) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1692115/000119312526485260/0001193125-26-485260-index.htm) |
-| 12-02 17:53 | 2 | SPXC | 8-K: 5.02 Executive/director change | 8-K - SPX Technologies, Inc. (0000088205) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/88205/000110465926133783/0001104659-26-133783-index.htm) |
-| 12-02 17:53 | 2 | FIVE | 8-K: 2.02 Earnings results | 8-K - FIVE BELOW, INC (0001177609) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1177609/000117760926000083/0001177609-26-000083-index.htm) |
-| 12-02 17:53 | 2 | COKE | 8-K: 5.02 Executive/director change | 8-K - Coca-Cola Consolidated, Inc. (0000317540) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/317540/000162828026076724/0001628280-26-076724-index.htm) |
-| 12-02 17:53 | 2 | IRM | 8-K: 1.01 Material agreement | 8-K - IRON MOUNTAIN INC (0001020569) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1020569/000102056926000090/0001020569-26-000090-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
