@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-05 06:55 ET
+# Alerts — watcher run 2026-12-05 08:05 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -292,7 +292,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 09:12 | 2 | NTAP | Down 9.9% (premarket) | NTAP -9.9% at 162.00 vs 179.74 close (premarket, 09:10 ET) |  |
 | 12-02 09:12 | 2 | TTEK | Up 8.1% (premarket) | TTEK +8.1% at 39.70 vs 36.73 close (premarket, 08:05 ET) |  |
 | 12-02 09:12 | 2 | M | 8-K: 2.02 Earnings results | 8-K - Macy's, Inc. (0000794367) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/0001628280-26-076604-index.htm) |
-| 12-02 06:58 | 2 | HAL | 8-K: 5.02 Executive/director change | 8-K - HALLIBURTON CO (0000045012) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/45012/000004501226000077/0000045012-26-000077-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
