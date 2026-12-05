@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-05 13:10 ET
+# Alerts — watcher run 2026-12-05 14:25 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -279,9 +279,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 17:53 | 2 | COKE | 8-K: 5.02 Executive/director change | 8-K - Coca-Cola Consolidated, Inc. (0000317540) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/317540/000162828026076724/0001628280-26-076724-index.htm) |
 | 12-02 17:53 | 2 | IRM | 8-K: 1.01 Material agreement | 8-K - IRON MOUNTAIN INC (0001020569) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1020569/000102056926000090/0001020569-26-000090-index.htm) |
 | 12-02 15:49 | 2 | M | Down 15.0% (regular) | M -15.0% at 21.06 vs 24.78 close (regular, 15:50 ET) |  |
-| 12-02 13:38 | 2 | ARE | Down 10.1% (regular) | ARE -10.1% at 39.51 vs 43.95 close (regular, 13:35 ET) |  |
-| 12-02 13:38 | 2 | SWKS | Down 10.4% (regular) | SWKS -10.4% at 75.60 vs 84.35 close (regular, 13:39 ET) |  |
-| 12-02 13:38 | 2 | GLW | 8-K: 5.02 Executive/director change | 8-K - CORNING INC /NY (0000024741) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/24741/000120677426000621/0001206774-26-000621-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
