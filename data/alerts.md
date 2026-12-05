@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-05 15:19 ET
+# Alerts — watcher run 2026-12-05 16:14 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -278,7 +278,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 17:53 | 2 | FIVE | 8-K: 2.02 Earnings results | 8-K - FIVE BELOW, INC (0001177609) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1177609/000117760926000083/0001177609-26-000083-index.htm) |
 | 12-02 17:53 | 2 | COKE | 8-K: 5.02 Executive/director change | 8-K - Coca-Cola Consolidated, Inc. (0000317540) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/317540/000162828026076724/0001628280-26-076724-index.htm) |
 | 12-02 17:53 | 2 | IRM | 8-K: 1.01 Material agreement | 8-K - IRON MOUNTAIN INC (0001020569) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1020569/000102056926000090/0001020569-26-000090-index.htm) |
-| 12-02 15:49 | 2 | M | Down 15.0% (regular) | M -15.0% at 21.06 vs 24.78 close (regular, 15:50 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
