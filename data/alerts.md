@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-05 08:05 ET
+# Alerts — watcher run 2026-12-05 09:14 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -289,9 +289,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-02 11:37 | 2 | TECH | 8-K: 1.02 Agreement terminated; 2.01 Acquisition/disposition completed; 3.01 Delisting notice; 5.01 Change in control; 5.02 Executive/director change | 8-K - BIO-TECHNE Corp (0000842023) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/842023/000114036126046493/0001140361-26-046493-index.htm) |
 | 12-02 11:37 | 2 | AES | 8-K: 2.01 Acquisition/disposition completed; 3.01 Delisting notice; 5.01 Change in control; 5.02 Executive/director change | 8-K - AES CORP (0000874761) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/874761/000114036126046489/0001140361-26-046489-index.htm) |
 | 12-02 11:37 | 2 | CSL | 8-K: 5.02 Executive/director change | 8-K - CARLISLE COMPANIES INC (0000790051) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/790051/000079005126000059/0000790051-26-000059-index.htm) |
-| 12-02 09:12 | 2 | NTAP | Down 9.9% (premarket) | NTAP -9.9% at 162.00 vs 179.74 close (premarket, 09:10 ET) |  |
-| 12-02 09:12 | 2 | TTEK | Up 8.1% (premarket) | TTEK +8.1% at 39.70 vs 36.73 close (premarket, 08:05 ET) |  |
-| 12-02 09:12 | 2 | M | 8-K: 2.02 Earnings results | 8-K - Macy's, Inc. (0000794367) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/794367/000162828026076604/0001628280-26-076604-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -301,7 +298,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 10:34 | 2 | — | Policy/trade | Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters | [link](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5) |
 | 12-04 10:34 | 2 | — | Inflation/jobs | Our top 10 things to watch in the stock market Friday | [link](https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html) |
 | 12-04 05:41 | 2 | — | Fed/rates | Treasury yields move lower as investors await jobs data | [link](https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html) |
-| 12-02 09:12 | 2 | — | Inflation/jobs | Private companies added 76,000 jobs in November, close to expectations | [link](https://www.cnbc.com/2026/12/02/private-companies-added-76000-jobs-in-november-close-to-expectations.html) |
 
 ## Watcher health
 
