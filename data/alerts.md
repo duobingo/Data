@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-06 12:30 ET
+# Alerts — watcher run 2026-12-06 13:27 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -104,17 +104,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-03 15:36 | 1 | TSLA | Deal | How Many SpaceX Shares Could Tesla Investors Get in a Merger? | [link](https://finnhub.io/api/news?id=23f7cb9eccf0d53d4171275ed0fd632fb5ef88295e7a4be0320c5d7791b312ca) |
 | 12-03 15:36 | 2 | GS | Analyst | Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment” | [link](https://finnhub.io/api/news?id=275b8d08e1529b139517207d850e5ab7909448ff2414102afb0c5d223aa67e01) |
 | 12-03 15:36 | 2 | MU | Analyst | Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment” | [link](https://finnhub.io/api/news?id=275b8d08e1529b139517207d850e5ab7909448ff2414102afb0c5d223aa67e01) |
-| 12-03 13:26 | 1 | CRM | Down 6.8% (regular) | CRM -6.8% at 179.20 vs 192.37 close (regular, 13:25 ET) |  |
-| 12-03 13:26 | 1 | ACN | Up 5.3% (regular) | ACN +5.3% at 247.81 vs 235.43 close (regular, 13:25 ET) |  |
-| 12-03 13:26 | 1 | LRCX | Up 5.6% (regular) | LRCX +5.6% at 210.24 vs 199.11 close (regular, 13:25 ET) |  |
-| 12-03 13:26 | 1 | KLAC | Up 4.8% (regular) | KLAC +4.8% at 154.00 vs 146.96 close (regular, 13:25 ET) |  |
-| 12-03 13:26 | 1 | CRWD | Up 15.3% (regular) | CRWD +15.3% at 275.91 vs 239.25 close (regular, 13:25 ET) |  |
-| 12-03 13:26 | 1 | COIN | Down 10.0% (regular) | COIN -10.0% at 97.24 vs 108.10 close (regular, 13:25 ET) |  |
-| 12-03 13:26 | 1 | APP | Down 4.3% (regular) | APP -4.3% at 404.17 vs 422.37 close (regular, 13:25 ET) |  |
-| 12-03 13:26 | 1 | IONQ | Up 18.6% (regular) | IONQ +18.6% at 34.15 vs 28.79 close (regular, 13:25 ET) |  |
-| 12-03 13:26 | 1 | GOOGL | Financing/distress | Alphabet (GOOGL): Initiating 6.25% Convertible Preferred for Yield and Equity Upside | [link](https://finnhub.io/api/news?id=ff292807a81967c60a5504943f8f8133ea130686549062d2df4c3a28d0ec95f6) |
-| 12-03 13:26 | 2 | MU | Analyst | SK hynix Soars 8% as IDC Sees Memory Shortage Through 2027, Goldman Upgrades Micron | [link](https://finnhub.io/api/news?id=e1102a1c4367b7d16cadcd04a8ad64b55f125c8b0497fb80ce8e3b18b56b8a60) |
-| 12-03 13:26 | 2 | MU | Analyst | Micron Stocks Rise 3.74% After Goldman Sachs Upgrade to Buy | [link](https://finnhub.io/api/news?id=5f2fbf156671bca67850b0c792a0c4117a323c8cb7b4def7de0f621593a0c19b) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -197,11 +186,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-03 15:36 | 2 | HRL | Down 11.9% (regular) | HRL -11.9% at 19.43 vs 22.07 close (regular, 15:35 ET) |  |
 | 12-03 15:36 | 2 | CRS | Up 8.1% (regular) | CRS +8.1% at 321.33 vs 297.29 close (regular, 15:35 ET) |  |
 | 12-03 15:36 | 2 | QLYS | Up 15.9% (regular) | QLYS +15.9% at 244.75 vs 211.24 close (regular, 15:35 ET) |  |
-| 12-03 13:26 | 2 | OKTA | Up 11.6% (regular) | OKTA +11.6% at 234.74 vs 210.34 close (regular, 13:25 ET) |  |
-| 12-03 13:26 | 2 | CVLT | Up 8.4% (regular) | CVLT +8.4% at 175.96 vs 162.29 close (regular, 13:25 ET) |  |
-| 12-03 13:26 | 2 | ENTG | Up 9.0% (regular) | ENTG +9.0% at 167.48 vs 153.67 close (regular, 13:25 ET) |  |
-| 12-03 13:26 | 2 | LSCC | Up 16.8% (regular) | LSCC +16.8% at 142.35 vs 121.92 close (regular, 13:25 ET) |  |
-| 12-03 13:26 | 2 | SAIC | Up 13.4% (regular) | SAIC +13.4% at 170.18 vs 150.01 close (regular, 13:25 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
