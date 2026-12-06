@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-06 15:33 ET
+# Alerts — watcher run 2026-12-06 16:31 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -94,16 +94,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-03 17:24 | 1 | MRK | Deal | Merck (MRK) Completes $11.3 Billion Acquisition Of Bio Techne | [link](https://finnhub.io/api/news?id=bc60b044e2304a8649c7e5740df1b15513edb716f69f99eafbe1654831d4ef8a) |
 | 12-03 17:24 | 1 | DIS | 8-K: 5.02 Executive/director change | 8-K/A - Walt Disney Co (0001744489) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000074/0001744489-26-000074-index.htm) |
 | 12-03 17:24 | 1 | DIS | 8-K: 5.02 Executive/director change | 8-K - Walt Disney Co (0001744489) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/0001744489-26-000073-index.htm) |
-| 12-03 15:36 | 1 | CRM | Down 5.7% (regular) | CRM -5.7% at 181.38 vs 192.37 close (regular, 15:35 ET) |  |
-| 12-03 15:36 | 1 | IBM | Up 9.7% (regular) | IBM +9.7% at 277.23 vs 252.66 close (regular, 15:35 ET) |  |
-| 12-03 15:36 | 1 | MU | Up 5.5% (regular) | MU +5.5% at 759.38 vs 719.51 close (regular, 15:35 ET) |  |
-| 12-03 15:36 | 1 | PANW | Up 14.9% (regular) | PANW +14.9% at 465.05 vs 404.58 close (regular, 15:35 ET) |  |
-| 12-03 15:36 | 1 | NVDA | Leadership, Legal/regulatory | Update: Nvidia CEO Jensen Huang Tells Senate Committee Alice Huang Affair Continued Despite US Megaspeed Probe, No-Sell Designation | [link](https://finnhub.io/api/news?id=553806f00c52caacffb9446fd0bb50a638c07eb6bc802927aaab58f1907fe1d6) |
-| 12-03 15:36 | 1 | NVDA | Leadership | Nvidia CEO Huang Faced a Grilling Over His Affair With a Suspected Chinese Spy. The Stock Dropped. | [link](https://finnhub.io/api/news?id=42c91426eb06e0c9270df7325ca09ae325b7961be19a1c1554fb90a6808ee123) |
-| 12-03 15:36 | 1 | TSLA | Deal | Tesla and SpaceX Reportedly Aim to Announce Historic Merger Before Christmas. The Stocks Are Behaving Differently. | [link](https://finnhub.io/api/news?id=3025b783544d204fefb72d1a81df0eedf1b2731a6afa0891f35d51e3e192cd3b) |
-| 12-03 15:36 | 1 | TSLA | Deal | How Many SpaceX Shares Could Tesla Investors Get in a Merger? | [link](https://finnhub.io/api/news?id=23f7cb9eccf0d53d4171275ed0fd632fb5ef88295e7a4be0320c5d7791b312ca) |
-| 12-03 15:36 | 2 | GS | Analyst | Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment” | [link](https://finnhub.io/api/news?id=275b8d08e1529b139517207d850e5ab7909448ff2414102afb0c5d223aa67e01) |
-| 12-03 15:36 | 2 | MU | Analyst | Micron Soars 5% on Goldman Upgrade: Analyst Sees Demand Holding “Despite a Reversal in Investor Sentiment” | [link](https://finnhub.io/api/news?id=275b8d08e1529b139517207d850e5ab7909448ff2414102afb0c5d223aa67e01) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -181,11 +171,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-03 17:24 | 2 | ULTA | 8-K: 2.02 Earnings results | 8-K - Ulta Beauty, Inc. (0001403568) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/0001104659-26-134325-index.htm) |
 | 12-03 17:24 | 2 | DOCU | 8-K: 2.02 Earnings results | 8-K - DOCUSIGN, INC. (0001261333) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/0001261333-26-000108-index.htm) |
 | 12-03 17:24 | 2 | VEEV | 8-K: 2.02 Earnings results | 8-K - VEEVA SYSTEMS INC (0001393052) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/0001393052-26-000046-index.htm) |
-| 12-03 15:36 | 2 | DXCM | Down 16.0% (regular) | DXCM -16.0% at 71.51 vs 85.09 close (regular, 15:35 ET) |  |
-| 12-03 15:36 | 2 | FFIV | Up 18.7% (regular) | FFIV +18.7% at 393.82 vs 331.72 close (regular, 15:37 ET) |  |
-| 12-03 15:36 | 2 | HRL | Down 11.9% (regular) | HRL -11.9% at 19.43 vs 22.07 close (regular, 15:35 ET) |  |
-| 12-03 15:36 | 2 | CRS | Up 8.1% (regular) | CRS +8.1% at 321.33 vs 297.29 close (regular, 15:35 ET) |  |
-| 12-03 15:36 | 2 | QLYS | Up 15.9% (regular) | QLYS +15.9% at 244.75 vs 211.24 close (regular, 15:35 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
