@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-06 04:24 ET
+# Alerts — watcher run 2026-12-06 05:23 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-06 05:23 | 1 | TSLA | Deal | SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do? | [link](https://finnhub.io/api/news?id=a7d9d3689e24b825dec91deda5e74dc1aa55cb55be75a416c105faf4923de57e) |
 | 12-04 16:56 | 1 | MRK | 8-K: 5.02 Executive/director change | 8-K - Merck & Co., Inc. (0000310158) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/0000310158-26-000257-index.htm) |
 | 12-04 15:56 | 1 | QCOM | Down 4.1% (regular) | QCOM -4.1% at 162.09 vs 169.03 close (regular, 15:55 ET) |  |
 | 12-04 15:56 | 1 | TXN | Down 4.4% (regular) | TXN -4.4% at 281.70 vs 294.63 close (regular, 15:55 ET) |  |
