@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-05 19:08 ET
+# Alerts — watcher run 2026-12-05 20:45 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -149,10 +149,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-03 06:11 | 1 | HOOD | Down 8.7% (premarket) | HOOD -8.7% at 68.86 vs 75.42 close (premarket, 06:10 ET) |  |
 | 12-03 06:11 | 1 | COIN | Down 13.0% (premarket) | COIN -13.0% at 94.07 vs 108.10 close (premarket, 06:10 ET) |  |
 | 12-03 06:11 | 1 | IONQ | Up 8.4% (premarket) | IONQ +8.4% at 31.20 vs 28.79 close (premarket, 06:10 ET) |  |
-| 12-02 20:03 | 1 | NVDA | Legal/regulatory | China's Tech Giants Rethink Billions in Nvidia Spending After New US Export Curbs | [link](https://finnhub.io/api/news?id=ddd30ea3a09d89688fa400a798e55d6349a987d023ad37df6bbb61b6f9b7ec9e) |
-| 12-02 20:03 | 1 | TSLA | Deal | SpaceX and Tesla Could Announce a Merger Soon. Here’s What I’m Doing With SpaceX's Stock. | [link](https://finnhub.io/api/news?id=d20006584d9219572ed2d314a6ea22b1d2fd738ad0fe3fa1bb4d27432276fbb0) |
-| 12-02 20:03 | 1 | SNOW | Guidance | Snowflake (NYSE:SNOW) Posts Accelerating Product Revenue and Raises Guidance Despite EPS Miss | [link](https://finnhub.io/api/news?id=288273ba1a0299c7894cdbcbbee43db86e3797d2190b87c25ed6e3f54a834937) |
-| 12-02 20:03 | 1 | SNOW | Leadership | Snowflake Inc. Announces CFO Succession | [link](https://finnhub.io/api/news?id=195c6133b55f4b679ad4cabe8544c60ca087184a4c873a916698c81f457f0e7d) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
