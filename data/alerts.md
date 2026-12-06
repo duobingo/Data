@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-06 16:31 ET
+# Alerts — watcher run 2026-12-06 17:30 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -89,11 +89,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 04:42 | 1 | FIX | Down 4.3% (premarket) | FIX -4.3% at 1197.49 vs 1250.67 close (premarket, 04:19 ET) |  |
 | 12-04 04:42 | 1 | OKLO | Down 4.9% (premarket) | OKLO -4.9% at 21.60 vs 22.72 close (premarket, 04:35 ET) |  |
 | 12-04 01:44 | 1 | COIN | Deal | Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day | [link](https://finnhub.io/api/news?id=3c6056ff98a60bee8dd9265428549d088ffe1c428395263efe3cb7c9be0fdfb7) |
-| 12-03 17:24 | 1 | TSLA | Deal | Tesla Chair on SpaceX merger talks: ‘We have not yet reached agreement’ | [link](https://finnhub.io/api/news?id=20ff35261536f65f30b8ca81bd6b1fbac5bafad26cdec6d740cb86d218cac706) |
-| 12-03 17:24 | 1 | TSLA | Deal | No Deal Yet, But a Tesla-SpaceX Merger Looks Oh So Close | [link](https://finnhub.io/api/news?id=21cbbe0acc966131fe55b03c86bebfdbc406598e2563d49912ee1546823b8f99) |
-| 12-03 17:24 | 1 | MRK | Deal | Merck (MRK) Completes $11.3 Billion Acquisition Of Bio Techne | [link](https://finnhub.io/api/news?id=bc60b044e2304a8649c7e5740df1b15513edb716f69f99eafbe1654831d4ef8a) |
-| 12-03 17:24 | 1 | DIS | 8-K: 5.02 Executive/director change | 8-K/A - Walt Disney Co (0001744489) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000074/0001744489-26-000074-index.htm) |
-| 12-03 17:24 | 1 | DIS | 8-K: 5.02 Executive/director change | 8-K - Walt Disney Co (0001744489) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1744489/000174448926000073/0001744489-26-000073-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -159,18 +154,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 04:42 | 2 | SMTC | Down 8.6% (premarket) | SMTC -8.6% at 103.63 vs 113.37 close (premarket, 04:20 ET) |  |
 | 12-03 19:14 | 2 | GWRE | Down 12.1% (after-hours) | GWRE -12.1% at 132.80 vs 151.10 close (after-hours, 19:10 ET) |  |
 | 12-03 19:14 | 2 | PATH | Down 12.5% (after-hours) | PATH -12.5% at 9.98 vs 11.41 close (after-hours, 19:10 ET) |  |
-| 12-03 17:24 | 2 | VEEV | Down 9.0% (after-hours) | VEEV -9.0% at 243.50 vs 267.48 close (after-hours, 17:20 ET) |  |
-| 12-03 17:24 | 2 | GWRE | Down 11.6% (after-hours) | GWRE -11.6% at 133.50 vs 151.10 close (after-hours, 17:20 ET) |  |
-| 12-03 17:24 | 2 | PATH | Down 10.2% (after-hours) | PATH -10.2% at 10.25 vs 11.41 close (after-hours, 17:20 ET) |  |
-| 12-03 17:24 | 2 | BRO | 8-K: 5.02 Executive/director change | 8-K - BROWN & BROWN, INC. (0000079282) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/79282/000119312526487151/0001193125-26-487151-index.htm) |
-| 12-03 17:24 | 2 | COO | 8-K: 2.02 Earnings results | 8-K - COOPER COMPANIES, INC. (0000711404) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/711404/000162828026077124/0001628280-26-077124-index.htm) |
-| 12-03 17:24 | 2 | PATH | 8-K: 2.02 Earnings results | 8-K - UiPath, Inc. (0001734722) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1734722/000173472226000053/0001734722-26-000053-index.htm) |
-| 12-03 17:24 | 2 | ATR | 8-K: 5.02 Executive/director change | 8-K - APTARGROUP, INC. (0000896622) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/896622/000110465926134328/0001104659-26-134328-index.htm) |
-| 12-03 17:24 | 2 | GWRE | 8-K: 2.02 Earnings results | 8-K - Guidewire Software, Inc. (0001528396) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1528396/000152839626000080/0001528396-26-000080-index.htm) |
-| 12-03 17:24 | 2 | CTAS | 8-K: 5.02 Executive/director change | 8-K - CINTAS CORP (0000723254) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/723254/000095010326018810/0000950103-26-018810-index.htm) |
-| 12-03 17:24 | 2 | ULTA | 8-K: 2.02 Earnings results | 8-K - Ulta Beauty, Inc. (0001403568) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1403568/000110465926134325/0001104659-26-134325-index.htm) |
-| 12-03 17:24 | 2 | DOCU | 8-K: 2.02 Earnings results | 8-K - DOCUSIGN, INC. (0001261333) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1261333/000126133326000108/0001261333-26-000108-index.htm) |
-| 12-03 17:24 | 2 | VEEV | 8-K: 2.02 Earnings results | 8-K - VEEVA SYSTEMS INC (0001393052) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1393052/000139305226000046/0001393052-26-000046-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
