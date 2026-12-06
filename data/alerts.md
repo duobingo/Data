@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-06 05:23 ET
+# Alerts — watcher run 2026-12-06 06:18 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -142,14 +142,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-03 08:33 | 1 | NVO | FDA/trial | Novo Nordisk A/S Announces FDA Approval of Ozempic Pill 25 mg Dose | [link](https://finnhub.io/api/news?id=4d72726eb9e389497e9a537544a0c5e5d9ca1f2adb79b56b7b6ed6a9b530993b) |
 | 12-03 08:33 | 1 | AXP | 8-K: 5.02 Executive/director change | 8-K - AMERICAN EXPRESS CO (0000004962) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/4962/000000496226000443/0000004962-26-000443-index.htm) |
 | 12-03 08:33 | 2 | MCK | 8-K: 1.01 Material agreement | 8-K - MCKESSON CORP (0000927653) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/0000927653-26-000295-index.htm) |
-| 12-03 06:11 | 1 | CRM | Down 10.3% (premarket) | CRM -10.3% at 172.65 vs 192.37 close (premarket, 06:10 ET) |  |
-| 12-03 06:11 | 1 | IBM | Up 5.3% (premarket) | IBM +5.3% at 266.00 vs 252.66 close (premarket, 06:05 ET) |  |
-| 12-03 06:11 | 1 | PANW | Up 8.6% (premarket) | PANW +8.6% at 439.26 vs 404.58 close (premarket, 06:10 ET) |  |
-| 12-03 06:11 | 1 | CRWD | Up 7.2% (premarket) | CRWD +7.2% at 256.50 vs 239.25 close (premarket, 06:10 ET) |  |
-| 12-03 06:11 | 1 | SNOW | Up 7.2% (premarket) | SNOW +7.2% at 320.22 vs 298.75 close (premarket, 06:05 ET) |  |
-| 12-03 06:11 | 1 | HOOD | Down 8.7% (premarket) | HOOD -8.7% at 68.86 vs 75.42 close (premarket, 06:10 ET) |  |
-| 12-03 06:11 | 1 | COIN | Down 13.0% (premarket) | COIN -13.0% at 94.07 vs 108.10 close (premarket, 06:10 ET) |  |
-| 12-03 06:11 | 1 | IONQ | Up 8.4% (premarket) | IONQ +8.4% at 31.20 vs 28.79 close (premarket, 06:10 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -261,9 +253,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-03 08:33 | 2 | PVH | 8-K: 2.02 Earnings results | 8-K - PVH CORP. /DE/ (0000078239) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/78239/000007823926000063/0000078239-26-000063-index.htm) |
 | 12-03 08:33 | 2 | SAIC | 8-K: 2.02 Earnings results | 8-K - Science Applications International Corp (0001571123) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/0001571123-26-000154-index.htm) |
 | 12-03 08:33 | 2 | DG | 8-K: 2.02 Earnings results; 5.02 Executive/director change | 8-K - DOLLAR GENERAL CORP (0000029534) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/0001104659-26-134075-index.htm) |
-| 12-03 06:11 | 2 | FIVE | Up 8.8% (premarket) | FIVE +8.8% at 225.60 vs 207.26 close (premarket, 05:25 ET) |  |
-| 12-03 06:11 | 2 | LSCC | Up 9.8% (premarket) | LSCC +9.8% at 133.82 vs 121.92 close (premarket, 06:05 ET) |  |
-| 12-03 06:11 | 2 | RMBS | Up 9.8% (premarket) | RMBS +9.8% at 86.00 vs 78.31 close (premarket, 06:10 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
