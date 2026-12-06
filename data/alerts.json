@@ -7437,8 +7437,23 @@
    "url": "https://finnhub.io/api/news?id=1d032e177660b316a0cab862ad4184a9bfad117caae078ae996829ec4a45eae2",
    "published": "2026-12-06 08:45",
    "first_seen": "2026-12-06T09:30-05:00"
+  },
+  {
+   "id": "8dbfd03293fce655",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "sector": "Information Technology",
+   "severity": 1,
+   "category": "Leadership",
+   "title": "NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=50d4a7cd374cb22bca98b805651f19339082eaa659ef9d256439d517649b53fa",
+   "published": "2026-12-06 10:51",
+   "first_seen": "2026-12-06T11:29-05:00"
   }
  ],
- "last_run": "2026-12-06T10:29-05:00",
+ "last_run": "2026-12-06T11:29-05:00",
  "errors": []
 }
