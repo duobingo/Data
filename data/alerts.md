@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-06 08:31 ET
+# Alerts — watcher run 2026-12-06 09:30 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-06 09:30 | 1 | ARM | Financing/distress | Arm Holdings Gets Hit by a Short Seller. Here's What I'm Doing With My Arm Stock | [link](https://finnhub.io/api/news?id=1d032e177660b316a0cab862ad4184a9bfad117caae078ae996829ec4a45eae2) |
 | 12-06 05:23 | 1 | TSLA | Deal | SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do? | [link](https://finnhub.io/api/news?id=a7d9d3689e24b825dec91deda5e74dc1aa55cb55be75a416c105faf4923de57e) |
 | 12-04 16:56 | 1 | MRK | 8-K: 5.02 Executive/director change | 8-K - Merck & Co., Inc. (0000310158) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/0000310158-26-000257-index.htm) |
 | 12-04 15:56 | 1 | QCOM | Down 4.1% (regular) | QCOM -4.1% at 162.09 vs 169.03 close (regular, 15:55 ET) |  |
@@ -134,14 +135,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-03 11:11 | 1 | NVDA | Legal/regulatory | Jensen Huang Promises to Be “a Better CEO the Second Time Around.” A DOJ Subpoena Keeps Nvidia’s Discount in Place | [link](https://finnhub.io/api/news?id=83e896210fb259920b8105e5f42d3d46b71ab543c443c177231596a05b6a51f6) |
 | 12-03 11:11 | 1 | TSLA | Deal | Cathie Wood Sells $3.4 Million of Tesla and Buys $3.4 Million of SpaceX as Musk’s Two Companies Weigh a Merger | [link](https://finnhub.io/api/news?id=07d7ed95560c33b2fd4302424f18848b5a8cd5b7927efe1047317b0e80b3eeb2) |
 | 12-03 11:11 | 1 | BFLY | 8-K: 5.02 Executive/director change | 8-K - Butterfly Network, Inc. (0001804176) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1804176/000180417626000046/0001804176-26-000046-index.htm) |
-| 12-03 08:33 | 1 | CSCO | Up 4.8% (premarket) | CSCO +4.8% at 106.35 vs 101.44 close (premarket, 08:30 ET) |  |
-| 12-03 08:33 | 1 | COIN | Down 10.9% (premarket) | COIN -10.9% at 96.31 vs 108.10 close (premarket, 08:30 ET) |  |
-| 12-03 08:33 | 2 | AAPL | Analyst | Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats | [link](https://finnhub.io/api/news?id=4d4c81007b531bfca8ac22c4287b9399f41248fb742b5cacac32b724800df629) |
-| 12-03 08:33 | 2 | GOOGL | Analyst | Cybersecurity Stocks Surge As Apple, Google And Other Tech Giants Back Encryption Upgrades Amid AI Threats | [link](https://finnhub.io/api/news?id=4d4c81007b531bfca8ac22c4287b9399f41248fb742b5cacac32b724800df629) |
-| 12-03 08:33 | 1 | CRM | Guidance | Salesforce raises full-year revenue outlook after strong Q3 growth | [link](https://finnhub.io/api/news?id=474aad4452fb6b7dad3d653819d5846218738c62c012a8b57a13bbb54eaed84d) |
-| 12-03 08:33 | 1 | NVO | FDA/trial | Novo Nordisk A/S Announces FDA Approval of Ozempic Pill 25 mg Dose | [link](https://finnhub.io/api/news?id=4d72726eb9e389497e9a537544a0c5e5d9ca1f2adb79b56b7b6ed6a9b530993b) |
-| 12-03 08:33 | 1 | AXP | 8-K: 5.02 Executive/director change | 8-K - AMERICAN EXPRESS CO (0000004962) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/4962/000000496226000443/0000004962-26-000443-index.htm) |
-| 12-03 08:33 | 2 | MCK | 8-K: 1.01 Material agreement | 8-K - MCKESSON CORP (0000927653) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/927653/000092765326000295/0000927653-26-000295-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -244,15 +237,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-03 11:11 | 2 | LSCC | Up 26.9% (regular) | LSCC +26.9% at 154.74 vs 121.92 close (regular, 11:10 ET) |  |
 | 12-03 11:11 | 2 | QLYS | Up 13.9% (regular) | QLYS +13.9% at 240.50 vs 211.24 close (regular, 11:10 ET) |  |
 | 12-03 11:11 | 2 | SAIC | Up 17.0% (regular) | SAIC +17.0% at 175.45 vs 150.01 close (regular, 11:10 ET) |  |
-| 12-03 08:33 | 2 | DXCM | Down 12.3% (premarket) | DXCM -12.3% at 74.66 vs 85.09 close (premarket, 08:30 ET) |  |
-| 12-03 08:33 | 2 | FFIV | Up 8.5% (premarket) | FFIV +8.5% at 360.00 vs 331.72 close (premarket, 08:25 ET) |  |
-| 12-03 08:33 | 2 | CNM | Up 13.0% (premarket) | CNM +13.0% at 48.41 vs 42.84 close (premarket, 07:30 ET) |  |
-| 12-03 08:33 | 2 | CNM | 8-K: 1.01 Material agreement | 8-K - Core & Main, Inc. (0001856525) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1856525/000119312526485974/0001193125-26-485974-index.htm) |
-| 12-03 08:33 | 2 | HSY | 8-K: 1.01 Material agreement | 8-K - HERSHEY CO (0000047111) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/47111/000162828026076897/0001628280-26-076897-index.htm) |
-| 12-03 08:33 | 2 | KR | 8-K: 2.02 Earnings results | 8-K - KROGER CO (0000056873) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/56873/000110465926134087/0001104659-26-134087-index.htm) |
-| 12-03 08:33 | 2 | PVH | 8-K: 2.02 Earnings results | 8-K - PVH CORP. /DE/ (0000078239) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/78239/000007823926000063/0000078239-26-000063-index.htm) |
-| 12-03 08:33 | 2 | SAIC | 8-K: 2.02 Earnings results | 8-K - Science Applications International Corp (0001571123) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1571123/000157112326000154/0001571123-26-000154-index.htm) |
-| 12-03 08:33 | 2 | DG | 8-K: 2.02 Earnings results; 5.02 Executive/director change | 8-K - DOLLAR GENERAL CORP (0000029534) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/29534/000110465926134075/0001104659-26-134075-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 

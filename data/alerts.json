@@ -7422,8 +7422,23 @@
    "url": "https://finnhub.io/api/news?id=a7d9d3689e24b825dec91deda5e74dc1aa55cb55be75a416c105faf4923de57e",
    "published": "2026-12-06 04:35",
    "first_seen": "2026-12-06T05:23-05:00"
+  },
+  {
+   "id": "9fe301d4f013b37c",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "ARM",
+   "name": "",
+   "sector": "",
+   "severity": 1,
+   "category": "Financing/distress",
+   "title": "Arm Holdings Gets Hit by a Short Seller. Here's What I'm Doing With My Arm Stock",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1d032e177660b316a0cab862ad4184a9bfad117caae078ae996829ec4a45eae2",
+   "published": "2026-12-06 08:45",
+   "first_seen": "2026-12-06T09:30-05:00"
   }
  ],
- "last_run": "2026-12-06T08:31-05:00",
+ "last_run": "2026-12-06T09:30-05:00",
  "errors": []
 }
