@@ -1,5 +1,5 @@
-# Short-term scan — 2026-12-04 17:01 ET
-Universe: S&P 500 + S&P 400 (903 names, 906 priced). Filters: price ≥ $10, avg daily dollar volume ≥ $20M, no semiconductors, no names from the tracked list. These are candidates; check news, catalysts and the trading rules before proposing a trade.
+# Short-term scan — 2026-12-06 17:16 ET
+Universe: S&P 500 + S&P 400 (903 names, 905 priced). Filters: price ≥ $10, avg daily dollar volume ≥ $20M, no semiconductors, no names from the tracked list. These are candidates; check news, catalysts and the trading rules before proposing a trade.
 
 ## Market regime
 - **RISK-OFF** · SPY 728.08 (-3.42% vs 50-day, -0.89% vs 200-day) · VIX 21.67
@@ -24,11 +24,11 @@ Universe: S&P 500 + S&P 400 (903 names, 906 priced). Filters: price ≥ $10, avg
 | Ticker | Company | Insiders | Total bought | Avg insider price | Close | vs insider price % | Last buy | Who |
 |---|---|---|---|---|---|---|---|---|
 | IESC | IES Holdings · Industrials | 3 | $1.2M | 174.84 | 193.52 | 10.70 | 2026-11-30 | Fouts John Louis (Director); Gendell David B. (Director); Simmes Matthew J (President and CEO) |
-| BG | Bunge Global · Consumer Staples | 2 | $1.1M | 90.66 | 91.01 | 0.40 | 2026-11-25 | Mahoney Christopher (Director); Zenuk Mark N (Director) |
-| COHR | Coherent Corp. · Information Technology | 1 | $52.1M | 197.88 | 244.30 | 23.50 | 2026-11-25 | Pagliuca Stephen G (Director) |
-| WMB | Williams Companies · Energy | 1 | $1.6M | 65.01 | 73.10 | 12.40 | 2026-11-24 | Turner Robb E (Director) |
+| BG | Bunge Global · Consumer Staples | 2 | $671.8K | 89.57 | 91.01 | 1.60 | 2026-11-25 | Mahoney Christopher (Director); Zenuk Mark N (Director) |
+| COHR | Coherent Corp. · Information Technology | 1 | $36.9M | 203.43 | 244.30 | 20.10 | 2026-11-25 | Pagliuca Stephen G (Director) |
+| WMB | Williams Companies · Energy | 1 | $978.6K | 65.24 | 73.10 | 12.00 | 2026-11-24 | Turner Robb E (Director) |
 | NLY | Annaly Capital Management · Financials | 1 | $875.0K | 17.5 | 17.73 | 1.30 | 2026-11-30 | Wede Scott (Director) |
-| SKYD | Skydance · Communication Services | 1 | $751.1K | 6.36 | 6.41 | 0.80 | 2026-11-25 | Cardinale Gerald J. (Director) |
+| HSIC | Henry Schein · Health Care | 1 | $833.1K | 83.31 | 84.75 | 1.70 | 2026-12-03 | Daniel William K (Director) |
 
 Insider history builds up over the first two weeks of runs.
 
@@ -65,19 +65,19 @@ How to use: for each loser, find the reason. If it's fear, a sector selloff or a
 | TTMI | TTM Technologies · Information Technology | -10.96 | -5.74 | 0.74 | -10.83 | -70.80 | 43.3 | -47.61 |  |
 | FN | Fabrinet · Information Technology | -10.47 | -5.49 | 0.68 | -5.42 | -56.90 | 47.4 | -36.14 |  |
 | VICR | Vicor Corporation · Industrials | -10.34 | -6.38 | 0.83 | -11.52 | -63.20 | 42.8 | -37.78 |  |
-| SITM | SiTime · Information Technology | -10.2 | -6.67 | 1.12 | 5.22 | -52.90 | 46.8 | -23.17 | Semi |
 | WHR | Whirlpool Corporation · Consumer Discretionary | -10.04 | -3.99 | 1.71 | -25.36 | -74.30 | 36.7 | -41.47 |  |
-| COHR | Coherent Corp. · Information Technology | -9.53 | -8.99 | 1.05 | 25.22 | -44.50 | 53.2 | -17.73 |  |
-| ORCL | Oracle Corporation · Information Technology | -9.44 | -5.77 | 1.61 | -21.18 | -61.00 | 35.2 | -35.39 | Tracked |
+| COHR | Coherent Corp. · Information Technology | -9.53 | -8.99 | 1.11 | 25.22 | -44.50 | 53.2 | -17.73 |  |
+| ORCL | Oracle Corporation · Information Technology | -9.44 | -5.77 | 1.62 | -21.18 | -61.00 | 35.2 | -35.39 | Tracked |
 | ALGM | Allegro MicroSystems · Information Technology | -8.67 | -5.33 | 0.83 | -1.89 | -57.30 | 50.3 | -23.22 | Semi |
 | MTSI | MACOM Technology Solutions · Information Technology | -8.67 | -5.66 | 0.94 | -2.91 | -46.00 | 48.4 | -19.99 | Semi |
 | PATH | UiPath · Information Technology | -8.5 | -6.22 | 2.86 | -22.72 | -47.40 | 31.2 | -15.19 |  |
+| MPWR | Monolithic Power Systems · Information Technology | -8.12 | -5.36 | 0.94 | 6.24 | -21.80 | 51.5 | 0.15 | Semi |
 
 **Gainers**
 | Ticker | Company | Day % | Gap % | Vol × | 1m % | From 52w high % | RSI | vs 200-day % | Flags |
 |---|---|---|---|---|---|---|---|---|---|
-| DOCU | Docusign · Information Technology | 15.07 | 14.3 | 3.97 | 9.66 | -5.40 | 64.9 | 52.29 |  |
-| FTNT | Fortinet · Information Technology | 8.31 | 4.0 | 1.88 | 37.76 | -9.60 | 73.2 | 32.34 |  |
+| DOCU | Docusign · Information Technology | 15.07 | 14.3 | 3.98 | 9.66 | -5.40 | 64.9 | 52.29 |  |
+| FTNT | Fortinet · Information Technology | 8.31 | 4.0 | 1.93 | 37.76 | -9.60 | 73.2 | 32.34 |  |
 | AKAM | Akamai Technologies · Information Technology | 7.28 | 3.58 | 1.36 | 26.64 | -34.20 | 69.0 | -2.37 |  |
 | ULTA | Ulta Beauty · Consumer Discretionary | 5.88 | 2.33 | 2.46 | 2.00 | -5.70 | 62.9 | 22.60 |  |
 | F | Ford Motor Company · Consumer Discretionary | 5.83 | 2.03 | 1.69 | -5.45 | -32.60 | 50.3 | -8.76 |  |
@@ -89,4 +89,3 @@ How to use: for each loser, find the reason. If it's fear, a sector selloff or a
 
 ## Data quality
 - insider: index 2026-11-26: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261126.idx
-- insider: index 2026-12-04: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261204.idx
