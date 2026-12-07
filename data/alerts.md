@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 07:44 ET
+# Alerts — watcher run 2026-12-07 09:10 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 09:10 | 2 | NVDA | Deal | Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage) | [link](https://finnhub.io/api/news?id=0e9886401361f2a2ee2887e5ca909be2b6870eb1f9b0358485833df7798e345e) |
+| 12-07 09:10 | 2 | NVDA | Analyst | Nvidia leads chip stocks lower as Micron gets a downgrade | [link](https://finnhub.io/api/news?id=940a34afa3fa96849ef31443df52ab2080a0bbac491b1549ae0dbe67d1fb44b4) |
+| 12-07 09:10 | 1 | TSLA | Deal | Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger | [link](https://finnhub.io/api/news?id=8b8ee6a836f6247e3a5fab1af012b11a266a92cdf3d17876a597636d439e6baf) |
+| 12-07 09:10 | 1 | TSLA | Deal | SpaceX and Tesla end merger talks | [link](https://finnhub.io/api/news?id=d09d4edb1e39e8406eca55430cd47f8023c941ccbb3f91a225e99a52320f9c23) |
+| 12-07 09:10 | 1 | TSLA | Deal | Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage) | [link](https://finnhub.io/api/news?id=0e9886401361f2a2ee2887e5ca909be2b6870eb1f9b0358485833df7798e345e) |
+| 12-07 09:10 | 1 | TSLA | Deal | Winners and losers of the failed Tesla-SpaceX merger | [link](https://finnhub.io/api/news?id=95071afb62a8ab23e4cc7d9872577f43ae51f43e6e7ec270cf5acd8a4a654365) |
+| 12-07 09:10 | 1 | TSLA | Deal | Tesla, SpaceX call off merger discussions, regulatory filing says | [link](https://finnhub.io/api/news?id=dad148e882f7ccf3cf15434d0add8850c22a477d006996272a0561f7e1572bb3) |
+| 12-07 09:10 | 1 | TSLA | Deal | Tesla tumbles as Musk’s SpaceX merger plan falls apart | [link](https://finnhub.io/api/news?id=53c4276b3e73f19b51f9e5c1674d7c7b4e55be024c58feeb76ab1cb471089c96) |
+| 12-07 09:10 | 1 | TSLA | Deal | Tesla and SpaceX call off merger talks after failing to agree a price | [link](https://finnhub.io/api/news?id=e3eee9819d92bc8f185727815aaf5468fc25698a18ccf37e465f4c44b0265b29) |
 | 12-07 07:44 | 1 | NVDA | Down 5.6% (premarket) | NVDA -5.6% at 130.99 vs 138.81 close (premarket, 07:40 ET) |  |
 | 12-07 07:44 | 1 | TSLA | Down 7.8% (premarket) | TSLA -7.8% at 378.57 vs 410.65 close (premarket, 07:40 ET) |  |
 | 12-07 07:44 | 1 | AMD | Down 4.6% (premarket) | AMD -4.6% at 430.37 vs 451.14 close (premarket, 07:40 ET) |  |
@@ -86,12 +95,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 09:24 | 1 | ADI | Down 4.5% (premarket) | ADI -4.5% at 349.40 vs 365.89 close (premarket, 09:20 ET) |  |
 | 12-04 09:24 | 2 | RIVN | Analyst | Rivian’s R2 SUV Demand Drives Morgan Stanley Upgrade – Analyst Raises FY2027 R2 Delivery Estimate By 50% | [link](https://finnhub.io/api/news?id=e8069e13aa212c56bf18ae9a633aed3bd1f28ba2ca6ddb7b79f57abccb09be3c) |
 | 12-04 09:24 | 1 | ACHR | 8-K: 2.05 Restructuring/exit costs | 8-K - Archer Aviation Inc. (0001824502) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1824502/000182450226000092/0001824502-26-000092-index.htm) |
-| 12-04 07:54 | 2 | MU | Analyst | Micron Stock Gets Stunning Upgrade at Goldman Sachs | [link](https://finnhub.io/api/news?id=c1ab108c3fde1a3ee0ca9986d7fc773f4b67f89bb3b10e82ede03e7fffe2e0fc) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 09:10 | 2 | BHF | Down 16.1% (premarket) | BHF -16.1% at 36.75 vs 43.78 close (premarket, 09:07 ET) |  |
+| 12-07 09:10 | 2 | ARE | 8-K: 5.02 Executive/director change | 8-K - ALEXANDRIA REAL ESTATE EQUITIES, INC. (0001035443) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1035443/000110465926135039/0001104659-26-135039-index.htm) |
 | 12-07 07:44 | 2 | BHF | Down 14.3% (premarket) | BHF -14.3% at 37.50 vs 43.78 close (premarket, 07:40 ET) |  |
 | 12-07 07:44 | 2 | OVV | 8-K: 1.01 Material agreement | 8-K - Ovintiv Inc. (0001792580) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1792580/000095014226003215/0000950142-26-003215-index.htm) |
 | 12-07 05:23 | 2 | CHD | Down 8.0% (premarket) | CHD -8.0% at 105.11 vs 114.27 close (premarket, 05:05 ET) |  |
@@ -148,7 +158,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 09:24 | 2 | APD | 8-K: 5.02 Executive/director change | 8-K - Air Products & Chemicals, Inc. (0000002969) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/2969/000119312526487753/0001193125-26-487753-index.htm) |
 | 12-04 09:24 | 2 | AMT | 8-K: 5.02 Executive/director change | 8-K - AMERICAN TOWER CORP /MA/ (0001053507) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/0001053507-26-000175-index.htm) |
 | 12-04 09:24 | 2 | IDCC | 8-K: 1.01 Material agreement | 8-K - InterDigital, Inc. (0001405495) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1405495/000140549526000082/0001405495-26-000082-index.htm) |
-| 12-04 07:54 | 2 | SHC | 8-K: 5.02 Executive/director change | 8-K - Sotera Health Co (0001822479) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1822479/000110465926134573/0001104659-26-134573-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
