@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 13:48 ET
+# Alerts — watcher run 2026-12-07 15:35 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,17 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 15:35 | 1 | SMCI | Down 6.3% (regular) | SMCI -6.3% at 22.99 vs 24.53 close (regular, 15:35 ET) |  |
+| 12-07 15:35 | 1 | LCID | Down 16.2% (regular) | LCID -16.2% at 2.31 vs 2.75 close (regular, 15:35 ET) |  |
+| 12-07 15:35 | 1 | TSLA | Deal | This Tesla Spread Trade Pays Off If EV Stock Keeps Sliding After Collapsed SpaceX Merger Talks | [link](https://finnhub.io/api/news?id=74a3c5964926e0332d1440a50666c02c5a0dc10ad5897264b439cb99ddd448f6) |
+| 12-07 15:35 | 1 | TSLA | Deal | Tesla and SpaceX Call Off Merger Talks but an Expert Believes Musk's Mega Deal Could Still Happen | [link](https://finnhub.io/api/news?id=c5c9a3f0ad245a17d6d239b6ebdde835d376a4987ae5d6ff4c7e5b813a956ca8) |
+| 12-07 15:35 | 2 | TSLA | Analyst | No Deal: Tesla Stock Downgraded Now That It’s Losing the SpaceX Safety Net | [link](https://finnhub.io/api/news?id=c841ce1509ed309a69a90c2964939d09a5a105c37d585d000883213da1844da5) |
+| 12-07 15:35 | 1 | TSLA | Deal | Tesla Stocks Fall 11.48% as SpaceX Merger Talks Collapse Over Valuation | [link](https://finnhub.io/api/news?id=087fbbb9939a51d1ffb8327b9fd5ea23f76ef88084bf6acac1fa5baf377469d0) |
+| 12-07 15:35 | 1 | TSLA | Deal | Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality | [link](https://finnhub.io/api/news?id=164a753fc7d5b9e75511423fbfda6fb9592ee27fc7f2cfbb1cc7965bf768fee5) |
+| 12-07 15:35 | 1 | TSLA | Deal | Gene Munster Believes A Deal Can Still Happen After TSLA-SPCX Merger Talks Collapse, But GLJ Says ‘The Bid That Carried This Stock Is Gone’ | [link](https://finnhub.io/api/news?id=35f26be0fdf694f5ed6643146664ff0ebf6b1da21b8198b3129e460bb2631570) |
+| 12-07 15:35 | 1 | TSLA | Deal | Elon Musk’s Tesla and SpaceX Just Called Off Their Merger Talks. Lucid Is Tumbling 12% as the Fallout Hits EV Stocks, Leaving It Down 77% This Year | [link](https://finnhub.io/api/news?id=20db23f09c1bd6da0ee34aadc19c8bd7cf3e17b6c36824ce54de46df03ef949e) |
+| 12-07 15:35 | 2 | LLY | Buyback/dividend | Eli Lilly launches $30B buyback and raises dividend by 15% | [link](https://finnhub.io/api/news?id=fa82127fb5a5b037507e08c8c45c1a39a7db8707c671e07729611fed094aece2) |
+| 12-07 15:35 | 2 | SPCX | Deal | Gene Munster Believes A Deal Can Still Happen After TSLA-SPCX Merger Talks Collapse, But GLJ Says ‘The Bid That Carried This Stock Is Gone’ | [link](https://finnhub.io/api/news?id=35f26be0fdf694f5ed6643146664ff0ebf6b1da21b8198b3129e460bb2631570) |
 | 12-07 13:48 | 1 | LULU | Down 4.0% (regular) | LULU -4.0% at 98.43 vs 102.56 close (regular, 13:45 ET) |  |
 | 12-07 13:48 | 1 | SHOP | Up 5.0% (regular) | SHOP +5.0% at 148.80 vs 141.67 close (regular, 13:45 ET) |  |
 | 12-07 13:48 | 1 | LCID | Down 13.1% (regular) | LCID -13.1% at 2.39 vs 2.75 close (regular, 13:45 ET) |  |
@@ -92,12 +103,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 15:56 | 1 | IONQ | Down 10.8% (regular) | IONQ -10.8% at 30.91 vs 34.64 close (regular, 15:55 ET) |  |
 | 12-04 15:56 | 1 | ACHR | Down 4.6% (regular) | ACHR -4.6% at 3.38 vs 3.55 close (regular, 15:55 ET) |  |
 | 12-04 15:56 | 1 | OKLO | Down 13.3% (regular) | OKLO -13.3% at 19.70 vs 22.72 close (regular, 15:55 ET) |  |
-| 12-04 14:54 | 1 | OKLO | Down 9.5% (regular) | OKLO -9.5% at 20.56 vs 22.72 close (regular, 14:50 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 15:35 | 2 | OKTA | Down 9.8% (regular) | OKTA -9.8% at 206.13 vs 228.41 close (regular, 15:35 ET) |  |
+| 12-07 15:35 | 2 | FIVE | Down 8.3% (regular) | FIVE -8.3% at 193.56 vs 210.98 close (regular, 15:35 ET) |  |
 | 12-07 13:48 | 2 | SEIC | 8-K: 5.02 Executive/director change | 8-K - SEI INVESTMENTS CO (0000350894) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/350894/000035089426000061/0000350894-26-000061-index.htm) |
 | 12-07 12:47 | 2 | GEV | Down 8.2% (regular) | GEV -8.2% at 720.63 vs 785.17 close (regular, 12:45 ET) |  |
 | 12-07 12:47 | 2 | SNDK | Down 11.7% (regular) | SNDK -11.7% at 90.48 vs 102.46 close (regular, 12:45 ET) |  |
@@ -131,15 +143,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 15:56 | 2 | AMKR | Down 8.2% (regular) | AMKR -8.2% at 33.28 vs 36.24 close (regular, 15:55 ET) |  |
 | 12-04 15:56 | 2 | FORM | Down 8.0% (regular) | FORM -8.0% at 79.69 vs 86.63 close (regular, 15:55 ET) |  |
 | 12-04 15:56 | 2 | SITM | Down 10.2% (regular) | SITM -10.2% at 424.22 vs 472.50 close (regular, 15:55 ET) |  |
-| 12-04 14:54 | 2 | DOCU | Up 14.4% (regular) | DOCU +14.4% at 87.80 vs 76.72 close (regular, 14:55 ET) |  |
-| 12-04 14:54 | 2 | GWRE | Down 9.4% (regular) | GWRE -9.4% at 136.88 vs 151.10 close (regular, 14:55 ET) |  |
-| 12-04 14:54 | 2 | PATH | Down 9.2% (regular) | PATH -9.2% at 10.35 vs 11.41 close (regular, 14:55 ET) |  |
-| 12-04 14:54 | 2 | WHR | Down 12.5% (regular) | WHR -12.5% at 23.70 vs 27.09 close (regular, 14:55 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 15:35 | 2 | — | Fed/rates | Dollar eases before likely Fed rate hike this week - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5) |
 | 12-07 05:23 | 2 | — | Fed/rates | Treasury yields hold steady ahead of Fed decision and $119 billion in auctions | [link](https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html) |
 
 ## Watcher health
