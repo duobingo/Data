@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 03:49 ET
+# Alerts — watcher run 2026-12-07 05:23 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 05:23 | 1 | SHOP | Up 4.1% (premarket) | SHOP +4.1% at 147.48 vs 141.67 close (premarket, 05:19 ET) |  |
+| 12-07 05:23 | 1 | IONQ | Up 6.6% (premarket) | IONQ +6.6% at 33.04 vs 30.99 close (premarket, 05:20 ET) |  |
+| 12-07 05:23 | 1 | TSLA | Deal | Here's What Tesla Shares Could Be Worth After a SpaceX Merger | [link](https://finnhub.io/api/news?id=2c6db4bf5292388b378f117e6c2d8217c06b9429d41b6220fa07c344acdab568) |
+| 12-07 05:23 | 2 | MU | Buyback/dividend | Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing | [link](https://finnhub.io/api/news?id=101d035b1b2967d5a802c8705249c8c032da69c2d1ae4ec03cc19440319b74cd) |
 | 12-07 02:01 | 2 | COIN | Analyst | Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win | [link](https://finnhub.io/api/news?id=090b9debedb963647d3254080033130d6df24a60bece0a466a8616542a6477b0) |
 | 12-06 11:29 | 1 | NVDA | Leadership | NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price | [link](https://finnhub.io/api/news?id=50d4a7cd374cb22bca98b805651f19339082eaa659ef9d256439d517649b53fa) |
 | 12-06 09:30 | 1 | ARM | Financing/distress | Arm Holdings Gets Hit by a Short Seller. Here's What I'm Doing With My Arm Stock | [link](https://finnhub.io/api/news?id=1d032e177660b316a0cab862ad4184a9bfad117caae078ae996829ec4a45eae2) |
@@ -73,27 +77,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 07:54 | 2 | MU | Analyst | Micron Stock Gets Stunning Upgrade at Goldman Sachs | [link](https://finnhub.io/api/news?id=c1ab108c3fde1a3ee0ca9986d7fc773f4b67f89bb3b10e82ede03e7fffe2e0fc) |
 | 12-04 06:45 | 1 | AMD | Down 5.6% (premarket) | AMD -5.6% at 462.91 vs 490.43 close (premarket, 06:45 ET) |  |
 | 12-04 05:41 | 2 | ASML | Restructuring | Update: Market Chatter: ASML Reduces Planned Job Cuts at Dutch Tech Unit | [link](https://finnhub.io/api/news?id=219c014eb6bf68aaa2e56c85963ee4045019c4e800fa4fafcd6dc6f3e01e1089) |
-| 12-04 04:42 | 1 | NVDA | Down 4.0% (premarket) | NVDA -4.0% at 144.48 vs 150.57 close (premarket, 04:40 ET) |  |
-| 12-04 04:42 | 1 | AVGO | Down 4.2% (premarket) | AVGO -4.2% at 329.55 vs 344.08 close (premarket, 04:42 ET) |  |
-| 12-04 04:42 | 1 | ORCL | Down 5.2% (premarket) | ORCL -5.2% at 102.11 vs 107.69 close (premarket, 04:40 ET) |  |
-| 12-04 04:42 | 1 | AMD | Down 6.1% (premarket) | AMD -6.1% at 460.50 vs 490.43 close (premarket, 04:40 ET) |  |
-| 12-04 04:42 | 1 | MU | Down 4.3% (premarket) | MU -4.3% at 728.02 vs 761.10 close (premarket, 04:40 ET) |  |
-| 12-04 04:42 | 1 | LRCX | Down 5.2% (premarket) | LRCX -5.2% at 199.98 vs 210.94 close (premarket, 04:37 ET) |  |
-| 12-04 04:42 | 1 | AMAT | Down 4.9% (premarket) | AMAT -4.9% at 327.28 vs 344.08 close (premarket, 04:35 ET) |  |
-| 12-04 04:42 | 1 | KLAC | Down 5.0% (premarket) | KLAC -5.0% at 146.56 vs 154.29 close (premarket, 04:38 ET) |  |
-| 12-04 04:42 | 1 | ANET | Down 4.6% (premarket) | ANET -4.6% at 191.97 vs 201.15 close (premarket, 04:27 ET) |  |
-| 12-04 04:42 | 1 | RKLB | Down 4.0% (premarket) | RKLB -4.0% at 57.71 vs 60.13 close (premarket, 04:40 ET) |  |
-| 12-04 04:42 | 1 | IONQ | Down 5.4% (premarket) | IONQ -5.4% at 32.77 vs 34.64 close (premarket, 04:40 ET) |  |
-| 12-04 04:42 | 1 | SMCI | Down 4.5% (premarket) | SMCI -4.5% at 24.76 vs 25.93 close (premarket, 04:40 ET) |  |
-| 12-04 04:42 | 1 | ARM | Down 7.0% (premarket) | ARM -7.0% at 167.00 vs 179.63 close (premarket, 04:40 ET) |  |
-| 12-04 04:42 | 1 | TSM | Down 4.0% (premarket) | TSM -4.0% at 361.00 vs 376.05 close (premarket, 04:40 ET) |  |
-| 12-04 04:42 | 1 | FIX | Down 4.3% (premarket) | FIX -4.3% at 1197.49 vs 1250.67 close (premarket, 04:19 ET) |  |
-| 12-04 04:42 | 1 | OKLO | Down 4.9% (premarket) | OKLO -4.9% at 21.60 vs 22.72 close (premarket, 04:35 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 05:23 | 2 | CHD | Down 8.0% (premarket) | CHD -8.0% at 105.11 vs 114.27 close (premarket, 05:05 ET) |  |
+| 12-07 05:23 | 2 | BHF | Down 8.6% (premarket) | BHF -8.6% at 40.00 vs 43.78 close (premarket, 05:00 ET) |  |
 | 12-04 17:58 | 2 | CRL | 8-K: 1.01 Material agreement | 8-K - CHARLES RIVER LABORATORIES INTERNATIONAL, INC. (0001100682) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/0000950103-26-018875-index.htm) |
 | 12-04 17:58 | 2 | ATO | 8-K: 5.02 Executive/director change | 8-K - ATMOS ENERGY CORP (0000731802) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/731802/000119312526488536/0001193125-26-488536-index.htm) |
 | 12-04 17:58 | 2 | HUBB | 8-K: 5.02 Executive/director change | 8-K - HUBBELL INC (0000048898) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/48898/000119312526488507/0001193125-26-488507-index.htm) |
@@ -148,15 +138,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 09:24 | 2 | IDCC | 8-K: 1.01 Material agreement | 8-K - InterDigital, Inc. (0001405495) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1405495/000140549526000082/0001405495-26-000082-index.htm) |
 | 12-04 07:54 | 2 | SHC | 8-K: 5.02 Executive/director change | 8-K - Sotera Health Co (0001822479) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1822479/000110465926134573/0001104659-26-134573-index.htm) |
 | 12-04 05:41 | 2 | GWRE | Down 11.5% (premarket) | GWRE -11.5% at 133.66 vs 151.10 close (premarket, 04:40 ET) |  |
-| 12-04 04:42 | 2 | VEEV | Down 8.7% (premarket) | VEEV -8.7% at 244.08 vs 267.48 close (premarket, 04:10 ET) |  |
-| 12-04 04:42 | 2 | GWRE | Down 13.0% (premarket) | GWRE -13.0% at 131.50 vs 151.10 close (premarket, 04:00 ET) |  |
-| 12-04 04:42 | 2 | PATH | Down 11.5% (premarket) | PATH -11.5% at 10.10 vs 11.41 close (premarket, 04:40 ET) |  |
-| 12-04 04:42 | 2 | SMTC | Down 8.6% (premarket) | SMTC -8.6% at 103.63 vs 113.37 close (premarket, 04:20 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 05:23 | 2 | — | Fed/rates | Treasury yields hold steady ahead of Fed decision and $119 billion in auctions | [link](https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html) |
 | 12-04 13:44 | 2 | — | Policy/trade | Government shutdown threat could derail holiday travel | [link](https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html) |
 | 12-04 10:34 | 2 | — | Policy/trade | Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters | [link](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5) |
 | 12-04 10:34 | 2 | — | Inflation/jobs | Our top 10 things to watch in the stock market Friday | [link](https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html) |
