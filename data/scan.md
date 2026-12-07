@@ -1,4 +1,4 @@
-# Short-term scan — 2026-12-07 16:51 ET
+# Short-term scan — 2026-12-07 17:09 ET
 Universe: S&P 500 + S&P 400 (903 names, 905 priced). Filters: price ≥ $10, avg daily dollar volume ≥ $20M, no semiconductors, no names from the tracked list. These are candidates; check news, catalysts and the trading rules before proposing a trade.
 
 ## Market regime
@@ -62,30 +62,30 @@ How to use: for each loser, find the reason. If it's fear, a sector selloff or a
 **Losers**
 | Ticker | Company | Day % | Gap % | Vol × | 1m % | From 52w high % | RSI | vs 200-day % | Flags |
 |---|---|---|---|---|---|---|---|---|---|
-| BHF | Brighthouse Financial · Financials | -18.32 | -16.26 | 10.05 | -12.99 | -46.50 | 30.6 | -36.56 |  |
+| BHF | Brighthouse Financial · Financials | -18.32 | -16.26 | 10.09 | -12.99 | -46.50 | 30.6 | -36.56 |  |
 | SNDK | Sandisk · Information Technology | -11.35 | -8.53 | 1.25 | -9.89 | -69.10 | 40.4 | -43.73 |  |
-| TSLA | Tesla, Inc. · Consumer Discretionary | -10.36 | -9.75 | 2.01 | 7.11 | -26.20 | 43.1 | -3.37 | Tracked |
+| TSLA | Tesla, Inc. · Consumer Discretionary | -10.36 | -9.75 | 2.02 | 7.11 | -26.20 | 43.1 | -3.37 | Tracked |
 | BE | Bloom Energy · Industrials | -9.39 | -6.51 | 0.86 | 16.57 | -44.40 | 49.2 | -13.62 |  |
-| VRT | Vertiv · Industrials | -8.76 | -7.51 | 1.13 | -1.11 | -54.00 | 41.5 | -35.15 |  |
-| FIVE | Five Below · Consumer Discretionary | -8.74 | -0.96 | 1.71 | -20.20 | -27.00 | 30.1 | -13.17 |  |
+| VRT | Vertiv · Industrials | -8.76 | -7.51 | 1.15 | -1.11 | -54.00 | 41.5 | -35.15 |  |
+| FIVE | Five Below · Consumer Discretionary | -8.74 | -0.96 | 1.79 | -20.20 | -27.00 | 30.1 | -13.17 |  |
 | OKTA | Okta, Inc. · Information Technology | -8.61 | 1.44 | 1.11 | 21.96 | -14.80 | 52.3 | 51.23 |  |
 | CRWD | CrowdStrike · Information Technology | -8.17 | 0.31 | 1.31 | 13.02 | -14.50 | 53.1 | 34.33 | Tracked |
-| TTMI | TTM Technologies · Information Technology | -7.93 | -5.24 | 0.67 | -3.18 | -73.10 | 40.1 | -51.68 |  |
-| BDC | Belden Inc. · Information Technology | -7.76 | -1.79 | 0.96 | 7.50 | -35.30 | 48.8 | -9.84 |  |
+| TTMI | TTM Technologies · Information Technology | -7.93 | -5.24 | 0.68 | -3.18 | -73.10 | 40.1 | -51.68 |  |
+| BDC | Belden Inc. · Information Technology | -7.76 | -1.79 | 0.97 | 7.50 | -35.30 | 48.8 | -9.84 |  |
 
 **Gainers**
 | Ticker | Company | Day % | Gap % | Vol × | 1m % | From 52w high % | RSI | vs 200-day % | Flags |
 |---|---|---|---|---|---|---|---|---|---|
-| COIN | Coinbase · Financials | 7.92 | -0.92 | 1.7 | -27.97 | -65.40 | 34.6 | -41.86 | Tracked |
+| COIN | Coinbase · Financials | 7.92 | -0.92 | 1.71 | -27.97 | -65.40 | 34.6 | -41.86 | Tracked |
 | MAT | Mattel · Consumer Discretionary | 7.41 | 0.73 | 2.21 | -1.27 | -34.30 | 52.3 | -0.34 |  |
 | CHTR | Charter Communications · Communication Services | 6.47 | 0.21 | 1.46 | 27.14 | -37.00 | 69.7 | 3.09 |  |
 | CELH | Celsius Holdings · Consumer Staples | 5.47 | -0.53 | 1.3 | 18.81 | -39.80 | 66.1 | 10.98 |  |
-| DASH | DoorDash · Consumer Discretionary | 5.37 | 0.39 | 0.98 | 0.37 | -24.40 | 56.3 | 0.18 | Tracked |
-| DXCM | Dexcom · Health Care | 5.12 | -1.08 | 1.83 | -9.74 | -17.70 | 42.2 | 0.47 |  |
+| DASH | DoorDash · Consumer Discretionary | 5.37 | 0.39 | 1.0 | 0.37 | -24.40 | 56.3 | 0.18 | Tracked |
+| DXCM | Dexcom · Health Care | 5.12 | -1.08 | 1.85 | -9.74 | -17.70 | 42.2 | 0.47 |  |
 | NXST | Nexstar Media Group · Communication Services | 4.11 | 0.9 | 1.33 | 15.61 | -14.50 | 66.7 | 14.31 |  |
-| META | Meta Platforms · Communication Services | 3.98 | 1.97 | 0.79 | 7.52 | -16.60 | 55.1 | 3.74 | Tracked |
+| META | Meta Platforms · Communication Services | 3.98 | 1.97 | 0.81 | 7.52 | -16.60 | 55.1 | 3.74 | Tracked |
 | HRB | H&R Block · Consumer Discretionary | 3.95 | 3.65 | 1.36 | -7.25 | -13.00 | 60.7 | 25.05 |  |
-| AAON | AAON · Industrials | 3.91 | 0.75 | 1.26 | 49.78 | -45.80 | 55.5 | -14.25 |  |
+| AAON | AAON · Industrials | 3.91 | 0.75 | 1.27 | 49.78 | -45.80 | 55.5 | -14.25 |  |
 
 ## Data quality
 - insider: index 2026-11-26: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261126.idx

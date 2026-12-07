@@ -1,4 +1,4 @@
-Generated 2026-12-07 16:51 ET
+Generated 2026-12-07 17:09 ET
 
 # Swing scan (setup G) — range trades, backtested
 

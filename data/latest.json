@@ -1,7 +1,7 @@
 {
  "mode": "close",
- "generated_utc": "2026-12-07 21:34",
- "generated_et": "2026-12-07 16:34",
+ "generated_utc": "2026-12-07 21:53",
+ "generated_et": "2026-12-07 16:53",
  "since": "2026-12-03",
  "prices": {
   "AAPL": {
@@ -2250,6 +2250,12 @@
    {
     "form": "424B2",
     "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026127302/ea0314627-01_424b2.htm",
+    "description": "PRICING SUPPLEMENT"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-07",
     "url": "https://www.sec.gov/Archives/edgar/data/19617/000121390026127285/ea0314743-01_424b2.htm",
     "description": "PRELIMINARY PRICING SUPPLEMENT"
    },
@@ -3473,6 +3479,86 @@
    {
     "form": "4",
     "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000163/xslF345X06/form4.xml",
+    "description": "PRIMARY DOCUMENT",
+    "form4": {
+     "owner": "Stanton John W",
+     "role": "Director",
+     "10b5_1_plan": false,
+     "transactions": [
+      {
+       "code": "A",
+       "type": "grant/award",
+       "shares": 13.95,
+       "price": 0.0,
+       "value": 0
+      }
+     ]
+    }
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000161/xslF345X06/form4.xml",
+    "description": "PRIMARY DOCUMENT",
+    "form4": {
+     "owner": "Self Adam Webb",
+     "role": "Executive Vice President",
+     "10b5_1_plan": false,
+     "transactions": [
+      {
+       "code": "A",
+       "type": "grant/award",
+       "shares": 42.741,
+       "price": 0.0,
+       "value": 0
+      }
+     ]
+    }
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000159/xslF345X06/form4.xml",
+    "description": "PRIMARY DOCUMENT",
+    "form4": {
+     "owner": "Raimondo Gina Marie",
+     "role": "Director",
+     "10b5_1_plan": false,
+     "transactions": [
+      {
+       "code": "A",
+       "type": "grant/award",
+       "shares": 10.25,
+       "price": 0.0,
+       "value": 0
+      }
+     ]
+    }
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000157/xslF345X06/form4.xml",
+    "description": "PRIMARY DOCUMENT",
+    "form4": {
+     "owner": "Raikes Jeffrey S",
+     "role": "Director",
+     "10b5_1_plan": false,
+     "transactions": [
+      {
+       "code": "A",
+       "type": "grant/award",
+       "shares": 13.95,
+       "price": 0.0,
+       "value": 0
+      }
+     ]
+    }
+   },
+   {
+    "form": "4",
+    "date": "2026-12-07",
     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000154/xslF345X06/form4.xml",
     "description": "PRIMARY DOCUMENT",
     "form4": {
@@ -3739,6 +3825,18 @@
   "NFLX": [],
   "ABBV": [],
   "BAC": [
+   {
+    "form": "424B2",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000191870426038612/form424b2.htm",
+    "description": "424B2"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/70858/000191870426038611/form424b2.htm",
+    "description": "424B2"
+   },
    {
     "form": "424B2",
     "date": "2026-12-07",
@@ -5630,6 +5728,36 @@
   ],
   "MS": [
    {
+    "form": "SCHEDULE 13G/A",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/895421/000089542126000361/xslSCHEDULE_13G_X02/primary_doc.xml",
+    "description": ""
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/895421/000183988226059606/ms20200_424b2-41034.htm",
+    "description": "PRELIMINARY PRICING SUPPLEMENT NO. 20,200"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/895421/000183988226059603/ms19322_424b2-41028.htm",
+    "description": "AMENDMENT NO. 1 DATED DECEMBER 7, 2026 RELATING TO PRICING SUPPLEMENT NO. 19,322"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/895421/000183988226059590/ms20183_424b2-41012.htm",
+    "description": "PRICING SUPPLEMENT NO. 20,183"
+   },
+   {
+    "form": "424B2",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/895421/000183988226059570/ms20182_424b2-40937.htm",
+    "description": "PRICING SUPPLEMENT NO. 20,182"
+   },
+   {
     "form": "424B2",
     "date": "2026-12-07",
     "url": "https://www.sec.gov/Archives/edgar/data/895421/000183988226059606/ms20200_424b2-41034.htm",
@@ -6444,6 +6572,12 @@
   "MO": [],
   "SCHW": [],
   "C": [
+   {
+    "form": "424B2",
+    "date": "2026-12-07",
+    "url": "https://www.sec.gov/Archives/edgar/data/831001/000095010326018934/dp258247_424b2-us26t4620d.htm",
+    "description": "PRICING SUPPLEMENT"
+   },
    {
     "form": "424B2",
     "date": "2026-12-07",
@@ -8773,16 +8907,16 @@
      "url": "https://finnhub.io/api/news?id=092dea5533119d6a84d08bc1a9725a50637ff20162585a265479eb1ea7f58206"
     },
     {
+     "time": "12-07 11:37",
+     "source": "SeekingAlpha",
+     "headline": "Broadcom: A Good Man In The Storm",
+     "url": "https://finnhub.io/api/news?id=bae21101aa0a4a1bf60e766b3c120807396750f9a2b18278bb05a459dcd555ac"
+    },
+    {
      "time": "12-07 11:22",
      "source": "Yahoo",
      "headline": "Should You Buy Broadcom Stock Before Dec. 9? Here's What I'm Doing.",
      "url": "https://finnhub.io/api/news?id=da39b42d14d6d6146740615c6ae9c082a56153a122d24912b51a3f96f151ad4a"
-    },
-    {
-     "time": "12-07 10:09",
-     "source": "Yahoo",
-     "headline": "Fiber Optic Components Market Forecast to Grow from $53.49 Billion (2025) to $119.33 Billion by 2035, Profiling Corning, Coherent, Lumentum, Broadcom & Other Key Players",
-     "url": "https://finnhub.io/api/news?id=05e722e825f50a943ae21702565e1d3134a2e82bc6daf44abc9ae0c0499d1771"
     }
    ]
   },
@@ -12731,7 +12865,39 @@
     "netProfitMarginTTM": 32.92,
     "beta": 1.336177,
     "marketCapitalization": 168980.19
-   }
+   },
+   "news": [
+    {
+     "time": "12-07 10:06",
+     "source": "Yahoo",
+     "headline": "Infrared Market Forecast to Grow from $55.1 Billion (2025) to $86.61 Billion by 2030, Profiling Panasonic, STMicroelectronics, Analog Devices, onsemi & 16 Other Key Players",
+     "url": "https://finnhub.io/api/news?id=7e22034ee75d01ad3fa8016b278c9e739114f09df2ea37780b32d781fb81509f"
+    },
+    {
+     "time": "12-06 08:35",
+     "source": "Yahoo",
+     "headline": "8 Big Funds Bought Analog Devices Last Quarter, While 7 Sold. Who\u2019s Right?",
+     "url": "https://finnhub.io/api/news?id=8f232ed1b04a195342611f706342bff7f66f9074ae753b16045711149868c6dd"
+    },
+    {
+     "time": "12-05 23:12",
+     "source": "Yahoo",
+     "headline": "Missed Out On Analog Devices' Run? Here Is What Holders Saw",
+     "url": "https://finnhub.io/api/news?id=9ea34e0ed48f74e772904b1cd604528388c7b66d5d7472734e2662675bf396d8"
+    },
+    {
+     "time": "12-05 12:12",
+     "source": "Yahoo",
+     "headline": "Analog Devices Sees Strong 2027 Demand, Record Cash Flow Despite Spending Surge",
+     "url": "https://finnhub.io/api/news?id=7c1efbf6777fedbabafbe4cb7b0c0bd4b097950cd314a6566ad6889d644d1d9f"
+    },
+    {
+     "time": "12-04 19:00",
+     "source": "Yahoo",
+     "headline": "Texas Instruments vs. Analog Devices: One Chip Stock Has Already Erased the Sell-Off",
+     "url": "https://finnhub.io/api/news?id=9168a17c4197c8dd73e03fb5269cb37694d4e2e37660599f1340a2ebbe8cdb16"
+    }
+   ]
   },
   "REGN": {
    "analysts": {
@@ -13097,7 +13263,45 @@
     "netProfitMarginTTM": 34.51,
     "beta": 0.5083491,
     "marketCapitalization": 131877.27
-   }
+   },
+   "news": [
+    {
+     "time": "12-07 08:49",
+     "source": "Yahoo",
+     "headline": "Can Altria's on! Pricing Power Support Long-Term Profit Growth?",
+     "url": "https://finnhub.io/api/news?id=b82971244fd9e999813ba28fa08b0db52b762d246009e2aa59fa418cfcc46940"
+    },
+    {
+     "time": "12-07 07:03",
+     "source": "Yahoo",
+     "headline": "Altria Yields Nearly 6%. Here's How Much $10,000 Invested Could Pay You Over the Next 10 Years.",
+     "url": "https://finnhub.io/api/news?id=8cdd8ac178372820d9fd3ae00758e8ff5f47205e220ab437a3f4d6cd0ffadf56"
+    },
+    {
+     "time": "12-06 08:41",
+     "source": "Yahoo",
+     "headline": "Dividend Yield vs. Dividend Growth: Which Matters More in Retirement?",
+     "url": "https://finnhub.io/api/news?id=fd37682863c515087f4e25e5b7c90ab0e662798cd716102973d130989b62062a"
+    },
+    {
+     "time": "12-06 06:35",
+     "source": "Yahoo",
+     "headline": "A $1,200,000 Portfolio in Omega Healthcare, Altria and UPS Pays $66,789 a Year in Dividends. Here\u2019s What Happens if One Cuts",
+     "url": "https://finnhub.io/api/news?id=13cf26b0d7b3242334009455dcc9e17fbe3307db3bdb21b9604754201293458b"
+    },
+    {
+     "time": "12-06 03:35",
+     "source": "Yahoo",
+     "headline": "Altria Raised Its Dividend 57 Straight Years. Here's How Many Shares You Need for $1,000 in Yearly Passive Income.",
+     "url": "https://finnhub.io/api/news?id=ccfb6a5548c920a475536593676376a8ac1082ad23062d61e62c6d2674629914"
+    },
+    {
+     "time": "12-05 15:05",
+     "source": "Yahoo",
+     "headline": "A 65-Year-Old With $1,250,000 in Healthpeak, Omega Healthcare and Altria Collects $5,932 a Month in Dividends. How Safe Is Each Check?",
+     "url": "https://finnhub.io/api/news?id=289e980fa93115122829580b239ae0d2424831eac3dc02a46ba058d3a5cd0ab0"
+    }
+   ]
   },
   "SCHW": {
    "analysts": {
@@ -17740,9 +17944,9 @@
    "fwd_pe": 11.647171,
    "ttm_pe": 10.330808,
    "peg": 0.51,
-   "target_mean": 44.76536,
-   "target_low": 39.01927,
-   "target_high": 63.406357,
+   "target_mean": 44.767834,
+   "target_low": 39.021427,
+   "target_high": 63.409855,
    "rating": "hold",
    "n_analysts": 13,
    "short_pct": 0.0128
@@ -17812,9 +18016,9 @@
    "fwd_pe": 20.832386,
    "ttm_pe": 32.81422,
    "peg": 1.56,
-   "target_mean": 2080.4165,
-   "target_low": 841.2788,
-   "target_high": 2859.3105,
+   "target_mean": 2080.1902,
+   "target_low": 841.1873,
+   "target_high": 2858.9998,
    "rating": "strong_buy",
    "n_analysts": 16,
    "short_pct": 0.004
@@ -18005,13 +18209,5 @@
    "short_pct": 0.2336
   }
  },
- "errors": [
-  "finnhub/news/ADI: HTTP 429 https://finnhub.io/api/v1/company-news",
-  "finnhub/earnings/REGN: HTTP 429 https://finnhub.io/api/v1/calendar/earnings",
-  "finnhub/news/MO: HTTP 429 https://finnhub.io/api/v1/company-news",
-  "finnhub/earnings/SCHW: HTTP 429 https://finnhub.io/api/v1/calendar/earnings",
-  "finnhub/earnings/CRWD: HTTP 429 https://finnhub.io/api/v1/calendar/earnings",
-  "finnhub/recs/CRWD: HTTP 429 https://finnhub.io/api/v1/stock/recommendation",
-  "finnhub/earnings/HIMS: HTTP 429 https://finnhub.io/api/v1/calendar/earnings"
- ]
+ "errors": []
 }

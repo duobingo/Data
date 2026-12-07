@@ -1,16 +1,10 @@
 # Trading desk data — close pull
-Generated 2026-12-07 16:34 ET (2026-12-07 21:34 UTC). Filings/news since 2026-12-03.
+Generated 2026-12-07 16:53 ET (2026-12-07 21:53 UTC). Filings/news since 2026-12-03.
 
 Use these numbers as the price source. A price marked ✓ matched two sources (Yahoo + Finnhub) within 0.5%; ✗ means single-source — label orders based on it UNVERIFIED PRICE.
 
 ## Data quality
-- finnhub/news/ADI: HTTP 429 https://finnhub.io/api/v1/company-news
-- finnhub/earnings/REGN: HTTP 429 https://finnhub.io/api/v1/calendar/earnings
-- finnhub/news/MO: HTTP 429 https://finnhub.io/api/v1/company-news
-- finnhub/earnings/SCHW: HTTP 429 https://finnhub.io/api/v1/calendar/earnings
-- finnhub/earnings/CRWD: HTTP 429 https://finnhub.io/api/v1/calendar/earnings
-- finnhub/recs/CRWD: HTTP 429 https://finnhub.io/api/v1/stock/recommendation
-- finnhub/earnings/HIMS: HTTP 429 https://finnhub.io/api/v1/calendar/earnings
+- All sources returned data.
 
 ## Prices
 | Group | Ticker | Close date | Close | ✓ | Day % | 5d % | 1m % | 3m % | From 52w high % | Vol vs 20d |
@@ -159,6 +153,7 @@ Use these numbers as the price source. A price marked ✓ matched two sources (Y
 - **TSLA** 8-K (2026-12-07) — 8.01 Other events — [filing](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077532/tsla-20261207.htm)
 - **TSLA** 8-K (2026-12-04) — 5.07 Shareholder vote — [filing](https://www.sec.gov/Archives/edgar/data/1318605/000162828026077324/tsla-20261203.htm)
 - **LLY** 8-K (2026-12-07) — 8.01 Other events — [filing](https://www.sec.gov/Archives/edgar/data/59478/000005947826000127/lly-20261207.htm)
+- **JPM** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/19617/000121390026127302/ea0314627-01_424b2.htm)
 - **JPM** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/19617/000121390026127285/ea0314743-01_424b2.htm)
 - **JPM** 8-K (2026-12-07) — 5.02 Executive/director change — [filing](https://www.sec.gov/Archives/edgar/data/19617/000001961726000424/jpm-20261207.htm)
 - **JPM** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/19617/000121390026127264/ea0314741-01_424b2.htm)
@@ -344,6 +339,8 @@ Use these numbers as the price source. A price marked ✓ matched two sources (Y
 - **JPM** 424B2 (2026-12-03) — [filing](https://www.sec.gov/Archives/edgar/data/19617/000121390026126123/ea0314380-01_424b2.htm)
 - **JPM** 424B2 (2026-12-03) — [filing](https://www.sec.gov/Archives/edgar/data/19617/000121390026126117/ea0314365-01_424b2.htm)
 - **JPM** 424B2 (2026-12-03) — [filing](https://www.sec.gov/Archives/edgar/data/19617/000121390026126111/ea0314340-01_424b2.htm)
+- **BAC** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/70858/000191870426038612/form424b2.htm)
+- **BAC** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/70858/000191870426038611/form424b2.htm)
 - **BAC** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/70858/000191870426038610/form424b2.htm)
 - **BAC** SCHEDULE 13G/A (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/70858/000007085826000621/xslSCHEDULE_13G_X02/primary_doc.xml)
 - **BAC** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/70858/000191870426038603/form424b2.htm)
@@ -541,6 +538,7 @@ Use these numbers as the price source. A price marked ✓ matched two sources (Y
 - **GS** 424B2 (2026-12-03) — [filing](https://www.sec.gov/Archives/edgar/data/886982/000095010326018758/dp257980_424b2-sparc084.htm)
 - **GS** 424B2 (2026-12-03) — [filing](https://www.sec.gov/Archives/edgar/data/886982/000119312526485618/amendment_no.1_to_woru22.htm)
 - **GS** 424B2 (2026-12-03) — [filing](https://www.sec.gov/Archives/edgar/data/886982/000119312526485578/mofca759_prelim.htm)
+- **MS** SCHEDULE 13G/A (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/895421/000089542126000361/xslSCHEDULE_13G_X02/primary_doc.xml)
 - **MS** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/895421/000183988226059606/ms20200_424b2-41034.htm)
 - **MS** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/895421/000183988226059603/ms19322_424b2-41028.htm)
 - **MS** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/895421/000183988226059590/ms20183_424b2-41012.htm)
@@ -560,6 +558,7 @@ Use these numbers as the price source. A price marked ✓ matched two sources (Y
 - **NEE** 8-K (2026-12-04) — 8.01 Other events; 9.01 Exhibits — [filing](https://www.sec.gov/Archives/edgar/data/753308/000075330826000092/nee-20261204.htm)
 - **BMY** 8-K (2026-12-04) — 5.02 Executive/director change — [filing](https://www.sec.gov/Archives/edgar/data/14272/000114036126047053/ef20087088_8k.htm)
 - **CI** 8-K (2026-12-07) — 5.02 Executive/director change — [filing](https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/ef20087197_8k.htm)
+- **C** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/831001/000095010326018934/dp258247_424b2-us26t4620d.htm)
 - **C** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/831001/000095010326018933/dp258235_424b2-us26t6298d.htm)
 - **C** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/831001/000191870426038606/form424b2.htm)
 - **C** 424B2 (2026-12-07) — [filing](https://www.sec.gov/Archives/edgar/data/831001/000191870426038605/form424b2.htm)
@@ -1356,14 +1355,14 @@ Estimate revisions build up from daily snapshots, so they fill in after the pipe
 | RBLX | -50.53 | — | — | 51.18 | -20.65 | 33.00–80.00 | buy (34) | 2.70 |
 | DASH | 23.68 | 74.93 | 3.33 | 250.40 | 38.66 | 200.00–340.00 | none (37) | 3.80 |
 | ABNB | 29.05 | 34.56 | 3.94 | 207.18 | 12.49 | 164.00–245.00 | buy (39) | 3.20 |
-| NVO | 11.65 | 10.33 | 0.51 | 44.77 | 9.42 | 39.02–63.41 | hold (13) | 1.30 |
+| NVO | 11.65 | 10.33 | 0.51 | 44.77 | 9.43 | 39.02–63.41 | hold (13) | 1.30 |
 | HIMS | 48.30 | — | — | 26.15 | 80.50 | 18.00–40.00 | hold (13) | 26.80 |
 | RKLB | 761.25 | — | — | 90.32 | 65.75 | 40.00–127.00 | buy (22) | 7.20 |
 | IONQ | -21.97 | 18.04 | — | 54.27 | 73.90 | 40.00–70.00 | strong_buy (14) | 11.50 |
 | SMCI | 3.32 | 4.87 | 0.06 | 43.60 | 88.91 | 18.00–65.00 | hold (15) | 14.10 |
 | ARM | 49.72 | 176.84 | 20.86 | 267.42 | 73.82 | 125.00–500.00 | none (41) | 11.50 |
 | TSM | 14.55 | 22.09 | 0.70 | 590.09 | 73.15 | 440.00–1,000.00 | none (20) | 0.70 |
-| ASML | 20.83 | 32.81 | 1.56 | 2,080.42 | 56.00 | 841.28–2,859.31 | strong_buy (16) | 0.40 |
+| ASML | 20.83 | 32.81 | 1.56 | 2,080.19 | 55.99 | 841.19–2,859.00 | strong_buy (16) | 0.40 |
 | VST | 13.16 | 17.46 | 1.66 | 197.14 | 52.57 | 106.00–270.00 | strong_buy (23) | 3.20 |
 | CEG | 18.15 | 19.55 | 0.65 | 337.86 | 38.91 | 240.00–399.00 | buy (23) | 3.80 |
 | FIX | 16.95 | 24.59 | 0.43 | 1,738.58 | 52.68 | 1,050.00–2,053.00 | buy (12) | 3.50 |
@@ -1455,8 +1454,8 @@ Estimate revisions build up from daily snapshots, so they fill in after the pipe
 - 12-07 12:49 · Yahoo · [Broadcom Stocks Fall 3.75% Two Days Before a $21.7 Billion AI Test](https://finnhub.io/api/news?id=6fa7996466d90b62cb036ea90db935a0054d30bb0638f64195882b3a5edda249)
 - 12-07 12:45 · Yahoo · [Taiwan Semiconductor vs. Broadcom: One Bottleneck Separates Foundry Scale From Custom AI Chips](https://finnhub.io/api/news?id=44c29588dd86bc1425f1bec164d3a859581bf9516a0df34d4d218d3eaa55aa35)
 - 12-07 12:12 · Yahoo · [Why Owning Broadcom In ETFs Could Make Sense This Week](https://finnhub.io/api/news?id=092dea5533119d6a84d08bc1a9725a50637ff20162585a265479eb1ea7f58206)
+- 12-07 11:37 · SeekingAlpha · [Broadcom: A Good Man In The Storm](https://finnhub.io/api/news?id=bae21101aa0a4a1bf60e766b3c120807396750f9a2b18278bb05a459dcd555ac)
 - 12-07 11:22 · Yahoo · [Should You Buy Broadcom Stock Before Dec. 9? Here's What I'm Doing.](https://finnhub.io/api/news?id=da39b42d14d6d6146740615c6ae9c082a56153a122d24912b51a3f96f151ad4a)
-- 12-07 10:09 · Yahoo · [Fiber Optic Components Market Forecast to Grow from $53.49 Billion (2025) to $119.33 Billion by 2035, Profiling Corning, Coherent, Lumentum, Broadcom & Other Key Players](https://finnhub.io/api/news?id=05e722e825f50a943ae21702565e1d3134a2e82bc6daf44abc9ae0c0499d1771)
 
 **TSLA**
 - 12-07 14:23 · Yahoo · [This Tesla Spread Trade Pays Off If EV Stock Keeps Sliding After Collapsed SpaceX Merger Talks](https://finnhub.io/api/news?id=74a3c5964926e0332d1440a50666c02c5a0dc10ad5897264b439cb99ddd448f6)
@@ -1837,6 +1836,13 @@ Estimate revisions build up from daily snapshots, so they fill in after the pipe
 - 12-07 02:10 · SeekingAlpha · [Arista Networks: The Growth Story Keeps Getting Better, And Valuation Is Still Reasonable](https://finnhub.io/api/news?id=ff9f66a63f136434bf5cb1caecbc1b6b38629d9be14791efcfa43750dff3c230)
 - 12-06 17:23 · Yahoo · [Adobe vs. Arista Networks: Which Stock Is a Better Buy for 2027?](https://finnhub.io/api/news?id=fa88d09a5dc24e9835c6927bed3f906153ef73d202d7377d826e83fa6c2bb13e)
 
+**ADI**
+- 12-07 10:06 · Yahoo · [Infrared Market Forecast to Grow from $55.1 Billion (2025) to $86.61 Billion by 2030, Profiling Panasonic, STMicroelectronics, Analog Devices, onsemi & 16 Other Key Players](https://finnhub.io/api/news?id=7e22034ee75d01ad3fa8016b278c9e739114f09df2ea37780b32d781fb81509f)
+- 12-06 08:35 · Yahoo · [8 Big Funds Bought Analog Devices Last Quarter, While 7 Sold. Who’s Right?](https://finnhub.io/api/news?id=8f232ed1b04a195342611f706342bff7f66f9074ae753b16045711149868c6dd)
+- 12-05 23:12 · Yahoo · [Missed Out On Analog Devices' Run? Here Is What Holders Saw](https://finnhub.io/api/news?id=9ea34e0ed48f74e772904b1cd604528388c7b66d5d7472734e2662675bf396d8)
+- 12-05 12:12 · Yahoo · [Analog Devices Sees Strong 2027 Demand, Record Cash Flow Despite Spending Surge](https://finnhub.io/api/news?id=7c1efbf6777fedbabafbe4cb7b0c0bd4b097950cd314a6566ad6889d644d1d9f)
+- 12-04 19:00 · Yahoo · [Texas Instruments vs. Analog Devices: One Chip Stock Has Already Erased the Sell-Off](https://finnhub.io/api/news?id=9168a17c4197c8dd73e03fb5269cb37694d4e2e37660599f1340a2ebbe8cdb16)
+
 **VRTX**
 - 12-07 08:30 · Yahoo · [Brokers Suggest Investing in Vertex (VRTX): Read This Before Placing a Bet](https://finnhub.io/api/news?id=5e8500950fe055cefc3ef8dea4c38be866ccb36930f1664e52c64f4db31c8250)
 - 12-07 03:02 · Yahoo · [5 Big Funds Bought Vertex Pharmaceuticals Last Quarter, While 6 Sold. Who’s Right?](https://finnhub.io/api/news?id=d9d538531a0c8b7881fc085a3c1600779d67d509f1ebb38bae92178a87ae2c83)
@@ -1859,6 +1865,14 @@ Estimate revisions build up from daily snapshots, so they fill in after the pipe
 
 **CI**
 - 12-05 16:35 · Yahoo · [How Many Shares of UnitedHealth or Cigna Pay $1,000 a Month in Dividends?](https://finnhub.io/api/news?id=6c21b9b7e7a698e1a1459aeba851f214de693dcf7f2feaaf0287c971111426de)
+
+**MO**
+- 12-07 08:49 · Yahoo · [Can Altria's on! Pricing Power Support Long-Term Profit Growth?](https://finnhub.io/api/news?id=b82971244fd9e999813ba28fa08b0db52b762d246009e2aa59fa418cfcc46940)
+- 12-07 07:03 · Yahoo · [Altria Yields Nearly 6%. Here's How Much $10,000 Invested Could Pay You Over the Next 10 Years.](https://finnhub.io/api/news?id=8cdd8ac178372820d9fd3ae00758e8ff5f47205e220ab437a3f4d6cd0ffadf56)
+- 12-06 08:41 · Yahoo · [Dividend Yield vs. Dividend Growth: Which Matters More in Retirement?](https://finnhub.io/api/news?id=fd37682863c515087f4e25e5b7c90ab0e662798cd716102973d130989b62062a)
+- 12-06 06:35 · Yahoo · [A $1,200,000 Portfolio in Omega Healthcare, Altria and UPS Pays $66,789 a Year in Dividends. Here’s What Happens if One Cuts](https://finnhub.io/api/news?id=13cf26b0d7b3242334009455dcc9e17fbe3307db3bdb21b9604754201293458b)
+- 12-06 03:35 · Yahoo · [Altria Raised Its Dividend 57 Straight Years. Here's How Many Shares You Need for $1,000 in Yearly Passive Income.](https://finnhub.io/api/news?id=ccfb6a5548c920a475536593676376a8ac1082ad23062d61e62c6d2674629914)
+- 12-05 15:05 · Yahoo · [A 65-Year-Old With $1,250,000 in Healthpeak, Omega Healthcare and Altria Collects $5,932 a Month in Dividends. How Safe Is Each Check?](https://finnhub.io/api/news?id=289e980fa93115122829580b239ae0d2424831eac3dc02a46ba058d3a5cd0ab0)
 
 **SCHW**
 - 12-07 12:30 · Yahoo · [Schwab Trading Activity Index™: STAX Score Declines Sharply in November Amid Investor Caution](https://finnhub.io/api/news?id=7a793219b59084bed389a55861da0c244eec903fc7bafe264f2eb17a0459045a)
