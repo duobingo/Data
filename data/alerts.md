@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 09:10 ET
+# Alerts — watcher run 2026-12-07 10:39 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,26 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 10:39 | 1 | NVDA | Down 5.5% (regular) | NVDA -5.5% at 131.13 vs 138.81 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | META | Up 4.0% (regular) | META +4.0% at 650.96 vs 625.70 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | TSLA | Down 10.3% (regular) | TSLA -10.3% at 368.20 vs 410.65 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | AMD | Down 4.4% (regular) | AMD -4.4% at 431.22 vs 451.14 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | MU | Down 6.9% (regular) | MU -6.9% at 677.03 vs 727.08 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | LRCX | Down 4.5% (regular) | LRCX -4.5% at 187.64 vs 196.50 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | KLAC | Down 4.1% (regular) | KLAC -4.1% at 139.70 vs 145.65 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | CRWD | Down 6.1% (regular) | CRWD -6.1% at 250.93 vs 267.31 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | SHOP | Up 9.2% (regular) | SHOP +9.2% at 154.66 vs 141.67 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | COIN | Up 6.7% (regular) | COIN +6.7% at 97.42 vs 91.32 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | APP | Up 4.6% (regular) | APP +4.6% at 405.47 vs 387.49 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | RBLX | Up 5.4% (regular) | RBLX +5.4% at 62.98 vs 59.74 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | DASH | Up 5.2% (regular) | DASH +5.2% at 180.32 vs 171.39 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | SMCI | Down 4.6% (regular) | SMCI -4.6% at 23.40 vs 24.53 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | TSM | Down 4.1% (regular) | TSM -4.1% at 343.85 vs 358.41 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | LCID | Down 8.2% (regular) | LCID -8.2% at 2.53 vs 2.75 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | ACHR | Down 4.3% (regular) | ACHR -4.3% at 3.23 vs 3.38 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | OKLO | Down 4.5% (regular) | OKLO -4.5% at 18.88 vs 19.76 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 1 | VZ | Deal | Verizon Meets Customer Demand for Converged Connectivity with Acquisition of Fidium and Array Digital Infrastructure Spectrum | [link](https://finnhub.io/api/news?id=b5f68eefb2eeaac1ebce69bd11718e84c205fe631cbc12ac6ba3f6f8638445a4) |
+| 12-07 10:39 | 2 | NVO | Buyback/dividend | Novo Nordisk A/S Repurchases B Shares Under DKK 15 Billion Programme | [link](https://finnhub.io/api/news?id=4e0f83c1b6ff399930051c0875b818e32cdb9ef3c48ae60b3178536d5e0d29b5) |
 | 12-07 09:10 | 2 | NVDA | Deal | Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage) | [link](https://finnhub.io/api/news?id=0e9886401361f2a2ee2887e5ca909be2b6870eb1f9b0358485833df7798e345e) |
 | 12-07 09:10 | 2 | NVDA | Analyst | Nvidia leads chip stocks lower as Micron gets a downgrade | [link](https://finnhub.io/api/news?id=940a34afa3fa96849ef31443df52ab2080a0bbac491b1549ae0dbe67d1fb44b4) |
 | 12-07 09:10 | 1 | TSLA | Deal | Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger | [link](https://finnhub.io/api/news?id=8b8ee6a836f6247e3a5fab1af012b11a266a92cdf3d17876a597636d439e6baf) |
@@ -62,44 +82,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 11:42 | 1 | SMCI | Down 4.8% (regular) | SMCI -4.8% at 24.69 vs 25.93 close (regular, 11:40 ET) |  |
 | 12-04 11:42 | 1 | FIX | Down 5.6% (regular) | FIX -5.6% at 1180.02 vs 1250.67 close (regular, 11:40 ET) |  |
 | 12-04 11:42 | 1 | TSLA | Deal | Tesla’s Chair Just Threw Cold Water on a Tesla-SpaceX Merger by Christmas | [link](https://finnhub.io/api/news?id=8face61c72427e27d322e2e8f05e6b2e2dc2f8b6780cc34b37f2238f3bc28f71) |
-| 12-04 10:34 | 1 | NVDA | Down 9.0% (regular) | NVDA -9.0% at 136.97 vs 150.57 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | AVGO | Down 8.9% (regular) | AVGO -8.9% at 313.45 vs 344.08 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | ORCL | Down 8.3% (regular) | ORCL -8.3% at 98.76 vs 107.69 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | AMD | Down 9.4% (regular) | AMD -9.4% at 444.43 vs 490.43 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | ACN | Up 5.1% (regular) | ACN +5.1% at 262.54 vs 249.70 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | INTU | Up 5.0% (regular) | INTU +5.0% at 286.10 vs 272.51 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | MU | Down 6.6% (regular) | MU -6.6% at 711.24 vs 761.10 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | LRCX | Down 7.5% (regular) | LRCX -7.5% at 195.12 vs 210.94 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | AMAT | Down 7.1% (regular) | AMAT -7.1% at 319.55 vs 344.08 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | KLAC | Down 6.6% (regular) | KLAC -6.6% at 144.18 vs 154.29 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | ANET | Down 4.5% (regular) | ANET -4.5% at 192.10 vs 201.15 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | HOOD | Down 4.8% (regular) | HOOD -4.8% at 69.65 vs 73.20 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | COIN | Down 5.0% (regular) | COIN -5.0% at 92.55 vs 97.38 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | APP | Down 4.5% (regular) | APP -4.5% at 382.74 vs 400.83 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | RKLB | Down 6.1% (regular) | RKLB -6.1% at 56.49 vs 60.13 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | SMCI | Down 7.6% (regular) | SMCI -7.6% at 23.95 vs 25.93 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | ARM | Down 10.4% (regular) | ARM -10.4% at 161.03 vs 179.63 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | TSM | Down 4.8% (regular) | TSM -4.8% at 357.82 vs 376.05 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | CEG | Down 5.1% (regular) | CEG -5.1% at 250.01 vs 263.50 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | FIX | Down 6.7% (regular) | FIX -6.7% at 1167.38 vs 1250.67 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | EME | Down 4.3% (regular) | EME -4.3% at 661.83 vs 691.78 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | SPCX | Down 5.7% (regular) | SPCX -5.7% at 130.80 vs 138.74 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | LCID | Down 4.4% (regular) | LCID -4.4% at 2.69 vs 2.82 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | SOUN | Down 6.0% (regular) | SOUN -6.0% at 3.07 vs 3.26 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 1 | OKLO | Down 8.3% (regular) | OKLO -8.3% at 20.83 vs 22.72 close (regular, 10:30 ET) |  |
-| 12-04 09:24 | 1 | NVDA | Down 7.4% (premarket) | NVDA -7.4% at 139.41 vs 150.57 close (premarket, 09:20 ET) |  |
-| 12-04 09:24 | 1 | ORCL | Down 6.3% (premarket) | ORCL -6.3% at 100.93 vs 107.69 close (premarket, 09:20 ET) |  |
-| 12-04 09:24 | 1 | QCOM | Down 4.2% (premarket) | QCOM -4.2% at 161.94 vs 169.03 close (premarket, 09:20 ET) |  |
-| 12-04 09:24 | 1 | TXN | Down 4.2% (premarket) | TXN -4.2% at 282.22 vs 294.63 close (premarket, 09:20 ET) |  |
-| 12-04 09:24 | 1 | LRCX | Down 6.1% (premarket) | LRCX -6.1% at 198.14 vs 210.94 close (premarket, 09:20 ET) |  |
-| 12-04 09:24 | 1 | ADI | Down 4.5% (premarket) | ADI -4.5% at 349.40 vs 365.89 close (premarket, 09:20 ET) |  |
-| 12-04 09:24 | 2 | RIVN | Analyst | Rivian’s R2 SUV Demand Drives Morgan Stanley Upgrade – Analyst Raises FY2027 R2 Delivery Estimate By 50% | [link](https://finnhub.io/api/news?id=e8069e13aa212c56bf18ae9a633aed3bd1f28ba2ca6ddb7b79f57abccb09be3c) |
-| 12-04 09:24 | 1 | ACHR | 8-K: 2.05 Restructuring/exit costs | 8-K - Archer Aviation Inc. (0001824502) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1824502/000182450226000092/0001824502-26-000092-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 10:39 | 2 | SNDK | Down 8.9% (regular) | SNDK -8.9% at 93.38 vs 102.46 close (regular, 10:35 ET) |  |
+| 12-07 10:39 | 2 | BHF | Down 19.2% (regular) | BHF -19.2% at 35.39 vs 43.78 close (regular, 10:40 ET) |  |
 | 12-07 09:10 | 2 | BHF | Down 16.1% (premarket) | BHF -16.1% at 36.75 vs 43.78 close (premarket, 09:07 ET) |  |
 | 12-07 09:10 | 2 | ARE | 8-K: 5.02 Executive/director change | 8-K - ALEXANDRIA REAL ESTATE EQUITIES, INC. (0001035443) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1035443/000110465926135039/0001104659-26-135039-index.htm) |
 | 12-07 07:44 | 2 | BHF | Down 14.3% (premarket) | BHF -14.3% at 37.50 vs 43.78 close (premarket, 07:40 ET) |  |
@@ -131,33 +120,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 11:42 | 2 | STRL | Down 8.6% (regular) | STRL -8.6% at 297.00 vs 325.08 close (regular, 11:40 ET) |  |
 | 12-04 11:42 | 2 | VICR | Down 8.8% (regular) | VICR -8.8% at 143.21 vs 156.99 close (regular, 11:40 ET) |  |
 | 12-04 11:42 | 2 | WHR | Down 11.2% (regular) | WHR -11.2% at 24.06 vs 27.09 close (regular, 11:40 ET) |  |
-| 12-04 10:34 | 2 | CIEN | Down 8.0% (regular) | CIEN -8.0% at 269.80 vs 293.40 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 2 | COHR | Down 10.6% (regular) | COHR -10.6% at 241.47 vs 270.04 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 2 | FLEX | Down 8.4% (regular) | FLEX -8.4% at 73.42 vs 80.14 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 2 | MPWR | Down 8.7% (regular) | MPWR -8.7% at 1330.84 vs 1458.09 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 2 | STX | Down 9.1% (regular) | STX -9.1% at 528.61 vs 581.69 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 2 | TER | Down 8.4% (regular) | TER -8.4% at 233.44 vs 254.92 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 2 | VRT | Down 8.2% (regular) | VRT -8.2% at 188.59 vs 205.54 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 2 | AAON | Down 11.0% (regular) | AAON -11.0% at 75.23 vs 84.53 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 2 | ALGM | Down 8.4% (regular) | ALGM -8.4% at 30.76 vs 33.57 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 2 | DOCU | Up 16.7% (regular) | DOCU +16.7% at 89.50 vs 76.72 close (regular, 10:35 ET) |  |
-| 12-04 10:34 | 2 | FN | Down 9.9% (regular) | FN -9.9% at 325.24 vs 360.91 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 2 | FORM | Down 9.3% (regular) | FORM -9.3% at 78.57 vs 86.63 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 2 | MP | Down 8.7% (regular) | MP -8.7% at 38.19 vs 41.82 close (regular, 10:35 ET) |  |
-| 12-04 10:34 | 2 | MTSI | Down 8.8% (regular) | MTSI -8.8% at 226.15 vs 247.85 close (regular, 10:35 ET) |  |
-| 12-04 10:34 | 2 | ONTO | Down 8.9% (regular) | ONTO -8.9% at 185.14 vs 203.13 close (regular, 10:30 ET) |  |
-| 12-04 10:34 | 2 | RMBS | Down 9.2% (regular) | RMBS -9.2% at 76.33 vs 84.07 close (regular, 10:35 ET) |  |
-| 12-04 10:34 | 2 | SITM | Down 8.6% (regular) | SITM -8.6% at 431.90 vs 472.50 close (regular, 10:35 ET) |  |
-| 12-04 10:34 | 2 | SMTC | Down 9.2% (regular) | SMTC -9.2% at 102.94 vs 113.37 close (regular, 10:35 ET) |  |
-| 12-04 10:34 | 2 | STRL | Down 9.8% (regular) | STRL -9.8% at 293.33 vs 325.08 close (regular, 10:35 ET) |  |
-| 12-04 10:34 | 2 | TTMI | Down 10.6% (regular) | TTMI -10.6% at 65.72 vs 73.48 close (regular, 10:35 ET) |  |
-| 12-04 10:34 | 2 | VICR | Down 10.5% (regular) | VICR -10.5% at 140.44 vs 156.99 close (regular, 10:35 ET) |  |
-| 12-04 10:34 | 2 | WHR | Down 8.5% (regular) | WHR -8.5% at 24.80 vs 27.09 close (regular, 10:35 ET) |  |
-| 12-04 09:24 | 2 | COHR | Down 8.5% (premarket) | COHR -8.5% at 247.04 vs 270.04 close (premarket, 09:20 ET) |  |
-| 12-04 09:24 | 2 | DOCU | Up 11.7% (premarket) | DOCU +11.7% at 85.70 vs 76.72 close (premarket, 09:20 ET) |  |
-| 12-04 09:24 | 2 | APD | 8-K: 5.02 Executive/director change | 8-K - Air Products & Chemicals, Inc. (0000002969) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/2969/000119312526487753/0001193125-26-487753-index.htm) |
-| 12-04 09:24 | 2 | AMT | 8-K: 5.02 Executive/director change | 8-K - AMERICAN TOWER CORP /MA/ (0001053507) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/0001053507-26-000175-index.htm) |
-| 12-04 09:24 | 2 | IDCC | 8-K: 1.01 Material agreement | 8-K - InterDigital, Inc. (0001405495) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1405495/000140549526000082/0001405495-26-000082-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -165,8 +127,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 |---|---|---|---|---|---|
 | 12-07 05:23 | 2 | — | Fed/rates | Treasury yields hold steady ahead of Fed decision and $119 billion in auctions | [link](https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html) |
 | 12-04 13:44 | 2 | — | Policy/trade | Government shutdown threat could derail holiday travel | [link](https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html) |
-| 12-04 10:34 | 2 | — | Policy/trade | Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters | [link](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5) |
-| 12-04 10:34 | 2 | — | Inflation/jobs | Our top 10 things to watch in the stock market Friday | [link](https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html) |
 
 ## Watcher health
 
