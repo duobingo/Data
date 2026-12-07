@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 15:35 ET
+# Alerts — watcher run 2026-12-07 16:42 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 16:42 | 1 | CI | 8-K: 5.02 Executive/director change | 8-K - Cigna Group (0001739940) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/0001140361-26-047210-index.htm) |
+| 12-07 16:42 | 2 | PM | 8-K: 1.01 Material agreement | 8-K - Philip Morris International Inc. (0001413329) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1413329/000110465926135218/0001104659-26-135218-index.htm) |
 | 12-07 15:35 | 1 | SMCI | Down 6.3% (regular) | SMCI -6.3% at 22.99 vs 24.53 close (regular, 15:35 ET) |  |
 | 12-07 15:35 | 1 | LCID | Down 16.2% (regular) | LCID -16.2% at 2.31 vs 2.75 close (regular, 15:35 ET) |  |
 | 12-07 15:35 | 1 | TSLA | Deal | This Tesla Spread Trade Pays Off If EV Stock Keeps Sliding After Collapsed SpaceX Merger Talks | [link](https://finnhub.io/api/news?id=74a3c5964926e0332d1440a50666c02c5a0dc10ad5897264b439cb99ddd448f6) |
@@ -95,19 +97,22 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-06 09:30 | 1 | ARM | Financing/distress | Arm Holdings Gets Hit by a Short Seller. Here's What I'm Doing With My Arm Stock | [link](https://finnhub.io/api/news?id=1d032e177660b316a0cab862ad4184a9bfad117caae078ae996829ec4a45eae2) |
 | 12-06 05:23 | 1 | TSLA | Deal | SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do? | [link](https://finnhub.io/api/news?id=a7d9d3689e24b825dec91deda5e74dc1aa55cb55be75a416c105faf4923de57e) |
 | 12-04 16:56 | 1 | MRK | 8-K: 5.02 Executive/director change | 8-K - Merck & Co., Inc. (0000310158) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/0000310158-26-000257-index.htm) |
-| 12-04 15:56 | 1 | QCOM | Down 4.1% (regular) | QCOM -4.1% at 162.09 vs 169.03 close (regular, 15:55 ET) |  |
-| 12-04 15:56 | 1 | TXN | Down 4.4% (regular) | TXN -4.4% at 281.70 vs 294.63 close (regular, 15:55 ET) |  |
-| 12-04 15:56 | 1 | ADI | Down 4.3% (regular) | ADI -4.3% at 350.17 vs 365.89 close (regular, 15:55 ET) |  |
-| 12-04 15:56 | 1 | COIN | Down 6.4% (regular) | COIN -6.4% at 91.18 vs 97.38 close (regular, 15:55 ET) |  |
-| 12-04 15:56 | 1 | RBLX | Up 4.7% (regular) | RBLX +4.7% at 59.79 vs 57.10 close (regular, 15:55 ET) |  |
-| 12-04 15:56 | 1 | IONQ | Down 10.8% (regular) | IONQ -10.8% at 30.91 vs 34.64 close (regular, 15:55 ET) |  |
-| 12-04 15:56 | 1 | ACHR | Down 4.6% (regular) | ACHR -4.6% at 3.38 vs 3.55 close (regular, 15:55 ET) |  |
-| 12-04 15:56 | 1 | OKLO | Down 13.3% (regular) | OKLO -13.3% at 19.70 vs 22.72 close (regular, 15:55 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 16:42 | 2 | TOL | 8-K: 2.02 Earnings results | 8-K - Toll Brothers, Inc. (0000794170) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm) |
+| 12-07 16:42 | 2 | IDA | 8-K: 1.01 Material agreement | 8-K - IDACORP INC (0001057877) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1057877/000105787726000155/0001057877-26-000155-index.htm) |
+| 12-07 16:42 | 2 | MTZ | 8-K: 1.01 Material agreement | 8-K - MASTEC INC (0000015615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/15615/000119312526489854/0001193125-26-489854-index.htm) |
+| 12-07 16:42 | 2 | OGE | 8-K: 5.02 Executive/director change | 8-K/A - OGE ENERGY CORP. (0001021635) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1021635/000102163526000040/0001021635-26-000040-index.htm) |
+| 12-07 16:42 | 2 | CBOE | 8-K: 5.02 Executive/director change | 8-K - Cboe Global Markets, Inc. (0001374310) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1374310/000110465926135249/0001104659-26-135249-index.htm) |
+| 12-07 16:42 | 2 | WEC | 8-K: 5.02 Executive/director change | 8-K - WEC ENERGY GROUP, INC. (0000783325) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/783325/000078332526000121/0000783325-26-000121-index.htm) |
+| 12-07 16:42 | 2 | IT | 8-K: 5.02 Executive/director change | 8-K - GARTNER INC (0000749251) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/749251/000119312526489706/0001193125-26-489706-index.htm) |
+| 12-07 16:42 | 2 | FLS | 8-K: 5.02 Executive/director change | 8-K - FLOWSERVE CORP (0000030625) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/30625/000162828026077705/0001628280-26-077705-index.htm) |
+| 12-07 16:42 | 2 | CHRW | 8-K: 1.01 Material agreement | 8-K - C. H. ROBINSON WORLDWIDE, INC. (0001043277) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1043277/000114036126047206/0001140361-26-047206-index.htm) |
+| 12-07 16:42 | 2 | CF | 8-K: 5.02 Executive/director change | 8-K - CF Industries Holdings, Inc. (0001324404) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1324404/000110465926135206/0001104659-26-135206-index.htm) |
+| 12-07 16:42 | 2 | COHR | 8-K: 5.02 Executive/director change | 8-K - COHERENT CORP. (0000820318) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/0001193125-26-489658-index.htm) |
 | 12-07 15:35 | 2 | OKTA | Down 9.8% (regular) | OKTA -9.8% at 206.13 vs 228.41 close (regular, 15:35 ET) |  |
 | 12-07 15:35 | 2 | FIVE | Down 8.3% (regular) | FIVE -8.3% at 193.56 vs 210.98 close (regular, 15:35 ET) |  |
 | 12-07 13:48 | 2 | SEIC | 8-K: 5.02 Executive/director change | 8-K - SEI INVESTMENTS CO (0000350894) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/350894/000035089426000061/0000350894-26-000061-index.htm) |
@@ -139,10 +144,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 16:56 | 2 | PCTY | 8-K: 5.02 Executive/director change | 8-K - Paylocity Holding Corp (0001591698) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1591698/000159169826000187/0001591698-26-000187-index.htm) |
 | 12-04 16:56 | 2 | ITT | 8-K: 1.01 Material agreement | 8-K - ITT INC. (0000216228) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/216228/000021622826000085/0000216228-26-000085-index.htm) |
 | 12-04 16:56 | 2 | SYNA | 8-K: 5.02 Executive/director change | 8-K - SYNAPTICS Inc (0000817720) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/817720/000081772026000116/0000817720-26-000116-index.htm) |
-| 12-04 15:56 | 2 | FTNT | Up 8.7% (regular) | FTNT +8.7% at 178.89 vs 164.58 close (regular, 15:55 ET) |  |
-| 12-04 15:56 | 2 | AMKR | Down 8.2% (regular) | AMKR -8.2% at 33.28 vs 36.24 close (regular, 15:55 ET) |  |
-| 12-04 15:56 | 2 | FORM | Down 8.0% (regular) | FORM -8.0% at 79.69 vs 86.63 close (regular, 15:55 ET) |  |
-| 12-04 15:56 | 2 | SITM | Down 10.2% (regular) | SITM -10.2% at 424.22 vs 472.50 close (regular, 15:55 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
