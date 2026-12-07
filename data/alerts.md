@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 10:39 ET
+# Alerts — watcher run 2026-12-07 11:43 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,20 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 11:43 | 1 | ORCL | Down 4.2% (regular) | ORCL -4.2% at 93.43 vs 97.52 close (regular, 11:40 ET) |  |
+| 12-07 11:43 | 1 | SHOP | Up 6.7% (regular) | SHOP +6.7% at 151.10 vs 141.67 close (regular, 11:40 ET) |  |
+| 12-07 11:43 | 1 | RBLX | Up 6.1% (regular) | RBLX +6.1% at 63.40 vs 59.74 close (regular, 11:40 ET) |  |
+| 12-07 11:43 | 1 | ARM | Down 4.9% (regular) | ARM -4.9% at 153.47 vs 161.39 close (regular, 11:40 ET) |  |
+| 12-07 11:43 | 1 | FIX | Down 4.4% (regular) | FIX -4.4% at 1131.05 vs 1183.17 close (regular, 11:40 ET) |  |
+| 12-07 11:43 | 1 | BFLY | Down 4.2% (regular) | BFLY -4.2% at 5.88 vs 6.13 close (regular, 11:40 ET) |  |
+| 12-07 11:43 | 1 | LCID | Down 10.4% (regular) | LCID -10.4% at 2.46 vs 2.75 close (regular, 11:40 ET) |  |
+| 12-07 11:43 | 1 | ACHR | Down 6.7% (regular) | ACHR -6.7% at 3.15 vs 3.38 close (regular, 11:40 ET) |  |
+| 12-07 11:43 | 1 | OKLO | Down 6.0% (regular) | OKLO -6.0% at 18.57 vs 19.76 close (regular, 11:40 ET) |  |
+| 12-07 11:43 | 2 | NVDA | Deal | Stock Market Today: Dow Dips Amid Tesla Merger Drama; Chips Slide As Nvidia Dives On This Issue (Live Coverage) | [link](https://finnhub.io/api/news?id=bfe065f639c721136684618bab177ed17065efa3cc73214217b160c436ddbcfe) |
+| 12-07 11:43 | 1 | TSLA | Deal | Why Tesla's stock is hurting worse than SpaceX's over canceled merger talks | [link](https://finnhub.io/api/news?id=dd8ed4dc895cf64b0c91b819a0afa6cf1ddcf9bbc60d54991a9b28b8e69a3091) |
+| 12-07 11:43 | 1 | TSLA | Deal | Cathie Wood Sold $3.4 Million of Tesla and Bought SpaceX Days Before the Merger Fell Apart. Here’s How That Trade Looks Now | [link](https://finnhub.io/api/news?id=5cb945f2edd939c5e5bae4276c8d8de87bb4e20ecc6d50b60da1c0ed05e01542) |
+| 12-07 11:43 | 1 | TSLA | Deal | Tesla Sinks 10% as SpaceX Merger Talks Collapse Over Valuation | [link](https://finnhub.io/api/news?id=89d65e0f194edc585b09647feac6525dd3d13beac06dbbd5cd1a85891e86ff0a) |
+| 12-07 11:43 | 1 | TSLA | Deal | Stock Market Today: Dow Dips Amid Tesla Merger Drama; Chips Slide As Nvidia Dives On This Issue (Live Coverage) | [link](https://finnhub.io/api/news?id=bfe065f639c721136684618bab177ed17065efa3cc73214217b160c436ddbcfe) |
 | 12-07 10:39 | 1 | NVDA | Down 5.5% (regular) | NVDA -5.5% at 131.13 vs 138.81 close (regular, 10:35 ET) |  |
 | 12-07 10:39 | 1 | META | Up 4.0% (regular) | META +4.0% at 650.96 vs 625.70 close (regular, 10:35 ET) |  |
 | 12-07 10:39 | 1 | TSLA | Down 10.3% (regular) | TSLA -10.3% at 368.20 vs 410.65 close (regular, 10:35 ET) |  |
@@ -71,22 +85,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 12:44 | 1 | ORCL | Down 9.5% (regular) | ORCL -9.5% at 97.46 vs 107.69 close (regular, 12:40 ET) |  |
 | 12-04 12:44 | 1 | RKLB | Down 4.2% (regular) | RKLB -4.2% at 57.62 vs 60.13 close (regular, 12:40 ET) |  |
 | 12-04 12:44 | 1 | SOUN | Down 7.1% (regular) | SOUN -7.1% at 3.03 vs 3.26 close (regular, 12:40 ET) |  |
-| 12-04 11:42 | 1 | NVDA | Down 7.8% (regular) | NVDA -7.8% at 138.77 vs 150.57 close (regular, 11:40 ET) |  |
-| 12-04 11:42 | 1 | AMD | Down 7.9% (regular) | AMD -7.9% at 451.56 vs 490.43 close (regular, 11:40 ET) |  |
-| 12-04 11:42 | 1 | INTU | Up 6.2% (regular) | INTU +6.2% at 289.33 vs 272.51 close (regular, 11:40 ET) |  |
-| 12-04 11:42 | 1 | MU | Down 4.2% (regular) | MU -4.2% at 728.82 vs 761.10 close (regular, 11:40 ET) |  |
-| 12-04 11:42 | 1 | LRCX | Down 6.0% (regular) | LRCX -6.0% at 198.36 vs 210.94 close (regular, 11:40 ET) |  |
-| 12-04 11:42 | 1 | AMAT | Down 5.6% (regular) | AMAT -5.6% at 324.80 vs 344.08 close (regular, 11:40 ET) |  |
-| 12-04 11:42 | 1 | KLAC | Down 5.0% (regular) | KLAC -5.0% at 146.55 vs 154.29 close (regular, 11:40 ET) |  |
-| 12-04 11:42 | 1 | SNOW | Up 6.0% (regular) | SNOW +6.0% at 300.59 vs 283.61 close (regular, 11:40 ET) |  |
-| 12-04 11:42 | 1 | SMCI | Down 4.8% (regular) | SMCI -4.8% at 24.69 vs 25.93 close (regular, 11:40 ET) |  |
-| 12-04 11:42 | 1 | FIX | Down 5.6% (regular) | FIX -5.6% at 1180.02 vs 1250.67 close (regular, 11:40 ET) |  |
-| 12-04 11:42 | 1 | TSLA | Deal | Tesla’s Chair Just Threw Cold Water on a Tesla-SpaceX Merger by Christmas | [link](https://finnhub.io/api/news?id=8face61c72427e27d322e2e8f05e6b2e2dc2f8b6780cc34b37f2238f3bc28f71) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 11:43 | 2 | BE | Down 9.5% (regular) | BE -9.5% at 194.99 vs 215.51 close (regular, 11:40 ET) |  |
+| 12-07 11:43 | 2 | SNDK | Down 12.1% (regular) | SNDK -12.1% at 90.04 vs 102.46 close (regular, 11:40 ET) |  |
+| 12-07 11:43 | 2 | VRT | Down 8.1% (regular) | VRT -8.1% at 175.94 vs 191.54 close (regular, 11:40 ET) |  |
 | 12-07 10:39 | 2 | SNDK | Down 8.9% (regular) | SNDK -8.9% at 93.38 vs 102.46 close (regular, 10:35 ET) |  |
 | 12-07 10:39 | 2 | BHF | Down 19.2% (regular) | BHF -19.2% at 35.39 vs 43.78 close (regular, 10:40 ET) |  |
 | 12-07 09:10 | 2 | BHF | Down 16.1% (premarket) | BHF -16.1% at 36.75 vs 43.78 close (premarket, 09:07 ET) |  |
@@ -117,9 +123,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 14:54 | 2 | WHR | Down 12.5% (regular) | WHR -12.5% at 23.70 vs 27.09 close (regular, 14:55 ET) |  |
 | 12-04 12:44 | 2 | FN | Down 8.3% (regular) | FN -8.3% at 331.06 vs 360.91 close (regular, 12:40 ET) |  |
 | 12-04 12:44 | 2 | PATH | Down 8.1% (regular) | PATH -8.1% at 10.48 vs 11.41 close (regular, 12:40 ET) |  |
-| 12-04 11:42 | 2 | STRL | Down 8.6% (regular) | STRL -8.6% at 297.00 vs 325.08 close (regular, 11:40 ET) |  |
-| 12-04 11:42 | 2 | VICR | Down 8.8% (regular) | VICR -8.8% at 143.21 vs 156.99 close (regular, 11:40 ET) |  |
-| 12-04 11:42 | 2 | WHR | Down 11.2% (regular) | WHR -11.2% at 24.06 vs 27.09 close (regular, 11:40 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
