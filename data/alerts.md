@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 16:42 ET
+# Alerts — watcher run 2026-12-07 17:45 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 17:45 | 1 | T | Down 4.3% (after-hours) | T -4.3% at 22.00 vs 22.98 close (after-hours, 17:45 ET) |  |
+| 12-07 17:45 | 1 | TSLA | Deal | Tesla's record $168 billion wipeout erases its entire SpaceX merger run | [link](https://finnhub.io/api/news?id=99e1ddbf3a3c151a47d3367ecff6c819532b3e96163900122cad734f60a7f8fe) |
+| 12-07 17:45 | 1 | LOW | 8-K: 5.02 Executive/director change | 8-K - LOWES COMPANIES INC (0000060667) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/60667/000006066726000134/0000060667-26-000134-index.htm) |
 | 12-07 16:42 | 1 | CI | 8-K: 5.02 Executive/director change | 8-K - Cigna Group (0001739940) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/0001140361-26-047210-index.htm) |
 | 12-07 16:42 | 2 | PM | 8-K: 1.01 Material agreement | 8-K - Philip Morris International Inc. (0001413329) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1413329/000110465926135218/0001104659-26-135218-index.htm) |
 | 12-07 15:35 | 1 | SMCI | Down 6.3% (regular) | SMCI -6.3% at 22.99 vs 24.53 close (regular, 15:35 ET) |  |
@@ -96,12 +99,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-06 11:29 | 1 | NVDA | Leadership | NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price | [link](https://finnhub.io/api/news?id=50d4a7cd374cb22bca98b805651f19339082eaa659ef9d256439d517649b53fa) |
 | 12-06 09:30 | 1 | ARM | Financing/distress | Arm Holdings Gets Hit by a Short Seller. Here's What I'm Doing With My Arm Stock | [link](https://finnhub.io/api/news?id=1d032e177660b316a0cab862ad4184a9bfad117caae078ae996829ec4a45eae2) |
 | 12-06 05:23 | 1 | TSLA | Deal | SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do? | [link](https://finnhub.io/api/news?id=a7d9d3689e24b825dec91deda5e74dc1aa55cb55be75a416c105faf4923de57e) |
-| 12-04 16:56 | 1 | MRK | 8-K: 5.02 Executive/director change | 8-K - Merck & Co., Inc. (0000310158) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/310158/000031015826000257/0000310158-26-000257-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 17:45 | 2 | TOL | Down 9.0% (after-hours) | TOL -9.0% at 131.60 vs 144.64 close (after-hours, 17:45 ET) |  |
+| 12-07 17:45 | 2 | ALLE | 8-K: 5.02 Executive/director change | 8-K - Allegion plc (0001579241) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1579241/000110465926135275/0001104659-26-135275-index.htm) |
 | 12-07 16:42 | 2 | TOL | 8-K: 2.02 Earnings results | 8-K - Toll Brothers, Inc. (0000794170) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm) |
 | 12-07 16:42 | 2 | IDA | 8-K: 1.01 Material agreement | 8-K - IDACORP INC (0001057877) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1057877/000105787726000155/0001057877-26-000155-index.htm) |
 | 12-07 16:42 | 2 | MTZ | 8-K: 1.01 Material agreement | 8-K - MASTEC INC (0000015615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/15615/000119312526489854/0001193125-26-489854-index.htm) |
@@ -135,15 +139,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 17:58 | 2 | CRL | 8-K: 1.01 Material agreement | 8-K - CHARLES RIVER LABORATORIES INTERNATIONAL, INC. (0001100682) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/0000950103-26-018875-index.htm) |
 | 12-04 17:58 | 2 | ATO | 8-K: 5.02 Executive/director change | 8-K - ATMOS ENERGY CORP (0000731802) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/731802/000119312526488536/0001193125-26-488536-index.htm) |
 | 12-04 17:58 | 2 | HUBB | 8-K: 5.02 Executive/director change | 8-K - HUBBELL INC (0000048898) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/48898/000119312526488507/0001193125-26-488507-index.htm) |
-| 12-04 16:56 | 2 | GD | 8-K: 5.02 Executive/director change | 8-K/A - GENERAL DYNAMICS CORP (0000040533) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/40533/000119312526488476/0001193125-26-488476-index.htm) |
-| 12-04 16:56 | 2 | XRAY | 8-K: 5.02 Executive/director change | 8-K - DENTSPLY SIRONA Inc. (0000818479) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/818479/000114036126047041/0001140361-26-047041-index.htm) |
-| 12-04 16:56 | 2 | KBR | 8-K: 1.01 Material agreement | 8-K - KBR, INC. (0001357615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1357615/000114036126047039/0001140361-26-047039-index.htm) |
-| 12-04 16:56 | 2 | LOPE | 8-K: 5.02 Executive/director change | 8-K - Grand Canyon Education, Inc. (0001434588) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1434588/000110465926134822/0001104659-26-134822-index.htm) |
-| 12-04 16:56 | 2 | POR | 8-K: 5.02 Executive/director change | 8-K - PORTLAND GENERAL ELECTRIC CO /OR/ (0000784977) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/784977/000119312526488376/0001193125-26-488376-index.htm) |
-| 12-04 16:56 | 2 | UAL | 8-K: 1.01 Material agreement | 8-K - United Airlines Holdings, Inc. (0000100517) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/100517/000114036126047026/0001140361-26-047026-index.htm) |
-| 12-04 16:56 | 2 | PCTY | 8-K: 5.02 Executive/director change | 8-K - Paylocity Holding Corp (0001591698) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1591698/000159169826000187/0001591698-26-000187-index.htm) |
-| 12-04 16:56 | 2 | ITT | 8-K: 1.01 Material agreement | 8-K - ITT INC. (0000216228) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/216228/000021622826000085/0000216228-26-000085-index.htm) |
-| 12-04 16:56 | 2 | SYNA | 8-K: 5.02 Executive/director change | 8-K - SYNAPTICS Inc (0000817720) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/817720/000081772026000116/0000817720-26-000116-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
