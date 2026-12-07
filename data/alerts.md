@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 12:47 ET
+# Alerts — watcher run 2026-12-07 13:48 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 13:48 | 1 | LULU | Down 4.0% (regular) | LULU -4.0% at 98.43 vs 102.56 close (regular, 13:45 ET) |  |
+| 12-07 13:48 | 1 | SHOP | Up 5.0% (regular) | SHOP +5.0% at 148.80 vs 141.67 close (regular, 13:45 ET) |  |
+| 12-07 13:48 | 1 | LCID | Down 13.1% (regular) | LCID -13.1% at 2.39 vs 2.75 close (regular, 13:45 ET) |  |
+| 12-07 13:48 | 1 | NVDA | Deal | Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout | [link](https://finnhub.io/api/news?id=f9d9d0438371ca2fc2be865d45c712f9b6fe699c7fc14e052fb1a71a6e9fd1c6) |
+| 12-07 13:48 | 2 | TSLA | Deal | Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout | [link](https://finnhub.io/api/news?id=f9d9d0438371ca2fc2be865d45c712f9b6fe699c7fc14e052fb1a71a6e9fd1c6) |
+| 12-07 13:48 | 2 | LLY | Buyback/dividend | Eli Lilly and Company declared a quarterly cash dividend and authorized a new share repurchase program | [link](https://finnhub.io/api/news?id=c1fbdd1e5d617e21f4d9c4bc99f502fb9f35867a2998b1a57129cdb01065713d) |
+| 12-07 13:48 | 2 | MU | Analyst | Why Micron Stock Is Falling in Pre-Market After Bernstein Downgrade, December 7 | [link](https://finnhub.io/api/news?id=23965b61549661976e400f1601359d0e448221e72c6b49d44f159e389c3478ce) |
+| 12-07 13:48 | 2 | MU | Analyst | Micron Stocks Fall 9.11% as Bernstein Downgrade Calls a DRAM Price Peak | [link](https://finnhub.io/api/news?id=8ea2a2bc95cffa8c01e2a6ab95a0fd13bec9e3c5970f72498b2bbf1dfffa72f4) |
 | 12-07 12:47 | 1 | NVDA | Down 6.6% (regular) | NVDA -6.6% at 129.64 vs 138.81 close (regular, 12:45 ET) |  |
 | 12-07 12:47 | 1 | QCOM | Down 4.5% (regular) | QCOM -4.5% at 154.71 vs 161.97 close (regular, 12:45 ET) |  |
 | 12-07 12:47 | 1 | CAT | Down 4.6% (regular) | CAT -4.6% at 559.54 vs 586.44 close (regular, 12:45 ET) |  |
@@ -85,14 +93,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 15:56 | 1 | ACHR | Down 4.6% (regular) | ACHR -4.6% at 3.38 vs 3.55 close (regular, 15:55 ET) |  |
 | 12-04 15:56 | 1 | OKLO | Down 13.3% (regular) | OKLO -13.3% at 19.70 vs 22.72 close (regular, 15:55 ET) |  |
 | 12-04 14:54 | 1 | OKLO | Down 9.5% (regular) | OKLO -9.5% at 20.56 vs 22.72 close (regular, 14:50 ET) |  |
-| 12-04 13:44 | 1 | MSFT | Down 4.0% (regular) | MSFT -4.0% at 448.22 vs 467.11 close (regular, 13:40 ET) |  |
-| 12-04 13:44 | 1 | ARM | Down 8.9% (regular) | ARM -8.9% at 163.60 vs 179.63 close (regular, 13:40 ET) |  |
-| 12-04 13:44 | 2 | BAC | Analyst | Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade | [link](https://finnhub.io/api/news?id=36dbed6b92d637421307f17a4deb6abd9f45475ca2983324438f8151218c465c) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 13:48 | 2 | SEIC | 8-K: 5.02 Executive/director change | 8-K - SEI INVESTMENTS CO (0000350894) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/350894/000035089426000061/0000350894-26-000061-index.htm) |
 | 12-07 12:47 | 2 | GEV | Down 8.2% (regular) | GEV -8.2% at 720.63 vs 785.17 close (regular, 12:45 ET) |  |
 | 12-07 12:47 | 2 | SNDK | Down 11.7% (regular) | SNDK -11.7% at 90.48 vs 102.46 close (regular, 12:45 ET) |  |
 | 12-07 12:47 | 2 | VRT | Down 9.1% (regular) | VRT -9.1% at 174.09 vs 191.54 close (regular, 12:45 ET) |  |
@@ -135,7 +141,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
 | 12-07 05:23 | 2 | — | Fed/rates | Treasury yields hold steady ahead of Fed decision and $119 billion in auctions | [link](https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html) |
-| 12-04 13:44 | 2 | — | Policy/trade | Government shutdown threat could derail holiday travel | [link](https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html) |
 
 ## Watcher health
 
