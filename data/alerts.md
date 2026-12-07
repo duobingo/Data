@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 11:43 ET
+# Alerts — watcher run 2026-12-07 12:47 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 12:47 | 1 | NVDA | Down 6.6% (regular) | NVDA -6.6% at 129.64 vs 138.81 close (regular, 12:45 ET) |  |
+| 12-07 12:47 | 1 | QCOM | Down 4.5% (regular) | QCOM -4.5% at 154.71 vs 161.97 close (regular, 12:45 ET) |  |
+| 12-07 12:47 | 1 | CAT | Down 4.6% (regular) | CAT -4.6% at 559.54 vs 586.44 close (regular, 12:45 ET) |  |
+| 12-07 12:47 | 1 | ETN | Down 4.2% (regular) | ETN -4.2% at 328.52 vs 342.78 close (regular, 12:45 ET) |  |
+| 12-07 12:47 | 1 | DECK | Down 4.9% (regular) | DECK -4.9% at 76.34 vs 80.31 close (regular, 12:45 ET) |  |
+| 12-07 12:47 | 1 | SOUN | Down 4.9% (regular) | SOUN -4.9% at 2.84 vs 2.98 close (regular, 12:45 ET) |  |
 | 12-07 11:43 | 1 | ORCL | Down 4.2% (regular) | ORCL -4.2% at 93.43 vs 97.52 close (regular, 11:40 ET) |  |
 | 12-07 11:43 | 1 | SHOP | Up 6.7% (regular) | SHOP +6.7% at 151.10 vs 141.67 close (regular, 11:40 ET) |  |
 | 12-07 11:43 | 1 | RBLX | Up 6.1% (regular) | RBLX +6.1% at 63.40 vs 59.74 close (regular, 11:40 ET) |  |
@@ -82,14 +88,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 13:44 | 1 | MSFT | Down 4.0% (regular) | MSFT -4.0% at 448.22 vs 467.11 close (regular, 13:40 ET) |  |
 | 12-04 13:44 | 1 | ARM | Down 8.9% (regular) | ARM -8.9% at 163.60 vs 179.63 close (regular, 13:40 ET) |  |
 | 12-04 13:44 | 2 | BAC | Analyst | Bank of America Faces Slowing Capital Markets Growth, Morgan Stanley Says in Downgrade | [link](https://finnhub.io/api/news?id=36dbed6b92d637421307f17a4deb6abd9f45475ca2983324438f8151218c465c) |
-| 12-04 12:44 | 1 | ORCL | Down 9.5% (regular) | ORCL -9.5% at 97.46 vs 107.69 close (regular, 12:40 ET) |  |
-| 12-04 12:44 | 1 | RKLB | Down 4.2% (regular) | RKLB -4.2% at 57.62 vs 60.13 close (regular, 12:40 ET) |  |
-| 12-04 12:44 | 1 | SOUN | Down 7.1% (regular) | SOUN -7.1% at 3.03 vs 3.26 close (regular, 12:40 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 12:47 | 2 | GEV | Down 8.2% (regular) | GEV -8.2% at 720.63 vs 785.17 close (regular, 12:45 ET) |  |
+| 12-07 12:47 | 2 | SNDK | Down 11.7% (regular) | SNDK -11.7% at 90.48 vs 102.46 close (regular, 12:45 ET) |  |
+| 12-07 12:47 | 2 | VRT | Down 9.1% (regular) | VRT -9.1% at 174.09 vs 191.54 close (regular, 12:45 ET) |  |
+| 12-07 12:47 | 2 | CLH | 8-K: 5.02 Executive/director change | 8-K - CLEAN HARBORS INC (0000822818) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/822818/000082281826000050/0000822818-26-000050-index.htm) |
+| 12-07 12:47 | 2 | EL | 8-K: 1.01 Material agreement | 8-K - ESTEE LAUDER COMPANIES INC (0001001250) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1001250/000100125026000073/0001001250-26-000073-index.htm) |
 | 12-07 11:43 | 2 | BE | Down 9.5% (regular) | BE -9.5% at 194.99 vs 215.51 close (regular, 11:40 ET) |  |
 | 12-07 11:43 | 2 | SNDK | Down 12.1% (regular) | SNDK -12.1% at 90.04 vs 102.46 close (regular, 11:40 ET) |  |
 | 12-07 11:43 | 2 | VRT | Down 8.1% (regular) | VRT -8.1% at 175.94 vs 191.54 close (regular, 11:40 ET) |  |
@@ -121,8 +129,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 14:54 | 2 | GWRE | Down 9.4% (regular) | GWRE -9.4% at 136.88 vs 151.10 close (regular, 14:55 ET) |  |
 | 12-04 14:54 | 2 | PATH | Down 9.2% (regular) | PATH -9.2% at 10.35 vs 11.41 close (regular, 14:55 ET) |  |
 | 12-04 14:54 | 2 | WHR | Down 12.5% (regular) | WHR -12.5% at 23.70 vs 27.09 close (regular, 14:55 ET) |  |
-| 12-04 12:44 | 2 | FN | Down 8.3% (regular) | FN -8.3% at 331.06 vs 360.91 close (regular, 12:40 ET) |  |
-| 12-04 12:44 | 2 | PATH | Down 8.1% (regular) | PATH -8.1% at 10.48 vs 11.41 close (regular, 12:40 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
