@@ -7525,8 +7525,36 @@
    "url": "https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html",
    "published": "2026-12-07 04:54",
    "first_seen": "2026-12-07T05:23-05:00"
+  },
+  {
+   "id": "7818e8d19494c514",
+   "kind": "price",
+   "group": "tracked",
+   "ticker": "RBLX",
+   "name": "",
+   "sector": "",
+   "severity": 1,
+   "category": "Up 6.0% (premarket)",
+   "title": "RBLX +6.0% at 63.35 vs 59.74 close (premarket, 06:30 ET)",
+   "url": "",
+   "move_pct": 6.04,
+   "first_seen": "2026-12-07T06:31-05:00"
+  },
+  {
+   "id": "644825d4a309a48d",
+   "kind": "filing",
+   "group": "tracked",
+   "ticker": "ACN",
+   "name": "Accenture",
+   "sector": "",
+   "severity": 1,
+   "category": "8-K: 5.02 Executive/director change",
+   "title": "8-K - Accenture plc (0001467373) (Filer)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/0001467373-26-000051-index.htm",
+   "published": "2026-12-07 06:31",
+   "first_seen": "2026-12-07T06:31-05:00"
   }
  ],
- "last_run": "2026-12-07T05:23-05:00",
+ "last_run": "2026-12-07T06:31-05:00",
  "errors": []
 }

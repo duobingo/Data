@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 05:23 ET
+# Alerts — watcher run 2026-12-07 06:31 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 06:31 | 1 | RBLX | Up 6.0% (premarket) | RBLX +6.0% at 63.35 vs 59.74 close (premarket, 06:30 ET) |  |
+| 12-07 06:31 | 1 | ACN | 8-K: 5.02 Executive/director change | 8-K - Accenture plc (0001467373) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/0001467373-26-000051-index.htm) |
 | 12-07 05:23 | 1 | SHOP | Up 4.1% (premarket) | SHOP +4.1% at 147.48 vs 141.67 close (premarket, 05:19 ET) |  |
 | 12-07 05:23 | 1 | IONQ | Up 6.6% (premarket) | IONQ +6.6% at 33.04 vs 30.99 close (premarket, 05:20 ET) |  |
 | 12-07 05:23 | 1 | TSLA | Deal | Here's What Tesla Shares Could Be Worth After a SpaceX Merger | [link](https://finnhub.io/api/news?id=2c6db4bf5292388b378f117e6c2d8217c06b9429d41b6220fa07c344acdab568) |
@@ -76,7 +78,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 09:24 | 1 | ACHR | 8-K: 2.05 Restructuring/exit costs | 8-K - Archer Aviation Inc. (0001824502) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1824502/000182450226000092/0001824502-26-000092-index.htm) |
 | 12-04 07:54 | 2 | MU | Analyst | Micron Stock Gets Stunning Upgrade at Goldman Sachs | [link](https://finnhub.io/api/news?id=c1ab108c3fde1a3ee0ca9986d7fc773f4b67f89bb3b10e82ede03e7fffe2e0fc) |
 | 12-04 06:45 | 1 | AMD | Down 5.6% (premarket) | AMD -5.6% at 462.91 vs 490.43 close (premarket, 06:45 ET) |  |
-| 12-04 05:41 | 2 | ASML | Restructuring | Update: Market Chatter: ASML Reduces Planned Job Cuts at Dutch Tech Unit | [link](https://finnhub.io/api/news?id=219c014eb6bf68aaa2e56c85963ee4045019c4e800fa4fafcd6dc6f3e01e1089) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -137,7 +138,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 09:24 | 2 | AMT | 8-K: 5.02 Executive/director change | 8-K - AMERICAN TOWER CORP /MA/ (0001053507) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1053507/000105350726000175/0001053507-26-000175-index.htm) |
 | 12-04 09:24 | 2 | IDCC | 8-K: 1.01 Material agreement | 8-K - InterDigital, Inc. (0001405495) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1405495/000140549526000082/0001405495-26-000082-index.htm) |
 | 12-04 07:54 | 2 | SHC | 8-K: 5.02 Executive/director change | 8-K - Sotera Health Co (0001822479) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1822479/000110465926134573/0001104659-26-134573-index.htm) |
-| 12-04 05:41 | 2 | GWRE | Down 11.5% (premarket) | GWRE -11.5% at 133.66 vs 151.10 close (premarket, 04:40 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -147,7 +147,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 13:44 | 2 | — | Policy/trade | Government shutdown threat could derail holiday travel | [link](https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html) |
 | 12-04 10:34 | 2 | — | Policy/trade | Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters | [link](https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5) |
 | 12-04 10:34 | 2 | — | Inflation/jobs | Our top 10 things to watch in the stock market Friday | [link](https://www.cnbc.com/investingclub/2026/12/04/our-top-10-things-to-watch-in-the-stock-market-friday.html) |
-| 12-04 05:41 | 2 | — | Fed/rates | Treasury yields move lower as investors await jobs data | [link](https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html) |
 
 ## Watcher health
 
