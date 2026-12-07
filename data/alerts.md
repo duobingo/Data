@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 17:45 ET
+# Alerts — watcher run 2026-12-07 18:43 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -136,9 +136,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 07:44 | 2 | OVV | 8-K: 1.01 Material agreement | 8-K - Ovintiv Inc. (0001792580) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1792580/000095014226003215/0000950142-26-003215-index.htm) |
 | 12-07 05:23 | 2 | CHD | Down 8.0% (premarket) | CHD -8.0% at 105.11 vs 114.27 close (premarket, 05:05 ET) |  |
 | 12-07 05:23 | 2 | BHF | Down 8.6% (premarket) | BHF -8.6% at 40.00 vs 43.78 close (premarket, 05:00 ET) |  |
-| 12-04 17:58 | 2 | CRL | 8-K: 1.01 Material agreement | 8-K - CHARLES RIVER LABORATORIES INTERNATIONAL, INC. (0001100682) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/0000950103-26-018875-index.htm) |
-| 12-04 17:58 | 2 | ATO | 8-K: 5.02 Executive/director change | 8-K - ATMOS ENERGY CORP (0000731802) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/731802/000119312526488536/0001193125-26-488536-index.htm) |
-| 12-04 17:58 | 2 | HUBB | 8-K: 5.02 Executive/director change | 8-K - HUBBELL INC (0000048898) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/48898/000119312526488507/0001193125-26-488507-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
