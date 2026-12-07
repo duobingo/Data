@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 00:44 ET
+# Alerts — watcher run 2026-12-07 02:01 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 02:01 | 2 | COIN | Analyst | Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win | [link](https://finnhub.io/api/news?id=090b9debedb963647d3254080033130d6df24a60bece0a466a8616542a6477b0) |
 | 12-06 11:29 | 1 | NVDA | Leadership | NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price | [link](https://finnhub.io/api/news?id=50d4a7cd374cb22bca98b805651f19339082eaa659ef9d256439d517649b53fa) |
 | 12-06 09:30 | 1 | ARM | Financing/distress | Arm Holdings Gets Hit by a Short Seller. Here's What I'm Doing With My Arm Stock | [link](https://finnhub.io/api/news?id=1d032e177660b316a0cab862ad4184a9bfad117caae078ae996829ec4a45eae2) |
 | 12-06 05:23 | 1 | TSLA | Deal | SpaceX and Tesla Are Closing In on a Merger. Should You Buy SpaceX Stock Before They Do? | [link](https://finnhub.io/api/news?id=a7d9d3689e24b825dec91deda5e74dc1aa55cb55be75a416c105faf4923de57e) |
@@ -88,7 +89,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 04:42 | 1 | TSM | Down 4.0% (premarket) | TSM -4.0% at 361.00 vs 376.05 close (premarket, 04:40 ET) |  |
 | 12-04 04:42 | 1 | FIX | Down 4.3% (premarket) | FIX -4.3% at 1197.49 vs 1250.67 close (premarket, 04:19 ET) |  |
 | 12-04 04:42 | 1 | OKLO | Down 4.9% (premarket) | OKLO -4.9% at 21.60 vs 22.72 close (premarket, 04:35 ET) |  |
-| 12-04 01:44 | 1 | COIN | Deal | Cathie Wood's ARK Invest Buys Stake In CRCL, COIN Stocks Amid Crypto Selloff, Offloads Technology Stocks For A Second Day | [link](https://finnhub.io/api/news?id=3c6056ff98a60bee8dd9265428549d088ffe1c428395263efe3cb7c9be0fdfb7) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
