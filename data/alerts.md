@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-06 18:28 ET
+# Alerts — watcher run 2026-12-06 19:30 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -152,8 +152,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 04:42 | 2 | GWRE | Down 13.0% (premarket) | GWRE -13.0% at 131.50 vs 151.10 close (premarket, 04:00 ET) |  |
 | 12-04 04:42 | 2 | PATH | Down 11.5% (premarket) | PATH -11.5% at 10.10 vs 11.41 close (premarket, 04:40 ET) |  |
 | 12-04 04:42 | 2 | SMTC | Down 8.6% (premarket) | SMTC -8.6% at 103.63 vs 113.37 close (premarket, 04:20 ET) |  |
-| 12-03 19:14 | 2 | GWRE | Down 12.1% (after-hours) | GWRE -12.1% at 132.80 vs 151.10 close (after-hours, 19:10 ET) |  |
-| 12-03 19:14 | 2 | PATH | Down 12.5% (after-hours) | PATH -12.5% at 9.98 vs 11.41 close (after-hours, 19:10 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
