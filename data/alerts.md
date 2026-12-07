@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 06:31 ET
+# Alerts — watcher run 2026-12-07 07:44 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 07:44 | 1 | NVDA | Down 5.6% (premarket) | NVDA -5.6% at 130.99 vs 138.81 close (premarket, 07:40 ET) |  |
+| 12-07 07:44 | 1 | TSLA | Down 7.8% (premarket) | TSLA -7.8% at 378.57 vs 410.65 close (premarket, 07:40 ET) |  |
+| 12-07 07:44 | 1 | AMD | Down 4.6% (premarket) | AMD -4.6% at 430.37 vs 451.14 close (premarket, 07:40 ET) |  |
+| 12-07 07:44 | 1 | MU | Down 5.6% (premarket) | MU -5.6% at 686.57 vs 727.08 close (premarket, 07:40 ET) |  |
+| 12-07 07:44 | 1 | RBLX | Up 5.8% (premarket) | RBLX +5.8% at 63.18 vs 59.74 close (premarket, 07:40 ET) |  |
+| 12-07 07:44 | 1 | IONQ | Up 5.2% (premarket) | IONQ +5.2% at 32.61 vs 30.99 close (premarket, 07:40 ET) |  |
+| 12-07 07:44 | 2 | NVDA | Legal/regulatory | Nvidia Shares Fall 1.3% Following Report of US Investigation Into Former Megaspeed Executive Alice Huang | [link](https://finnhub.io/api/news?id=2fbb0e2dedccca5d266a534add9f7cf90102701338f93a640fba70256ab22a7c) |
+| 12-07 07:44 | 1 | AMD | Leadership | AI Chips Today - AMD Faces Legal Scrutiny Amid Alleged Misconduct and Market Decline | [link](https://finnhub.io/api/news?id=0d4da7c74bba70d433aff216d88770dc40fa95413c2448e9e1bb2da75e205943) |
+| 12-07 07:44 | 1 | TMO | FDA/trial | CRL Vs TMO: Which Stock Is The Better Buy? | [link](https://finnhub.io/api/news?id=6ff6004fa7ffb48f16a4deaa0310c4b2b72b8b25a07565b66ad71ffd4e188dc1) |
+| 12-07 07:44 | 2 | NVO | Buyback/dividend | Novo Nordisk A/S - share repurchase programme | [link](https://finnhub.io/api/news?id=4fccb891db6e585b6e09b0a885f84db630a0c410226855170d05e17261208f93) |
 | 12-07 06:31 | 1 | RBLX | Up 6.0% (premarket) | RBLX +6.0% at 63.35 vs 59.74 close (premarket, 06:30 ET) |  |
 | 12-07 06:31 | 1 | ACN | 8-K: 5.02 Executive/director change | 8-K - Accenture plc (0001467373) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/0001467373-26-000051-index.htm) |
 | 12-07 05:23 | 1 | SHOP | Up 4.1% (premarket) | SHOP +4.1% at 147.48 vs 141.67 close (premarket, 05:19 ET) |  |
@@ -77,12 +87,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-04 09:24 | 2 | RIVN | Analyst | Rivian’s R2 SUV Demand Drives Morgan Stanley Upgrade – Analyst Raises FY2027 R2 Delivery Estimate By 50% | [link](https://finnhub.io/api/news?id=e8069e13aa212c56bf18ae9a633aed3bd1f28ba2ca6ddb7b79f57abccb09be3c) |
 | 12-04 09:24 | 1 | ACHR | 8-K: 2.05 Restructuring/exit costs | 8-K - Archer Aviation Inc. (0001824502) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1824502/000182450226000092/0001824502-26-000092-index.htm) |
 | 12-04 07:54 | 2 | MU | Analyst | Micron Stock Gets Stunning Upgrade at Goldman Sachs | [link](https://finnhub.io/api/news?id=c1ab108c3fde1a3ee0ca9986d7fc773f4b67f89bb3b10e82ede03e7fffe2e0fc) |
-| 12-04 06:45 | 1 | AMD | Down 5.6% (premarket) | AMD -5.6% at 462.91 vs 490.43 close (premarket, 06:45 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 07:44 | 2 | BHF | Down 14.3% (premarket) | BHF -14.3% at 37.50 vs 43.78 close (premarket, 07:40 ET) |  |
+| 12-07 07:44 | 2 | OVV | 8-K: 1.01 Material agreement | 8-K - Ovintiv Inc. (0001792580) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1792580/000095014226003215/0000950142-26-003215-index.htm) |
 | 12-07 05:23 | 2 | CHD | Down 8.0% (premarket) | CHD -8.0% at 105.11 vs 114.27 close (premarket, 05:05 ET) |  |
 | 12-07 05:23 | 2 | BHF | Down 8.6% (premarket) | BHF -8.6% at 40.00 vs 43.78 close (premarket, 05:00 ET) |  |
 | 12-04 17:58 | 2 | CRL | 8-K: 1.01 Material agreement | 8-K - CHARLES RIVER LABORATORIES INTERNATIONAL, INC. (0001100682) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1100682/000095010326018875/0000950103-26-018875-index.htm) |
