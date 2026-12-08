@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-08 03:46 ET
+# Alerts — watcher run 2026-12-08 04:54 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -106,6 +106,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 04:54 | 2 | TOL | Down 9.8% (premarket) | TOL -9.8% at 130.46 vs 144.64 close (premarket, 04:10 ET) |  |
 | 12-07 17:45 | 2 | TOL | Down 9.0% (after-hours) | TOL -9.0% at 131.60 vs 144.64 close (after-hours, 17:45 ET) |  |
 | 12-07 17:45 | 2 | ALLE | 8-K: 5.02 Executive/director change | 8-K - Allegion plc (0001579241) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1579241/000110465926135275/0001104659-26-135275-index.htm) |
 | 12-07 16:42 | 2 | TOL | 8-K: 2.02 Earnings results | 8-K - Toll Brothers, Inc. (0000794170) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm) |
