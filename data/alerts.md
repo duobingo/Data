@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-08 09:49 ET
+# Alerts — watcher run 2026-12-08 11:10 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,11 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 11:10 | 1 | SNOW | Up 4.6% (regular) | SNOW +4.6% at 295.64 vs 282.53 close (regular, 11:10 ET) |  |
+| 12-08 11:10 | 1 | APP | Up 5.1% (regular) | APP +5.1% at 408.97 vs 389.04 close (regular, 11:10 ET) |  |
+| 12-08 11:10 | 1 | SMCI | Down 5.6% (regular) | SMCI -5.6% at 21.79 vs 23.08 close (regular, 11:10 ET) |  |
+| 12-08 11:10 | 1 | SOUN | Down 4.3% (regular) | SOUN -4.3% at 2.76 vs 2.88 close (regular, 11:10 ET) |  |
+| 12-08 11:10 | 1 | ACHR | Down 4.9% (regular) | ACHR -4.9% at 3.03 vs 3.18 close (regular, 11:10 ET) |  |
 | 12-08 09:49 | 1 | CSCO | Up 4.1% (regular) | CSCO +4.1% at 115.16 vs 110.64 close (regular, 09:50 ET) |  |
 | 12-08 09:49 | 1 | INTU | Up 4.3% (regular) | INTU +4.3% at 285.49 vs 273.77 close (regular, 09:50 ET) |  |
 | 12-08 09:49 | 1 | PANW | Up 4.7% (regular) | PANW +4.7% at 476.40 vs 455.14 close (regular, 09:50 ET) |  |
@@ -115,6 +120,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 11:10 | 2 | DDOG | Up 9.4% (regular) | DDOG +9.4% at 191.02 vs 174.64 close (regular, 11:10 ET) |  |
+| 12-08 11:10 | 2 | THO | Down 8.9% (regular) | THO -8.9% at 66.82 vs 73.34 close (regular, 11:10 ET) |  |
 | 12-08 09:49 | 2 | CHTR | Up 10.5% (regular) | CHTR +10.5% at 176.79 vs 160.02 close (regular, 09:50 ET) |  |
 | 12-08 09:49 | 2 | DDOG | Up 8.1% (regular) | DDOG +8.1% at 188.84 vs 174.64 close (regular, 09:50 ET) |  |
 | 12-08 09:49 | 2 | OKTA | Up 9.5% (regular) | OKTA +9.5% at 228.48 vs 208.74 close (regular, 09:50 ET) |  |
@@ -168,6 +175,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 11:10 | 2 | — | Policy/trade | US sanctions shipping network it says transported oil for Iran - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5) |
 | 12-07 15:35 | 2 | — | Fed/rates | Dollar eases before likely Fed rate hike this week - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5) |
 | 12-07 05:23 | 2 | — | Fed/rates | Treasury yields hold steady ahead of Fed decision and $119 billion in auctions | [link](https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html) |
 
