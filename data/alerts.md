@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-08 13:39 ET
+# Alerts — watcher run 2026-12-08 14:52 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 14:52 | 1 | IBM | Up 6.2% (regular) | IBM +6.2% at 284.81 vs 268.08 close (regular, 14:50 ET) |  |
+| 12-08 14:52 | 1 | APP | Up 9.2% (regular) | APP +9.2% at 424.90 vs 389.04 close (regular, 14:50 ET) |  |
+| 12-08 14:52 | 1 | RKLB | Up 4.5% (regular) | RKLB +4.5% at 56.95 vs 54.49 close (regular, 14:50 ET) |  |
 | 12-08 13:39 | 1 | CRWD | Up 5.2% (regular) | CRWD +5.2% at 258.27 vs 245.47 close (regular, 13:35 ET) |  |
 | 12-08 13:39 | 1 | RBLX | Up 6.8% (regular) | RBLX +6.8% at 68.88 vs 64.50 close (regular, 13:35 ET) |  |
 | 12-08 13:39 | 1 | SPCX | Up 4.1% (regular) | SPCX +4.1% at 133.40 vs 128.20 close (regular, 13:35 ET) |  |
@@ -133,6 +136,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 14:52 | 2 | CYTK | Down 12.5% (regular) | CYTK -12.5% at 52.68 vs 60.23 close (regular, 14:50 ET) |  |
 | 12-08 13:39 | 2 | OKTA | Up 8.4% (regular) | OKTA +8.4% at 226.21 vs 208.74 close (regular, 13:40 ET) |  |
 | 12-08 13:39 | 2 | OC | Up 9.0% (regular) | OC +9.0% at 130.60 vs 119.81 close (regular, 13:40 ET) |  |
 | 12-08 12:29 | 2 | CHTR | Up 13.3% (regular) | CHTR +13.3% at 181.23 vs 160.02 close (regular, 12:25 ET) |  |
