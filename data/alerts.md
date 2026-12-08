@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-08 02:26 ET
+# Alerts — watcher run 2026-12-08 03:46 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 03:46 | 1 | ABBV | FDA/trial | AbbVie Presents Full Phase 3 LUNA Results Showing 3 in 4 Women on AQUIPTA® (atogepant) Had at Least 50% Fewer Menstrual Migraine Days | [link](https://finnhub.io/api/news?id=6979883e08ea055d52f3b330d315b2baf2549ed82ec4c472987288bcf14c7926) |
 | 12-07 19:40 | 1 | TSLA | Deal | Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse | [link](https://finnhub.io/api/news?id=de61bd2d5faf660157bccbf3ddbc03efd083e64028b89fa079bb6ac3ed29c32f) |
 | 12-07 17:45 | 1 | T | Down 4.3% (after-hours) | T -4.3% at 22.00 vs 22.98 close (after-hours, 17:45 ET) |  |
 | 12-07 17:45 | 1 | TSLA | Deal | Tesla's record $168 billion wipeout erases its entire SpaceX merger run | [link](https://finnhub.io/api/news?id=99e1ddbf3a3c151a47d3367ecff6c819532b3e96163900122cad734f60a7f8fe) |
