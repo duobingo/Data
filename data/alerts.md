@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-07 18:43 ET
+# Alerts — watcher run 2026-12-07 19:40 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-07 19:40 | 1 | TSLA | Deal | Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse | [link](https://finnhub.io/api/news?id=de61bd2d5faf660157bccbf3ddbc03efd083e64028b89fa079bb6ac3ed29c32f) |
 | 12-07 17:45 | 1 | T | Down 4.3% (after-hours) | T -4.3% at 22.00 vs 22.98 close (after-hours, 17:45 ET) |  |
 | 12-07 17:45 | 1 | TSLA | Deal | Tesla's record $168 billion wipeout erases its entire SpaceX merger run | [link](https://finnhub.io/api/news?id=99e1ddbf3a3c151a47d3367ecff6c819532b3e96163900122cad734f60a7f8fe) |
 | 12-07 17:45 | 1 | LOW | 8-K: 5.02 Executive/director change | 8-K - LOWES COMPANIES INC (0000060667) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/60667/000006066726000134/0000060667-26-000134-index.htm) |
