@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-08 06:02 ET
+# Alerts — watcher run 2026-12-08 07:08 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -106,6 +106,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 07:08 | 2 | OLLI | Down 11.9% (premarket) | OLLI -11.9% at 81.50 vs 92.53 close (premarket, 07:05 ET) |  |
+| 12-08 07:08 | 2 | THO | Down 9.8% (premarket) | THO -9.8% at 66.17 vs 73.34 close (premarket, 07:07 ET) |  |
+| 12-08 07:08 | 2 | OLLI | 8-K: 2.02 Earnings results | 8-K - Ollie's Bargain Outlet Holdings, Inc. (0001639300) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/0001140361-26-047283-index.htm) |
+| 12-08 07:08 | 2 | PODD | 8-K: 5.02 Executive/director change | 8-K - INSULET CORP (0001145197) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1145197/000114519726000204/0001145197-26-000204-index.htm) |
+| 12-08 07:08 | 2 | AZO | 8-K: 2.02 Earnings results | 8-K - AUTOZONE INC (0000866787) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/0001171843-26-007951-index.htm) |
+| 12-08 07:08 | 2 | ESAB | 8-K: 5.02 Executive/director change | 8-K - ESAB Corp (0001877322) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1877322/000121390026127449/0001213900-26-127449-index.htm) |
+| 12-08 07:08 | 2 | THO | 8-K: 2.02 Earnings results | 8-K - THOR INDUSTRIES INC (0000730263) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/0000730263-26-000038-index.htm) |
+| 12-08 07:08 | 2 | CYTK | 8-K: 1.01 Material agreement | 8-K - CYTOKINETICS INC (0001061983) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1061983/000119312526490196/0001193125-26-490196-index.htm) |
 | 12-08 06:02 | 2 | TOL | Down 9.0% (premarket) | TOL -9.0% at 131.68 vs 144.64 close (premarket, 05:30 ET) |  |
 | 12-08 04:54 | 2 | TOL | Down 9.8% (premarket) | TOL -9.8% at 130.46 vs 144.64 close (premarket, 04:10 ET) |  |
 | 12-07 17:45 | 2 | TOL | Down 9.0% (after-hours) | TOL -9.0% at 131.60 vs 144.64 close (after-hours, 17:45 ET) |  |
