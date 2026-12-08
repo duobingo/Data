@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-08 15:58 ET
+# Alerts — watcher run 2026-12-08 17:00 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 17:00 | 1 | LULU | Down 6.2% (after-hours) | LULU -6.2% at 90.13 vs 96.12 close (after-hours, 17:00 ET) |  |
+| 12-08 17:00 | 1 | AMD | 8-K: 5.02 Executive/director change | 8-K - ADVANCED MICRO DEVICES INC (0000002488) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm) |
+| 12-08 17:00 | 2 | LULU | 8-K: 2.02 Earnings results | 8-K - lululemon athletica inc. (0001397187) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/0001397187-26-000149-index.htm) |
 | 12-08 15:58 | 1 | MSFT | Up 4.1% (regular) | MSFT +4.1% at 477.27 vs 458.57 close (regular, 15:55 ET) |  |
 | 12-08 15:58 | 2 | NVDA | Legal/regulatory | Huang's Return to Nvidia Keeps Sparking Controversy. A Shareholder Sued the Board Over Breached Fiduciary Duty. | [link](https://finnhub.io/api/news?id=085189703758d1cf7775afd89f6edcf5108b3afe04b39d7ebd3b1cf333c9f5ae) |
 | 12-08 15:58 | 1 | TSLA | Deal | Why Tesla was so hard to value in the SpaceX merger talks | [link](https://finnhub.io/api/news?id=7c745e0c957f0230428c0c375c1107e9eaa717c52fdd66225d39e606065851fd) |
@@ -139,6 +142,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 17:00 | 2 | AVAV | Up 15.1% (after-hours) | AVAV +15.1% at 120.42 vs 104.64 close (after-hours, 17:00 ET) |  |
+| 12-08 17:00 | 2 | GME | 8-K: 2.02 Earnings results | 8-K - GameStop Corp. (0001326380) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/0001326380-26-000074-index.htm) |
+| 12-08 17:00 | 2 | CASY | 8-K: 2.02 Earnings results | 8-K - CASEYS GENERAL STORES INC (0000726958) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/0000726958-26-000093-index.htm) |
+| 12-08 17:00 | 2 | HII | 8-K: 5.02 Executive/director change | 8-K - HUNTINGTON INGALLS INDUSTRIES, INC. (0001501585) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1501585/000150158526000063/0001501585-26-000063-index.htm) |
+| 12-08 17:00 | 2 | SNPS | 8-K: 2.02 Earnings results | 8-K - SYNOPSYS INC (0000883241) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/0001193125-26-491035-index.htm) |
+| 12-08 17:00 | 2 | BR | 8-K: 2.02 Earnings results | 8-K - BROADRIDGE FINANCIAL SOLUTIONS, INC. (0001383312) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm) |
+| 12-08 17:00 | 2 | TXT | 8-K: 5.02 Executive/director change | 8-K - TEXTRON INC (0000217346) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/217346/000110465926135585/0001104659-26-135585-index.htm) |
+| 12-08 17:00 | 2 | AVAV | 8-K: 2.02 Earnings results | 8-K - AeroVironment Inc (0001368622) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm) |
+| 12-08 17:00 | 2 | AEP | 8-K: 5.02 Executive/director change | 8-K - AMERICAN ELECTRIC POWER CO INC (0000004904) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/0000004904-26-000074-index.htm) |
 | 12-08 15:58 | 2 | CMCSA | Up 8.6% (regular) | CMCSA +8.6% at 27.33 vs 25.16 close (regular, 15:55 ET) |  |
 | 12-08 14:52 | 2 | CYTK | Down 12.5% (regular) | CYTK -12.5% at 52.68 vs 60.23 close (regular, 14:50 ET) |  |
 | 12-08 13:39 | 2 | OKTA | Up 8.4% (regular) | OKTA +8.4% at 226.21 vs 208.74 close (regular, 13:40 ET) |  |
