@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-08 08:47 ET
+# Alerts — watcher run 2026-12-08 09:49 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 09:49 | 1 | CSCO | Up 4.1% (regular) | CSCO +4.1% at 115.16 vs 110.64 close (regular, 09:50 ET) |  |
+| 12-08 09:49 | 1 | INTU | Up 4.3% (regular) | INTU +4.3% at 285.49 vs 273.77 close (regular, 09:50 ET) |  |
+| 12-08 09:49 | 1 | PANW | Up 4.7% (regular) | PANW +4.7% at 476.40 vs 455.14 close (regular, 09:50 ET) |  |
+| 12-08 09:49 | 1 | PLTR | Up 4.9% (regular) | PLTR +4.9% at 186.34 vs 177.56 close (regular, 09:50 ET) |  |
+| 12-08 09:49 | 1 | CRWD | Up 6.5% (regular) | CRWD +6.5% at 261.42 vs 245.47 close (regular, 09:50 ET) |  |
+| 12-08 09:49 | 1 | SNOW | Up 7.3% (regular) | SNOW +7.3% at 303.20 vs 282.53 close (regular, 09:50 ET) |  |
+| 12-08 09:49 | 1 | DASH | Down 4.1% (regular) | DASH -4.1% at 173.22 vs 180.59 close (regular, 09:50 ET) |  |
 | 12-08 08:47 | 1 | T | Down 4.3% (premarket) | T -4.3% at 21.98 vs 22.98 close (premarket, 08:45 ET) |  |
 | 12-08 08:47 | 1 | ASML | Legal/regulatory | ASML (ENXTAM:ASML) Stock Could Be 21% Overvalued After Export Curbs Threaten China Sales | [link](https://finnhub.io/api/news?id=9da44451e11db8c818712d22e002c83891d9d49726187c5b52591401278a354a) |
 | 12-08 03:46 | 1 | ABBV | FDA/trial | AbbVie Presents Full Phase 3 LUNA Results Showing 3 in 4 Women on AQUIPTA® (atogepant) Had at Least 50% Fewer Menstrual Migraine Days | [link](https://finnhub.io/api/news?id=6979883e08ea055d52f3b330d315b2baf2549ed82ec4c472987288bcf14c7926) |
@@ -108,6 +115,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 09:49 | 2 | CHTR | Up 10.5% (regular) | CHTR +10.5% at 176.79 vs 160.02 close (regular, 09:50 ET) |  |
+| 12-08 09:49 | 2 | DDOG | Up 8.1% (regular) | DDOG +8.1% at 188.84 vs 174.64 close (regular, 09:50 ET) |  |
+| 12-08 09:49 | 2 | OKTA | Up 9.5% (regular) | OKTA +9.5% at 228.48 vs 208.74 close (regular, 09:50 ET) |  |
+| 12-08 09:49 | 2 | CYTK | Down 9.1% (regular) | CYTK -9.1% at 54.72 vs 60.23 close (regular, 09:50 ET) |  |
 | 12-08 08:47 | 2 | GPC | 8-K: 5.02 Executive/director change | 8-K - GENUINE PARTS CO (0000040987) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/40987/000119312526490278/0001193125-26-490278-index.htm) |
 | 12-08 08:47 | 2 | CNM | 8-K: 2.02 Earnings results | 8-K - Core & Main, Inc. (0001856525) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1856525/000185652526000099/0001856525-26-000099-index.htm) |
 | 12-08 07:08 | 2 | OLLI | Down 11.9% (premarket) | OLLI -11.9% at 81.50 vs 92.53 close (premarket, 07:05 ET) |  |
