@@ -1,4 +1,4 @@
-# Short-term scan — 2026-12-08 16:43 ET
+# Short-term scan — 2026-12-08 17:01 ET
 Universe: S&P 500 + S&P 400 (903 names, 906 priced). Filters: price ≥ $10, avg daily dollar volume ≥ $20M, no semiconductors, no names from the tracked list. These are candidates; check news, catalysts and the trading rules before proposing a trade.
 
 ## Market regime
@@ -13,7 +13,7 @@ Universe: S&P 500 + S&P 400 (903 names, 906 priced). Filters: price ≥ $10, avg
 ## 2. Breakouts (new 52-week high on ≥1.8× volume, closed near the high, above 50- and 200-day)
 | Ticker | Company | Close | Day % | Vol × | 1m % | 3m % | RSI | ATR | Day low |
 |---|---|---|---|---|---|---|---|---|---|
-| NDAQ | Nasdaq, Inc. · Financials | 116.02 | 3.26 | 2.02 | 8.31 | 23.14 | 72.0 | 2.43 | 113.0 |
+| NDAQ | Nasdaq, Inc. · Financials | 116.02 | 3.26 | 2.03 | 8.31 | 23.14 | 72.0 | 2.43 | 113.0 |
 
 ## 3. Oversold in an uptrend (down ≥8% in 3 days, RSI ≤ 30, still above the 200-day)
 | Ticker | Company | Close | 3d % | Day % | RSI | Vol × | vs 200-day % | ATR |
@@ -62,9 +62,9 @@ How to use: for each loser, find the reason. If it's fear, a sector selloff or a
 **Losers**
 | Ticker | Company | Day % | Gap % | Vol × | 1m % | From 52w high % | RSI | vs 200-day % | Flags |
 |---|---|---|---|---|---|---|---|---|---|
-| CYTK | Cytokinetics · Health Care | -13.27 | -2.86 | 3.02 | -2.70 | -40.80 | 36.2 | -24.45 |  |
+| CYTK | Cytokinetics · Health Care | -13.27 | -2.86 | 3.04 | -2.70 | -40.80 | 36.2 | -24.45 |  |
 | THO | Thor Industries · Consumer Discretionary | -7.17 | -4.98 | 2.2 | -15.71 | -44.60 | 35.1 | -11.26 |  |
-| AZO | AutoZone · Consumer Discretionary | -6.74 | 3.11 | 2.15 | -6.14 | -22.30 | 36.9 | -5.75 |  |
+| AZO | AutoZone · Consumer Discretionary | -6.74 | 3.11 | 2.16 | -6.14 | -22.30 | 36.9 | -5.75 |  |
 | JKHY | Jack Henry & Associates · Financials | -6.47 | -0.65 | 3.08 | -6.26 | -16.00 | 39.8 | 5.04 |  |
 | ALB | Albemarle Corporation · Materials | -5.58 | -0.1 | 1.07 | -19.69 | -63.90 | 33.3 | -42.62 |  |
 | TOL | Toll Brothers · Consumer Discretionary | -5.48 | -4.77 | 2.5 | -10.39 | -18.80 | 37.8 | -4.81 |  |
@@ -77,12 +77,12 @@ How to use: for each loser, find the reason. If it's fear, a sector selloff or a
 | Ticker | Company | Day % | Gap % | Vol × | 1m % | From 52w high % | RSI | vs 200-day % | Flags |
 |---|---|---|---|---|---|---|---|---|---|
 | CHTR | Charter Communications · Communication Services | 11.48 | 4.61 | 1.9 | 51.09 | -29.80 | 77.1 | 15.11 |  |
-| APP | AppLovin · Communication Services | 11.4 | 1.87 | 2.04 | 10.78 | -41.30 | 64.2 | 7.31 | Tracked |
-| FTNT | Fortinet · Information Technology | 9.6 | 0.88 | 1.84 | 55.30 | -6.40 | 70.6 | 36.02 |  |
-| OC | Owens Corning · Industrials | 9.52 | 0.28 | 3.32 | 8.17 | -17.90 | 63.6 | 4.99 |  |
-| CMCSA | Comcast · Communication Services | 8.55 | 4.09 | 1.79 | 11.97 | -16.90 | 69.1 | 7.52 |  |
-| QLYS | Qualys · Information Technology | 8.22 | 0.36 | 1.24 | 32.00 | -1.80 | 67.2 | 73.13 |  |
-| DDOG | Datadog · Information Technology | 8.15 | 0.54 | 1.67 | 5.50 | -37.20 | 49.2 | -8.15 |  |
+| APP | AppLovin · Communication Services | 11.4 | 1.79 | 2.06 | 10.78 | -41.30 | 64.2 | 7.31 | Tracked |
+| FTNT | Fortinet · Information Technology | 9.6 | 0.88 | 1.86 | 55.30 | -6.40 | 70.6 | 36.02 |  |
+| OC | Owens Corning · Industrials | 9.52 | 0.28 | 3.37 | 8.17 | -17.90 | 63.6 | 4.99 |  |
+| CMCSA | Comcast · Communication Services | 8.55 | 4.09 | 1.8 | 11.97 | -16.90 | 69.1 | 7.52 |  |
+| QLYS | Qualys · Information Technology | 8.22 | 0.36 | 1.26 | 32.00 | -1.80 | 67.2 | 73.13 |  |
+| DDOG | Datadog · Information Technology | 8.15 | 0.21 | 1.68 | 5.50 | -37.20 | 49.2 | -8.15 |  |
 | HPE | Hewlett Packard Enterprise · Information Technology | 7.3 | 1.43 | 0.97 | 5.38 | -35.90 | 48.8 | 7.35 |  |
 | OKTA | Okta, Inc. · Information Technology | 7.06 | 0.66 | 1.1 | 32.47 | -8.80 | 57.6 | 61.00 |  |
 | WFRD | Weatherford International · Energy | 6.98 | 0.81 | 1.01 | -2.64 | -27.40 | 52.8 | -9.81 |  |

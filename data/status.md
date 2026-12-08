@@ -6,5 +6,5 @@ Last run of each pull (ET). The feed runs 7:25 AM premarket, hourly 9:45 AM–3:
 |---|---|---|
 | premarket | 2026-12-08 07:43 | yes |
 | intraday | 2026-12-08 14:50 | yes |
-| close | 2026-12-08 16:44 | yes |
+| close | 2026-12-08 17:02 | yes |
 | weekly | 2026-12-06 17:17 | yes |
