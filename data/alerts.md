@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-08 11:10 ET
+# Alerts — watcher run 2026-12-08 12:29 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 12:29 | 1 | CSCO | Up 6.8% (regular) | CSCO +6.8% at 118.13 vs 110.64 close (regular, 12:25 ET) |  |
+| 12-08 12:29 | 1 | IBM | Up 5.9% (regular) | IBM +5.9% at 283.87 vs 268.08 close (regular, 12:25 ET) |  |
+| 12-08 12:29 | 1 | RBLX | Up 5.7% (regular) | RBLX +5.7% at 68.19 vs 64.50 close (regular, 12:25 ET) |  |
 | 12-08 11:10 | 1 | SNOW | Up 4.6% (regular) | SNOW +4.6% at 295.64 vs 282.53 close (regular, 11:10 ET) |  |
 | 12-08 11:10 | 1 | APP | Up 5.1% (regular) | APP +5.1% at 408.97 vs 389.04 close (regular, 11:10 ET) |  |
 | 12-08 11:10 | 1 | SMCI | Down 5.6% (regular) | SMCI -5.6% at 21.79 vs 23.08 close (regular, 11:10 ET) |  |
@@ -120,6 +123,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 12:29 | 2 | CHTR | Up 13.3% (regular) | CHTR +13.3% at 181.23 vs 160.02 close (regular, 12:25 ET) |  |
+| 12-08 12:29 | 2 | FTNT | Up 9.2% (regular) | FTNT +9.2% at 183.88 vs 168.39 close (regular, 12:25 ET) |  |
+| 12-08 12:29 | 2 | QLYS | Up 8.5% (regular) | QLYS +8.5% at 251.93 vs 232.26 close (regular, 12:30 ET) |  |
+| 12-08 12:29 | 2 | THO | Down 10.6% (regular) | THO -10.6% at 65.57 vs 73.34 close (regular, 12:30 ET) |  |
 | 12-08 11:10 | 2 | DDOG | Up 9.4% (regular) | DDOG +9.4% at 191.02 vs 174.64 close (regular, 11:10 ET) |  |
 | 12-08 11:10 | 2 | THO | Down 8.9% (regular) | THO -8.9% at 66.82 vs 73.34 close (regular, 11:10 ET) |  |
 | 12-08 09:49 | 2 | CHTR | Up 10.5% (regular) | CHTR +10.5% at 176.79 vs 160.02 close (regular, 09:50 ET) |  |
