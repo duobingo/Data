@@ -8152,8 +8152,65 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1061983/000119312526490196/0001193125-26-490196-index.htm",
    "published": "2026-12-08 06:06",
    "first_seen": "2026-12-08T07:08-05:00"
+  },
+  {
+   "id": "bf154d70299d8699",
+   "kind": "price",
+   "group": "tracked",
+   "ticker": "T",
+   "name": "AT&T",
+   "sector": "Communication Services",
+   "severity": 1,
+   "category": "Down 4.3% (premarket)",
+   "title": "T -4.3% at 21.98 vs 22.98 close (premarket, 08:45 ET)",
+   "url": "",
+   "move_pct": -4.35,
+   "first_seen": "2026-12-08T08:47-05:00"
+  },
+  {
+   "id": "d784b3e6dfeb7c66",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "ASML",
+   "name": "",
+   "sector": "",
+   "severity": 1,
+   "category": "Legal/regulatory",
+   "title": "ASML (ENXTAM:ASML) Stock Could Be 21% Overvalued After Export Curbs Threaten China Sales",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=9da44451e11db8c818712d22e002c83891d9d49726187c5b52591401278a354a",
+   "published": "2026-12-08 07:15",
+   "first_seen": "2026-12-08T08:47-05:00"
+  },
+  {
+   "id": "742dc95f185df0ce",
+   "kind": "filing",
+   "group": "universe",
+   "ticker": "GPC",
+   "name": "Genuine Parts Company",
+   "sector": "",
+   "severity": 2,
+   "category": "8-K: 5.02 Executive/director change",
+   "title": "8-K - GENUINE PARTS CO (0000040987) (Filer)",
+   "url": "https://www.sec.gov/Archives/edgar/data/40987/000119312526490278/0001193125-26-490278-index.htm",
+   "published": "2026-12-08 08:10",
+   "first_seen": "2026-12-08T08:47-05:00"
+  },
+  {
+   "id": "0bcc1104f37e8d63",
+   "kind": "filing",
+   "group": "universe",
+   "ticker": "CNM",
+   "name": "Core & Main",
+   "sector": "",
+   "severity": 2,
+   "category": "8-K: 2.02 Earnings results",
+   "title": "8-K - Core & Main, Inc. (0001856525) (Filer)",
+   "url": "https://www.sec.gov/Archives/edgar/data/1856525/000185652526000099/0001856525-26-000099-index.htm",
+   "published": "2026-12-08 07:31",
+   "first_seen": "2026-12-08T08:47-05:00"
   }
  ],
- "last_run": "2026-12-08T07:08-05:00",
+ "last_run": "2026-12-08T08:47-05:00",
  "errors": []
 }
