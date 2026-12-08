@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-08 12:29 ET
+# Alerts — watcher run 2026-12-08 13:39 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 13:39 | 1 | CRWD | Up 5.2% (regular) | CRWD +5.2% at 258.27 vs 245.47 close (regular, 13:35 ET) |  |
+| 12-08 13:39 | 1 | RBLX | Up 6.8% (regular) | RBLX +6.8% at 68.88 vs 64.50 close (regular, 13:35 ET) |  |
+| 12-08 13:39 | 1 | SPCX | Up 4.1% (regular) | SPCX +4.1% at 133.40 vs 128.20 close (regular, 13:35 ET) |  |
+| 12-08 13:39 | 1 | NVDA | Legal/regulatory | Justice Department indicts Chinese executive in Nvidia chip smuggling case | [link](https://finnhub.io/api/news?id=fdeda7b86932177de0a65122b2f761464af0341b209d298df9a3daf461d931b6) |
+| 12-08 13:39 | 1 | NVDA | Legal/regulatory | Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls. | [link](https://finnhub.io/api/news?id=f7c3f208eee710a5f069c4c5710c39a03667deb119de73c8375e22ecacc25472) |
+| 12-08 13:39 | 1 | NVDA | Legal/regulatory | US Department Of Justice Reportedly Alleges Megaspeed Did Smuggle Nvidia Chips To China | [link](https://finnhub.io/api/news?id=f172aa63d1f99e86a5e78f1884d7a4553e4488238babd8f2c62cbdfad51d8bb2) |
+| 12-08 13:39 | 1 | NVDA | Legal/regulatory | Three Defendants Charged by DOJ With Conspiring to Divert Nvidia Technology to China in Superseding Indictment | [link](https://finnhub.io/api/news?id=932db3469572faec8efc02d5336ca4d8d0dc9f87f5aa7b43546a5ace2a2bcec1) |
+| 12-08 13:39 | 1 | TSLA | Deal | Tesla Stocks Tumble 10.36% as SpaceX Merger Talks Collapse Over Valuation | [link](https://finnhub.io/api/news?id=89cd8733ae94eb6c7bb5808af7d0fc889ebb240d363918c65d45e337c1785596) |
+| 12-08 13:39 | 1 | TSLA | Deal | TSLA Stock Loses $168B After SpaceX Merger Talks Collapse, But Fund Manager Still Won’t Buy: ‘I Can’t Make the Math Work’ | [link](https://finnhub.io/api/news?id=0ed17708cd8b03c50591f14a6b58a43b6b3c74b6aa976f38ae7822e8fd6ecba2) |
+| 12-08 13:39 | 2 | SPCX | Deal | SpaceX Faces Final Standard Lockup Expiry A Day After TSLA-SPCX Merger Talks Collapse – Here’s What Investors Are Watching | [link](https://finnhub.io/api/news?id=0f6c2d7ae77d7fd78315274b7cd2f9cf0842642246a70932029985882e600257) |
 | 12-08 12:29 | 1 | CSCO | Up 6.8% (regular) | CSCO +6.8% at 118.13 vs 110.64 close (regular, 12:25 ET) |  |
 | 12-08 12:29 | 1 | IBM | Up 5.9% (regular) | IBM +5.9% at 283.87 vs 268.08 close (regular, 12:25 ET) |  |
 | 12-08 12:29 | 1 | RBLX | Up 5.7% (regular) | RBLX +5.7% at 68.19 vs 64.50 close (regular, 12:25 ET) |  |
@@ -123,6 +133,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 13:39 | 2 | OKTA | Up 8.4% (regular) | OKTA +8.4% at 226.21 vs 208.74 close (regular, 13:40 ET) |  |
+| 12-08 13:39 | 2 | OC | Up 9.0% (regular) | OC +9.0% at 130.60 vs 119.81 close (regular, 13:40 ET) |  |
 | 12-08 12:29 | 2 | CHTR | Up 13.3% (regular) | CHTR +13.3% at 181.23 vs 160.02 close (regular, 12:25 ET) |  |
 | 12-08 12:29 | 2 | FTNT | Up 9.2% (regular) | FTNT +9.2% at 183.88 vs 168.39 close (regular, 12:25 ET) |  |
 | 12-08 12:29 | 2 | QLYS | Up 8.5% (regular) | QLYS +8.5% at 251.93 vs 232.26 close (regular, 12:30 ET) |  |
