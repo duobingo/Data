@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-08 14:52 ET
+# Alerts — watcher run 2026-12-08 15:58 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 15:58 | 1 | MSFT | Up 4.1% (regular) | MSFT +4.1% at 477.27 vs 458.57 close (regular, 15:55 ET) |  |
+| 12-08 15:58 | 2 | NVDA | Legal/regulatory | Huang's Return to Nvidia Keeps Sparking Controversy. A Shareholder Sued the Board Over Breached Fiduciary Duty. | [link](https://finnhub.io/api/news?id=085189703758d1cf7775afd89f6edcf5108b3afe04b39d7ebd3b1cf333c9f5ae) |
+| 12-08 15:58 | 1 | TSLA | Deal | Why Tesla was so hard to value in the SpaceX merger talks | [link](https://finnhub.io/api/news?id=7c745e0c957f0230428c0c375c1107e9eaa717c52fdd66225d39e606065851fd) |
 | 12-08 14:52 | 1 | IBM | Up 6.2% (regular) | IBM +6.2% at 284.81 vs 268.08 close (regular, 14:50 ET) |  |
 | 12-08 14:52 | 1 | APP | Up 9.2% (regular) | APP +9.2% at 424.90 vs 389.04 close (regular, 14:50 ET) |  |
 | 12-08 14:52 | 1 | RKLB | Up 4.5% (regular) | RKLB +4.5% at 56.95 vs 54.49 close (regular, 14:50 ET) |  |
@@ -136,6 +139,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-08 15:58 | 2 | CMCSA | Up 8.6% (regular) | CMCSA +8.6% at 27.33 vs 25.16 close (regular, 15:55 ET) |  |
 | 12-08 14:52 | 2 | CYTK | Down 12.5% (regular) | CYTK -12.5% at 52.68 vs 60.23 close (regular, 14:50 ET) |  |
 | 12-08 13:39 | 2 | OKTA | Up 8.4% (regular) | OKTA +8.4% at 226.21 vs 208.74 close (regular, 13:40 ET) |  |
 | 12-08 13:39 | 2 | OC | Up 9.0% (regular) | OC +9.0% at 130.60 vs 119.81 close (regular, 13:40 ET) |  |
