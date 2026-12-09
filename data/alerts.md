@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-09 13:25 ET
+# Alerts — watcher run 2026-12-09 14:37 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 14:37 | 1 | MSFT | Down 4.4% (regular) | MSFT -4.4% at 455.74 vs 476.88 close (regular, 14:35 ET) |  |
+| 12-09 14:37 | 1 | CRM | Down 4.5% (regular) | CRM -4.5% at 175.13 vs 183.38 close (regular, 14:35 ET) |  |
+| 12-09 14:37 | 1 | COIN | Up 7.5% (regular) | COIN +7.5% at 106.06 vs 98.67 close (regular, 14:35 ET) |  |
+| 12-09 14:37 | 1 | BFLY | Down 4.9% (regular) | BFLY -4.9% at 5.81 vs 6.11 close (regular, 14:35 ET) |  |
 | 12-09 13:25 | 1 | DECK | Up 4.2% (regular) | DECK +4.2% at 78.90 vs 75.75 close (regular, 13:25 ET) |  |
 | 12-09 13:25 | 1 | SMCI | Legal/regulatory | Super Micro stock rebounds after company addresses DOJ scrutiny | [link](https://finnhub.io/api/news?id=67142573120919ab88cd6dd23ceb365faf51a1952fee67b9f8da9b863c458bb8) |
 | 12-09 12:04 | 1 | COIN | Up 9.3% (regular) | COIN +9.3% at 107.83 vs 98.67 close (regular, 12:05 ET) |  |
@@ -152,15 +156,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 07:44 | 1 | AMD | Down 4.6% (premarket) | AMD -4.6% at 430.37 vs 451.14 close (premarket, 07:40 ET) |  |
 | 12-07 07:44 | 1 | MU | Down 5.6% (premarket) | MU -5.6% at 686.57 vs 727.08 close (premarket, 07:40 ET) |  |
 | 12-07 07:44 | 1 | RBLX | Up 5.8% (premarket) | RBLX +5.8% at 63.18 vs 59.74 close (premarket, 07:40 ET) |  |
-| 12-07 07:44 | 1 | IONQ | Up 5.2% (premarket) | IONQ +5.2% at 32.61 vs 30.99 close (premarket, 07:40 ET) |  |
-| 12-07 07:44 | 2 | NVDA | Legal/regulatory | Nvidia Shares Fall 1.3% Following Report of US Investigation Into Former Megaspeed Executive Alice Huang | [link](https://finnhub.io/api/news?id=2fbb0e2dedccca5d266a534add9f7cf90102701338f93a640fba70256ab22a7c) |
-| 12-07 07:44 | 1 | AMD | Leadership | AI Chips Today - AMD Faces Legal Scrutiny Amid Alleged Misconduct and Market Decline | [link](https://finnhub.io/api/news?id=0d4da7c74bba70d433aff216d88770dc40fa95413c2448e9e1bb2da75e205943) |
-| 12-07 07:44 | 1 | TMO | FDA/trial | CRL Vs TMO: Which Stock Is The Better Buy? | [link](https://finnhub.io/api/news?id=6ff6004fa7ffb48f16a4deaa0310c4b2b72b8b25a07565b66ad71ffd4e188dc1) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 14:37 | 2 | AVAV | Up 34.1% (regular) | AVAV +34.1% at 140.32 vs 104.64 close (regular, 14:35 ET) |  |
 | 12-09 12:04 | 2 | SNPS | Up 8.3% (regular) | SNPS +8.3% at 454.59 vs 419.81 close (regular, 12:05 ET) |  |
 | 12-09 12:04 | 2 | AVAV | Up 31.0% (regular) | AVAV +31.0% at 137.05 vs 104.64 close (regular, 12:05 ET) |  |
 | 12-09 12:04 | 2 | CHWY | Up 29.3% (regular) | CHWY +29.3% at 26.60 vs 20.57 close (regular, 12:05 ET) |  |
