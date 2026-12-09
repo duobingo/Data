@@ -1,78 +1,6 @@
 {
  "alerts": [
   {
-   "id": "99357204b7b2bc0c",
-   "kind": "price",
-   "group": "tracked",
-   "ticker": "RKLB",
-   "name": "",
-   "sector": "",
-   "severity": 1,
-   "category": "Down 4.2% (premarket)",
-   "title": "RKLB -4.2% at 55.76 vs 58.19 close (premarket, 04:36 ET)",
-   "url": "",
-   "move_pct": -4.18,
-   "first_seen": "2026-12-02T04:37-05:00"
-  },
-  {
-   "id": "d0bd93c5241b67f9",
-   "kind": "price",
-   "group": "tracked",
-   "ticker": "ARM",
-   "name": "",
-   "sector": "",
-   "severity": 1,
-   "category": "Down 4.2% (premarket)",
-   "title": "ARM -4.2% at 171.96 vs 179.48 close (premarket, 04:25 ET)",
-   "url": "",
-   "move_pct": -4.19,
-   "first_seen": "2026-12-02T04:37-05:00"
-  },
-  {
-   "id": "2ede1f1a4490340f",
-   "kind": "price",
-   "group": "universe",
-   "ticker": "OKTA",
-   "name": "Okta, Inc.",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Down 9.5% (premarket)",
-   "title": "OKTA -9.5% at 186.60 vs 206.28 close (premarket, 04:29 ET)",
-   "url": "",
-   "move_pct": -9.54,
-   "first_seen": "2026-12-02T04:37-05:00"
-  },
-  {
-   "id": "e98c9ce39420f423",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "TSLA",
-   "name": "Tesla, Inc.",
-   "sector": "Consumer Discretionary",
-   "severity": 1,
-   "category": "Deal",
-   "title": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal.",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=a45da7798a1f844795b2be5c21047778e256c52a113e186291d4ca714f92f459",
-   "published": "2026-12-02 02:07",
-   "first_seen": "2026-12-02T04:37-05:00"
-  },
-  {
-   "id": "58608f43df09cf29",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "SMCI",
-   "name": "Supermicro",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Legal/regulatory",
-   "title": "NVDA, AMD, MU, SMCI Slide Overnight: Retail Weighs DOJ\u2019s Move To Subpoena Nvidia In China Chip-Smuggling Probes",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=2bf6f2b411401969f116a953001d39d3bdbc1c2f4faf208013252c327c622a01",
-   "published": "2026-12-02 02:54",
-   "first_seen": "2026-12-02T04:37-05:00"
-  },
-  {
    "id": "6aed1b61badcfcfb",
    "kind": "news",
    "group": "tracked",
@@ -7474,8 +7402,22 @@
    "url": "",
    "move_pct": 15.92,
    "first_seen": "2026-12-09T04:32-05:00"
+  },
+  {
+   "id": "e6fec825ac609f0a",
+   "kind": "price",
+   "group": "tracked",
+   "ticker": "LULU",
+   "name": "Lululemon Athletica",
+   "sector": "Consumer Discretionary",
+   "severity": 1,
+   "category": "Down 9.1% (premarket)",
+   "title": "LULU -9.1% at 87.42 vs 96.12 close (premarket, 06:25 ET)",
+   "url": "",
+   "move_pct": -9.05,
+   "first_seen": "2026-12-09T06:27-05:00"
   }
  ],
- "last_run": "2026-12-09T04:32-05:00",
+ "last_run": "2026-12-09T06:27-05:00",
  "errors": []
 }
