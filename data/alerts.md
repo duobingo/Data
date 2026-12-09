@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-09 15:53 ET
+# Alerts — watcher run 2026-12-09 17:16 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,11 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 17:16 | 1 | ADBE | Down 5.7% (after-hours) | ADBE -5.7% at 196.29 vs 208.10 close (after-hours, 17:15 ET) |  |
+| 12-09 17:16 | 1 | CRM | Deal | Braze revenue grows 24% as Salesforce takeover offer puts focus on deal completion, UBS says | [link](https://finnhub.io/api/news?id=889422acc811b3830188c95ede3c47279b573481f3ad7632ede327780cc23f31) |
+| 12-09 17:16 | 1 | NVDA | 8-K: 5.02 Executive/director change | 8-K - NVIDIA CORP (0001045810) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm) |
+| 12-09 17:16 | 2 | AVGO | 8-K: 2.02 Earnings results | 8-K - Broadcom Inc. (0001730168) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/0001730168-26-000089-index.htm) |
+| 12-09 17:16 | 2 | ADBE | 8-K: 2.02 Earnings results | 8-K - ADOBE INC. (0000796343) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/0000796343-26-000177-index.htm) |
 | 12-09 15:53 | 1 | ADBE | Down 6.1% (regular) | ADBE -6.1% at 207.06 vs 220.58 close (regular, 15:50 ET) |  |
 | 12-09 15:53 | 1 | MU | Up 8.5% (regular) | MU +8.5% at 721.72 vs 665.15 close (regular, 15:50 ET) |  |
 | 12-09 15:53 | 1 | HOOD | Up 6.1% (regular) | HOOD +6.1% at 73.63 vs 69.38 close (regular, 15:50 ET) |  |
@@ -151,16 +156,18 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 09:10 | 2 | NVDA | Analyst | Nvidia leads chip stocks lower as Micron gets a downgrade | [link](https://finnhub.io/api/news?id=940a34afa3fa96849ef31443df52ab2080a0bbac491b1549ae0dbe67d1fb44b4) |
 | 12-07 09:10 | 1 | TSLA | Deal | Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger | [link](https://finnhub.io/api/news?id=8b8ee6a836f6247e3a5fab1af012b11a266a92cdf3d17876a597636d439e6baf) |
 | 12-07 09:10 | 1 | TSLA | Deal | SpaceX and Tesla end merger talks | [link](https://finnhub.io/api/news?id=d09d4edb1e39e8406eca55430cd47f8023c941ccbb3f91a225e99a52320f9c23) |
-| 12-07 09:10 | 1 | TSLA | Deal | Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage) | [link](https://finnhub.io/api/news?id=0e9886401361f2a2ee2887e5ca909be2b6870eb1f9b0358485833df7798e345e) |
-| 12-07 09:10 | 1 | TSLA | Deal | Winners and losers of the failed Tesla-SpaceX merger | [link](https://finnhub.io/api/news?id=95071afb62a8ab23e4cc7d9872577f43ae51f43e6e7ec270cf5acd8a4a654365) |
-| 12-07 09:10 | 1 | TSLA | Deal | Tesla, SpaceX call off merger discussions, regulatory filing says | [link](https://finnhub.io/api/news?id=dad148e882f7ccf3cf15434d0add8850c22a477d006996272a0561f7e1572bb3) |
-| 12-07 09:10 | 1 | TSLA | Deal | Tesla tumbles as Musk’s SpaceX merger plan falls apart | [link](https://finnhub.io/api/news?id=53c4276b3e73f19b51f9e5c1674d7c7b4e55be024c58feeb76ab1cb471089c96) |
-| 12-07 09:10 | 1 | TSLA | Deal | Tesla and SpaceX call off merger talks after failing to agree a price | [link](https://finnhub.io/api/news?id=e3eee9819d92bc8f185727815aaf5468fc25698a18ccf37e465f4c44b0265b29) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 17:16 | 2 | STE | 8-K: 2.01 Acquisition/disposition completed | 8-K - STERIS plc (0001757898) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1757898/000119312526492126/0001193125-26-492126-index.htm) |
+| 12-09 17:16 | 2 | NFG | 8-K: 5.02 Executive/director change | 8-K - NATIONAL FUEL GAS CO (0000070145) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/70145/000119312526492099/0001193125-26-492099-index.htm) |
+| 12-09 17:16 | 2 | CROX | 8-K: 1.01 Material agreement | 8-K - Crocs, Inc. (0001334036) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1334036/000133403626000061/0001334036-26-000061-index.htm) |
+| 12-09 17:16 | 2 | CORT | 8-K: 5.02 Executive/director change | 8-K - CORCEPT THERAPEUTICS INC (0001088856) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1088856/000119312526492071/0001193125-26-492071-index.htm) |
+| 12-09 17:16 | 2 | PR | 8-K: 5.02 Executive/director change | 8-K - Permian Resources Corp (0001658566) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1658566/000165856626000128/0001658566-26-000128-index.htm) |
+| 12-09 17:16 | 2 | MTN | 8-K: 2.02 Earnings results | 8-K - VAIL RESORTS INC (0000812011) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/812011/000081201126000180/0000812011-26-000180-index.htm) |
+| 12-09 17:16 | 2 | SBRA | 8-K: 1.01 Material agreement | 8-K - Sabra Health Care REIT, Inc. (0001492298) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1492298/000149229826000035/0001492298-26-000035-index.htm) |
 | 12-09 14:37 | 2 | AVAV | Up 34.1% (regular) | AVAV +34.1% at 140.32 vs 104.64 close (regular, 14:35 ET) |  |
 | 12-09 12:04 | 2 | SNPS | Up 8.3% (regular) | SNPS +8.3% at 454.59 vs 419.81 close (regular, 12:05 ET) |  |
 | 12-09 12:04 | 2 | AVAV | Up 31.0% (regular) | AVAV +31.0% at 137.05 vs 104.64 close (regular, 12:05 ET) |  |
