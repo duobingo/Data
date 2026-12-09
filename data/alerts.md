@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-09 08:08 ET
+# Alerts — watcher run 2026-12-09 10:14 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 10:14 | 1 | ADBE | Down 4.4% (regular) | ADBE -4.4% at 210.77 vs 220.58 close (regular, 10:10 ET) |  |
+| 12-09 10:14 | 1 | MU | Up 9.5% (regular) | MU +9.5% at 728.49 vs 665.15 close (regular, 10:10 ET) |  |
+| 12-09 10:14 | 1 | HOOD | Up 5.4% (regular) | HOOD +5.4% at 73.10 vs 69.38 close (regular, 10:10 ET) |  |
+| 12-09 10:14 | 1 | COIN | Up 12.7% (regular) | COIN +12.7% at 111.23 vs 98.67 close (regular, 10:10 ET) |  |
+| 12-09 10:14 | 1 | IONQ | Up 5.6% (regular) | IONQ +5.6% at 32.80 vs 31.05 close (regular, 10:10 ET) |  |
+| 12-09 10:14 | 1 | SMCI | Up 4.6% (regular) | SMCI +4.6% at 23.38 vs 22.34 close (regular, 10:10 ET) |  |
+| 12-09 10:14 | 1 | LCID | Up 8.6% (regular) | LCID +8.6% at 2.52 vs 2.32 close (regular, 10:10 ET) |  |
+| 12-09 10:14 | 1 | OKLO | Up 6.4% (regular) | OKLO +6.4% at 20.31 vs 19.08 close (regular, 10:10 ET) |  |
+| 12-09 10:14 | 2 | MU | Buyback/dividend | Jim Cramer’s Club Bought Micron a Day Before Its $35 Billion Buyback Could Start | [link](https://finnhub.io/api/news?id=3374df562c212c1bd6e65d75d4d3691aee87e815b7eae9085e805bba4079848f) |
+| 12-09 10:14 | 2 | SMCI | Legal/regulatory | The DOJ Widens Nvidia Case By Charging Ex Super Micro Employees | [link](https://finnhub.io/api/news?id=5ec113a759cba717474e7cb055517c98a743f075f901666da64f244d7ad5703c) |
 | 12-09 08:08 | 1 | LULU | Down 4.8% (premarket) | LULU -4.8% at 91.50 vs 96.12 close (premarket, 08:05 ET) |  |
 | 12-09 08:08 | 1 | COIN | Up 4.8% (premarket) | COIN +4.8% at 103.41 vs 98.67 close (premarket, 08:05 ET) |  |
 | 12-09 08:08 | 1 | NVDA | Legal/regulatory | Nvidia Stock Slips as DOJ Expands $2.5 Billion Chip Diversion Case | [link](https://finnhub.io/api/news?id=8b3b8708231b806c0e866feb07f6d23687835d5c1dad9659800b5f8422bfb6b2) |
@@ -142,12 +152,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 05:23 | 2 | MU | Buyback/dividend | Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing | [link](https://finnhub.io/api/news?id=101d035b1b2967d5a802c8705249c8c032da69c2d1ae4ec03cc19440319b74cd) |
 | 12-07 02:01 | 2 | COIN | Analyst | Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win | [link](https://finnhub.io/api/news?id=090b9debedb963647d3254080033130d6df24a60bece0a466a8616542a6477b0) |
 | 12-06 11:29 | 1 | NVDA | Leadership | NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price | [link](https://finnhub.io/api/news?id=50d4a7cd374cb22bca98b805651f19339082eaa659ef9d256439d517649b53fa) |
-| 12-06 09:30 | 1 | ARM | Financing/distress | Arm Holdings Gets Hit by a Short Seller. Here's What I'm Doing With My Arm Stock | [link](https://finnhub.io/api/news?id=1d032e177660b316a0cab862ad4184a9bfad117caae078ae996829ec4a45eae2) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 10:14 | 2 | AVAV | Up 28.2% (regular) | AVAV +28.2% at 134.20 vs 104.64 close (regular, 10:15 ET) |  |
+| 12-09 10:14 | 2 | CHWY | Up 26.6% (regular) | CHWY +26.6% at 26.03 vs 20.57 close (regular, 10:15 ET) |  |
+| 12-09 10:14 | 2 | ORA | Down 8.5% (regular) | ORA -8.5% at 82.95 vs 90.61 close (regular, 10:15 ET) |  |
 | 12-09 08:08 | 2 | AVAV | Up 14.4% (premarket) | AVAV +14.4% at 119.76 vs 104.64 close (premarket, 08:10 ET) |  |
 | 12-09 08:08 | 2 | CHWY | Up 13.3% (premarket) | CHWY +13.3% at 23.30 vs 20.57 close (premarket, 08:10 ET) |  |
 | 12-09 08:08 | 2 | IDCC | 8-K: 5.02 Executive/director change | 8-K - InterDigital, Inc. (0001405495) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1405495/000140549526000085/0001405495-26-000085-index.htm) |
