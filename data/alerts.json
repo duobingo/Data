@@ -7432,8 +7432,50 @@
    "url": "https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/0000004904-26-000074-index.htm",
    "published": "2026-12-08 16:03",
    "first_seen": "2026-12-08T17:00-05:00"
+  },
+  {
+   "id": "5f5a485bb1d0a4bf",
+   "kind": "price",
+   "group": "tracked",
+   "ticker": "LULU",
+   "name": "Lululemon Athletica",
+   "sector": "Consumer Discretionary",
+   "severity": 1,
+   "category": "Down 8.7% (premarket)",
+   "title": "LULU -8.7% at 87.80 vs 96.12 close (premarket, 04:30 ET)",
+   "url": "",
+   "move_pct": -8.66,
+   "first_seen": "2026-12-09T04:32-05:00"
+  },
+  {
+   "id": "8aa4a66c454bdff0",
+   "kind": "price",
+   "group": "universe",
+   "ticker": "SNPS",
+   "name": "Synopsys",
+   "sector": "Information Technology",
+   "severity": 2,
+   "category": "Up 8.3% (premarket)",
+   "title": "SNPS +8.3% at 454.67 vs 419.81 close (premarket, 04:30 ET)",
+   "url": "",
+   "move_pct": 8.3,
+   "first_seen": "2026-12-09T04:32-05:00"
+  },
+  {
+   "id": "b201dc356871fb06",
+   "kind": "price",
+   "group": "universe",
+   "ticker": "AVAV",
+   "name": "AeroVironment",
+   "sector": "Industrials",
+   "severity": 2,
+   "category": "Up 15.9% (premarket)",
+   "title": "AVAV +15.9% at 121.30 vs 104.64 close (premarket, 04:25 ET)",
+   "url": "",
+   "move_pct": 15.92,
+   "first_seen": "2026-12-09T04:32-05:00"
   }
  ],
- "last_run": "2026-12-09T02:21-05:00",
+ "last_run": "2026-12-09T04:32-05:00",
  "errors": []
 }

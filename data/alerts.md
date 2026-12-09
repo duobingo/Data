@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-09 02:21 ET
+# Alerts — watcher run 2026-12-09 04:32 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 04:32 | 1 | LULU | Down 8.7% (premarket) | LULU -8.7% at 87.80 vs 96.12 close (premarket, 04:30 ET) |  |
 | 12-08 17:00 | 1 | LULU | Down 6.2% (after-hours) | LULU -6.2% at 90.13 vs 96.12 close (after-hours, 17:00 ET) |  |
 | 12-08 17:00 | 1 | AMD | 8-K: 5.02 Executive/director change | 8-K - ADVANCED MICRO DEVICES INC (0000002488) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm) |
 | 12-08 17:00 | 2 | LULU | 8-K: 2.02 Earnings results | 8-K - lululemon athletica inc. (0001397187) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/0001397187-26-000149-index.htm) |
@@ -142,6 +143,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 04:32 | 2 | SNPS | Up 8.3% (premarket) | SNPS +8.3% at 454.67 vs 419.81 close (premarket, 04:30 ET) |  |
+| 12-09 04:32 | 2 | AVAV | Up 15.9% (premarket) | AVAV +15.9% at 121.30 vs 104.64 close (premarket, 04:25 ET) |  |
 | 12-08 17:00 | 2 | AVAV | Up 15.1% (after-hours) | AVAV +15.1% at 120.42 vs 104.64 close (after-hours, 17:00 ET) |  |
 | 12-08 17:00 | 2 | GME | 8-K: 2.02 Earnings results | 8-K - GameStop Corp. (0001326380) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/0001326380-26-000074-index.htm) |
 | 12-08 17:00 | 2 | CASY | 8-K: 2.02 Earnings results | 8-K - CASEYS GENERAL STORES INC (0000726958) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/0000726958-26-000093-index.htm) |
