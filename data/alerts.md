@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-09 12:04 ET
+# Alerts — watcher run 2026-12-09 13:25 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 13:25 | 1 | DECK | Up 4.2% (regular) | DECK +4.2% at 78.90 vs 75.75 close (regular, 13:25 ET) |  |
+| 12-09 13:25 | 1 | SMCI | Legal/regulatory | Super Micro stock rebounds after company addresses DOJ scrutiny | [link](https://finnhub.io/api/news?id=67142573120919ab88cd6dd23ceb365faf51a1952fee67b9f8da9b863c458bb8) |
 | 12-09 12:04 | 1 | COIN | Up 9.3% (regular) | COIN +9.3% at 107.83 vs 98.67 close (regular, 12:05 ET) |  |
 | 12-09 12:04 | 2 | NVDA | Buyback/dividend | Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch | [link](https://finnhub.io/api/news?id=2b924e938988d7ee87d91aeacf1596398d360e2ee9ecda1c5ad8e208d75d10b3) |
 | 12-09 12:04 | 2 | AVGO | Buyback/dividend | Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch | [link](https://finnhub.io/api/news?id=2b924e938988d7ee87d91aeacf1596398d360e2ee9ecda1c5ad8e208d75d10b3) |
@@ -154,8 +156,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 07:44 | 2 | NVDA | Legal/regulatory | Nvidia Shares Fall 1.3% Following Report of US Investigation Into Former Megaspeed Executive Alice Huang | [link](https://finnhub.io/api/news?id=2fbb0e2dedccca5d266a534add9f7cf90102701338f93a640fba70256ab22a7c) |
 | 12-07 07:44 | 1 | AMD | Leadership | AI Chips Today - AMD Faces Legal Scrutiny Amid Alleged Misconduct and Market Decline | [link](https://finnhub.io/api/news?id=0d4da7c74bba70d433aff216d88770dc40fa95413c2448e9e1bb2da75e205943) |
 | 12-07 07:44 | 1 | TMO | FDA/trial | CRL Vs TMO: Which Stock Is The Better Buy? | [link](https://finnhub.io/api/news?id=6ff6004fa7ffb48f16a4deaa0310c4b2b72b8b25a07565b66ad71ffd4e188dc1) |
-| 12-07 07:44 | 2 | NVO | Buyback/dividend | Novo Nordisk A/S - share repurchase programme | [link](https://finnhub.io/api/news?id=4fccb891db6e585b6e09b0a885f84db630a0c410226855170d05e17261208f93) |
-| 12-07 06:31 | 1 | RBLX | Up 6.0% (premarket) | RBLX +6.0% at 63.35 vs 59.74 close (premarket, 06:30 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -247,6 +247,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 13:25 | 2 | — | Fed/rates | Fed poised to unveil rate hike, updated policymakers' projections - Reuters | [link](https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5) |
 | 12-09 08:08 | 2 | — | Policy/trade | Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5) |
 | 12-08 11:10 | 2 | — | Policy/trade | US sanctions shipping network it says transported oil for Iran - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5) |
 | 12-07 15:35 | 2 | — | Fed/rates | Dollar eases before likely Fed rate hike this week - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5) |
