@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-09 10:14 ET
+# Alerts — watcher run 2026-12-09 12:04 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,17 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 12:04 | 1 | COIN | Up 9.3% (regular) | COIN +9.3% at 107.83 vs 98.67 close (regular, 12:05 ET) |  |
+| 12-09 12:04 | 2 | NVDA | Buyback/dividend | Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch | [link](https://finnhub.io/api/news?id=2b924e938988d7ee87d91aeacf1596398d360e2ee9ecda1c5ad8e208d75d10b3) |
+| 12-09 12:04 | 2 | AVGO | Buyback/dividend | Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch | [link](https://finnhub.io/api/news?id=2b924e938988d7ee87d91aeacf1596398d360e2ee9ecda1c5ad8e208d75d10b3) |
+| 12-09 12:04 | 1 | TSLA | Deal | No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says | [link](https://finnhub.io/api/news?id=d29dd546755feea169ed67f163b414e7e489dd92e7de8d7c1ea264228998adf3) |
+| 12-09 12:04 | 2 | NFLX | Restructuring, Contract/customer | Netflix (NFLX) Loses Deal, Replaces Chair And Cuts 1,000 Jobs | [link](https://finnhub.io/api/news?id=1b8630d2d798ed863f15e619ac8c8f4703e604ae684b09ce5e94c434be6c42f3) |
+| 12-09 12:04 | 1 | MRK | Deal | Merck Completes Acquisition of Rapid Micro Biosystems, Advancing Automation in Pharmaceutical Quality Control | [link](https://finnhub.io/api/news?id=abed559acd5fac8487aec29345b57f13081ea5db273d729fdca2f469c1fa691c) |
+| 12-09 12:04 | 2 | WFC | Buyback/dividend | Wells Fargo Expects Loan Growth to Cool as It Trims Buybacks Amid Rate Volatility | [link](https://finnhub.io/api/news?id=799d6a868e72a34453e34223b4956c28ad65cc346cebb87f1adcd6b998fde99a) |
+| 12-09 12:04 | 2 | MU | Buyback/dividend | Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch | [link](https://finnhub.io/api/news?id=2b924e938988d7ee87d91aeacf1596398d360e2ee9ecda1c5ad8e208d75d10b3) |
+| 12-09 12:04 | 2 | RKLB | Contract/customer | Rocket Lab (RKLB) Wins NASA Spacecraft Contract For All Electric Photon Debut | [link](https://finnhub.io/api/news?id=884874fdcd162323515474fd815830acd230f2ecf720939a716fc796e662c291) |
+| 12-09 12:04 | 1 | SMCI | Legal/regulatory | Super Micro Soars 5% as It Pins DOJ Chip-Smuggling Case on “Three Rogue Individuals” | [link](https://finnhub.io/api/news?id=1d491f4271fc64bfd02091e9c3a946c4f474a8131aa9fd295343d0509eff752f) |
+| 12-09 12:04 | 2 | ADP | Analyst | JPMorgan cuts FIS to Underweight, upgrades ADP to Neutral | [link](https://finnhub.io/api/news?id=77a8e524ca62c72cf1cb376a71806d108b7fdacc4727c76e766cdb4b0d771d97) |
 | 12-09 10:14 | 1 | ADBE | Down 4.4% (regular) | ADBE -4.4% at 210.77 vs 220.58 close (regular, 10:10 ET) |  |
 | 12-09 10:14 | 1 | MU | Up 9.5% (regular) | MU +9.5% at 728.49 vs 665.15 close (regular, 10:10 ET) |  |
 | 12-09 10:14 | 1 | HOOD | Up 5.4% (regular) | HOOD +5.4% at 73.10 vs 69.38 close (regular, 10:10 ET) |  |
@@ -145,18 +156,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 07:44 | 1 | TMO | FDA/trial | CRL Vs TMO: Which Stock Is The Better Buy? | [link](https://finnhub.io/api/news?id=6ff6004fa7ffb48f16a4deaa0310c4b2b72b8b25a07565b66ad71ffd4e188dc1) |
 | 12-07 07:44 | 2 | NVO | Buyback/dividend | Novo Nordisk A/S - share repurchase programme | [link](https://finnhub.io/api/news?id=4fccb891db6e585b6e09b0a885f84db630a0c410226855170d05e17261208f93) |
 | 12-07 06:31 | 1 | RBLX | Up 6.0% (premarket) | RBLX +6.0% at 63.35 vs 59.74 close (premarket, 06:30 ET) |  |
-| 12-07 06:31 | 1 | ACN | 8-K: 5.02 Executive/director change | 8-K - Accenture plc (0001467373) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000051/0001467373-26-000051-index.htm) |
-| 12-07 05:23 | 1 | SHOP | Up 4.1% (premarket) | SHOP +4.1% at 147.48 vs 141.67 close (premarket, 05:19 ET) |  |
-| 12-07 05:23 | 1 | IONQ | Up 6.6% (premarket) | IONQ +6.6% at 33.04 vs 30.99 close (premarket, 05:20 ET) |  |
-| 12-07 05:23 | 1 | TSLA | Deal | Here's What Tesla Shares Could Be Worth After a SpaceX Merger | [link](https://finnhub.io/api/news?id=2c6db4bf5292388b378f117e6c2d8217c06b9429d41b6220fa07c344acdab568) |
-| 12-07 05:23 | 2 | MU | Buyback/dividend | Bernstein Slashes Micron Rating, Sees Limited Upside From New Buybacks, Pricing | [link](https://finnhub.io/api/news?id=101d035b1b2967d5a802c8705249c8c032da69c2d1ae4ec03cc19440319b74cd) |
-| 12-07 02:01 | 2 | COIN | Analyst | Michael Saylor Says Bitcoin Is ‘Secure’ From Quantum Threats For Now Even As Coinbase’s Brian Armstrong Says Companies That Upgrade Fastest Will Win | [link](https://finnhub.io/api/news?id=090b9debedb963647d3254080033130d6df24a60bece0a466a8616542a6477b0) |
-| 12-06 11:29 | 1 | NVDA | Leadership | NVIDIA (NVDA): Record Revenue, Leadership Turmoil, and a Falling Entry Price | [link](https://finnhub.io/api/news?id=50d4a7cd374cb22bca98b805651f19339082eaa659ef9d256439d517649b53fa) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 12:04 | 2 | SNPS | Up 8.3% (regular) | SNPS +8.3% at 454.59 vs 419.81 close (regular, 12:05 ET) |  |
+| 12-09 12:04 | 2 | AVAV | Up 31.0% (regular) | AVAV +31.0% at 137.05 vs 104.64 close (regular, 12:05 ET) |  |
+| 12-09 12:04 | 2 | CHWY | Up 29.3% (regular) | CHWY +29.3% at 26.60 vs 20.57 close (regular, 12:05 ET) |  |
+| 12-09 12:04 | 2 | ORA | Down 10.5% (regular) | ORA -10.5% at 81.13 vs 90.61 close (regular, 12:06 ET) |  |
 | 12-09 10:14 | 2 | AVAV | Up 28.2% (regular) | AVAV +28.2% at 134.20 vs 104.64 close (regular, 10:15 ET) |  |
 | 12-09 10:14 | 2 | CHWY | Up 26.6% (regular) | CHWY +26.6% at 26.03 vs 20.57 close (regular, 10:15 ET) |  |
 | 12-09 10:14 | 2 | ORA | Down 8.5% (regular) | ORA -8.5% at 82.95 vs 90.61 close (regular, 10:15 ET) |  |
