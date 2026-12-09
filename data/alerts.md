@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-09 14:37 ET
+# Alerts — watcher run 2026-12-09 15:53 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,11 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 15:53 | 1 | ADBE | Down 6.1% (regular) | ADBE -6.1% at 207.06 vs 220.58 close (regular, 15:50 ET) |  |
+| 12-09 15:53 | 1 | MU | Up 8.5% (regular) | MU +8.5% at 721.72 vs 665.15 close (regular, 15:50 ET) |  |
+| 12-09 15:53 | 1 | HOOD | Up 6.1% (regular) | HOOD +6.1% at 73.63 vs 69.38 close (regular, 15:50 ET) |  |
+| 12-09 15:53 | 1 | RIVN | Down 7.1% (regular) | RIVN -7.1% at 11.01 vs 11.84 close (regular, 15:50 ET) |  |
+| 12-09 15:53 | 1 | LCID | Up 10.8% (regular) | LCID +10.8% at 2.57 vs 2.32 close (regular, 15:50 ET) |  |
 | 12-09 14:37 | 1 | MSFT | Down 4.4% (regular) | MSFT -4.4% at 455.74 vs 476.88 close (regular, 14:35 ET) |  |
 | 12-09 14:37 | 1 | CRM | Down 4.5% (regular) | CRM -4.5% at 175.13 vs 183.38 close (regular, 14:35 ET) |  |
 | 12-09 14:37 | 1 | COIN | Up 7.5% (regular) | COIN +7.5% at 106.06 vs 98.67 close (regular, 14:35 ET) |  |
@@ -151,11 +156,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 09:10 | 1 | TSLA | Deal | Tesla, SpaceX call off merger discussions, regulatory filing says | [link](https://finnhub.io/api/news?id=dad148e882f7ccf3cf15434d0add8850c22a477d006996272a0561f7e1572bb3) |
 | 12-07 09:10 | 1 | TSLA | Deal | Tesla tumbles as Musk’s SpaceX merger plan falls apart | [link](https://finnhub.io/api/news?id=53c4276b3e73f19b51f9e5c1674d7c7b4e55be024c58feeb76ab1cb471089c96) |
 | 12-07 09:10 | 1 | TSLA | Deal | Tesla and SpaceX call off merger talks after failing to agree a price | [link](https://finnhub.io/api/news?id=e3eee9819d92bc8f185727815aaf5468fc25698a18ccf37e465f4c44b0265b29) |
-| 12-07 07:44 | 1 | NVDA | Down 5.6% (premarket) | NVDA -5.6% at 130.99 vs 138.81 close (premarket, 07:40 ET) |  |
-| 12-07 07:44 | 1 | TSLA | Down 7.8% (premarket) | TSLA -7.8% at 378.57 vs 410.65 close (premarket, 07:40 ET) |  |
-| 12-07 07:44 | 1 | AMD | Down 4.6% (premarket) | AMD -4.6% at 430.37 vs 451.14 close (premarket, 07:40 ET) |  |
-| 12-07 07:44 | 1 | MU | Down 5.6% (premarket) | MU -5.6% at 686.57 vs 727.08 close (premarket, 07:40 ET) |  |
-| 12-07 07:44 | 1 | RBLX | Up 5.8% (premarket) | RBLX +5.8% at 63.18 vs 59.74 close (premarket, 07:40 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
