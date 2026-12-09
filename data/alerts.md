@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-09 17:16 ET
+# Alerts — watcher run 2026-12-09 18:34 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 18:34 | 2 | AVGO | Buyback/dividend | Broadcom (NASDAQ:AVGO) Rises After In-Line Q4, Solid Q1 Guidance, and $20B Buyback | [link](https://finnhub.io/api/news?id=b319eacc8ce88678d47354731f9b18c80d3fdd8546a7993f7d3dff9808e1b979) |
 | 12-09 17:16 | 1 | ADBE | Down 5.7% (after-hours) | ADBE -5.7% at 196.29 vs 208.10 close (after-hours, 17:15 ET) |  |
 | 12-09 17:16 | 1 | CRM | Deal | Braze revenue grows 24% as Salesforce takeover offer puts focus on deal completion, UBS says | [link](https://finnhub.io/api/news?id=889422acc811b3830188c95ede3c47279b573481f3ad7632ede327780cc23f31) |
 | 12-09 17:16 | 1 | NVDA | 8-K: 5.02 Executive/director change | 8-K - NVIDIA CORP (0001045810) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/0001045810-26-000100-index.htm) |
@@ -155,7 +156,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 09:10 | 2 | NVDA | Deal | Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage) | [link](https://finnhub.io/api/news?id=0e9886401361f2a2ee2887e5ca909be2b6870eb1f9b0358485833df7798e345e) |
 | 12-07 09:10 | 2 | NVDA | Analyst | Nvidia leads chip stocks lower as Micron gets a downgrade | [link](https://finnhub.io/api/news?id=940a34afa3fa96849ef31443df52ab2080a0bbac491b1549ae0dbe67d1fb44b4) |
 | 12-07 09:10 | 1 | TSLA | Deal | Tesla, SpaceX Call Off Negotiations For Elon Musk's Mega Merger | [link](https://finnhub.io/api/news?id=8b8ee6a836f6247e3a5fab1af012b11a266a92cdf3d17876a597636d439e6baf) |
-| 12-07 09:10 | 1 | TSLA | Deal | SpaceX and Tesla end merger talks | [link](https://finnhub.io/api/news?id=d09d4edb1e39e8406eca55430cd47f8023c941ccbb3f91a225e99a52320f9c23) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
