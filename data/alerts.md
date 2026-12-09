@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-09 06:27 ET
+# Alerts — watcher run 2026-12-09 08:08 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,11 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 08:08 | 1 | LULU | Down 4.8% (premarket) | LULU -4.8% at 91.50 vs 96.12 close (premarket, 08:05 ET) |  |
+| 12-09 08:08 | 1 | COIN | Up 4.8% (premarket) | COIN +4.8% at 103.41 vs 98.67 close (premarket, 08:05 ET) |  |
+| 12-09 08:08 | 1 | NVDA | Legal/regulatory | Nvidia Stock Slips as DOJ Expands $2.5 Billion Chip Diversion Case | [link](https://finnhub.io/api/news?id=8b3b8708231b806c0e866feb07f6d23687835d5c1dad9659800b5f8422bfb6b2) |
+| 12-09 08:08 | 2 | UBER | Analyst | Arete Downgrades Uber, Lyft To ‘Sell,’ Warns Of Autonomous Vehicle Disruption —What Investors Need To Know | [link](https://finnhub.io/api/news?id=bd1aa25ebe576e9d5cda6a456e0c486d4820ed3325d6f482fc48c51167bd3a33) |
+| 12-09 08:08 | 1 | CEG | 8-K: 5.02 Executive/director change | 8-K - Constellation Energy Corp (0001868275) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/0001868275-26-000125-index.htm) |
 | 12-09 06:27 | 1 | LULU | Down 9.1% (premarket) | LULU -9.1% at 87.42 vs 96.12 close (premarket, 06:25 ET) |  |
 | 12-09 04:32 | 1 | LULU | Down 8.7% (premarket) | LULU -8.7% at 87.80 vs 96.12 close (premarket, 04:30 ET) |  |
 | 12-08 17:00 | 1 | LULU | Down 6.2% (after-hours) | LULU -6.2% at 90.13 vs 96.12 close (after-hours, 17:00 ET) |  |
@@ -143,6 +148,11 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 08:08 | 2 | AVAV | Up 14.4% (premarket) | AVAV +14.4% at 119.76 vs 104.64 close (premarket, 08:10 ET) |  |
+| 12-09 08:08 | 2 | CHWY | Up 13.3% (premarket) | CHWY +13.3% at 23.30 vs 20.57 close (premarket, 08:10 ET) |  |
+| 12-09 08:08 | 2 | IDCC | 8-K: 5.02 Executive/director change | 8-K - InterDigital, Inc. (0001405495) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1405495/000140549526000085/0001405495-26-000085-index.htm) |
+| 12-09 08:08 | 2 | CLX | 8-K: 5.02 Executive/director change | 8-K - CLOROX CO /DE/ (0000021076) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/21076/000120677426000630/0001206774-26-000630-index.htm) |
+| 12-09 08:08 | 2 | CHWY | 8-K: 2.02 Earnings results | 8-K - Chewy, Inc. (0001766502) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/0001628280-26-078019-index.htm) |
 | 12-09 04:32 | 2 | SNPS | Up 8.3% (premarket) | SNPS +8.3% at 454.67 vs 419.81 close (premarket, 04:30 ET) |  |
 | 12-09 04:32 | 2 | AVAV | Up 15.9% (premarket) | AVAV +15.9% at 121.30 vs 104.64 close (premarket, 04:25 ET) |  |
 | 12-08 17:00 | 2 | AVAV | Up 15.1% (after-hours) | AVAV +15.1% at 120.42 vs 104.64 close (after-hours, 17:00 ET) |  |
@@ -217,6 +227,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-09 08:08 | 2 | — | Policy/trade | Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5) |
 | 12-08 11:10 | 2 | — | Policy/trade | US sanctions shipping network it says transported oil for Iran - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5) |
 | 12-07 15:35 | 2 | — | Fed/rates | Dollar eases before likely Fed rate hike this week - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5) |
 | 12-07 05:23 | 2 | — | Fed/rates | Treasury yields hold steady ahead of Fed decision and $119 billion in auctions | [link](https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html) |
