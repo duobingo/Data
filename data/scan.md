@@ -1,4 +1,4 @@
-# Short-term scan — 2026-12-09 16:58 ET
+# Short-term scan — 2026-12-09 17:16 ET
 Universe: S&P 500 + S&P 400 (903 names, 906 priced). Filters: price ≥ $10, avg daily dollar volume ≥ $20M, no semiconductors, no names from the tracked list. These are candidates; check news, catalysts and the trading rules before proposing a trade.
 
 ## Market regime
@@ -7,9 +7,9 @@ Universe: S&P 500 + S&P 400 (903 names, 906 priced). Filters: price ≥ $10, avg
 ## 1. Earnings reactions (beat EPS and revenue, jumped ≥4% on ≥2× volume, still above the reaction-day low and within 5% of the reaction-day close)
 | Ticker | Company | Reported | Reaction day | Reaction % | Gap % | Vol × | EPS surprise % | Rev surprise % | Since % | Reaction-day low | Close |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| AVAV | AeroVironment · Industrials | 2026-12-08 amc | 2026-12-09 | 33.84 | 17.56 | 6.23 | 123.90 | 5.70 | 0.0 | 121.05 | 140.05 |
+| AVAV | AeroVironment · Industrials | 2026-12-08 amc | 2026-12-09 | 33.84 | 17.56 | 6.24 | 123.90 | 5.70 | 0.0 | 121.05 | 140.05 |
 | SAIC | Science Applications Intl Corp · Industrials | 2026-12-03 bmo | 2026-12-03 | 12.78 | 5.0 | 4.19 | 28.10 | 4.20 | -3.9 | 156.24 | 162.58 |
-| SNPS | Synopsys · Information Technology | 2026-12-08 amc | 2026-12-09 | 8.94 | 7.41 | 2.01 | 5.10 | 0.10 | 0.0 | 437.4 | 457.33 |
+| SNPS | Synopsys · Information Technology | 2026-12-08 amc | 2026-12-09 | 8.94 | 7.41 | 2.01 | 5.10 | 0.10 | 0.0 | 437.25 | 457.33 |
 | ULTA | Ulta Beauty · Consumer Discretionary | 2026-12-03 amc | 2026-12-04 | 5.88 | 2.33 | 2.46 | 1.90 | 0.60 | -2.36 | 644.05 | 657.96 |
 
 ## 2. Breakouts (new 52-week high on ≥1.8× volume, closed near the high, above 50- and 200-day)
@@ -63,28 +63,28 @@ How to use: for each loser, find the reason. If it's fear, a sector selloff or a
 |---|---|---|---|---|---|---|---|---|---|
 | ORA | Ormat Technologies · Utilities | -9.67 | -7.5 | 8.02 | -13.45 | -44.10 | 37.0 | -23.56 |  |
 | OKTA | Okta, Inc. · Information Technology | -6.67 | -3.0 | 0.74 | 17.45 | -14.90 | 51.4 | 49.52 |  |
-| NTRS | Northern Trust · Financials | -6.49 | -0.75 | 1.5 | -10.90 | -19.10 | 34.8 | -6.12 |  |
-| EAT | Brinker International · Consumer Discretionary | -5.76 | 1.06 | 0.83 | -0.88 | -20.90 | 47.2 | 11.76 |  |
-| ADBE | Adobe Inc. · Information Technology | -5.66 | -1.35 | 2.53 | -12.31 | -42.60 | 33.0 | -14.75 | Tracked |
+| NTRS | Northern Trust · Financials | -6.49 | -0.75 | 1.51 | -10.90 | -19.10 | 34.8 | -6.12 |  |
+| EAT | Brinker International · Consumer Discretionary | -5.76 | 1.06 | 0.84 | -0.88 | -20.90 | 47.2 | 11.76 |  |
+| ADBE | Adobe Inc. · Information Technology | -5.66 | -1.35 | 2.97 | -12.31 | -42.60 | 33.0 | -14.75 | Tracked |
 | GWRE | Guidewire Software · Information Technology | -5.57 | 0.15 | 1.27 | -15.51 | -35.00 | 37.0 | -9.66 |  |
 | GKOS | Glaukos · Health Care | -5.42 | -0.34 | 1.09 | 5.09 | -9.20 | 54.4 | 57.60 |  |
-| HUBS | HubSpot · Information Technology | -5.3 | -1.23 | 0.8 | -13.00 | -56.00 | 34.6 | -19.74 |  |
+| HUBS | HubSpot · Information Technology | -5.3 | -1.23 | 0.82 | -13.00 | -56.00 | 34.6 | -19.74 |  |
 | DOCU | Docusign · Information Technology | -5.0 | -0.41 | 0.84 | 8.45 | -9.70 | 56.4 | 43.82 |  |
-| FTNT | Fortinet · Information Technology | -4.74 | -1.92 | 1.07 | 43.55 | -10.80 | 64.0 | 29.10 |  |
+| FTNT | Fortinet · Information Technology | -4.74 | -1.92 | 1.09 | 43.55 | -10.80 | 64.0 | 29.10 |  |
 
 **Gainers**
 | Ticker | Company | Day % | Gap % | Vol × | 1m % | From 52w high % | RSI | vs 200-day % | Flags |
 |---|---|---|---|---|---|---|---|---|---|
-| AVAV | AeroVironment · Industrials | 33.84 | 17.56 | 6.23 | 10.31 | -65.70 | 67.6 | -13.29 |  |
-| CHWY | Chewy · Consumer Discretionary | 28.25 | 20.08 | 6.59 | 14.45 | -29.40 | 75.0 | 18.14 |  |
-| MU | Micron Technology · Information Technology | 11.11 | -0.09 | 1.51 | 0.81 | -41.10 | 50.0 | -6.39 | Tracked, Semi |
+| AVAV | AeroVironment · Industrials | 33.84 | 17.56 | 6.24 | 10.31 | -65.70 | 67.6 | -13.29 |  |
+| CHWY | Chewy · Consumer Discretionary | 28.25 | 20.08 | 6.6 | 14.45 | -29.40 | 75.0 | 18.14 |  |
+| MU | Micron Technology · Information Technology | 11.11 | -0.09 | 1.54 | 0.81 | -41.10 | 50.0 | -6.39 | Tracked, Semi |
 | SNPS | Synopsys · Information Technology | 8.94 | 7.41 | 2.01 | -2.06 | -15.20 | 56.9 | 3.89 |  |
-| COIN | Coinbase · Financials | 8.84 | 4.85 | 1.58 | -21.09 | -62.30 | 42.4 | -36.43 | Tracked |
+| COIN | Coinbase · Financials | 8.84 | 4.85 | 1.61 | -21.09 | -62.30 | 42.4 | -36.43 | Tracked |
 | FN | Fabrinet · Information Technology | 8.04 | -2.11 | 0.55 | -8.03 | -55.10 | 50.5 | -32.99 |  |
 | KTOS | Kratos Defense & Security Solutions · Industrials | 7.52 | 5.02 | 1.05 | -13.08 | -75.60 | 49.4 | -40.05 |  |
-| HOOD | Robinhood Markets · Financials | 7.16 | 2.31 | 1.18 | -10.77 | -46.80 | 47.6 | -17.87 | Tracked |
+| HOOD | Robinhood Markets · Financials | 7.16 | 2.31 | 1.19 | -10.77 | -46.80 | 47.6 | -17.87 | Tracked |
 | CRS | Carpenter Technology · Industrials | 6.98 | 0.58 | 0.84 | 2.59 | -50.00 | 55.4 | -27.93 |  |
-| CMG | Chipotle Mexican Grill · Consumer Discretionary | 6.95 | 1.73 | 1.09 | 14.16 | -1.50 | 73.9 | 20.85 |  |
+| CMG | Chipotle Mexican Grill · Consumer Discretionary | 6.95 | 1.73 | 1.1 | 14.16 | -1.50 | 73.9 | 20.85 |  |
 
 ## Data quality
 - insider: index 2026-11-26: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261126.idx
