@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-10 12:59 ET
+# Alerts — watcher run 2026-12-10 14:28 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,18 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 14:28 | 1 | ADBE | Down 4.3% (regular) | ADBE -4.3% at 199.15 vs 208.10 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 1 | QCOM | Down 4.4% (regular) | QCOM -4.4% at 153.84 vs 160.97 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 1 | LRCX | Down 6.1% (regular) | LRCX -6.1% at 179.99 vs 191.72 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 1 | KLAC | Down 4.4% (regular) | KLAC -4.4% at 137.21 vs 143.60 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 1 | ADI | Down 4.0% (regular) | ADI -4.0% at 331.63 vs 345.51 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 1 | HIMS | Down 7.0% (regular) | HIMS -7.0% at 13.21 vs 14.20 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 1 | IONQ | Down 5.2% (regular) | IONQ -5.2% at 30.50 vs 32.17 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 1 | SMCI | Down 6.2% (regular) | SMCI -6.2% at 22.38 vs 23.87 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 1 | ARM | Down 4.3% (regular) | ARM -4.3% at 154.29 vs 161.14 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 1 | FIX | Down 6.0% (regular) | FIX -6.0% at 1090.16 vs 1159.88 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 1 | SOUN | Down 6.7% (regular) | SOUN -6.7% at 2.66 vs 2.85 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 1 | OKLO | Down 6.8% (regular) | OKLO -6.8% at 18.36 vs 19.70 close (regular, 14:25 ET) |  |
 | 12-10 12:59 | 1 | NVDA | Down 5.0% (regular) | NVDA -5.0% at 126.18 vs 132.82 close (regular, 12:55 ET) |  |
 | 12-10 12:59 | 1 | AMD | Down 5.0% (regular) | AMD -5.0% at 415.76 vs 437.85 close (regular, 12:55 ET) |  |
 | 12-10 12:59 | 1 | TXN | Down 4.6% (regular) | TXN -4.6% at 271.41 vs 284.52 close (regular, 12:55 ET) |  |
@@ -144,23 +156,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 19:40 | 1 | TSLA | Deal | Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse | [link](https://finnhub.io/api/news?id=de61bd2d5faf660157bccbf3ddbc03efd083e64028b89fa079bb6ac3ed29c32f) |
 | 12-07 17:45 | 1 | T | Down 4.3% (after-hours) | T -4.3% at 22.00 vs 22.98 close (after-hours, 17:45 ET) |  |
 | 12-07 17:45 | 1 | TSLA | Deal | Tesla's record $168 billion wipeout erases its entire SpaceX merger run | [link](https://finnhub.io/api/news?id=99e1ddbf3a3c151a47d3367ecff6c819532b3e96163900122cad734f60a7f8fe) |
-| 12-07 17:45 | 1 | LOW | 8-K: 5.02 Executive/director change | 8-K - LOWES COMPANIES INC (0000060667) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/60667/000006066726000134/0000060667-26-000134-index.htm) |
-| 12-07 16:42 | 1 | CI | 8-K: 5.02 Executive/director change | 8-K - Cigna Group (0001739940) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1739940/000114036126047210/0001140361-26-047210-index.htm) |
-| 12-07 16:42 | 2 | PM | 8-K: 1.01 Material agreement | 8-K - Philip Morris International Inc. (0001413329) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1413329/000110465926135218/0001104659-26-135218-index.htm) |
-| 12-07 15:35 | 1 | SMCI | Down 6.3% (regular) | SMCI -6.3% at 22.99 vs 24.53 close (regular, 15:35 ET) |  |
-| 12-07 15:35 | 1 | LCID | Down 16.2% (regular) | LCID -16.2% at 2.31 vs 2.75 close (regular, 15:35 ET) |  |
-| 12-07 15:35 | 1 | TSLA | Deal | This Tesla Spread Trade Pays Off If EV Stock Keeps Sliding After Collapsed SpaceX Merger Talks | [link](https://finnhub.io/api/news?id=74a3c5964926e0332d1440a50666c02c5a0dc10ad5897264b439cb99ddd448f6) |
-| 12-07 15:35 | 1 | TSLA | Deal | Tesla and SpaceX Call Off Merger Talks but an Expert Believes Musk's Mega Deal Could Still Happen | [link](https://finnhub.io/api/news?id=c5c9a3f0ad245a17d6d239b6ebdde835d376a4987ae5d6ff4c7e5b813a956ca8) |
-| 12-07 15:35 | 2 | TSLA | Analyst | No Deal: Tesla Stock Downgraded Now That It’s Losing the SpaceX Safety Net | [link](https://finnhub.io/api/news?id=c841ce1509ed309a69a90c2964939d09a5a105c37d585d000883213da1844da5) |
-| 12-07 15:35 | 1 | TSLA | Deal | Tesla Stocks Fall 11.48% as SpaceX Merger Talks Collapse Over Valuation | [link](https://finnhub.io/api/news?id=087fbbb9939a51d1ffb8327b9fd5ea23f76ef88084bf6acac1fa5baf377469d0) |
-| 12-07 15:35 | 1 | TSLA | Deal | Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality | [link](https://finnhub.io/api/news?id=164a753fc7d5b9e75511423fbfda6fb9592ee27fc7f2cfbb1cc7965bf768fee5) |
-| 12-07 15:35 | 1 | TSLA | Deal | Gene Munster Believes A Deal Can Still Happen After TSLA-SPCX Merger Talks Collapse, But GLJ Says ‘The Bid That Carried This Stock Is Gone’ | [link](https://finnhub.io/api/news?id=35f26be0fdf694f5ed6643146664ff0ebf6b1da21b8198b3129e460bb2631570) |
-| 12-07 15:35 | 1 | TSLA | Deal | Elon Musk’s Tesla and SpaceX Just Called Off Their Merger Talks. Lucid Is Tumbling 12% as the Fallout Hits EV Stocks, Leaving It Down 77% This Year | [link](https://finnhub.io/api/news?id=20db23f09c1bd6da0ee34aadc19c8bd7cf3e17b6c36824ce54de46df03ef949e) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 14:28 | 2 | SKYD | Up 9.2% (regular) | SKYD +9.2% at 7.05 vs 6.45 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 2 | URI | Down 9.0% (regular) | URI -9.0% at 1062.88 vs 1168.47 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 2 | BHF | Down 12.1% (regular) | BHF -12.1% at 31.83 vs 36.20 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 2 | WHR | Down 8.8% (regular) | WHR -8.8% at 20.68 vs 22.67 close (regular, 14:25 ET) |  |
+| 12-10 14:28 | 2 | ALK | 8-K: 5.02 Executive/director change | 8-K - ALASKA AIR GROUP, INC. (0000766421) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/766421/000076642126000052/0000766421-26-000052-index.htm) |
 | 12-10 12:59 | 2 | CIEN | Down 12.5% (regular) | CIEN -12.5% at 231.23 vs 264.25 close (regular, 13:00 ET) |  |
 | 12-10 12:59 | 2 | BHF | Down 10.0% (regular) | BHF -10.0% at 32.57 vs 36.20 close (regular, 13:00 ET) |  |
 | 12-10 11:23 | 2 | CIEN | Down 10.4% (regular) | CIEN -10.4% at 236.74 vs 264.25 close (regular, 11:20 ET) |  |
@@ -243,7 +248,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 16:42 | 2 | COHR | 8-K: 5.02 Executive/director change | 8-K - COHERENT CORP. (0000820318) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/0001193125-26-489658-index.htm) |
 | 12-07 15:35 | 2 | OKTA | Down 9.8% (regular) | OKTA -9.8% at 206.13 vs 228.41 close (regular, 15:35 ET) |  |
 | 12-07 15:35 | 2 | FIVE | Down 8.3% (regular) | FIVE -8.3% at 193.56 vs 210.98 close (regular, 15:35 ET) |  |
-| 12-07 13:48 | 2 | SEIC | 8-K: 5.02 Executive/director change | 8-K - SEI INVESTMENTS CO (0000350894) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/350894/000035089426000061/0000350894-26-000061-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
