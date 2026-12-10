@@ -7466,8 +7466,23 @@
    "url": "https://finnhub.io/api/news?id=b319eacc8ce88678d47354731f9b18c80d3fdd8546a7993f7d3dff9808e1b979",
    "published": "2026-12-09 18:01",
    "first_seen": "2026-12-09T18:34-05:00"
+  },
+  {
+   "id": "85d0497d654e211c",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "sector": "Consumer Discretionary",
+   "severity": 2,
+   "category": "Contract/customer",
+   "title": "Deutsche Bank sees a SpaceX stock win in the dead Tesla deal",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=fa9ef4883a61c49ea17744b0357bdb088208e44b579bb0a0cb5aed6b0e8535ef",
+   "published": "2026-12-10 00:03",
+   "first_seen": "2026-12-10T01:51-05:00"
   }
  ],
- "last_run": "2026-12-09T23:52-05:00",
+ "last_run": "2026-12-10T01:51-05:00",
  "errors": []
 }
