@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-10 07:40 ET
+# Alerts — watcher run 2026-12-10 09:44 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,17 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 09:44 | 1 | AVGO | Up 7.3% (regular) | AVGO +7.3% at 339.60 vs 316.37 close (regular, 09:40 ET) |  |
+| 12-10 09:44 | 1 | CAT | Down 4.2% (regular) | CAT -4.2% at 550.55 vs 574.87 close (regular, 09:40 ET) |  |
+| 12-10 09:44 | 1 | MU | Up 4.5% (regular) | MU +4.5% at 772.63 vs 739.08 close (regular, 09:40 ET) |  |
+| 12-10 09:44 | 1 | SNOW | Up 4.5% (regular) | SNOW +4.5% at 305.34 vs 292.24 close (regular, 09:40 ET) |  |
+| 12-10 09:44 | 1 | RIVN | Up 4.9% (regular) | RIVN +4.9% at 11.34 vs 10.81 close (regular, 09:40 ET) |  |
+| 12-10 09:44 | 1 | AVGO | Guidance | Broadcom beats forecasts and lifts AI outlook as revenue nearly doubles | [link](https://finnhub.io/api/news?id=6afd2edd3e2b898c5bdd502365e850d0ba62e7dab1b3cffc0153fde8b5ba25a2) |
+| 12-10 09:44 | 1 | ABBV | Deal | VKTX Stock Jumps 13% on Rumors of Buyout Interest From AbbVie | [link](https://finnhub.io/api/news?id=0e71819b7d33b92b0f858a6c902c4bd7c821a3863d67b343b904eb83a7727897) |
+| 12-10 09:44 | 1 | VZ | Leadership | Shots Fired: Verizon’s CEO Calls Rival Offers “Ridiculous Ways to Compete.” A Price War Hurts AT&T Too | [link](https://finnhub.io/api/news?id=d8148d49f1a654be76dcfdee7f6fd59e93b501388fee51e595f17e2293e53412) |
+| 12-10 09:44 | 2 | MS | Analyst | Morgan Stanley downgrades Michelin as FY27 expectations look too high; shares dip | [link](https://finnhub.io/api/news?id=971bb19dc91f04ce63ef48589308418db446c77dbbaf0f947a3de6002dcff1aa) |
+| 12-10 09:44 | 2 | T | Leadership | Shots Fired: Verizon’s CEO Calls Rival Offers “Ridiculous Ways to Compete.” A Price War Hurts AT&T Too | [link](https://finnhub.io/api/news?id=d8148d49f1a654be76dcfdee7f6fd59e93b501388fee51e595f17e2293e53412) |
+| 12-10 09:44 | 1 | PANW | 8-K: 5.02 Executive/director change | 8-K - Palo Alto Networks Inc (0001327567) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm) |
 | 12-10 07:40 | 1 | NVDA | Legal/regulatory | Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg | [link](https://finnhub.io/api/news?id=09529c128d91982a7828c766ed94da627c9569bcf83e54621bfdc17a7f6b2d00) |
 | 12-10 07:40 | 1 | AVGO | Guidance | Broadcom stock jumps as AI chip boom doubles sales and lifts guidance | [link](https://finnhub.io/api/news?id=6ec8774da266676c9257c203aab20fbd65b6337a484212203ed7a3ecaad99a4f) |
 | 12-10 07:40 | 1 | BMY | Deal | Bristol Myers Squibb to Acquire Halia Therapeutics | [link](https://finnhub.io/api/news?id=f44251557f7d00cc3af7ca2e80881ef61e872f7e56bd4a32a52b2fa068c773d5) |
@@ -145,22 +156,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 10:39 | 1 | TSLA | Down 10.3% (regular) | TSLA -10.3% at 368.20 vs 410.65 close (regular, 10:35 ET) |  |
 | 12-07 10:39 | 1 | AMD | Down 4.4% (regular) | AMD -4.4% at 431.22 vs 451.14 close (regular, 10:35 ET) |  |
 | 12-07 10:39 | 1 | MU | Down 6.9% (regular) | MU -6.9% at 677.03 vs 727.08 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | LRCX | Down 4.5% (regular) | LRCX -4.5% at 187.64 vs 196.50 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | KLAC | Down 4.1% (regular) | KLAC -4.1% at 139.70 vs 145.65 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | CRWD | Down 6.1% (regular) | CRWD -6.1% at 250.93 vs 267.31 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | SHOP | Up 9.2% (regular) | SHOP +9.2% at 154.66 vs 141.67 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | COIN | Up 6.7% (regular) | COIN +6.7% at 97.42 vs 91.32 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | APP | Up 4.6% (regular) | APP +4.6% at 405.47 vs 387.49 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | RBLX | Up 5.4% (regular) | RBLX +5.4% at 62.98 vs 59.74 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | DASH | Up 5.2% (regular) | DASH +5.2% at 180.32 vs 171.39 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | SMCI | Down 4.6% (regular) | SMCI -4.6% at 23.40 vs 24.53 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | TSM | Down 4.1% (regular) | TSM -4.1% at 343.85 vs 358.41 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | LCID | Down 8.2% (regular) | LCID -8.2% at 2.53 vs 2.75 close (regular, 10:35 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 09:44 | 2 | SBAC | 8-K: 5.02 Executive/director change | 8-K - SBA COMMUNICATIONS CORP (0001034054) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1034054/000119312526492731/0001193125-26-492731-index.htm) |
+| 12-10 09:44 | 2 | ORA | 8-K: 1.01 Material agreement | 8-K - ORMAT TECHNOLOGIES, INC. (0001296445) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1296445/000121390026128164/0001213900-26-128164-index.htm) |
+| 12-10 09:44 | 2 | CRH | 8-K: 5.02 Executive/director change | 8-K - CRH PUBLIC LTD CO (0000849395) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/849395/000119312526492693/0001193125-26-492693-index.htm) |
+| 12-10 09:44 | 2 | BWXT | 8-K: 5.02 Executive/director change | 8-K - BWX Technologies, Inc. (0001486957) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1486957/000110465926136103/0001104659-26-136103-index.htm) |
 | 12-10 07:40 | 2 | CIEN | 8-K: 2.02 Earnings results | 8-K - CIENA CORP (0000936395) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/0001628280-26-078279-index.htm) |
 | 12-09 17:16 | 2 | STE | 8-K: 2.01 Acquisition/disposition completed | 8-K - STERIS plc (0001757898) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1757898/000119312526492126/0001193125-26-492126-index.htm) |
 | 12-09 17:16 | 2 | NFG | 8-K: 5.02 Executive/director change | 8-K - NATIONAL FUEL GAS CO (0000070145) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/70145/000119312526492099/0001193125-26-492099-index.htm) |
@@ -245,10 +249,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 11:43 | 2 | VRT | Down 8.1% (regular) | VRT -8.1% at 175.94 vs 191.54 close (regular, 11:40 ET) |  |
 | 12-07 10:39 | 2 | SNDK | Down 8.9% (regular) | SNDK -8.9% at 93.38 vs 102.46 close (regular, 10:35 ET) |  |
 | 12-07 10:39 | 2 | BHF | Down 19.2% (regular) | BHF -19.2% at 35.39 vs 43.78 close (regular, 10:40 ET) |  |
-| 12-07 09:10 | 2 | BHF | Down 16.1% (premarket) | BHF -16.1% at 36.75 vs 43.78 close (premarket, 09:07 ET) |  |
-| 12-07 09:10 | 2 | ARE | 8-K: 5.02 Executive/director change | 8-K - ALEXANDRIA REAL ESTATE EQUITIES, INC. (0001035443) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1035443/000110465926135039/0001104659-26-135039-index.htm) |
-| 12-07 07:44 | 2 | BHF | Down 14.3% (premarket) | BHF -14.3% at 37.50 vs 43.78 close (premarket, 07:40 ET) |  |
-| 12-07 07:44 | 2 | OVV | 8-K: 1.01 Material agreement | 8-K - Ovintiv Inc. (0001792580) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1792580/000095014226003215/0000950142-26-003215-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
