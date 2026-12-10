@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-10 15:56 ET
+# Alerts — watcher run 2026-12-10 17:21 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,11 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 17:21 | 1 | ACN | Down 6.0% (after-hours) | ACN -6.0% at 225.64 vs 240.05 close (after-hours, 16:52 ET) |  |
+| 12-10 17:21 | 1 | TSLA | Deal | SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now. | [link](https://finnhub.io/api/news?id=7049e700a6821fe3fe8471cf86d8077bd5958008251a280751cce504ed3478aa) |
+| 12-10 17:21 | 1 | JNJ | FDA/trial | Johnson & Johnson receives FDA approval for TALVEY (talquetamab-tgvs) plus DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), the first and only GPRC5D-targeted regimen, as early as second-line relapsed or refractory  | [link](https://finnhub.io/api/news?id=c2031583bdcd1494e230dc0248d7a4a38f79046a8733c2872414d83a3885b513) |
+| 12-10 17:21 | 1 | ELV | 8-K: 5.02 Executive/director change | 8-K - Elevance Health, Inc. (0001156039) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1156039/000115603926000077/0001156039-26-000077-index.htm) |
+| 12-10 17:21 | 2 | COST | 8-K: 2.02 Earnings results | 8-K - COSTCO WHOLESALE CORP /NEW (0000909832) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/0000909832-26-000181-index.htm) |
 | 12-10 15:56 | 1 | AMD | Down 6.7% (regular) | AMD -6.7% at 408.30 vs 437.85 close (regular, 15:55 ET) |  |
 | 12-10 15:56 | 1 | BLK | Down 4.1% (regular) | BLK -4.1% at 1092.45 vs 1139.51 close (regular, 15:55 ET) |  |
 | 12-10 15:56 | 1 | DE | Down 4.4% (regular) | DE -4.4% at 634.36 vs 663.88 close (regular, 15:55 ET) |  |
@@ -151,16 +156,24 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-08 12:29 | 1 | RBLX | Up 5.7% (regular) | RBLX +5.7% at 68.19 vs 64.50 close (regular, 12:25 ET) |  |
 | 12-08 11:10 | 1 | SNOW | Up 4.6% (regular) | SNOW +4.6% at 295.64 vs 282.53 close (regular, 11:10 ET) |  |
 | 12-08 11:10 | 1 | APP | Up 5.1% (regular) | APP +5.1% at 408.97 vs 389.04 close (regular, 11:10 ET) |  |
-| 12-08 11:10 | 1 | SMCI | Down 5.6% (regular) | SMCI -5.6% at 21.79 vs 23.08 close (regular, 11:10 ET) |  |
-| 12-08 11:10 | 1 | SOUN | Down 4.3% (regular) | SOUN -4.3% at 2.76 vs 2.88 close (regular, 11:10 ET) |  |
-| 12-08 11:10 | 1 | ACHR | Down 4.9% (regular) | ACHR -4.9% at 3.03 vs 3.18 close (regular, 11:10 ET) |  |
-| 12-08 09:49 | 1 | CSCO | Up 4.1% (regular) | CSCO +4.1% at 115.16 vs 110.64 close (regular, 09:50 ET) |  |
-| 12-08 09:49 | 1 | INTU | Up 4.3% (regular) | INTU +4.3% at 285.49 vs 273.77 close (regular, 09:50 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 17:21 | 2 | GME | Down 11.2% (after-hours) | GME -11.2% at 22.40 vs 25.23 close (after-hours, 17:20 ET) |  |
+| 12-10 17:21 | 2 | JEF | Up 10.4% (after-hours) | JEF +10.4% at 42.72 vs 38.69 close (after-hours, 17:03 ET) |  |
+| 12-10 17:21 | 2 | RH | Down 10.2% (after-hours) | RH -10.2% at 74.82 vs 83.29 close (after-hours, 17:20 ET) |  |
+| 12-10 17:21 | 2 | SEIC | 8-K: 5.02 Executive/director change | 8-K - SEI INVESTMENTS CO (0000350894) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/350894/000092963826004666/0000929638-26-004666-index.htm) |
+| 12-10 17:21 | 2 | HPQ | 8-K: 5.02 Executive/director change | 8-K - HP INC (0000047217) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/47217/000114036126047696/0001140361-26-047696-index.htm) |
+| 12-10 17:21 | 2 | CRL | 8-K: 1.01 Material agreement | 8-K - CHARLES RIVER LABORATORIES INTERNATIONAL, INC. (0001100682) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1100682/000095010326019111/0000950103-26-019111-index.htm) |
+| 12-10 17:21 | 2 | PPG | 8-K: 5.02 Executive/director change | 8-K - PPG INDUSTRIES INC (0000079879) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/79879/000007987926000345/0000079879-26-000345-index.htm) |
+| 12-10 17:21 | 2 | SLGN | 8-K: 1.01 Material agreement | 8-K - SILGAN HOLDINGS INC (0000849869) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/849869/000119312526493284/0001193125-26-493284-index.htm) |
+| 12-10 17:21 | 2 | CDP | 8-K: 5.02 Executive/director change | 8-K - COPT DEFENSE PROPERTIES (0000860546) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/860546/000086054626000055/0000860546-26-000055-index.htm) |
+| 12-10 17:21 | 2 | THG | 8-K: 5.02 Executive/director change | 8-K - HANOVER INSURANCE GROUP, INC. (0000944695) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/944695/000094469526000028/0000944695-26-000028-index.htm) |
+| 12-10 17:21 | 2 | RH | 8-K: 2.02 Earnings results | 8-K - RH (0001528849) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1528849/000110465926136259/0001104659-26-136259-index.htm) |
+| 12-10 17:21 | 2 | ERIE | 8-K: 5.02 Executive/director change | 8-K - ERIE INDEMNITY CO (0000922621) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/922621/000162828026078401/0001628280-26-078401-index.htm) |
+| 12-10 17:21 | 2 | CAR | 8-K: 5.02 Executive/director change | 8-K - AVIS BUDGET GROUP, INC. (0000723612) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/723612/000095014226003247/0000950142-26-003247-index.htm) |
 | 12-10 15:56 | 2 | GNRC | Down 8.5% (regular) | GNRC -8.5% at 203.05 vs 221.83 close (regular, 15:55 ET) |  |
 | 12-10 15:56 | 2 | PFG | Down 8.8% (regular) | PFG -8.8% at 98.01 vs 107.47 close (regular, 15:55 ET) |  |
 | 12-10 15:56 | 2 | SNDK | Down 8.7% (regular) | SNDK -8.7% at 85.29 vs 93.42 close (regular, 15:55 ET) |  |
@@ -245,17 +258,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-08 04:54 | 2 | TOL | Down 9.8% (premarket) | TOL -9.8% at 130.46 vs 144.64 close (premarket, 04:10 ET) |  |
 | 12-07 17:45 | 2 | TOL | Down 9.0% (after-hours) | TOL -9.0% at 131.60 vs 144.64 close (after-hours, 17:45 ET) |  |
 | 12-07 17:45 | 2 | ALLE | 8-K: 5.02 Executive/director change | 8-K - Allegion plc (0001579241) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1579241/000110465926135275/0001104659-26-135275-index.htm) |
-| 12-07 16:42 | 2 | TOL | 8-K: 2.02 Earnings results | 8-K - Toll Brothers, Inc. (0000794170) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/794170/000079417026000118/0000794170-26-000118-index.htm) |
-| 12-07 16:42 | 2 | IDA | 8-K: 1.01 Material agreement | 8-K - IDACORP INC (0001057877) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1057877/000105787726000155/0001057877-26-000155-index.htm) |
-| 12-07 16:42 | 2 | MTZ | 8-K: 1.01 Material agreement | 8-K - MASTEC INC (0000015615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/15615/000119312526489854/0001193125-26-489854-index.htm) |
-| 12-07 16:42 | 2 | OGE | 8-K: 5.02 Executive/director change | 8-K/A - OGE ENERGY CORP. (0001021635) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1021635/000102163526000040/0001021635-26-000040-index.htm) |
-| 12-07 16:42 | 2 | CBOE | 8-K: 5.02 Executive/director change | 8-K - Cboe Global Markets, Inc. (0001374310) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1374310/000110465926135249/0001104659-26-135249-index.htm) |
-| 12-07 16:42 | 2 | WEC | 8-K: 5.02 Executive/director change | 8-K - WEC ENERGY GROUP, INC. (0000783325) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/783325/000078332526000121/0000783325-26-000121-index.htm) |
-| 12-07 16:42 | 2 | IT | 8-K: 5.02 Executive/director change | 8-K - GARTNER INC (0000749251) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/749251/000119312526489706/0001193125-26-489706-index.htm) |
-| 12-07 16:42 | 2 | FLS | 8-K: 5.02 Executive/director change | 8-K - FLOWSERVE CORP (0000030625) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/30625/000162828026077705/0001628280-26-077705-index.htm) |
-| 12-07 16:42 | 2 | CHRW | 8-K: 1.01 Material agreement | 8-K - C. H. ROBINSON WORLDWIDE, INC. (0001043277) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1043277/000114036126047206/0001140361-26-047206-index.htm) |
-| 12-07 16:42 | 2 | CF | 8-K: 5.02 Executive/director change | 8-K - CF Industries Holdings, Inc. (0001324404) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1324404/000110465926135206/0001104659-26-135206-index.htm) |
-| 12-07 16:42 | 2 | COHR | 8-K: 5.02 Executive/director change | 8-K - COHERENT CORP. (0000820318) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/0001193125-26-489658-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
