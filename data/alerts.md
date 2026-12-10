@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-10 14:28 ET
+# Alerts — watcher run 2026-12-10 15:56 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,17 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 15:56 | 1 | AMD | Down 6.7% (regular) | AMD -6.7% at 408.30 vs 437.85 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 1 | BLK | Down 4.1% (regular) | BLK -4.1% at 1092.45 vs 1139.51 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 1 | DE | Down 4.4% (regular) | DE -4.4% at 634.36 vs 663.88 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 1 | ETN | Down 4.8% (regular) | ETN -4.8% at 320.51 vs 336.56 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 1 | MU | Down 4.2% (regular) | MU -4.2% at 707.97 vs 739.08 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 1 | SNOW | Down 4.2% (regular) | SNOW -4.2% at 280.02 vs 292.24 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 1 | HOOD | Down 6.7% (regular) | HOOD -6.7% at 69.34 vs 74.35 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 1 | ASML | Down 4.4% (regular) | ASML -4.4% at 1251.31 vs 1309.24 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 1 | KKR | Down 5.1% (regular) | KKR -5.1% at 88.12 vs 92.89 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 1 | LCID | Up 15.9% (regular) | LCID +15.9% at 2.98 vs 2.57 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 1 | TSLA | Deal | Tesla Stocks Climb 3.15% as StoneX Reiterates Buy After SpaceX Merger Collapse | [link](https://finnhub.io/api/news?id=21c44e6133a5c8310fa5ff9c9747f7dd672532f09a21396cf90698841e69c18f) |
 | 12-10 14:28 | 1 | ADBE | Down 4.3% (regular) | ADBE -4.3% at 199.15 vs 208.10 close (regular, 14:25 ET) |  |
 | 12-10 14:28 | 1 | QCOM | Down 4.4% (regular) | QCOM -4.4% at 153.84 vs 160.97 close (regular, 14:25 ET) |  |
 | 12-10 14:28 | 1 | LRCX | Down 6.1% (regular) | LRCX -6.1% at 179.99 vs 191.72 close (regular, 14:25 ET) |  |
@@ -145,22 +156,21 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-08 11:10 | 1 | ACHR | Down 4.9% (regular) | ACHR -4.9% at 3.03 vs 3.18 close (regular, 11:10 ET) |  |
 | 12-08 09:49 | 1 | CSCO | Up 4.1% (regular) | CSCO +4.1% at 115.16 vs 110.64 close (regular, 09:50 ET) |  |
 | 12-08 09:49 | 1 | INTU | Up 4.3% (regular) | INTU +4.3% at 285.49 vs 273.77 close (regular, 09:50 ET) |  |
-| 12-08 09:49 | 1 | PANW | Up 4.7% (regular) | PANW +4.7% at 476.40 vs 455.14 close (regular, 09:50 ET) |  |
-| 12-08 09:49 | 1 | PLTR | Up 4.9% (regular) | PLTR +4.9% at 186.34 vs 177.56 close (regular, 09:50 ET) |  |
-| 12-08 09:49 | 1 | CRWD | Up 6.5% (regular) | CRWD +6.5% at 261.42 vs 245.47 close (regular, 09:50 ET) |  |
-| 12-08 09:49 | 1 | SNOW | Up 7.3% (regular) | SNOW +7.3% at 303.20 vs 282.53 close (regular, 09:50 ET) |  |
-| 12-08 09:49 | 1 | DASH | Down 4.1% (regular) | DASH -4.1% at 173.22 vs 180.59 close (regular, 09:50 ET) |  |
-| 12-08 08:47 | 1 | T | Down 4.3% (premarket) | T -4.3% at 21.98 vs 22.98 close (premarket, 08:45 ET) |  |
-| 12-08 08:47 | 1 | ASML | Legal/regulatory | ASML (ENXTAM:ASML) Stock Could Be 21% Overvalued After Export Curbs Threaten China Sales | [link](https://finnhub.io/api/news?id=9da44451e11db8c818712d22e002c83891d9d49726187c5b52591401278a354a) |
-| 12-08 03:46 | 1 | ABBV | FDA/trial | AbbVie Presents Full Phase 3 LUNA Results Showing 3 in 4 Women on AQUIPTA® (atogepant) Had at Least 50% Fewer Menstrual Migraine Days | [link](https://finnhub.io/api/news?id=6979883e08ea055d52f3b330d315b2baf2549ed82ec4c472987288bcf14c7926) |
-| 12-07 19:40 | 1 | TSLA | Deal | Tesla Battery Chief Reportedly Exits As Cell Constraints Persist, SpaceX Merger Talks Collapse | [link](https://finnhub.io/api/news?id=de61bd2d5faf660157bccbf3ddbc03efd083e64028b89fa079bb6ac3ed29c32f) |
-| 12-07 17:45 | 1 | T | Down 4.3% (after-hours) | T -4.3% at 22.00 vs 22.98 close (after-hours, 17:45 ET) |  |
-| 12-07 17:45 | 1 | TSLA | Deal | Tesla's record $168 billion wipeout erases its entire SpaceX merger run | [link](https://finnhub.io/api/news?id=99e1ddbf3a3c151a47d3367ecff6c819532b3e96163900122cad734f60a7f8fe) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 15:56 | 2 | GNRC | Down 8.5% (regular) | GNRC -8.5% at 203.05 vs 221.83 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 2 | PFG | Down 8.8% (regular) | PFG -8.8% at 98.01 vs 107.47 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 2 | SNDK | Down 8.7% (regular) | SNDK -8.7% at 85.29 vs 93.42 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 2 | AAON | Down 8.4% (regular) | AAON -8.4% at 82.42 vs 89.95 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 2 | CRBG | Down 8.5% (regular) | CRBG -8.5% at 30.99 vs 33.87 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 2 | ENTG | Down 8.5% (regular) | ENTG -8.5% at 134.92 vs 147.39 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 2 | EQH | Down 8.5% (regular) | EQH -8.5% at 47.83 vs 52.26 close (regular, 15:57 ET) |  |
+| 12-10 15:56 | 2 | STRL | Down 8.2% (regular) | STRL -8.2% at 274.47 vs 298.91 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 2 | WHR | Down 9.7% (regular) | WHR -9.7% at 20.47 vs 22.67 close (regular, 15:55 ET) |  |
+| 12-10 15:56 | 2 | EIX | 8-K: 5.02 Executive/director change | 8-K - EDISON INTERNATIONAL (0000827052) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/827052/000082705226000079/0000827052-26-000079-index.htm) |
 | 12-10 14:28 | 2 | SKYD | Up 9.2% (regular) | SKYD +9.2% at 7.05 vs 6.45 close (regular, 14:25 ET) |  |
 | 12-10 14:28 | 2 | URI | Down 9.0% (regular) | URI -9.0% at 1062.88 vs 1168.47 close (regular, 14:25 ET) |  |
 | 12-10 14:28 | 2 | BHF | Down 12.1% (regular) | BHF -12.1% at 31.83 vs 36.20 close (regular, 14:25 ET) |  |
@@ -246,8 +256,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 16:42 | 2 | CHRW | 8-K: 1.01 Material agreement | 8-K - C. H. ROBINSON WORLDWIDE, INC. (0001043277) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1043277/000114036126047206/0001140361-26-047206-index.htm) |
 | 12-07 16:42 | 2 | CF | 8-K: 5.02 Executive/director change | 8-K - CF Industries Holdings, Inc. (0001324404) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1324404/000110465926135206/0001104659-26-135206-index.htm) |
 | 12-07 16:42 | 2 | COHR | 8-K: 5.02 Executive/director change | 8-K - COHERENT CORP. (0000820318) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/0001193125-26-489658-index.htm) |
-| 12-07 15:35 | 2 | OKTA | Down 9.8% (regular) | OKTA -9.8% at 206.13 vs 228.41 close (regular, 15:35 ET) |  |
-| 12-07 15:35 | 2 | FIVE | Down 8.3% (regular) | FIVE -8.3% at 193.56 vs 210.98 close (regular, 15:35 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -257,7 +265,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-09 13:25 | 2 | — | Fed/rates | Fed poised to unveil rate hike, updated policymakers' projections - Reuters | [link](https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5) |
 | 12-09 08:08 | 2 | — | Policy/trade | Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5) |
 | 12-08 11:10 | 2 | — | Policy/trade | US sanctions shipping network it says transported oil for Iran - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5) |
-| 12-07 15:35 | 2 | — | Fed/rates | Dollar eases before likely Fed rate hike this week - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5) |
 
 ## Watcher health
 
