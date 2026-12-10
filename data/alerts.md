@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-10 11:23 ET
+# Alerts — watcher run 2026-12-10 12:59 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,21 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 12:59 | 1 | NVDA | Down 5.0% (regular) | NVDA -5.0% at 126.18 vs 132.82 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | AMD | Down 5.0% (regular) | AMD -5.0% at 415.76 vs 437.85 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | TXN | Down 4.6% (regular) | TXN -4.6% at 271.41 vs 284.52 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | CAT | Down 6.8% (regular) | CAT -6.8% at 535.97 vs 574.87 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | ISRG | Down 4.1% (regular) | ISRG -4.1% at 395.85 vs 412.63 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | NOW | Down 4.0% (regular) | NOW -4.0% at 80.58 vs 83.98 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | LULU | Down 5.9% (regular) | LULU -5.9% at 93.77 vs 99.64 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | CRWD | Down 4.0% (regular) | CRWD -4.0% at 236.51 vs 246.37 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | SOFI | Down 4.5% (regular) | SOFI -4.5% at 12.73 vs 13.33 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | TTWO | Down 6.4% (regular) | TTWO -6.4% at 225.07 vs 240.51 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | DASH | Down 4.3% (regular) | DASH -4.3% at 165.09 vs 172.51 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | TSM | Down 4.5% (regular) | TSM -4.5% at 325.95 vs 341.43 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | FIX | Down 5.2% (regular) | FIX -5.2% at 1099.14 vs 1159.88 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | EME | Down 4.3% (regular) | EME -4.3% at 638.42 vs 667.05 close (regular, 12:55 ET) |  |
+| 12-10 12:59 | 1 | LCID | Up 14.0% (regular) | LCID +14.0% at 2.93 vs 2.57 close (regular, 12:55 ET) |  |
 | 12-10 11:23 | 1 | LRCX | Down 4.1% (regular) | LRCX -4.1% at 183.91 vs 191.72 close (regular, 11:20 ET) |  |
 | 12-10 11:23 | 1 | AMAT | Down 6.1% (regular) | AMAT -6.1% at 306.17 vs 325.98 close (regular, 11:20 ET) |  |
 | 12-10 11:23 | 1 | LULU | Down 6.4% (regular) | LULU -6.4% at 93.25 vs 99.64 close (regular, 11:20 ET) |  |
@@ -141,26 +156,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 15:35 | 1 | TSLA | Deal | Musk misfire? Tesla-SpaceX merger called off as CEO's dream of unified holding company hits reality | [link](https://finnhub.io/api/news?id=164a753fc7d5b9e75511423fbfda6fb9592ee27fc7f2cfbb1cc7965bf768fee5) |
 | 12-07 15:35 | 1 | TSLA | Deal | Gene Munster Believes A Deal Can Still Happen After TSLA-SPCX Merger Talks Collapse, But GLJ Says ‘The Bid That Carried This Stock Is Gone’ | [link](https://finnhub.io/api/news?id=35f26be0fdf694f5ed6643146664ff0ebf6b1da21b8198b3129e460bb2631570) |
 | 12-07 15:35 | 1 | TSLA | Deal | Elon Musk’s Tesla and SpaceX Just Called Off Their Merger Talks. Lucid Is Tumbling 12% as the Fallout Hits EV Stocks, Leaving It Down 77% This Year | [link](https://finnhub.io/api/news?id=20db23f09c1bd6da0ee34aadc19c8bd7cf3e17b6c36824ce54de46df03ef949e) |
-| 12-07 15:35 | 2 | LLY | Buyback/dividend | Eli Lilly launches $30B buyback and raises dividend by 15% | [link](https://finnhub.io/api/news?id=fa82127fb5a5b037507e08c8c45c1a39a7db8707c671e07729611fed094aece2) |
-| 12-07 15:35 | 2 | SPCX | Deal | Gene Munster Believes A Deal Can Still Happen After TSLA-SPCX Merger Talks Collapse, But GLJ Says ‘The Bid That Carried This Stock Is Gone’ | [link](https://finnhub.io/api/news?id=35f26be0fdf694f5ed6643146664ff0ebf6b1da21b8198b3129e460bb2631570) |
-| 12-07 13:48 | 1 | LULU | Down 4.0% (regular) | LULU -4.0% at 98.43 vs 102.56 close (regular, 13:45 ET) |  |
-| 12-07 13:48 | 1 | SHOP | Up 5.0% (regular) | SHOP +5.0% at 148.80 vs 141.67 close (regular, 13:45 ET) |  |
-| 12-07 13:48 | 1 | LCID | Down 13.1% (regular) | LCID -13.1% at 2.39 vs 2.75 close (regular, 13:45 ET) |  |
-| 12-07 13:48 | 1 | NVDA | Deal | Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout | [link](https://finnhub.io/api/news?id=f9d9d0438371ca2fc2be865d45c712f9b6fe699c7fc14e052fb1a71a6e9fd1c6) |
-| 12-07 13:48 | 2 | TSLA | Deal | Stock Market Today, Dec. 7: Nasdaq Slides as Nvidia's Troubles Deepen and Tesla Plunges 10% on SpaceX Merger Fallout | [link](https://finnhub.io/api/news?id=f9d9d0438371ca2fc2be865d45c712f9b6fe699c7fc14e052fb1a71a6e9fd1c6) |
-| 12-07 13:48 | 2 | LLY | Buyback/dividend | Eli Lilly and Company declared a quarterly cash dividend and authorized a new share repurchase program | [link](https://finnhub.io/api/news?id=c1fbdd1e5d617e21f4d9c4bc99f502fb9f35867a2998b1a57129cdb01065713d) |
-| 12-07 13:48 | 2 | MU | Analyst | Why Micron Stock Is Falling in Pre-Market After Bernstein Downgrade, December 7 | [link](https://finnhub.io/api/news?id=23965b61549661976e400f1601359d0e448221e72c6b49d44f159e389c3478ce) |
-| 12-07 13:48 | 2 | MU | Analyst | Micron Stocks Fall 9.11% as Bernstein Downgrade Calls a DRAM Price Peak | [link](https://finnhub.io/api/news?id=8ea2a2bc95cffa8c01e2a6ab95a0fd13bec9e3c5970f72498b2bbf1dfffa72f4) |
-| 12-07 12:47 | 1 | NVDA | Down 6.6% (regular) | NVDA -6.6% at 129.64 vs 138.81 close (regular, 12:45 ET) |  |
-| 12-07 12:47 | 1 | QCOM | Down 4.5% (regular) | QCOM -4.5% at 154.71 vs 161.97 close (regular, 12:45 ET) |  |
-| 12-07 12:47 | 1 | CAT | Down 4.6% (regular) | CAT -4.6% at 559.54 vs 586.44 close (regular, 12:45 ET) |  |
-| 12-07 12:47 | 1 | ETN | Down 4.2% (regular) | ETN -4.2% at 328.52 vs 342.78 close (regular, 12:45 ET) |  |
-| 12-07 12:47 | 1 | DECK | Down 4.9% (regular) | DECK -4.9% at 76.34 vs 80.31 close (regular, 12:45 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 12:59 | 2 | CIEN | Down 12.5% (regular) | CIEN -12.5% at 231.23 vs 264.25 close (regular, 13:00 ET) |  |
+| 12-10 12:59 | 2 | BHF | Down 10.0% (regular) | BHF -10.0% at 32.57 vs 36.20 close (regular, 13:00 ET) |  |
 | 12-10 11:23 | 2 | CIEN | Down 10.4% (regular) | CIEN -10.4% at 236.74 vs 264.25 close (regular, 11:20 ET) |  |
 | 12-10 11:23 | 2 | BHF | Down 8.5% (regular) | BHF -8.5% at 33.12 vs 36.20 close (regular, 11:20 ET) |  |
 | 12-10 11:23 | 2 | PCAR | 8-K: 5.02 Executive/director change | 8-K - PACCAR INC (0000075362) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/0001193125-26-492836-index.htm) |
@@ -242,19 +244,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 15:35 | 2 | OKTA | Down 9.8% (regular) | OKTA -9.8% at 206.13 vs 228.41 close (regular, 15:35 ET) |  |
 | 12-07 15:35 | 2 | FIVE | Down 8.3% (regular) | FIVE -8.3% at 193.56 vs 210.98 close (regular, 15:35 ET) |  |
 | 12-07 13:48 | 2 | SEIC | 8-K: 5.02 Executive/director change | 8-K - SEI INVESTMENTS CO (0000350894) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/350894/000035089426000061/0000350894-26-000061-index.htm) |
-| 12-07 12:47 | 2 | GEV | Down 8.2% (regular) | GEV -8.2% at 720.63 vs 785.17 close (regular, 12:45 ET) |  |
-| 12-07 12:47 | 2 | SNDK | Down 11.7% (regular) | SNDK -11.7% at 90.48 vs 102.46 close (regular, 12:45 ET) |  |
-| 12-07 12:47 | 2 | VRT | Down 9.1% (regular) | VRT -9.1% at 174.09 vs 191.54 close (regular, 12:45 ET) |  |
-| 12-07 12:47 | 2 | CLH | 8-K: 5.02 Executive/director change | 8-K - CLEAN HARBORS INC (0000822818) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/822818/000082281826000050/0000822818-26-000050-index.htm) |
-| 12-07 12:47 | 2 | EL | 8-K: 1.01 Material agreement | 8-K - ESTEE LAUDER COMPANIES INC (0001001250) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1001250/000100125026000073/0001001250-26-000073-index.htm) |
-| 12-07 11:43 | 2 | BE | Down 9.5% (regular) | BE -9.5% at 194.99 vs 215.51 close (regular, 11:40 ET) |  |
-| 12-07 11:43 | 2 | SNDK | Down 12.1% (regular) | SNDK -12.1% at 90.04 vs 102.46 close (regular, 11:40 ET) |  |
-| 12-07 11:43 | 2 | VRT | Down 8.1% (regular) | VRT -8.1% at 175.94 vs 191.54 close (regular, 11:40 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 12:59 | 2 | — | Policy/trade | Divided US Congress eyes temporary funding to avert government shutdown - Reuters | [link](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5) |
 | 12-09 13:25 | 2 | — | Fed/rates | Fed poised to unveil rate hike, updated policymakers' projections - Reuters | [link](https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5) |
 | 12-09 08:08 | 2 | — | Policy/trade | Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5) |
 | 12-08 11:10 | 2 | — | Policy/trade | US sanctions shipping network it says transported oil for Iran - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5) |
