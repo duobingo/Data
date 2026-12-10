@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-10 17:21 ET
+# Alerts — watcher run 2026-12-10 18:44 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -161,6 +161,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 18:44 | 2 | GME | Down 12.6% (after-hours) | GME -12.6% at 22.06 vs 25.23 close (after-hours, 18:45 ET) |  |
+| 12-10 18:44 | 2 | RH | Down 12.4% (after-hours) | RH -12.4% at 72.99 vs 83.29 close (after-hours, 18:45 ET) |  |
 | 12-10 17:21 | 2 | GME | Down 11.2% (after-hours) | GME -11.2% at 22.40 vs 25.23 close (after-hours, 17:20 ET) |  |
 | 12-10 17:21 | 2 | JEF | Up 10.4% (after-hours) | JEF +10.4% at 42.72 vs 38.69 close (after-hours, 17:03 ET) |  |
 | 12-10 17:21 | 2 | RH | Down 10.2% (after-hours) | RH -10.2% at 74.82 vs 83.29 close (after-hours, 17:20 ET) |  |
@@ -256,8 +258,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-08 07:08 | 2 | CYTK | 8-K: 1.01 Material agreement | 8-K - CYTOKINETICS INC (0001061983) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1061983/000119312526490196/0001193125-26-490196-index.htm) |
 | 12-08 06:02 | 2 | TOL | Down 9.0% (premarket) | TOL -9.0% at 131.68 vs 144.64 close (premarket, 05:30 ET) |  |
 | 12-08 04:54 | 2 | TOL | Down 9.8% (premarket) | TOL -9.8% at 130.46 vs 144.64 close (premarket, 04:10 ET) |  |
-| 12-07 17:45 | 2 | TOL | Down 9.0% (after-hours) | TOL -9.0% at 131.60 vs 144.64 close (after-hours, 17:45 ET) |  |
-| 12-07 17:45 | 2 | ALLE | 8-K: 5.02 Executive/director change | 8-K - Allegion plc (0001579241) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1579241/000110465926135275/0001104659-26-135275-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
