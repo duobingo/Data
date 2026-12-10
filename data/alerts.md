@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-10 09:44 ET
+# Alerts — watcher run 2026-12-10 11:23 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,26 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 11:23 | 1 | LRCX | Down 4.1% (regular) | LRCX -4.1% at 183.91 vs 191.72 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | AMAT | Down 6.1% (regular) | AMAT -6.1% at 306.17 vs 325.98 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | LULU | Down 6.4% (regular) | LULU -6.4% at 93.25 vs 99.64 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | SHOP | Down 4.4% (regular) | SHOP -4.4% at 147.23 vs 154.08 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | HOOD | Down 5.1% (regular) | HOOD -5.1% at 70.57 vs 74.35 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | COIN | Down 6.5% (regular) | COIN -6.5% at 100.42 vs 107.39 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | TTWO | Down 5.1% (regular) | TTWO -5.1% at 228.16 vs 240.51 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | HIMS | Down 4.5% (regular) | HIMS -4.5% at 13.56 vs 14.20 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | SMCI | Down 4.2% (regular) | SMCI -4.2% at 22.86 vs 23.87 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | DECK | Down 4.9% (regular) | DECK -4.9% at 74.57 vs 78.42 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | BX | Down 4.4% (regular) | BX -4.4% at 113.64 vs 118.93 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | LCID | Up 5.8% (regular) | LCID +5.8% at 2.72 vs 2.57 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | SOUN | Down 4.0% (regular) | SOUN -4.0% at 2.73 vs 2.85 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 1 | OKLO | Down 4.9% (regular) | OKLO -4.9% at 18.74 vs 19.70 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 2 | NVDA | Legal/regulatory | Own Nvidia? Your Bigger Risk Isn't The Fine | [link](https://finnhub.io/api/news?id=758d04bd3b96f83f9a9deaa5fb4ef886e9d22481cf8819228132301e2e85e9de) |
+| 12-10 11:23 | 1 | NVDA | Leadership | Nvidia CEO Jensen Huang Forfeited Up to $189 Million in Stock Awards and Takes $1 Salary on Affair Woes | [link](https://finnhub.io/api/news?id=df9206b7aaea2a23e939812a2fe8f66eca5987e21b7ff6b5649d040ca8a32de3) |
+| 12-10 11:23 | 2 | NVDA | Analyst | “77% of the Street Still Say to Buy” Nvidia. Cue the Downgrades? | [link](https://finnhub.io/api/news?id=37cad5b9aa55397e0eee5b605449f369b6f5f893b2f3e16ec0d363cf74346831) |
+| 12-10 11:23 | 1 | BMY | Deal | Bristol-Myers Squibb to Acquire Halia Therapeutics in $1.8 Billion Deal | [link](https://finnhub.io/api/news?id=c5383afe57fcc9e41d083de2bbb63561c01a3b774b85f2bd5e1fcd9b5f39b5a9) |
+| 12-10 11:23 | 2 | PLTR | Analyst | Palantir Stock Rises on AI Platform Upgrade | [link](https://finnhub.io/api/news?id=4bae37447ecd6f1af5a9c0ed8a5ff92e83ab11d1fe5c64330582d491f53919ae) |
+| 12-10 11:23 | 1 | BX | Deal | Blackstone Energy Transition Partners Acquires a Majority Stake in Eckart | [link](https://finnhub.io/api/news?id=9749fc09e2a542cd16af3a0fa9165a08103ad7b6d42edcd381f88e8dfbffb20e) |
 | 12-10 09:44 | 1 | AVGO | Up 7.3% (regular) | AVGO +7.3% at 339.60 vs 316.37 close (regular, 09:40 ET) |  |
 | 12-10 09:44 | 1 | CAT | Down 4.2% (regular) | CAT -4.2% at 550.55 vs 574.87 close (regular, 09:40 ET) |  |
 | 12-10 09:44 | 1 | MU | Up 4.5% (regular) | MU +4.5% at 772.63 vs 739.08 close (regular, 09:40 ET) |  |
@@ -136,31 +156,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 12:47 | 1 | CAT | Down 4.6% (regular) | CAT -4.6% at 559.54 vs 586.44 close (regular, 12:45 ET) |  |
 | 12-07 12:47 | 1 | ETN | Down 4.2% (regular) | ETN -4.2% at 328.52 vs 342.78 close (regular, 12:45 ET) |  |
 | 12-07 12:47 | 1 | DECK | Down 4.9% (regular) | DECK -4.9% at 76.34 vs 80.31 close (regular, 12:45 ET) |  |
-| 12-07 12:47 | 1 | SOUN | Down 4.9% (regular) | SOUN -4.9% at 2.84 vs 2.98 close (regular, 12:45 ET) |  |
-| 12-07 11:43 | 1 | ORCL | Down 4.2% (regular) | ORCL -4.2% at 93.43 vs 97.52 close (regular, 11:40 ET) |  |
-| 12-07 11:43 | 1 | SHOP | Up 6.7% (regular) | SHOP +6.7% at 151.10 vs 141.67 close (regular, 11:40 ET) |  |
-| 12-07 11:43 | 1 | RBLX | Up 6.1% (regular) | RBLX +6.1% at 63.40 vs 59.74 close (regular, 11:40 ET) |  |
-| 12-07 11:43 | 1 | ARM | Down 4.9% (regular) | ARM -4.9% at 153.47 vs 161.39 close (regular, 11:40 ET) |  |
-| 12-07 11:43 | 1 | FIX | Down 4.4% (regular) | FIX -4.4% at 1131.05 vs 1183.17 close (regular, 11:40 ET) |  |
-| 12-07 11:43 | 1 | BFLY | Down 4.2% (regular) | BFLY -4.2% at 5.88 vs 6.13 close (regular, 11:40 ET) |  |
-| 12-07 11:43 | 1 | LCID | Down 10.4% (regular) | LCID -10.4% at 2.46 vs 2.75 close (regular, 11:40 ET) |  |
-| 12-07 11:43 | 1 | ACHR | Down 6.7% (regular) | ACHR -6.7% at 3.15 vs 3.38 close (regular, 11:40 ET) |  |
-| 12-07 11:43 | 1 | OKLO | Down 6.0% (regular) | OKLO -6.0% at 18.57 vs 19.76 close (regular, 11:40 ET) |  |
-| 12-07 11:43 | 2 | NVDA | Deal | Stock Market Today: Dow Dips Amid Tesla Merger Drama; Chips Slide As Nvidia Dives On This Issue (Live Coverage) | [link](https://finnhub.io/api/news?id=bfe065f639c721136684618bab177ed17065efa3cc73214217b160c436ddbcfe) |
-| 12-07 11:43 | 1 | TSLA | Deal | Why Tesla's stock is hurting worse than SpaceX's over canceled merger talks | [link](https://finnhub.io/api/news?id=dd8ed4dc895cf64b0c91b819a0afa6cf1ddcf9bbc60d54991a9b28b8e69a3091) |
-| 12-07 11:43 | 1 | TSLA | Deal | Cathie Wood Sold $3.4 Million of Tesla and Bought SpaceX Days Before the Merger Fell Apart. Here’s How That Trade Looks Now | [link](https://finnhub.io/api/news?id=5cb945f2edd939c5e5bae4276c8d8de87bb4e20ecc6d50b60da1c0ed05e01542) |
-| 12-07 11:43 | 1 | TSLA | Deal | Tesla Sinks 10% as SpaceX Merger Talks Collapse Over Valuation | [link](https://finnhub.io/api/news?id=89d65e0f194edc585b09647feac6525dd3d13beac06dbbd5cd1a85891e86ff0a) |
-| 12-07 11:43 | 1 | TSLA | Deal | Stock Market Today: Dow Dips Amid Tesla Merger Drama; Chips Slide As Nvidia Dives On This Issue (Live Coverage) | [link](https://finnhub.io/api/news?id=bfe065f639c721136684618bab177ed17065efa3cc73214217b160c436ddbcfe) |
-| 12-07 10:39 | 1 | NVDA | Down 5.5% (regular) | NVDA -5.5% at 131.13 vs 138.81 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | META | Up 4.0% (regular) | META +4.0% at 650.96 vs 625.70 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | TSLA | Down 10.3% (regular) | TSLA -10.3% at 368.20 vs 410.65 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | AMD | Down 4.4% (regular) | AMD -4.4% at 431.22 vs 451.14 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | MU | Down 6.9% (regular) | MU -6.9% at 677.03 vs 727.08 close (regular, 10:35 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 11:23 | 2 | CIEN | Down 10.4% (regular) | CIEN -10.4% at 236.74 vs 264.25 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 2 | BHF | Down 8.5% (regular) | BHF -8.5% at 33.12 vs 36.20 close (regular, 11:20 ET) |  |
+| 12-10 11:23 | 2 | PCAR | 8-K: 5.02 Executive/director change | 8-K - PACCAR INC (0000075362) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/75362/000119312526492836/0001193125-26-492836-index.htm) |
 | 12-10 09:44 | 2 | SBAC | 8-K: 5.02 Executive/director change | 8-K - SBA COMMUNICATIONS CORP (0001034054) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1034054/000119312526492731/0001193125-26-492731-index.htm) |
 | 12-10 09:44 | 2 | ORA | 8-K: 1.01 Material agreement | 8-K - ORMAT TECHNOLOGIES, INC. (0001296445) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1296445/000121390026128164/0001213900-26-128164-index.htm) |
 | 12-10 09:44 | 2 | CRH | 8-K: 5.02 Executive/director change | 8-K - CRH PUBLIC LTD CO (0000849395) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/849395/000119312526492693/0001193125-26-492693-index.htm) |
@@ -247,8 +250,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 11:43 | 2 | BE | Down 9.5% (regular) | BE -9.5% at 194.99 vs 215.51 close (regular, 11:40 ET) |  |
 | 12-07 11:43 | 2 | SNDK | Down 12.1% (regular) | SNDK -12.1% at 90.04 vs 102.46 close (regular, 11:40 ET) |  |
 | 12-07 11:43 | 2 | VRT | Down 8.1% (regular) | VRT -8.1% at 175.94 vs 191.54 close (regular, 11:40 ET) |  |
-| 12-07 10:39 | 2 | SNDK | Down 8.9% (regular) | SNDK -8.9% at 93.38 vs 102.46 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 2 | BHF | Down 19.2% (regular) | BHF -19.2% at 35.39 vs 43.78 close (regular, 10:40 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
