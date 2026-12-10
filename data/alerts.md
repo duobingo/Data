@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-10 06:05 ET
+# Alerts — watcher run 2026-12-10 07:40 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 07:40 | 1 | NVDA | Legal/regulatory | Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg | [link](https://finnhub.io/api/news?id=09529c128d91982a7828c766ed94da627c9569bcf83e54621bfdc17a7f6b2d00) |
+| 12-10 07:40 | 1 | AVGO | Guidance | Broadcom stock jumps as AI chip boom doubles sales and lifts guidance | [link](https://finnhub.io/api/news?id=6ec8774da266676c9257c203aab20fbd65b6337a484212203ed7a3ecaad99a4f) |
+| 12-10 07:40 | 1 | BMY | Deal | Bristol Myers Squibb to Acquire Halia Therapeutics | [link](https://finnhub.io/api/news?id=f44251557f7d00cc3af7ca2e80881ef61e872f7e56bd4a32a52b2fa068c773d5) |
 | 12-10 06:05 | 1 | ADBE | Down 6.1% (premarket) | ADBE -6.1% at 195.50 vs 208.10 close (premarket, 06:00 ET) |  |
 | 12-10 04:16 | 1 | ADBE | Down 5.1% (premarket) | ADBE -5.1% at 197.49 vs 208.10 close (premarket, 04:10 ET) |  |
 | 12-10 04:16 | 1 | COIN | Down 4.3% (premarket) | COIN -4.3% at 102.77 vs 107.39 close (premarket, 04:13 ET) |  |
@@ -153,14 +156,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 10:39 | 1 | SMCI | Down 4.6% (regular) | SMCI -4.6% at 23.40 vs 24.53 close (regular, 10:35 ET) |  |
 | 12-07 10:39 | 1 | TSM | Down 4.1% (regular) | TSM -4.1% at 343.85 vs 358.41 close (regular, 10:35 ET) |  |
 | 12-07 10:39 | 1 | LCID | Down 8.2% (regular) | LCID -8.2% at 2.53 vs 2.75 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | ACHR | Down 4.3% (regular) | ACHR -4.3% at 3.23 vs 3.38 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | OKLO | Down 4.5% (regular) | OKLO -4.5% at 18.88 vs 19.76 close (regular, 10:35 ET) |  |
-| 12-07 10:39 | 1 | VZ | Deal | Verizon Meets Customer Demand for Converged Connectivity with Acquisition of Fidium and Array Digital Infrastructure Spectrum | [link](https://finnhub.io/api/news?id=b5f68eefb2eeaac1ebce69bd11718e84c205fe631cbc12ac6ba3f6f8638445a4) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 07:40 | 2 | CIEN | 8-K: 2.02 Earnings results | 8-K - CIENA CORP (0000936395) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/0001628280-26-078279-index.htm) |
 | 12-09 17:16 | 2 | STE | 8-K: 2.01 Acquisition/disposition completed | 8-K - STERIS plc (0001757898) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1757898/000119312526492126/0001193125-26-492126-index.htm) |
 | 12-09 17:16 | 2 | NFG | 8-K: 5.02 Executive/director change | 8-K - NATIONAL FUEL GAS CO (0000070145) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/70145/000119312526492099/0001193125-26-492099-index.htm) |
 | 12-09 17:16 | 2 | CROX | 8-K: 1.01 Material agreement | 8-K - Crocs, Inc. (0001334036) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1334036/000133403626000061/0001334036-26-000061-index.htm) |
