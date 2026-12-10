@@ -7481,8 +7481,36 @@
    "url": "https://finnhub.io/api/news?id=fa9ef4883a61c49ea17744b0357bdb088208e44b579bb0a0cb5aed6b0e8535ef",
    "published": "2026-12-10 00:03",
    "first_seen": "2026-12-10T01:51-05:00"
+  },
+  {
+   "id": "8ce72cc0a55fbe3d",
+   "kind": "price",
+   "group": "tracked",
+   "ticker": "ADBE",
+   "name": "Adobe Inc.",
+   "sector": "Information Technology",
+   "severity": 1,
+   "category": "Down 5.1% (premarket)",
+   "title": "ADBE -5.1% at 197.49 vs 208.10 close (premarket, 04:10 ET)",
+   "url": "",
+   "move_pct": -5.1,
+   "first_seen": "2026-12-10T04:16-05:00"
+  },
+  {
+   "id": "69283187ba1bafad",
+   "kind": "price",
+   "group": "tracked",
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "severity": 1,
+   "category": "Down 4.3% (premarket)",
+   "title": "COIN -4.3% at 102.77 vs 107.39 close (premarket, 04:13 ET)",
+   "url": "",
+   "move_pct": -4.3,
+   "first_seen": "2026-12-10T04:16-05:00"
   }
  ],
- "last_run": "2026-12-10T01:51-05:00",
+ "last_run": "2026-12-10T04:16-05:00",
  "errors": []
 }

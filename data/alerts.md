@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-10 01:51 ET
+# Alerts — watcher run 2026-12-10 04:16 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 04:16 | 1 | ADBE | Down 5.1% (premarket) | ADBE -5.1% at 197.49 vs 208.10 close (premarket, 04:10 ET) |  |
+| 12-10 04:16 | 1 | COIN | Down 4.3% (premarket) | COIN -4.3% at 102.77 vs 107.39 close (premarket, 04:13 ET) |  |
 | 12-10 01:51 | 2 | TSLA | Contract/customer | Deutsche Bank sees a SpaceX stock win in the dead Tesla deal | [link](https://finnhub.io/api/news?id=fa9ef4883a61c49ea17744b0357bdb088208e44b579bb0a0cb5aed6b0e8535ef) |
 | 12-09 18:34 | 2 | AVGO | Buyback/dividend | Broadcom (NASDAQ:AVGO) Rises After In-Line Q4, Solid Q1 Guidance, and $20B Buyback | [link](https://finnhub.io/api/news?id=b319eacc8ce88678d47354731f9b18c80d3fdd8546a7993f7d3dff9808e1b979) |
 | 12-09 17:16 | 1 | ADBE | Down 5.7% (after-hours) | ADBE -5.7% at 196.29 vs 208.10 close (after-hours, 17:15 ET) |  |
@@ -154,8 +156,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 10:39 | 1 | OKLO | Down 4.5% (regular) | OKLO -4.5% at 18.88 vs 19.76 close (regular, 10:35 ET) |  |
 | 12-07 10:39 | 1 | VZ | Deal | Verizon Meets Customer Demand for Converged Connectivity with Acquisition of Fidium and Array Digital Infrastructure Spectrum | [link](https://finnhub.io/api/news?id=b5f68eefb2eeaac1ebce69bd11718e84c205fe631cbc12ac6ba3f6f8638445a4) |
 | 12-07 10:39 | 2 | NVO | Buyback/dividend | Novo Nordisk A/S Repurchases B Shares Under DKK 15 Billion Programme | [link](https://finnhub.io/api/news?id=4e0f83c1b6ff399930051c0875b818e32cdb9ef3c48ae60b3178536d5e0d29b5) |
-| 12-07 09:10 | 2 | NVDA | Deal | Stock Market Today: Dow Flat, Nasdaq Falls As Tesla, SpaceX End Merger Talks; Nvidia Plunges (Live Coverage) | [link](https://finnhub.io/api/news?id=0e9886401361f2a2ee2887e5ca909be2b6870eb1f9b0358485833df7798e345e) |
-| 12-07 09:10 | 2 | NVDA | Analyst | Nvidia leads chip stocks lower as Micron gets a downgrade | [link](https://finnhub.io/api/news?id=940a34afa3fa96849ef31443df52ab2080a0bbac491b1549ae0dbe67d1fb44b4) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
