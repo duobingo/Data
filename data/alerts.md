@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-10 04:16 ET
+# Alerts — watcher run 2026-12-10 06:05 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-10 06:05 | 1 | ADBE | Down 6.1% (premarket) | ADBE -6.1% at 195.50 vs 208.10 close (premarket, 06:00 ET) |  |
 | 12-10 04:16 | 1 | ADBE | Down 5.1% (premarket) | ADBE -5.1% at 197.49 vs 208.10 close (premarket, 04:10 ET) |  |
 | 12-10 04:16 | 1 | COIN | Down 4.3% (premarket) | COIN -4.3% at 102.77 vs 107.39 close (premarket, 04:13 ET) |  |
 | 12-10 01:51 | 2 | TSLA | Contract/customer | Deutsche Bank sees a SpaceX stock win in the dead Tesla deal | [link](https://finnhub.io/api/news?id=fa9ef4883a61c49ea17744b0357bdb088208e44b579bb0a0cb5aed6b0e8535ef) |
@@ -155,7 +156,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 10:39 | 1 | ACHR | Down 4.3% (regular) | ACHR -4.3% at 3.23 vs 3.38 close (regular, 10:35 ET) |  |
 | 12-07 10:39 | 1 | OKLO | Down 4.5% (regular) | OKLO -4.5% at 18.88 vs 19.76 close (regular, 10:35 ET) |  |
 | 12-07 10:39 | 1 | VZ | Deal | Verizon Meets Customer Demand for Converged Connectivity with Acquisition of Fidium and Array Digital Infrastructure Spectrum | [link](https://finnhub.io/api/news?id=b5f68eefb2eeaac1ebce69bd11718e84c205fe631cbc12ac6ba3f6f8638445a4) |
-| 12-07 10:39 | 2 | NVO | Buyback/dividend | Novo Nordisk A/S Repurchases B Shares Under DKK 15 Billion Programme | [link](https://finnhub.io/api/news?id=4e0f83c1b6ff399930051c0875b818e32cdb9ef3c48ae60b3178536d5e0d29b5) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -248,8 +248,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-07 09:10 | 2 | ARE | 8-K: 5.02 Executive/director change | 8-K - ALEXANDRIA REAL ESTATE EQUITIES, INC. (0001035443) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1035443/000110465926135039/0001104659-26-135039-index.htm) |
 | 12-07 07:44 | 2 | BHF | Down 14.3% (premarket) | BHF -14.3% at 37.50 vs 43.78 close (premarket, 07:40 ET) |  |
 | 12-07 07:44 | 2 | OVV | 8-K: 1.01 Material agreement | 8-K - Ovintiv Inc. (0001792580) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1792580/000095014226003215/0000950142-26-003215-index.htm) |
-| 12-07 05:23 | 2 | CHD | Down 8.0% (premarket) | CHD -8.0% at 105.11 vs 114.27 close (premarket, 05:05 ET) |  |
-| 12-07 05:23 | 2 | BHF | Down 8.6% (premarket) | BHF -8.6% at 40.00 vs 43.78 close (premarket, 05:00 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -259,7 +257,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-09 08:08 | 2 | — | Policy/trade | Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5) |
 | 12-08 11:10 | 2 | — | Policy/trade | US sanctions shipping network it says transported oil for Iran - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5) |
 | 12-07 15:35 | 2 | — | Fed/rates | Dollar eases before likely Fed rate hike this week - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUkpndG1uZERWa0Z2RGFEV2c4WGdEQzZXY0dMclppbm54dlJxZ0JmM0FTelgtQmN5OWlEVXViVkpIQVo1c1NVcjdkOTNqUmVOcC1ROUQzaEJ3a3V0Mk9XcU81TFlSQTFtcUhULXdqeTQ1aDVLcWpac0kySEE3S2lVQW1CaWNKWDdDZTNvVg?oc=5) |
-| 12-07 05:23 | 2 | — | Fed/rates | Treasury yields hold steady ahead of Fed decision and $119 billion in auctions | [link](https://www.cnbc.com/2026/12/07/treasury-yields-bonds-fed.html) |
 
 ## Watcher health
 
