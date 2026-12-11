@@ -1,34 +1,6 @@
 {
  "alerts": [
   {
-   "id": "b88f024636776149",
-   "kind": "price",
-   "group": "universe",
-   "ticker": "GWRE",
-   "name": "Guidewire Software",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Down 12.1% (after-hours)",
-   "title": "GWRE -12.1% at 132.80 vs 151.10 close (after-hours, 19:10 ET)",
-   "url": "",
-   "move_pct": -12.11,
-   "first_seen": "2026-12-03T19:14-05:00"
-  },
-  {
-   "id": "7a1f377e32f252cd",
-   "kind": "price",
-   "group": "universe",
-   "ticker": "PATH",
-   "name": "UiPath",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Down 12.5% (after-hours)",
-   "title": "PATH -12.5% at 9.98 vs 11.41 close (after-hours, 19:10 ET)",
-   "url": "",
-   "move_pct": -12.53,
-   "first_seen": "2026-12-03T19:14-05:00"
-  },
-  {
    "id": "ef207f98fc7b224b",
    "kind": "news",
    "group": "tracked",
@@ -7609,6 +7581,6 @@
    "first_seen": "2026-12-10T18:44-05:00"
   }
  ],
- "last_run": "2026-12-10T18:44-05:00",
+ "last_run": "2026-12-10T19:50-05:00",
  "errors": []
 }
