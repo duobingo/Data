@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-11 05:14 ET
+# Alerts — watcher run 2026-12-11 06:56 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -161,6 +161,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-11 06:56 | 2 | CHWY | 8-K: 1.01 Material agreement | 8-K - Chewy, Inc. (0001766502) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1766502/000119312526493836/0001193125-26-493836-index.htm) |
+| 12-11 06:56 | 2 | RH | 8-K: 2.02 Earnings results | 8-K/A - RH (0001528849) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/0001104659-26-136370-index.htm) |
+| 12-11 06:56 | 2 | NXPI | 8-K: 1.01 Material agreement | 8-K - NXP Semiconductors N.V. (0001413447) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/0001413447-26-000066-index.htm) |
 | 12-11 05:14 | 2 | GME | Down 13.7% (premarket) | GME -13.7% at 21.78 vs 25.23 close (premarket, 05:10 ET) |  |
 | 12-11 05:14 | 2 | RH | Down 11.2% (premarket) | RH -11.2% at 74.00 vs 83.29 close (premarket, 04:35 ET) |  |
 | 12-10 18:44 | 2 | GME | Down 12.6% (after-hours) | GME -12.6% at 22.06 vs 25.23 close (after-hours, 18:45 ET) |  |
@@ -258,7 +261,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-08 07:08 | 2 | ESAB | 8-K: 5.02 Executive/director change | 8-K - ESAB Corp (0001877322) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1877322/000121390026127449/0001213900-26-127449-index.htm) |
 | 12-08 07:08 | 2 | THO | 8-K: 2.02 Earnings results | 8-K - THOR INDUSTRIES INC (0000730263) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/0000730263-26-000038-index.htm) |
 | 12-08 07:08 | 2 | CYTK | 8-K: 1.01 Material agreement | 8-K - CYTOKINETICS INC (0001061983) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1061983/000119312526490196/0001193125-26-490196-index.htm) |
-| 12-08 06:02 | 2 | TOL | Down 9.0% (premarket) | TOL -9.0% at 131.68 vs 144.64 close (premarket, 05:30 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
