@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-11 10:18 ET
+# Alerts — watcher run 2026-12-11 11:58 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,22 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-11 11:58 | 1 | META | Up 5.4% (regular) | META +5.4% at 684.09 vs 649.34 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | AVGO | Up 6.6% (regular) | AVGO +6.6% at 343.95 vs 322.66 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | BKNG | Up 4.4% (regular) | BKNG +4.4% at 158.26 vs 151.58 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | COP | Down 4.3% (regular) | COP -4.3% at 129.35 vs 135.20 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | MU | Up 6.6% (regular) | MU +6.6% at 756.82 vs 709.77 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | AMAT | Up 4.2% (regular) | AMAT +4.2% at 309.43 vs 296.90 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | KLAC | Up 4.2% (regular) | KLAC +4.2% at 141.91 vs 136.25 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | SNOW | Down 5.6% (regular) | SNOW -5.6% at 263.85 vs 279.39 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | SHOP | Up 7.7% (regular) | SHOP +7.7% at 157.44 vs 146.20 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | RBLX | Up 4.1% (regular) | RBLX +4.1% at 72.52 vs 69.66 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | DASH | Up 4.3% (regular) | DASH +4.3% at 173.52 vs 166.38 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | ASML | Up 5.0% (regular) | ASML +5.0% at 1308.88 vs 1247.01 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | MELI | Up 4.0% (regular) | MELI +4.0% at 1477.41 vs 1420.00 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 1 | RIVN | Up 6.1% (regular) | RIVN +6.1% at 11.69 vs 11.01 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 2 | NFLX | Analyst | Netflix Stock Downgraded As Viewer Engagement Wanes | [link](https://finnhub.io/api/news?id=98064f148a862e2e1f09994ee56655bf57e33aab68c130163da340b84ec3401b) |
+| 12-11 11:58 | 2 | COIN | Legal/regulatory | Coinbase wins Washington state staking case as judge sets aside $4M fine | [link](https://finnhub.io/api/news?id=2bcefb98f9c3f0699ed58fb8e57e8e5495b6c2daa669948490e650a6fcacec7f) |
 | 12-11 10:18 | 1 | XOM | Down 5.0% (regular) | XOM -5.0% at 152.88 vs 161.01 close (regular, 10:15 ET) |  |
 | 12-11 10:18 | 1 | CVX | Down 5.1% (regular) | CVX -5.1% at 199.35 vs 210.08 close (regular, 10:15 ET) |  |
 | 12-11 10:18 | 1 | LULU | Up 4.6% (regular) | LULU +4.6% at 98.50 vs 94.18 close (regular, 10:15 ET) |  |
@@ -140,27 +156,18 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-09 10:14 | 2 | SMCI | Legal/regulatory | The DOJ Widens Nvidia Case By Charging Ex Super Micro Employees | [link](https://finnhub.io/api/news?id=5ec113a759cba717474e7cb055517c98a743f075f901666da64f244d7ad5703c) |
 | 12-09 08:08 | 1 | LULU | Down 4.8% (premarket) | LULU -4.8% at 91.50 vs 96.12 close (premarket, 08:05 ET) |  |
 | 12-09 08:08 | 1 | COIN | Up 4.8% (premarket) | COIN +4.8% at 103.41 vs 98.67 close (premarket, 08:05 ET) |  |
-| 12-09 08:08 | 1 | NVDA | Legal/regulatory | Nvidia Stock Slips as DOJ Expands $2.5 Billion Chip Diversion Case | [link](https://finnhub.io/api/news?id=8b3b8708231b806c0e866feb07f6d23687835d5c1dad9659800b5f8422bfb6b2) |
-| 12-09 08:08 | 2 | UBER | Analyst | Arete Downgrades Uber, Lyft To ‘Sell,’ Warns Of Autonomous Vehicle Disruption —What Investors Need To Know | [link](https://finnhub.io/api/news?id=bd1aa25ebe576e9d5cda6a456e0c486d4820ed3325d6f482fc48c51167bd3a33) |
-| 12-09 08:08 | 1 | CEG | 8-K: 5.02 Executive/director change | 8-K - Constellation Energy Corp (0001868275) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/0001868275-26-000125-index.htm) |
-| 12-09 06:27 | 1 | LULU | Down 9.1% (premarket) | LULU -9.1% at 87.42 vs 96.12 close (premarket, 06:25 ET) |  |
-| 12-09 04:32 | 1 | LULU | Down 8.7% (premarket) | LULU -8.7% at 87.80 vs 96.12 close (premarket, 04:30 ET) |  |
-| 12-08 17:00 | 1 | LULU | Down 6.2% (after-hours) | LULU -6.2% at 90.13 vs 96.12 close (after-hours, 17:00 ET) |  |
-| 12-08 17:00 | 1 | AMD | 8-K: 5.02 Executive/director change | 8-K - ADVANCED MICRO DEVICES INC (0000002488) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/0000002488-26-000223-index.htm) |
-| 12-08 17:00 | 2 | LULU | 8-K: 2.02 Earnings results | 8-K - lululemon athletica inc. (0001397187) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/0001397187-26-000149-index.htm) |
-| 12-08 15:58 | 1 | MSFT | Up 4.1% (regular) | MSFT +4.1% at 477.27 vs 458.57 close (regular, 15:55 ET) |  |
-| 12-08 15:58 | 2 | NVDA | Legal/regulatory | Huang's Return to Nvidia Keeps Sparking Controversy. A Shareholder Sued the Board Over Breached Fiduciary Duty. | [link](https://finnhub.io/api/news?id=085189703758d1cf7775afd89f6edcf5108b3afe04b39d7ebd3b1cf333c9f5ae) |
-| 12-08 15:58 | 1 | TSLA | Deal | Why Tesla was so hard to value in the SpaceX merger talks | [link](https://finnhub.io/api/news?id=7c745e0c957f0230428c0c375c1107e9eaa717c52fdd66225d39e606065851fd) |
-| 12-08 14:52 | 1 | IBM | Up 6.2% (regular) | IBM +6.2% at 284.81 vs 268.08 close (regular, 14:50 ET) |  |
-| 12-08 14:52 | 1 | APP | Up 9.2% (regular) | APP +9.2% at 424.90 vs 389.04 close (regular, 14:50 ET) |  |
-| 12-08 14:52 | 1 | RKLB | Up 4.5% (regular) | RKLB +4.5% at 56.95 vs 54.49 close (regular, 14:50 ET) |  |
-| 12-08 13:39 | 1 | CRWD | Up 5.2% (regular) | CRWD +5.2% at 258.27 vs 245.47 close (regular, 13:35 ET) |  |
-| 12-08 13:39 | 1 | RBLX | Up 6.8% (regular) | RBLX +6.8% at 68.88 vs 64.50 close (regular, 13:35 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-11 11:58 | 2 | LUV | Up 9.2% (regular) | LUV +9.2% at 44.71 vs 40.94 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 2 | UAL | Up 10.9% (regular) | UAL +10.9% at 113.32 vs 102.15 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 2 | AAL | Up 9.8% (regular) | AAL +9.8% at 12.98 vs 11.82 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 2 | ALK | Up 12.8% (regular) | ALK +12.8% at 39.56 vs 35.06 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 2 | GME | Down 12.2% (regular) | GME -12.2% at 22.15 vs 25.23 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 2 | LSCC | Up 10.0% (regular) | LSCC +10.0% at 150.40 vs 136.75 close (regular, 11:55 ET) |  |
+| 12-11 11:58 | 2 | RH | Down 17.3% (regular) | RH -17.3% at 68.85 vs 83.29 close (regular, 11:55 ET) |  |
 | 12-11 10:18 | 2 | DELL | Down 8.4% (regular) | DELL -8.4% at 302.33 vs 329.99 close (regular, 10:15 ET) |  |
 | 12-11 10:18 | 2 | LUV | Up 8.1% (regular) | LUV +8.1% at 44.24 vs 40.94 close (regular, 10:15 ET) |  |
 | 12-11 10:18 | 2 | UAL | Up 8.2% (regular) | UAL +8.2% at 110.54 vs 102.15 close (regular, 10:15 ET) |  |
@@ -259,17 +266,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-08 12:29 | 2 | FTNT | Up 9.2% (regular) | FTNT +9.2% at 183.88 vs 168.39 close (regular, 12:25 ET) |  |
 | 12-08 12:29 | 2 | QLYS | Up 8.5% (regular) | QLYS +8.5% at 251.93 vs 232.26 close (regular, 12:30 ET) |  |
 | 12-08 12:29 | 2 | THO | Down 10.6% (regular) | THO -10.6% at 65.57 vs 73.34 close (regular, 12:30 ET) |  |
-| 12-08 11:10 | 2 | DDOG | Up 9.4% (regular) | DDOG +9.4% at 191.02 vs 174.64 close (regular, 11:10 ET) |  |
-| 12-08 11:10 | 2 | THO | Down 8.9% (regular) | THO -8.9% at 66.82 vs 73.34 close (regular, 11:10 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-11 11:58 | 2 | — | Policy/trade | US Senate poised to pass spending bill to avert government shutdown - Reuters | [link](https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5) |
 | 12-10 12:59 | 2 | — | Policy/trade | Divided US Congress eyes temporary funding to avert government shutdown - Reuters | [link](https://news.google.com/rss/articles/CBMitgFBVV95cUxPdlhsZDNoaXdfVVdNdWpRenp3N19jVXhnZGRoMEVyRkFzdkxYd3psYzhTOWdEZkhGdnFQMXdzaWNfSS0xcFRYekdiZC1Wek5qTDNPSlVONVUxYjhma1c2QXdvNVBuSk00eUo5QTlNakstbURQZ292V011Tm1zaGtYOEZfSEpxTEg4S2c3eWVKMzI4WnNIZTgtZXkyVVNNOEJTZjRDeHRZZ29kdFZUc0t0WW0zUHB5Zw?oc=5) |
 | 12-09 13:25 | 2 | — | Fed/rates | Fed poised to unveil rate hike, updated policymakers' projections - Reuters | [link](https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5) |
 | 12-09 08:08 | 2 | — | Policy/trade | Iran’s sanctions-busting oil trader is off death row and back in business in London - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdTNrWkN4d2RTYUs2N25UUUxsaTBIbUdBempzeTUzaEdtb0ZXdEc5LXI0bzRzN0ZfSXlHaTVJd2haWE56YXpzRldhall3VVkxRGp6M0NLTUdqN1p1Y0x6TW56RVNKdFQ0NmRWcE53dGIyd0RJaW14aWJ3dDJBbGxiSG91RnZ1RjZzNEdzQmQ4QkNOdGw5MEZtTEYtOW5pc1R6UWdTcERkNlVaOGRQbUdkYUdDVlh2TkU0VVM1OEZiRFM?oc=5) |
-| 12-08 11:10 | 2 | — | Policy/trade | US sanctions shipping network it says transported oil for Iran - Reuters | [link](https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5) |
 
 ## Watcher health
 
