@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-11 08:41 ET
+# Alerts — watcher run 2026-12-11 10:18 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-11 10:18 | 1 | XOM | Down 5.0% (regular) | XOM -5.0% at 152.88 vs 161.01 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 1 | CVX | Down 5.1% (regular) | CVX -5.1% at 199.35 vs 210.08 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 1 | LULU | Up 4.6% (regular) | LULU +4.6% at 98.50 vs 94.18 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 1 | SHOP | Up 4.7% (regular) | SHOP +4.7% at 153.00 vs 146.20 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 1 | SMCI | Down 4.1% (regular) | SMCI -4.1% at 21.45 vs 22.37 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 1 | RIVN | Up 4.3% (regular) | RIVN +4.3% at 11.48 vs 11.01 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 1 | CVX | Deal | Update: Market Chatter: Chevron Buys Lukoil's Stake in Iraq's West Qurna 2 Oilfield | [link](https://finnhub.io/api/news?id=5efff8afd4e1d1832362888c2e9ac0af79fd9a10eabbfe0abf41a931667b9249) |
+| 12-11 10:18 | 1 | CEG | 8-K: 5.02 Executive/director change | 8-K/A - Constellation Energy Corp (0001868275) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/0001868275-26-000130-index.htm) |
 | 12-11 08:41 | 1 | APP | Up 4.6% (premarket) | APP +4.6% at 458.60 vs 438.37 close (premarket, 08:40 ET) |  |
 | 12-11 08:41 | 1 | NVDA | Deal | Could Jensen Huang Say No to Trump if He Demanded a Stake in Nvidia? | [link](https://finnhub.io/api/news?id=ab310a65c34c2c697feb49d7c2d01eb746ace76a11f7c8b9d2a460526730ba62) |
 | 12-11 08:41 | 2 | TSLA | Analyst | UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition — Downgrades Lyft | [link](https://finnhub.io/api/news?id=a9e02c0fcb946e061773ce188993e5b63305c01002fc82f1ba90ac0565eb621f) |
@@ -148,19 +156,21 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-08 14:52 | 1 | RKLB | Up 4.5% (regular) | RKLB +4.5% at 56.95 vs 54.49 close (regular, 14:50 ET) |  |
 | 12-08 13:39 | 1 | CRWD | Up 5.2% (regular) | CRWD +5.2% at 258.27 vs 245.47 close (regular, 13:35 ET) |  |
 | 12-08 13:39 | 1 | RBLX | Up 6.8% (regular) | RBLX +6.8% at 68.88 vs 64.50 close (regular, 13:35 ET) |  |
-| 12-08 13:39 | 1 | SPCX | Up 4.1% (regular) | SPCX +4.1% at 133.40 vs 128.20 close (regular, 13:35 ET) |  |
-| 12-08 13:39 | 1 | NVDA | Legal/regulatory | Justice Department indicts Chinese executive in Nvidia chip smuggling case | [link](https://finnhub.io/api/news?id=fdeda7b86932177de0a65122b2f761464af0341b209d298df9a3daf461d931b6) |
-| 12-08 13:39 | 1 | NVDA | Legal/regulatory | Megaspeed Ally Worked to Divert Chips to China, DOJ Alleges. Nvidia Stock Falls. | [link](https://finnhub.io/api/news?id=f7c3f208eee710a5f069c4c5710c39a03667deb119de73c8375e22ecacc25472) |
-| 12-08 13:39 | 1 | NVDA | Legal/regulatory | US Department Of Justice Reportedly Alleges Megaspeed Did Smuggle Nvidia Chips To China | [link](https://finnhub.io/api/news?id=f172aa63d1f99e86a5e78f1884d7a4553e4488238babd8f2c62cbdfad51d8bb2) |
-| 12-08 13:39 | 1 | NVDA | Legal/regulatory | Three Defendants Charged by DOJ With Conspiring to Divert Nvidia Technology to China in Superseding Indictment | [link](https://finnhub.io/api/news?id=932db3469572faec8efc02d5336ca4d8d0dc9f87f5aa7b43546a5ace2a2bcec1) |
-| 12-08 13:39 | 1 | TSLA | Deal | Tesla Stocks Tumble 10.36% as SpaceX Merger Talks Collapse Over Valuation | [link](https://finnhub.io/api/news?id=89cd8733ae94eb6c7bb5808af7d0fc889ebb240d363918c65d45e337c1785596) |
-| 12-08 13:39 | 1 | TSLA | Deal | TSLA Stock Loses $168B After SpaceX Merger Talks Collapse, But Fund Manager Still Won’t Buy: ‘I Can’t Make the Math Work’ | [link](https://finnhub.io/api/news?id=0ed17708cd8b03c50591f14a6b58a43b6b3c74b6aa976f38ae7822e8fd6ecba2) |
-| 12-08 13:39 | 2 | SPCX | Deal | SpaceX Faces Final Standard Lockup Expiry A Day After TSLA-SPCX Merger Talks Collapse – Here’s What Investors Are Watching | [link](https://finnhub.io/api/news?id=0f6c2d7ae77d7fd78315274b7cd2f9cf0842642246a70932029985882e600257) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-11 10:18 | 2 | DELL | Down 8.4% (regular) | DELL -8.4% at 302.33 vs 329.99 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 2 | LUV | Up 8.1% (regular) | LUV +8.1% at 44.24 vs 40.94 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 2 | UAL | Up 8.2% (regular) | UAL +8.2% at 110.54 vs 102.15 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 2 | ALK | Up 11.6% (regular) | ALK +11.6% at 39.12 vs 35.06 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 2 | BHF | Down 14.1% (regular) | BHF -14.1% at 27.42 vs 31.91 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 2 | CORT | Up 8.9% (regular) | CORT +8.9% at 75.22 vs 69.05 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 2 | GME | Down 10.4% (regular) | GME -10.4% at 22.61 vs 25.23 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 2 | RH | Down 14.4% (regular) | RH -14.4% at 71.33 vs 83.29 close (regular, 10:15 ET) |  |
+| 12-11 10:18 | 2 | BJ | 8-K: 1.01 Material agreement; 1.02 Agreement terminated | 8-K - BJ's Wholesale Club Holdings, Inc. (0001531152) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1531152/000110465926136456/0001104659-26-136456-index.htm) |
+| 12-11 10:18 | 2 | GHC | 8-K: 1.02 Agreement terminated | 8-K - Graham Holdings Co (0000104889) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/104889/000162828026078525/0001628280-26-078525-index.htm) |
 | 12-11 08:41 | 2 | CORT | Up 18.8% (premarket) | CORT +18.8% at 82.00 vs 69.05 close (premarket, 08:35 ET) |  |
 | 12-11 08:41 | 2 | AGCO | 8-K: 5.02 Executive/director change | 8-K - AGCO CORP /DE (0000880266) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/880266/000088026626000083/0000880266-26-000083-index.htm) |
 | 12-11 08:41 | 2 | CDW | 8-K: 5.02 Executive/director change | 8-K - CDW Corp (0001402057) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1402057/000140205726000116/0001402057-26-000116-index.htm) |
@@ -251,12 +261,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-08 12:29 | 2 | THO | Down 10.6% (regular) | THO -10.6% at 65.57 vs 73.34 close (regular, 12:30 ET) |  |
 | 12-08 11:10 | 2 | DDOG | Up 9.4% (regular) | DDOG +9.4% at 191.02 vs 174.64 close (regular, 11:10 ET) |  |
 | 12-08 11:10 | 2 | THO | Down 8.9% (regular) | THO -8.9% at 66.82 vs 73.34 close (regular, 11:10 ET) |  |
-| 12-08 09:49 | 2 | CHTR | Up 10.5% (regular) | CHTR +10.5% at 176.79 vs 160.02 close (regular, 09:50 ET) |  |
-| 12-08 09:49 | 2 | DDOG | Up 8.1% (regular) | DDOG +8.1% at 188.84 vs 174.64 close (regular, 09:50 ET) |  |
-| 12-08 09:49 | 2 | OKTA | Up 9.5% (regular) | OKTA +9.5% at 228.48 vs 208.74 close (regular, 09:50 ET) |  |
-| 12-08 09:49 | 2 | CYTK | Down 9.1% (regular) | CYTK -9.1% at 54.72 vs 60.23 close (regular, 09:50 ET) |  |
-| 12-08 08:47 | 2 | GPC | 8-K: 5.02 Executive/director change | 8-K - GENUINE PARTS CO (0000040987) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/40987/000119312526490278/0001193125-26-490278-index.htm) |
-| 12-08 08:47 | 2 | CNM | 8-K: 2.02 Earnings results | 8-K - Core & Main, Inc. (0001856525) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1856525/000185652526000099/0001856525-26-000099-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
