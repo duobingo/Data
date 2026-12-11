@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-11 06:56 ET
+# Alerts — watcher run 2026-12-11 08:41 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-11 08:41 | 1 | APP | Up 4.6% (premarket) | APP +4.6% at 458.60 vs 438.37 close (premarket, 08:40 ET) |  |
+| 12-11 08:41 | 1 | NVDA | Deal | Could Jensen Huang Say No to Trump if He Demanded a Stake in Nvidia? | [link](https://finnhub.io/api/news?id=ab310a65c34c2c697feb49d7c2d01eb746ace76a11f7c8b9d2a460526730ba62) |
+| 12-11 08:41 | 2 | TSLA | Analyst | UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition — Downgrades Lyft | [link](https://finnhub.io/api/news?id=a9e02c0fcb946e061773ce188993e5b63305c01002fc82f1ba90ac0565eb621f) |
+| 12-11 08:41 | 2 | UBER | Analyst | UBER Stock Nears Two-Year Low As Wells Fargo Warns Of Waymo, Tesla Competition — Downgrades Lyft | [link](https://finnhub.io/api/news?id=a9e02c0fcb946e061773ce188993e5b63305c01002fc82f1ba90ac0565eb621f) |
 | 12-11 05:14 | 1 | TSLA | Deal | SpaceX and Tesla Call Off Merger. This is the Stock I'd Want to Own Now (the Answer Might Surprise You) | [link](https://finnhub.io/api/news?id=12018644fea91ae72b8b41fdffe2d3f0b86019fea6ff4a45e8d19f780ec3ae92) |
 | 12-10 17:21 | 1 | ACN | Down 6.0% (after-hours) | ACN -6.0% at 225.64 vs 240.05 close (after-hours, 16:52 ET) |  |
 | 12-10 17:21 | 1 | TSLA | Deal | SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now. | [link](https://finnhub.io/api/news?id=7049e700a6821fe3fe8471cf86d8077bd5958008251a280751cce504ed3478aa) |
@@ -152,15 +156,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-08 13:39 | 1 | TSLA | Deal | Tesla Stocks Tumble 10.36% as SpaceX Merger Talks Collapse Over Valuation | [link](https://finnhub.io/api/news?id=89cd8733ae94eb6c7bb5808af7d0fc889ebb240d363918c65d45e337c1785596) |
 | 12-08 13:39 | 1 | TSLA | Deal | TSLA Stock Loses $168B After SpaceX Merger Talks Collapse, But Fund Manager Still Won’t Buy: ‘I Can’t Make the Math Work’ | [link](https://finnhub.io/api/news?id=0ed17708cd8b03c50591f14a6b58a43b6b3c74b6aa976f38ae7822e8fd6ecba2) |
 | 12-08 13:39 | 2 | SPCX | Deal | SpaceX Faces Final Standard Lockup Expiry A Day After TSLA-SPCX Merger Talks Collapse – Here’s What Investors Are Watching | [link](https://finnhub.io/api/news?id=0f6c2d7ae77d7fd78315274b7cd2f9cf0842642246a70932029985882e600257) |
-| 12-08 12:29 | 1 | CSCO | Up 6.8% (regular) | CSCO +6.8% at 118.13 vs 110.64 close (regular, 12:25 ET) |  |
-| 12-08 12:29 | 1 | IBM | Up 5.9% (regular) | IBM +5.9% at 283.87 vs 268.08 close (regular, 12:25 ET) |  |
-| 12-08 12:29 | 1 | RBLX | Up 5.7% (regular) | RBLX +5.7% at 68.19 vs 64.50 close (regular, 12:25 ET) |  |
-| 12-08 11:10 | 1 | SNOW | Up 4.6% (regular) | SNOW +4.6% at 295.64 vs 282.53 close (regular, 11:10 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-11 08:41 | 2 | CORT | Up 18.8% (premarket) | CORT +18.8% at 82.00 vs 69.05 close (premarket, 08:35 ET) |  |
+| 12-11 08:41 | 2 | AGCO | 8-K: 5.02 Executive/director change | 8-K - AGCO CORP /DE (0000880266) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/880266/000088026626000083/0000880266-26-000083-index.htm) |
+| 12-11 08:41 | 2 | CDW | 8-K: 5.02 Executive/director change | 8-K - CDW Corp (0001402057) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1402057/000140205726000116/0001402057-26-000116-index.htm) |
+| 12-11 08:41 | 2 | VMC | 8-K: 5.02 Executive/director change | 8-K - Vulcan Materials CO (0001396009) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1396009/000114036126047758/0001140361-26-047758-index.htm) |
 | 12-11 06:56 | 2 | CHWY | 8-K: 1.01 Material agreement | 8-K - Chewy, Inc. (0001766502) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1766502/000119312526493836/0001193125-26-493836-index.htm) |
 | 12-11 06:56 | 2 | RH | 8-K: 2.02 Earnings results | 8-K/A - RH (0001528849) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1528849/000110465926136370/0001104659-26-136370-index.htm) |
 | 12-11 06:56 | 2 | NXPI | 8-K: 1.01 Material agreement | 8-K - NXP Semiconductors N.V. (0001413447) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1413447/000141344726000066/0001413447-26-000066-index.htm) |
@@ -253,14 +257,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-08 09:49 | 2 | CYTK | Down 9.1% (regular) | CYTK -9.1% at 54.72 vs 60.23 close (regular, 09:50 ET) |  |
 | 12-08 08:47 | 2 | GPC | 8-K: 5.02 Executive/director change | 8-K - GENUINE PARTS CO (0000040987) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/40987/000119312526490278/0001193125-26-490278-index.htm) |
 | 12-08 08:47 | 2 | CNM | 8-K: 2.02 Earnings results | 8-K - Core & Main, Inc. (0001856525) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1856525/000185652526000099/0001856525-26-000099-index.htm) |
-| 12-08 07:08 | 2 | OLLI | Down 11.9% (premarket) | OLLI -11.9% at 81.50 vs 92.53 close (premarket, 07:05 ET) |  |
-| 12-08 07:08 | 2 | THO | Down 9.8% (premarket) | THO -9.8% at 66.17 vs 73.34 close (premarket, 07:07 ET) |  |
-| 12-08 07:08 | 2 | OLLI | 8-K: 2.02 Earnings results | 8-K - Ollie's Bargain Outlet Holdings, Inc. (0001639300) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1639300/000114036126047283/0001140361-26-047283-index.htm) |
-| 12-08 07:08 | 2 | PODD | 8-K: 5.02 Executive/director change | 8-K - INSULET CORP (0001145197) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1145197/000114519726000204/0001145197-26-000204-index.htm) |
-| 12-08 07:08 | 2 | AZO | 8-K: 2.02 Earnings results | 8-K - AUTOZONE INC (0000866787) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866787/000117184326007951/0001171843-26-007951-index.htm) |
-| 12-08 07:08 | 2 | ESAB | 8-K: 5.02 Executive/director change | 8-K - ESAB Corp (0001877322) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1877322/000121390026127449/0001213900-26-127449-index.htm) |
-| 12-08 07:08 | 2 | THO | 8-K: 2.02 Earnings results | 8-K - THOR INDUSTRIES INC (0000730263) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/0000730263-26-000038-index.htm) |
-| 12-08 07:08 | 2 | CYTK | 8-K: 1.01 Material agreement | 8-K - CYTOKINETICS INC (0001061983) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1061983/000119312526490196/0001193125-26-490196-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
