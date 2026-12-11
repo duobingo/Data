@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-11 03:27 ET
+# Alerts — watcher run 2026-12-11 05:14 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-11 05:14 | 1 | TSLA | Deal | SpaceX and Tesla Call Off Merger. This is the Stock I'd Want to Own Now (the Answer Might Surprise You) | [link](https://finnhub.io/api/news?id=12018644fea91ae72b8b41fdffe2d3f0b86019fea6ff4a45e8d19f780ec3ae92) |
 | 12-10 17:21 | 1 | ACN | Down 6.0% (after-hours) | ACN -6.0% at 225.64 vs 240.05 close (after-hours, 16:52 ET) |  |
 | 12-10 17:21 | 1 | TSLA | Deal | SpaceX and Tesla Just Scrapped Their Merger. Why I Wouldn't Buy Either Stock Right Now. | [link](https://finnhub.io/api/news?id=7049e700a6821fe3fe8471cf86d8077bd5958008251a280751cce504ed3478aa) |
 | 12-10 17:21 | 1 | JNJ | FDA/trial | Johnson & Johnson receives FDA approval for TALVEY (talquetamab-tgvs) plus DARZALEX FASPRO (daratumumab and hyaluronidase-fihj), the first and only GPRC5D-targeted regimen, as early as second-line relapsed or refractory  | [link](https://finnhub.io/api/news?id=c2031583bdcd1494e230dc0248d7a4a38f79046a8733c2872414d83a3885b513) |
@@ -155,12 +156,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-08 12:29 | 1 | IBM | Up 5.9% (regular) | IBM +5.9% at 283.87 vs 268.08 close (regular, 12:25 ET) |  |
 | 12-08 12:29 | 1 | RBLX | Up 5.7% (regular) | RBLX +5.7% at 68.19 vs 64.50 close (regular, 12:25 ET) |  |
 | 12-08 11:10 | 1 | SNOW | Up 4.6% (regular) | SNOW +4.6% at 295.64 vs 282.53 close (regular, 11:10 ET) |  |
-| 12-08 11:10 | 1 | APP | Up 5.1% (regular) | APP +5.1% at 408.97 vs 389.04 close (regular, 11:10 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-11 05:14 | 2 | GME | Down 13.7% (premarket) | GME -13.7% at 21.78 vs 25.23 close (premarket, 05:10 ET) |  |
+| 12-11 05:14 | 2 | RH | Down 11.2% (premarket) | RH -11.2% at 74.00 vs 83.29 close (premarket, 04:35 ET) |  |
 | 12-10 18:44 | 2 | GME | Down 12.6% (after-hours) | GME -12.6% at 22.06 vs 25.23 close (after-hours, 18:45 ET) |  |
 | 12-10 18:44 | 2 | RH | Down 12.4% (after-hours) | RH -12.4% at 72.99 vs 83.29 close (after-hours, 18:45 ET) |  |
 | 12-10 17:21 | 2 | GME | Down 11.2% (after-hours) | GME -11.2% at 22.40 vs 25.23 close (after-hours, 17:20 ET) |  |
@@ -257,7 +259,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-08 07:08 | 2 | THO | 8-K: 2.02 Earnings results | 8-K - THOR INDUSTRIES INC (0000730263) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/730263/000073026326000038/0000730263-26-000038-index.htm) |
 | 12-08 07:08 | 2 | CYTK | 8-K: 1.01 Material agreement | 8-K - CYTOKINETICS INC (0001061983) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1061983/000119312526490196/0001193125-26-490196-index.htm) |
 | 12-08 06:02 | 2 | TOL | Down 9.0% (premarket) | TOL -9.0% at 131.68 vs 144.64 close (premarket, 05:30 ET) |  |
-| 12-08 04:54 | 2 | TOL | Down 9.8% (premarket) | TOL -9.8% at 130.46 vs 144.64 close (premarket, 04:10 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -270,4 +271,4 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 ## Watcher health
 
-- sec/8k: HTTPSConnectionPool(host='www.sec.gov', port=443): Read timed out. (read timeout=20)
+- All checks ran.
