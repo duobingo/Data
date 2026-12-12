@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-11 11:58 ET
+# Alerts — watcher run 2026-12-12 03:42 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,29 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-12 03:42 | 2 | MSFT | Analyst | Microsoft Is Under Attack From Alphabet And Anthropic (Rating Downgrade) | [link](https://finnhub.io/api/news?id=bedf864eccfa09fc693ef44af7ebb8a96afa10b1d737b9d979bd22e9d4daff02) |
+| 12-12 03:42 | 1 | TSLA | Deal | Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off. | [link](https://finnhub.io/api/news?id=6a4ca6fbaf601af3d7dabea6bf6ffc10fad89bd6d4138614c3215fcc2d288773) |
+| 12-12 03:42 | 1 | TSLA | Deal | Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform | [link](https://finnhub.io/api/news?id=49c57cdd3630c900259fb496a41881e449de113b8b0b4873ff237ad0d11f1394) |
+| 12-12 03:42 | 1 | TSLA | Deal | Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate | [link](https://finnhub.io/api/news?id=8f2e9a9cc2e09b174814f6952e9e2986d87a0f9e08d5c66fcd9bd34120e2dbbd) |
+| 12-12 03:42 | 1 | TSLA | Deal | Tesla Merger Deal Made No Sense for SpaceX: Chanos | [link](https://finnhub.io/api/news?id=50a05c565639e02761fa8ea76db4b74d60bd11e930118d3a432ba2e4f862cd6e) |
+| 12-12 03:42 | 2 | TSLA | Analyst | Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade | [link](https://finnhub.io/api/news?id=1928cc2f35ac4c0d9fad9a39fd08464b29de6092fea145196bff10fd2c3d21bd) |
+| 12-12 03:42 | 1 | TSLA | Deal | Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still at Risk. | [link](https://finnhub.io/api/news?id=969d3a33cda93ac6c5f530bf05c07b27fb933113e27db060bb6e66b5a3760b56) |
+| 12-12 03:42 | 1 | LLY | FDA/trial | Eli Lilly and Company Wins FDA Approval for Foundayo Pill to Treat Type 2 Diabetes | [link](https://finnhub.io/api/news?id=d69f03e262601e1c20be1abf764c4bb647e4b1b5f2c6724c50c292441a0db3c9) |
+| 12-12 03:42 | 1 | LLY | FDA/trial | FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes | [link](https://finnhub.io/api/news?id=87a657a8ef549864e0b9a52fb478072235ad999f04593c232c3e43bf8642df1c) |
+| 12-12 03:42 | 1 | JPM | Financing/distress | From Betting Apps to Bankruptcy Court, JPMorgan Finds the True Cost of Gambling | [link](https://finnhub.io/api/news?id=5bfd11e786b649a3401528f758e3100796f3a35412644b056626986473745dff) |
+| 12-12 03:42 | 1 | CVX | Deal | Chevron (CVX) Takes A Stake In Iraq’s West Qurna 2 Oilfield | [link](https://finnhub.io/api/news?id=972fba5f3cc29b2c40c46d9683f0f749b4d2a26fc847d38e23b076a2825499c3) |
+| 12-12 03:42 | 2 | WFC | Analyst | Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade | [link](https://finnhub.io/api/news?id=1928cc2f35ac4c0d9fad9a39fd08464b29de6092fea145196bff10fd2c3d21bd) |
+| 12-12 03:42 | 2 | WFC | Restructuring | WFC Stock Alert: How to Play WFC as Wells Fargo Plans Layoffs After December 25 | [link](https://finnhub.io/api/news?id=8431af89e5b90238e5a3c4e28b5e259de7a97ac1e5a6796e952b689ad263775f) |
+| 12-12 03:42 | 2 | UBER | Deal | Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform | [link](https://finnhub.io/api/news?id=49c57cdd3630c900259fb496a41881e449de113b8b0b4873ff237ad0d11f1394) |
+| 12-12 03:42 | 2 | UBER | Analyst | Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade | [link](https://finnhub.io/api/news?id=1928cc2f35ac4c0d9fad9a39fd08464b29de6092fea145196bff10fd2c3d21bd) |
+| 12-12 03:42 | 2 | UBER | Analyst | Uber Faces Downgrade as Robotaxi Competition Grows | [link](https://finnhub.io/api/news?id=30e0425721e25104443c289fd4c208a19c6360ba8171e7cb0327b7a336aa3909) |
+| 12-12 03:42 | 1 | UNP | Deal | Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests | [link](https://finnhub.io/api/news?id=e1c7b67a4d149e0dbcc94640bf6b2b5e0520a14c676bff1dd1c49793e5bb7028) |
+| 12-12 03:42 | 2 | MU | Analyst | Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix | [link](https://finnhub.io/api/news?id=614ddb25a2f5612c1e0b14d01b8b8ba5d5ef8b58be664e821cb990e7bd30679b) |
+| 12-12 03:42 | 2 | MU | Buyback/dividend | Micron Stocks Fall 3.97% Despite a $35.16 Billion Buyback Now in Force | [link](https://finnhub.io/api/news?id=73e6d9357c62a374f5dfbcd56c8aff064ea720916d1a4fb8df4b28640742c42a) |
+| 12-12 03:42 | 2 | MU | Buyback/dividend | Micron Stock Jumps Again. A $35 Billion Buyback Is Back in Play | [link](https://finnhub.io/api/news?id=b122a0799e0fd2abdedde9f16e16bac92bf17f4d0d90719228779a1e3aa904d2) |
+| 12-12 03:42 | 1 | BMY | Deal | Bristol Myers to Acquire Halia, Strengthen Hematology Pipeline | [link](https://finnhub.io/api/news?id=28f9a75039da64c268ed00a01e35094a8a73a6dec7427f27f865e0099ecf1754) |
+| 12-12 03:42 | 2 | RBLX | Analyst | Roblox Rises 3% as Piper Sandler and JPMorgan Upgrade on 2027 Bookings Rebound | [link](https://finnhub.io/api/news?id=b8b4cdccbc8584780b901dfdb54ead077f1ad372dbc7242c52aef95defed37e7) |
+| 12-12 03:42 | 2 | LCID | Deal | Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform | [link](https://finnhub.io/api/news?id=49c57cdd3630c900259fb496a41881e449de113b8b0b4873ff237ad0d11f1394) |
 | 12-11 11:58 | 1 | META | Up 5.4% (regular) | META +5.4% at 684.09 vs 649.34 close (regular, 11:55 ET) |  |
 | 12-11 11:58 | 1 | AVGO | Up 6.6% (regular) | AVGO +6.6% at 343.95 vs 322.66 close (regular, 11:55 ET) |  |
 | 12-11 11:58 | 1 | BKNG | Up 4.4% (regular) | BKNG +4.4% at 158.26 vs 151.58 close (regular, 11:55 ET) |  |
@@ -133,34 +156,21 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-09 14:37 | 1 | BFLY | Down 4.9% (regular) | BFLY -4.9% at 5.81 vs 6.11 close (regular, 14:35 ET) |  |
 | 12-09 13:25 | 1 | DECK | Up 4.2% (regular) | DECK +4.2% at 78.90 vs 75.75 close (regular, 13:25 ET) |  |
 | 12-09 13:25 | 1 | SMCI | Legal/regulatory | Super Micro stock rebounds after company addresses DOJ scrutiny | [link](https://finnhub.io/api/news?id=67142573120919ab88cd6dd23ceb365faf51a1952fee67b9f8da9b863c458bb8) |
-| 12-09 12:04 | 1 | COIN | Up 9.3% (regular) | COIN +9.3% at 107.83 vs 98.67 close (regular, 12:05 ET) |  |
-| 12-09 12:04 | 2 | NVDA | Buyback/dividend | Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch | [link](https://finnhub.io/api/news?id=2b924e938988d7ee87d91aeacf1596398d360e2ee9ecda1c5ad8e208d75d10b3) |
-| 12-09 12:04 | 2 | AVGO | Buyback/dividend | Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch | [link](https://finnhub.io/api/news?id=2b924e938988d7ee87d91aeacf1596398d360e2ee9ecda1c5ad8e208d75d10b3) |
-| 12-09 12:04 | 1 | TSLA | Deal | No Merger, No Problem: SpaceX Will Work With Tesla Even At 'Arm's Length,' CFO Says | [link](https://finnhub.io/api/news?id=d29dd546755feea169ed67f163b414e7e489dd92e7de8d7c1ea264228998adf3) |
-| 12-09 12:04 | 2 | NFLX | Restructuring, Contract/customer | Netflix (NFLX) Loses Deal, Replaces Chair And Cuts 1,000 Jobs | [link](https://finnhub.io/api/news?id=1b8630d2d798ed863f15e619ac8c8f4703e604ae684b09ce5e94c434be6c42f3) |
-| 12-09 12:04 | 1 | MRK | Deal | Merck Completes Acquisition of Rapid Micro Biosystems, Advancing Automation in Pharmaceutical Quality Control | [link](https://finnhub.io/api/news?id=abed559acd5fac8487aec29345b57f13081ea5db273d729fdca2f469c1fa691c) |
-| 12-09 12:04 | 2 | WFC | Buyback/dividend | Wells Fargo Expects Loan Growth to Cool as It Trims Buybacks Amid Rate Volatility | [link](https://finnhub.io/api/news?id=799d6a868e72a34453e34223b4956c28ad65cc346cebb87f1adcd6b998fde99a) |
-| 12-09 12:04 | 2 | MU | Buyback/dividend | Broadcom earnings, Micron's stock buyback, the Fed, & Nvidia: Key stories to watch | [link](https://finnhub.io/api/news?id=2b924e938988d7ee87d91aeacf1596398d360e2ee9ecda1c5ad8e208d75d10b3) |
-| 12-09 12:04 | 2 | RKLB | Contract/customer | Rocket Lab (RKLB) Wins NASA Spacecraft Contract For All Electric Photon Debut | [link](https://finnhub.io/api/news?id=884874fdcd162323515474fd815830acd230f2ecf720939a716fc796e662c291) |
-| 12-09 12:04 | 1 | SMCI | Legal/regulatory | Super Micro Soars 5% as It Pins DOJ Chip-Smuggling Case on “Three Rogue Individuals” | [link](https://finnhub.io/api/news?id=1d491f4271fc64bfd02091e9c3a946c4f474a8131aa9fd295343d0509eff752f) |
-| 12-09 12:04 | 2 | ADP | Analyst | JPMorgan cuts FIS to Underweight, upgrades ADP to Neutral | [link](https://finnhub.io/api/news?id=77a8e524ca62c72cf1cb376a71806d108b7fdacc4727c76e766cdb4b0d771d97) |
-| 12-09 10:14 | 1 | ADBE | Down 4.4% (regular) | ADBE -4.4% at 210.77 vs 220.58 close (regular, 10:10 ET) |  |
-| 12-09 10:14 | 1 | MU | Up 9.5% (regular) | MU +9.5% at 728.49 vs 665.15 close (regular, 10:10 ET) |  |
-| 12-09 10:14 | 1 | HOOD | Up 5.4% (regular) | HOOD +5.4% at 73.10 vs 69.38 close (regular, 10:10 ET) |  |
-| 12-09 10:14 | 1 | COIN | Up 12.7% (regular) | COIN +12.7% at 111.23 vs 98.67 close (regular, 10:10 ET) |  |
-| 12-09 10:14 | 1 | IONQ | Up 5.6% (regular) | IONQ +5.6% at 32.80 vs 31.05 close (regular, 10:10 ET) |  |
-| 12-09 10:14 | 1 | SMCI | Up 4.6% (regular) | SMCI +4.6% at 23.38 vs 22.34 close (regular, 10:10 ET) |  |
-| 12-09 10:14 | 1 | LCID | Up 8.6% (regular) | LCID +8.6% at 2.52 vs 2.32 close (regular, 10:10 ET) |  |
-| 12-09 10:14 | 1 | OKLO | Up 6.4% (regular) | OKLO +6.4% at 20.31 vs 19.08 close (regular, 10:10 ET) |  |
-| 12-09 10:14 | 2 | MU | Buyback/dividend | Jim Cramer’s Club Bought Micron a Day Before Its $35 Billion Buyback Could Start | [link](https://finnhub.io/api/news?id=3374df562c212c1bd6e65d75d4d3691aee87e815b7eae9085e805bba4079848f) |
-| 12-09 10:14 | 2 | SMCI | Legal/regulatory | The DOJ Widens Nvidia Case By Charging Ex Super Micro Employees | [link](https://finnhub.io/api/news?id=5ec113a759cba717474e7cb055517c98a743f075f901666da64f244d7ad5703c) |
-| 12-09 08:08 | 1 | LULU | Down 4.8% (premarket) | LULU -4.8% at 91.50 vs 96.12 close (premarket, 08:05 ET) |  |
-| 12-09 08:08 | 1 | COIN | Up 4.8% (premarket) | COIN +4.8% at 103.41 vs 98.67 close (premarket, 08:05 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-12 03:42 | 2 | CTRE | 8-K: 5.02 Executive/director change | 8-K - CareTrust REIT, Inc. (0001590717) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1590717/000114036126047847/0001140361-26-047847-index.htm) |
+| 12-12 03:42 | 2 | JCI | 8-K: 5.02 Executive/director change | 8-K - Johnson Controls International plc (0000833444) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/833444/000083344426000141/0000833444-26-000141-index.htm) |
+| 12-12 03:42 | 2 | PNW | 8-K: 5.02 Executive/director change | 8-K - PINNACLE WEST CAPITAL CORP (0000764622) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764622/000076462226000056/0000764622-26-000056-index.htm) |
+| 12-12 03:42 | 2 | NDAQ | 8-K: 5.02 Executive/director change | 8-K/A - NASDAQ, INC. (0001120193) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1120193/000119312526494468/0001193125-26-494468-index.htm) |
+| 12-12 03:42 | 2 | FNB | 8-K: 5.02 Executive/director change | 8-K - FNB CORP/PA/ (0000037808) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/37808/000003780826000032/0000037808-26-000032-index.htm) |
+| 12-12 03:42 | 2 | HSY | 8-K: 5.02 Executive/director change | 8-K - HERSHEY CO (0000047111) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/47111/000162828026078627/0001628280-26-078627-index.htm) |
+| 12-12 03:42 | 2 | SANM | 8-K: 5.02 Executive/director change | 8-K - SANMINA CORP (0000897723) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/897723/000110465926136550/0001104659-26-136550-index.htm) |
+| 12-12 03:42 | 2 | BBY | 8-K: 5.02 Executive/director change | 8-K - BEST BUY CO INC (0000764478) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764478/000076447826000052/0000764478-26-000052-index.htm) |
+| 12-12 03:42 | 2 | SWKS | 8-K: 5.02 Executive/director change | 8-K - SKYWORKS SOLUTIONS, INC. (0000004127) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/4127/000000412726000061/0000004127-26-000061-index.htm) |
+| 12-12 03:42 | 2 | WM | 8-K: 5.02 Executive/director change | 8-K/A - WASTE MANAGEMENT INC (0000823768) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/823768/000110465926136545/0001104659-26-136545-index.htm) |
 | 12-11 11:58 | 2 | LUV | Up 9.2% (regular) | LUV +9.2% at 44.71 vs 40.94 close (regular, 11:55 ET) |  |
 | 12-11 11:58 | 2 | UAL | Up 10.9% (regular) | UAL +10.9% at 113.32 vs 102.15 close (regular, 11:55 ET) |  |
 | 12-11 11:58 | 2 | AAL | Up 9.8% (regular) | AAL +9.8% at 12.98 vs 11.82 close (regular, 11:55 ET) |  |
@@ -249,23 +259,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-09 08:08 | 2 | CHWY | 8-K: 2.02 Earnings results | 8-K - Chewy, Inc. (0001766502) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1766502/000162828026078019/0001628280-26-078019-index.htm) |
 | 12-09 04:32 | 2 | SNPS | Up 8.3% (premarket) | SNPS +8.3% at 454.67 vs 419.81 close (premarket, 04:30 ET) |  |
 | 12-09 04:32 | 2 | AVAV | Up 15.9% (premarket) | AVAV +15.9% at 121.30 vs 104.64 close (premarket, 04:25 ET) |  |
-| 12-08 17:00 | 2 | AVAV | Up 15.1% (after-hours) | AVAV +15.1% at 120.42 vs 104.64 close (after-hours, 17:00 ET) |  |
-| 12-08 17:00 | 2 | GME | 8-K: 2.02 Earnings results | 8-K - GameStop Corp. (0001326380) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1326380/000132638026000074/0001326380-26-000074-index.htm) |
-| 12-08 17:00 | 2 | CASY | 8-K: 2.02 Earnings results | 8-K - CASEYS GENERAL STORES INC (0000726958) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/726958/000072695826000093/0000726958-26-000093-index.htm) |
-| 12-08 17:00 | 2 | HII | 8-K: 5.02 Executive/director change | 8-K - HUNTINGTON INGALLS INDUSTRIES, INC. (0001501585) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1501585/000150158526000063/0001501585-26-000063-index.htm) |
-| 12-08 17:00 | 2 | SNPS | 8-K: 2.02 Earnings results | 8-K - SYNOPSYS INC (0000883241) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/0001193125-26-491035-index.htm) |
-| 12-08 17:00 | 2 | BR | 8-K: 2.02 Earnings results | 8-K - BROADRIDGE FINANCIAL SOLUTIONS, INC. (0001383312) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1383312/000114036126047409/0001140361-26-047409-index.htm) |
-| 12-08 17:00 | 2 | TXT | 8-K: 5.02 Executive/director change | 8-K - TEXTRON INC (0000217346) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/217346/000110465926135585/0001104659-26-135585-index.htm) |
-| 12-08 17:00 | 2 | AVAV | 8-K: 2.02 Earnings results | 8-K - AeroVironment Inc (0001368622) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1368622/000110465926135575/0001104659-26-135575-index.htm) |
-| 12-08 17:00 | 2 | AEP | 8-K: 5.02 Executive/director change | 8-K - AMERICAN ELECTRIC POWER CO INC (0000004904) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/4904/000000490426000074/0000004904-26-000074-index.htm) |
-| 12-08 15:58 | 2 | CMCSA | Up 8.6% (regular) | CMCSA +8.6% at 27.33 vs 25.16 close (regular, 15:55 ET) |  |
-| 12-08 14:52 | 2 | CYTK | Down 12.5% (regular) | CYTK -12.5% at 52.68 vs 60.23 close (regular, 14:50 ET) |  |
-| 12-08 13:39 | 2 | OKTA | Up 8.4% (regular) | OKTA +8.4% at 226.21 vs 208.74 close (regular, 13:40 ET) |  |
-| 12-08 13:39 | 2 | OC | Up 9.0% (regular) | OC +9.0% at 130.60 vs 119.81 close (regular, 13:40 ET) |  |
-| 12-08 12:29 | 2 | CHTR | Up 13.3% (regular) | CHTR +13.3% at 181.23 vs 160.02 close (regular, 12:25 ET) |  |
-| 12-08 12:29 | 2 | FTNT | Up 9.2% (regular) | FTNT +9.2% at 183.88 vs 168.39 close (regular, 12:25 ET) |  |
-| 12-08 12:29 | 2 | QLYS | Up 8.5% (regular) | QLYS +8.5% at 251.93 vs 232.26 close (regular, 12:30 ET) |  |
-| 12-08 12:29 | 2 | THO | Down 10.6% (regular) | THO -10.6% at 65.57 vs 73.34 close (regular, 12:30 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
