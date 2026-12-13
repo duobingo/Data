@@ -1,4 +1,4 @@
-# Short-term scan — 2026-12-11 16:56 ET
+# Short-term scan — 2026-12-13 17:41 ET
 Universe: S&P 500 + S&P 400 (903 names, 906 priced). Filters: price ≥ $10, avg daily dollar volume ≥ $20M, no semiconductors, no names from the tracked list. These are candidates; check news, catalysts and the trading rules before proposing a trade.
 
 ## Market regime
@@ -36,7 +36,7 @@ Sorted by a value-and-quality score. 'Turning' = RSI rising from below 35 or pri
 | WDC | Western Digital · Information Technology | 303.89 | -62.0 | 47.6 | ✓ | 9.88 | 23.09 | 43.02 | 33.14 | 113.77 | 0.08 |  | 46.7 |
 | RDDT | Reddit · Communication Services | 94.78 | -64.0 | 40.6 | ✓ | 18.75 | 15.52 | 62.18 | 29.40 | 30.57 | 0 |  | 46.4 |
 | IESC | IES Holdings · Industrials | 175.86 | -56.9 | 41.7 | ✓ | 13.60 | 36.24 | 66.70 | 13.53 | 45.94 | 0.00 |  | 44.9 |
-| PBF | PBF Energy · Energy | 56.3 | -39.1 | 33.6 |  | 2.70 | 2.06 | 31.51 | 9.70 | 43.05 | 0.27 |  | 43.5 |
+| PBF | PBF Energy · Energy | 56.3 | -39.1 | 33.6 |  | 2.52 | 1.92 | 31.51 | 9.70 | 43.05 | 0.27 |  | 43.6 |
 | CDE | Coeur Mining · Materials | 12.67 | -54.4 | 44.3 | ✓ | 18.98 | 10.89 | 111.69 | 29.60 | 8.02 | 0.07 |  | 39.7 |
 | SFM | Sprouts Farmers Market · Consumer Staples | 49.04 | -48.3 | 39.2 | ✓ | 9.61 | 14.14 | 5.25 | 7.30 | 33.82 | 0.09 |  | 39.6 |
 | HL | Hecla Mining · Materials | 12.14 | -64.5 | 42.4 | ✓ | 22.14 | 14.70 | 29.70 | 46.91 | 14.36 | 0.00 |  | 38.6 |
@@ -57,13 +57,13 @@ How to use: for each loser, find the reason. If it's fear, a sector selloff or a
 **Losers**
 | Ticker | Company | Day % | Gap % | Vol × | 1m % | From 52w high % | RSI | vs 200-day % | Flags |
 |---|---|---|---|---|---|---|---|---|---|
-| RH | RH · Consumer Discretionary | -22.61 | -7.28 | 8.24 | -52.57 | -73.10 | 18.0 | -53.85 |  |
-| GME | GameStop · Consumer Discretionary | -17.56 | -14.11 | 4.32 | -18.59 | -26.50 | 23.5 | -9.41 |  |
-| BHF | Brighthouse Financial · Financials | -15.9 | -2.85 | 5.66 | -40.80 | -59.80 | 21.9 | -51.92 |  |
+| RH | RH · Consumer Discretionary | -22.61 | -7.28 | 8.28 | -52.57 | -73.10 | 18.0 | -53.85 |  |
+| GME | GameStop · Consumer Discretionary | -17.56 | -14.11 | 4.35 | -18.59 | -26.50 | 23.5 | -9.41 |  |
+| BHF | Brighthouse Financial · Financials | -15.9 | -2.85 | 5.67 | -40.80 | -59.80 | 21.9 | -51.92 |  |
 | MTDR | Matador Resources · Energy | -9.69 | -5.43 | 1.58 | -18.18 | -36.30 | 26.3 | -22.46 |  |
 | MUR | Murphy Oil · Energy | -9.53 | -5.74 | 1.42 | -23.63 | -39.10 | 23.5 | -26.08 |  |
-| DELL | Dell Technologies · Information Technology | -8.85 | -8.41 | 1.75 | -19.50 | -49.50 | 39.7 | -17.17 |  |
-| PFG | Principal Financial Group · Financials | -8.63 | -3.14 | 4.44 | -21.84 | -26.00 | 21.0 | -15.39 |  |
+| DELL | Dell Technologies · Information Technology | -8.85 | -8.41 | 1.76 | -19.50 | -49.50 | 39.7 | -17.17 |  |
+| PFG | Principal Financial Group · Financials | -8.63 | -3.14 | 4.47 | -21.84 | -26.00 | 21.0 | -15.39 |  |
 | PR | Permian Resources · Energy | -8.35 | -4.41 | 3.11 | -13.44 | -25.90 | 28.7 | -8.91 |  |
 | APA | APA Corporation · Energy | -8.26 | -5.94 | 1.82 | -14.46 | -24.50 | 30.5 | -1.06 |  |
 | HAL | Halliburton · Energy | -7.97 | -3.97 | 2.02 | -15.52 | -36.20 | 27.0 | -21.68 |  |
@@ -73,14 +73,14 @@ How to use: for each loser, find the reason. If it's fear, a sector selloff or a
 |---|---|---|---|---|---|---|---|---|---|
 | ALK | Alaska Air Group · Industrials | 11.49 | 5.56 | 1.36 | -4.73 | -35.50 | 56.2 | -6.28 |  |
 | UAL | United Airlines Holdings · Industrials | 10.81 | 5.01 | 1.8 | -4.38 | -18.40 | 56.7 | 5.00 |  |
-| AAL | American Airlines Group · Industrials | 9.31 | 5.33 | 1.45 | -8.37 | -31.20 | 53.8 | -3.08 |  |
+| AAL | American Airlines Group · Industrials | 9.31 | 5.33 | 1.46 | -8.37 | -31.20 | 53.8 | -3.08 |  |
 | LSCC | Lattice Semiconductor · Information Technology | 8.98 | 1.28 | 2.05 | 21.39 | -5.10 | 67.1 | 24.48 | Semi |
-| AVGO | Broadcom · Information Technology | 8.72 | 2.32 | 2.08 | 1.62 | -29.10 | 57.4 | -4.43 | Tracked, Semi |
-| SITM | SiTime · Information Technology | 8.68 | 1.8 | 1.3 | -6.23 | -50.90 | 50.9 | -19.79 | Semi |
-| CORT | Corcept Therapeutics · Health Care | 7.97 | 10.88 | 1.95 | 0.03 | -41.00 | 49.4 | -6.13 |  |
-| COHR | Coherent Corp. · Information Technology | 6.96 | -0.97 | 0.91 | 9.09 | -41.90 | 56.1 | -13.75 |  |
-| LUV | Southwest Airlines · Industrials | 6.84 | 4.76 | 1.45 | -5.90 | -20.60 | 46.6 | 1.79 |  |
-| TER | Teradyne · Information Technology | 6.78 | 1.71 | 1.16 | -15.05 | -53.70 | 44.3 | -34.20 | Semi |
+| AVGO | Broadcom · Information Technology | 8.72 | 2.28 | 2.17 | 1.62 | -29.10 | 57.4 | -4.43 | Tracked, Semi |
+| SITM | SiTime · Information Technology | 8.68 | -0.63 | 1.3 | -6.23 | -50.90 | 50.9 | -19.79 | Semi |
+| CORT | Corcept Therapeutics · Health Care | 7.97 | 10.88 | 1.96 | 0.03 | -41.00 | 49.4 | -6.13 |  |
+| COHR | Coherent Corp. · Information Technology | 6.96 | -0.97 | 0.92 | 9.09 | -41.90 | 56.1 | -13.75 |  |
+| LUV | Southwest Airlines · Industrials | 6.84 | 4.76 | 1.5 | -5.90 | -20.60 | 46.6 | 1.79 |  |
+| TER | Teradyne · Information Technology | 6.78 | 1.71 | 1.17 | -15.05 | -53.70 | 44.3 | -34.20 | Semi |
 
 ## Data quality
 - insider: index 2026-12-07: 403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/daily-index/2026/QTR4/form.20261207.idx

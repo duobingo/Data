@@ -1,4 +1,4 @@
-Generated 2026-12-11 16:56 ET
+Generated 2026-12-13 17:41 ET
 
 # Swing scan (setup G) — range trades, backtested
 
@@ -21,7 +21,7 @@ Position: shares = min($2,000 ÷ (entry − stop), $15,000 ÷ entry). $ per trad
 | OKLO | OKLO | ✗ | 8 | 50 | 4.96 | 19.7 | -9.78 | -14.76 | 2.01 | 7.2 | 1.54 (4) | $744 ($372) | 18.13 | 17.24 | 20.79 |  |
 
 ## Today's swing signals (passing names that closed below the lower band)
-- **GL** close 147.35 · entry: limit near 147.35 at the open · stop 139.86 (-5.1%) · target 20-day avg 154.43 (+4.8%) · 101 shares ≈ $14.9K · exit by 10 trading days · backtest: 8 trades, 75% wins, avg 1.62%, PF 5.2
+- **GL** close 147.35 · entry: limit near 147.35 at the open · stop 139.42 (-5.4%) · target 20-day avg 154.43 (+4.8%) · 101 shares ≈ $14.9K · exit by 10 trading days · backtest: 8 trades, 75% wins, avg 1.62%, PF 5.2
 - **MDLZ** close 64.59 · entry: limit near 64.59 at the open · stop 62.03 (-4.0%) · target 20-day avg 66.62 (+3.1%) · 232 shares ≈ $15.0K · exit by 10 trading days · backtest: 8 trades, 62% wins, avg 0.94%, PF 1.91
 
 ## Passing swing names (top 20 by total backtest edge)
