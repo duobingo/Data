@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-12 19:37 ET
+# Alerts — watcher run 2026-12-13 08:55 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,13 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-13 08:55 | 1 | TSLA | Deal | The Tesla-SpaceX Merger Is Off. Here's My Tesla Stock Prediction for 2027. | [link](https://finnhub.io/api/news?id=ab74fc8248cf05f4ed06d06316329281d8e87c005af8e53a35a202efa0641378) |
+| 12-13 08:55 | 2 | TSLA | Analyst | 5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled | [link](https://finnhub.io/api/news?id=8c2b898a0e4012e7bcac1fba2f51010c11a4df15c1d8b5a30c6298c641ed6a22) |
+| 12-13 08:55 | 1 | TSLA | Deal | Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter? | [link](https://finnhub.io/api/news?id=c23963ef4286bcf7cfcfbdffef40f01e835a18c40328b70a8b31b392d76f7ab3) |
+| 12-13 08:55 | 2 | ABT | Buyback/dividend | Is Abbott Laboratories (ABT) Undervalued After Its Latest Dividend Increase? | [link](https://finnhub.io/api/news?id=6a8a4a6dcccc69c478888736d153da9a8f401e746b147d5489bec55b18c8a4ef) |
+| 12-13 08:55 | 2 | MU | Analyst | 5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled | [link](https://finnhub.io/api/news?id=8c2b898a0e4012e7bcac1fba2f51010c11a4df15c1d8b5a30c6298c641ed6a22) |
+| 12-13 08:55 | 1 | MDT | Deal | Medtronic Pulled Off the Largest Spin-Off in Medtech History. Here's What Comes Next | [link](https://finnhub.io/api/news?id=4eb6e0ae60b50395d44371810a013fe999b6ca3931af7160325c2ccedf5871a1) |
+| 12-13 08:55 | 2 | COIN | Legal/regulatory | Coinbase Global (COIN) Gets Washington Ruling That Erases $4 Million Staking Fine | [link](https://finnhub.io/api/news?id=1fc54c65af8a3d831c052fdb3cf33e8a43c90cd78ee63466e781cf3bce246f72) |
 | 12-12 19:37 | 2 | NVDA | Analyst | “Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade | [link](https://finnhub.io/api/news?id=407c2a5af64cf78fd51028216fd2587624e0e075a6c3c6c159439f30b13b051f) |
 | 12-12 19:37 | 1 | TSLA | Deal | Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True. | [link](https://finnhub.io/api/news?id=315027f106cdd856db1a4e63eb50a288216a0e22850c68316b7a86eeaf2260c4) |
 | 12-12 19:37 | 1 | TSLA | Deal | Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? | [link](https://finnhub.io/api/news?id=eca3721f88cddabe9c6b0991e9a52ea5d64bb86d30a6a3619cd46460fcd032db) |
@@ -145,13 +152,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-10 09:44 | 2 | MS | Analyst | Morgan Stanley downgrades Michelin as FY27 expectations look too high; shares dip | [link](https://finnhub.io/api/news?id=971bb19dc91f04ce63ef48589308418db446c77dbbaf0f947a3de6002dcff1aa) |
 | 12-10 09:44 | 2 | T | Leadership | Shots Fired: Verizon’s CEO Calls Rival Offers “Ridiculous Ways to Compete.” A Price War Hurts AT&T Too | [link](https://finnhub.io/api/news?id=d8148d49f1a654be76dcfdee7f6fd59e93b501388fee51e595f17e2293e53412) |
 | 12-10 09:44 | 1 | PANW | 8-K: 5.02 Executive/director change | 8-K - Palo Alto Networks Inc (0001327567) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1327567/000119312526492721/0001193125-26-492721-index.htm) |
-| 12-10 07:40 | 1 | NVDA | Legal/regulatory | Nvidia chip prices surge in China black market amid U.S. export curbs - Bloomberg | [link](https://finnhub.io/api/news?id=09529c128d91982a7828c766ed94da627c9569bcf83e54621bfdc17a7f6b2d00) |
-| 12-10 07:40 | 1 | AVGO | Guidance | Broadcom stock jumps as AI chip boom doubles sales and lifts guidance | [link](https://finnhub.io/api/news?id=6ec8774da266676c9257c203aab20fbd65b6337a484212203ed7a3ecaad99a4f) |
-| 12-10 07:40 | 1 | BMY | Deal | Bristol Myers Squibb to Acquire Halia Therapeutics | [link](https://finnhub.io/api/news?id=f44251557f7d00cc3af7ca2e80881ef61e872f7e56bd4a32a52b2fa068c773d5) |
-| 12-10 06:05 | 1 | ADBE | Down 6.1% (premarket) | ADBE -6.1% at 195.50 vs 208.10 close (premarket, 06:00 ET) |  |
-| 12-10 04:16 | 1 | ADBE | Down 5.1% (premarket) | ADBE -5.1% at 197.49 vs 208.10 close (premarket, 04:10 ET) |  |
-| 12-10 04:16 | 1 | COIN | Down 4.3% (premarket) | COIN -4.3% at 102.77 vs 107.39 close (premarket, 04:13 ET) |  |
-| 12-10 01:51 | 2 | TSLA | Contract/customer | Deutsche Bank sees a SpaceX stock win in the dead Tesla deal | [link](https://finnhub.io/api/news?id=fa9ef4883a61c49ea17744b0357bdb088208e44b579bb0a0cb5aed6b0e8535ef) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -232,7 +232,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-10 09:44 | 2 | ORA | 8-K: 1.01 Material agreement | 8-K - ORMAT TECHNOLOGIES, INC. (0001296445) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1296445/000121390026128164/0001213900-26-128164-index.htm) |
 | 12-10 09:44 | 2 | CRH | 8-K: 5.02 Executive/director change | 8-K - CRH PUBLIC LTD CO (0000849395) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/849395/000119312526492693/0001193125-26-492693-index.htm) |
 | 12-10 09:44 | 2 | BWXT | 8-K: 5.02 Executive/director change | 8-K - BWX Technologies, Inc. (0001486957) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1486957/000110465926136103/0001104659-26-136103-index.htm) |
-| 12-10 07:40 | 2 | CIEN | 8-K: 2.02 Earnings results | 8-K - CIENA CORP (0000936395) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/936395/000162828026078279/0001628280-26-078279-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
