@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-14 17:22 ET
+# Alerts — watcher run 2026-12-15 11:09 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,31 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-15 11:09 | 1 | ORCL | Up 9.6% (regular) | ORCL +9.6% at 108.05 vs 98.60 close (regular, 11:05 ET) |  |
+| 12-15 11:09 | 1 | PFE | Down 4.3% (regular) | PFE -4.3% at 26.76 vs 27.96 close (regular, 11:05 ET) |  |
+| 12-15 11:09 | 1 | MU | Up 4.4% (regular) | MU +4.4% at 772.27 vs 739.65 close (regular, 11:05 ET) |  |
+| 12-15 11:09 | 1 | COIN | Down 4.0% (regular) | COIN -4.0% at 90.88 vs 94.69 close (regular, 11:05 ET) |  |
+| 12-15 11:09 | 1 | RKLB | Up 6.0% (regular) | RKLB +6.0% at 60.32 vs 56.92 close (regular, 11:05 ET) |  |
+| 12-15 11:09 | 1 | IONQ | Up 6.0% (regular) | IONQ +6.0% at 30.11 vs 28.40 close (regular, 11:05 ET) |  |
+| 12-15 11:09 | 1 | ARM | Up 6.6% (regular) | ARM +6.6% at 161.91 vs 151.90 close (regular, 11:05 ET) |  |
+| 12-15 11:09 | 2 | AAPL | Analyst | Apple: Rented AI, Hidden Costs, And A Premium Valuation (Rating Downgrade) | [link](https://finnhub.io/api/news?id=eaf3524eaa687b76746a691f643458328e180fc98e5eef03baedae1ad5a88d45) |
+| 12-15 11:09 | 2 | META | Legal/regulatory | Meta Hit With €275M French Antitrust Fine Over Ad Verification Rules — Watchdog Finds Discriminatory Treatment Of Adloox | [link](https://finnhub.io/api/news?id=78b24f64d39dcc4f7edc30e4e9353da277bb3e7d32151ef22ec60238c40f2751) |
+| 12-15 11:09 | 2 | META | Legal/regulatory | France Competition Authority Fines Meta €275M For Abusive Practices Against Independent Ad Verifiers | [link](https://finnhub.io/api/news?id=219c4c95c96d6bcb5cc928705902591800d4a19b5c5cabc42e557166b6b3be0b) |
+| 12-15 11:09 | 1 | TSLA | Deal | Jim Cramer Says SpaceX Shareholders Dodged a Bullet With Tesla Merger Collapse: ‘You Already Got Elon Musk’ | [link](https://finnhub.io/api/news?id=376fc17ba157b821a3381c37d7d30cea0a9e6a30daf2d71891b14fd00aaf3f76) |
+| 12-15 11:09 | 2 | LLY | Buyback/dividend | Eli Lilly Just Announced a $30 Billion Buyback and a Dividend Increase. Don’t Rush to Buy LLY Stock, Though. | [link](https://finnhub.io/api/news?id=41399e72699d2542960cc61dc800a00ca7311b2474c9ff7ab0f1ba8d5e2c396b) |
+| 12-15 11:09 | 1 | UNH | Legal/regulatory | 'UnitedHealth Defeats DOJ’s $2.1 Billion Medicare Fraud Case' - Bloomberg | [link](https://finnhub.io/api/news?id=492f531ccf1d7bfb0b966cc599cbdae258843e3f76ac60215368eb6d028924f7) |
+| 12-15 11:09 | 2 | COST | Legal/regulatory | The Gold Eagle He Bought At Costco In March Is Worth About 30% Less Than He Paid For It. He Can Sell It Today To Harvest The Tax Loss And Buy It Back Tomorrow With No Penalty | [link](https://finnhub.io/api/news?id=ddcfcd78fae4e8df1aedf20edb1bc7141fe286de6a7a35ba4584b8852bbb9891) |
+| 12-15 11:09 | 2 | WMT | Legal/regulatory | Walmart (WMT) Hit With $535 Million India Penalty Threat And $3 Billion Suit | [link](https://finnhub.io/api/news?id=59b4da8d56d8fca86a9e338330bcf5ee1dc74a35e6beaa51c3b7aa9bcb7ac064) |
+| 12-15 11:09 | 1 | ABBV | Deal | VKTX Stock Rallies 28% In Four Sessions As Buyout Speculation Builds – Here’s Why AbbVie’s Flight Trail Has Viking Traders Watching | [link](https://finnhub.io/api/news?id=f9d873f3ac57006ddcfc8427ecb4d6f4b84612ca7eea9a87822df43a21ebc925) |
+| 12-15 11:09 | 1 | MRK | FDA/trial | Merck Announces Phase 3 ATLAS-UC Results Showing Tulisokibart Met Primary And All Ranked Secondary Endpoints In Ulcerative Colitis | [link](https://finnhub.io/api/news?id=30fdcc3eab99ab2f7ac701b5dd23929db48246ec77a1b06bd541ee13e2e5ad7e) |
+| 12-15 11:09 | 2 | VZ | Analyst | This Verizon Analyst Turns Bearish; Here Are Top 5 Downgrades For Tuesday | [link](https://finnhub.io/api/news?id=8a3b0cf14c3eb1db87edf67f18c39e09966bc18d29761507379cbe8526f1c765) |
+| 12-15 11:09 | 2 | VZ | Analyst | Wolfe Research Downgrades Verizon Communications to Underperform, Announces $46 Price Target | [link](https://finnhub.io/api/news?id=d841365432da7a187d486bf7baf5a0bafbfe6f5569f27c25f75bf92d372d42ea) |
+| 12-15 11:09 | 1 | NOW | Legal/regulatory | Class Action Lawsuit Could Be A Big Test For ServiceNow Stock (NOW) | [link](https://finnhub.io/api/news?id=12ed343da2aa9e783499c3f75979c2f6a2edb639f2d1c90a1c0b2fe4b62d5d08) |
+| 12-15 11:09 | 2 | RTX | Contract/customer | RTX-Backed COMLOG Wins €2.42B NATO Patriot Missile Contract — Here Are The Takeaways | [link](https://finnhub.io/api/news?id=9f07c5e6b98c0331670d500a9b69f56d16bea023e6ec014d349963c6b9fb5ea2) |
+| 12-15 11:09 | 2 | RTX | Contract/customer | RTX Joint Venture Wins $2.67B NATO Deal To Boost Europe’s Patriot Production | [link](https://finnhub.io/api/news?id=ec051fa6a734acf99527962980cb68eb5f9442e40d6a9acadec049cd53485992) |
+| 12-15 11:09 | 2 | ETN | Analyst | Wells Fargo Downgrades Eaton Corp to Equal-Weight, Lowers Price Target to $365 | [link](https://finnhub.io/api/news?id=40e63a1c549a79703a1ef1de691d920eadd71154a222f1abf108300483bdd808) |
+| 12-15 11:09 | 2 | NVO | Buyback/dividend | Novo Nordisk A/S – Share repurchase programme | [link](https://finnhub.io/api/news?id=25b0e0d7c66d889cd3d43beca20e1cba43a72acc0d4d611e4e3d036611bc391b) |
+| 12-15 11:09 | 2 | HIMS | Analyst | Is Hims & Hers Health (HIMS) Cheap On Weaker Guidance And A Barclays Downgrade? | [link](https://finnhub.io/api/news?id=351c8794eb46ef084d7bd9ddc566cad763eadb1cef4946e6fec94d13a4fdcfad) |
 | 12-14 17:22 | 2 | AAPL | Contract/customer | Apple Signs Deal With German Offshore Wind Power Firm Windkraft | [link](https://finnhub.io/api/news?id=998ea9d39124978e4154d1673b0013089d1e14de7a7c6e28b6d5ba824976bdcf) |
 | 12-14 17:22 | 1 | AAPL | Legal/regulatory | Can I still get money from Apple class action? How, when to claim | [link](https://finnhub.io/api/news?id=383e9c6af37351882f0408b146f4d7261264983fd996ae8ceafd5b7172dcec4c) |
 | 12-14 17:22 | 1 | TSLA | Deal | ‘Tesla Makes Great Cars,’ Says Elon Musk. The Stock Just Climbed 4%, but It’s Still Down 11% in a Week After the SpaceX Merger Talks Collapsed | [link](https://finnhub.io/api/news?id=76296ee70e5f6b040deb144c14888f550beb6f1ef07aa5a2b2b0bf236eaa2650) |
@@ -70,34 +95,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-12 19:37 | 2 | MU | Buyback/dividend | Micron Just Unleashed Up to $35 Billion in Share Buybacks. Is the Stock a Buy Before Its Dec. 17 Report? | [link](https://finnhub.io/api/news?id=a352bbb6f6d66a48324e827a0b9fca6d1457de8e1c7bf9df3d2eda02536d841d) |
 | 12-12 19:37 | 1 | APP | Financing/distress | AppLovin Soars 16% in a Week as Wall Street Shrugs Off a Short Seller’s “Scam Storefronts” Claim | [link](https://finnhub.io/api/news?id=037bdbe61ca35a515c98e174640dbeb1e125af0af065633584ab9766069b01a8) |
 | 12-12 19:37 | 1 | SPCX | Deal | Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week | [link](https://finnhub.io/api/news?id=d0837bfee335935d6fc3ae3077e0124eef8af9c8bd935b0e563940aee6b77443) |
-| 12-12 03:42 | 2 | MSFT | Analyst | Microsoft Is Under Attack From Alphabet And Anthropic (Rating Downgrade) | [link](https://finnhub.io/api/news?id=bedf864eccfa09fc693ef44af7ebb8a96afa10b1d737b9d979bd22e9d4daff02) |
-| 12-12 03:42 | 1 | TSLA | Deal | Elon Musk Broke His Silence on the Failed Tesla-SpaceX Merger With a 9-Word Joke. Shareholders of Both Stocks Shouldn't Laugh It Off. | [link](https://finnhub.io/api/news?id=6a4ca6fbaf601af3d7dabea6bf6ffc10fad89bd6d4138614c3215fcc2d288773) |
-| 12-12 03:42 | 1 | TSLA | Deal | Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform | [link](https://finnhub.io/api/news?id=49c57cdd3630c900259fb496a41881e449de113b8b0b4873ff237ad0d11f1394) |
-| 12-12 03:42 | 1 | TSLA | Deal | Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate | [link](https://finnhub.io/api/news?id=8f2e9a9cc2e09b174814f6952e9e2986d87a0f9e08d5c66fcd9bd34120e2dbbd) |
-| 12-12 03:42 | 1 | TSLA | Deal | Tesla Merger Deal Made No Sense for SpaceX: Chanos | [link](https://finnhub.io/api/news?id=50a05c565639e02761fa8ea76db4b74d60bd11e930118d3a432ba2e4f862cd6e) |
-| 12-12 03:42 | 2 | TSLA | Analyst | Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade | [link](https://finnhub.io/api/news?id=1928cc2f35ac4c0d9fad9a39fd08464b29de6092fea145196bff10fd2c3d21bd) |
-| 12-12 03:42 | 1 | TSLA | Deal | Tesla Has Given Back Its Entire Merger Speculation Run-Up. But 70% to 85% of Its Valuation Is Still at Risk. | [link](https://finnhub.io/api/news?id=969d3a33cda93ac6c5f530bf05c07b27fb933113e27db060bb6e66b5a3760b56) |
-| 12-12 03:42 | 1 | LLY | FDA/trial | Eli Lilly and Company Wins FDA Approval for Foundayo Pill to Treat Type 2 Diabetes | [link](https://finnhub.io/api/news?id=d69f03e262601e1c20be1abf764c4bb647e4b1b5f2c6724c50c292441a0db3c9) |
-| 12-12 03:42 | 1 | LLY | FDA/trial | FDA approves Lilly's Foundayo (orforglipron), a once-daily GLP-1 pill, for adults with type 2 diabetes | [link](https://finnhub.io/api/news?id=87a657a8ef549864e0b9a52fb478072235ad999f04593c232c3e43bf8642df1c) |
-| 12-12 03:42 | 1 | JPM | Financing/distress | From Betting Apps to Bankruptcy Court, JPMorgan Finds the True Cost of Gambling | [link](https://finnhub.io/api/news?id=5bfd11e786b649a3401528f758e3100796f3a35412644b056626986473745dff) |
-| 12-12 03:42 | 1 | CVX | Deal | Chevron (CVX) Takes A Stake In Iraq’s West Qurna 2 Oilfield | [link](https://finnhub.io/api/news?id=972fba5f3cc29b2c40c46d9683f0f749b4d2a26fc847d38e23b076a2825499c3) |
-| 12-12 03:42 | 2 | WFC | Analyst | Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade | [link](https://finnhub.io/api/news?id=1928cc2f35ac4c0d9fad9a39fd08464b29de6092fea145196bff10fd2c3d21bd) |
-| 12-12 03:42 | 2 | WFC | Restructuring | WFC Stock Alert: How to Play WFC as Wells Fargo Plans Layoffs After December 25 | [link](https://finnhub.io/api/news?id=8431af89e5b90238e5a3c4e28b5e259de7a97ac1e5a6796e952b689ad263775f) |
-| 12-12 03:42 | 2 | UBER | Deal | Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform | [link](https://finnhub.io/api/news?id=49c57cdd3630c900259fb496a41881e449de113b8b0b4873ff237ad0d11f1394) |
-| 12-12 03:42 | 2 | UBER | Analyst | Uber Stock Faces Robotaxi Squeeze from Waymo and Tesla, Wells Fargo Warns in Downgrade | [link](https://finnhub.io/api/news?id=1928cc2f35ac4c0d9fad9a39fd08464b29de6092fea145196bff10fd2c3d21bd) |
-| 12-12 03:42 | 2 | UBER | Analyst | Uber Faces Downgrade as Robotaxi Competition Grows | [link](https://finnhub.io/api/news?id=30e0425721e25104443c289fd4c208a19c6360ba8171e7cb0327b7a336aa3909) |
-| 12-12 03:42 | 1 | UNP | Deal | Union Pacific–Norfolk Southern merger: Regulator sets timeline for 54 condition requests | [link](https://finnhub.io/api/news?id=e1c7b67a4d149e0dbcc94640bf6b2b5e0520a14c676bff1dd1c49793e5bb7028) |
-| 12-12 03:42 | 2 | MU | Analyst | Custom HBM Brings “Higher Value, Higher Margins”, Says Micron’s CEO. Bernstein’s Downgrade Judges Today’s Mix | [link](https://finnhub.io/api/news?id=614ddb25a2f5612c1e0b14d01b8b8ba5d5ef8b58be664e821cb990e7bd30679b) |
-| 12-12 03:42 | 2 | MU | Buyback/dividend | Micron Stocks Fall 3.97% Despite a $35.16 Billion Buyback Now in Force | [link](https://finnhub.io/api/news?id=73e6d9357c62a374f5dfbcd56c8aff064ea720916d1a4fb8df4b28640742c42a) |
-| 12-12 03:42 | 2 | MU | Buyback/dividend | Micron Stock Jumps Again. A $35 Billion Buyback Is Back in Play | [link](https://finnhub.io/api/news?id=b122a0799e0fd2abdedde9f16e16bac92bf17f4d0d90719228779a1e3aa904d2) |
-| 12-12 03:42 | 1 | BMY | Deal | Bristol Myers to Acquire Halia, Strengthen Hematology Pipeline | [link](https://finnhub.io/api/news?id=28f9a75039da64c268ed00a01e35094a8a73a6dec7427f27f865e0099ecf1754) |
-| 12-12 03:42 | 2 | RBLX | Analyst | Roblox Rises 3% as Piper Sandler and JPMorgan Upgrade on 2027 Bookings Rebound | [link](https://finnhub.io/api/news?id=b8b4cdccbc8584780b901dfdb54ead077f1ad372dbc7242c52aef95defed37e7) |
-| 12-12 03:42 | 2 | LCID | Deal | Zero To Sixty: Tesla And SpaceX Call Off Merger, Rivian Unveils Uber Robotaxi With Lost-Item Cameras And Lucid Details Sub-$50,000 Platform | [link](https://finnhub.io/api/news?id=49c57cdd3630c900259fb496a41881e449de113b8b0b4873ff237ad0d11f1394) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-15 11:09 | 2 | PRI | 8-K: 5.02 Executive/director change | 8-K - Primerica, Inc. (0001475922) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1475922/000119312526496806/0001193125-26-496806-index.htm) |
+| 12-15 11:09 | 2 | EHC | 8-K: 5.02 Executive/director change | 8-K - Encompass Health Corp (0000785161) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/785161/000078516126000254/0000785161-26-000254-index.htm) |
+| 12-15 11:09 | 2 | GM | 8-K: 5.02 Executive/director change | 8-K - General Motors Co (0001467858) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/0001193125-26-496757-index.htm) |
+| 12-15 11:09 | 2 | NUE | 8-K: 5.02 Executive/director change | 8-K - NUCOR CORP (0000073309) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/73309/000119312526496745/0001193125-26-496745-index.htm) |
+| 12-15 11:09 | 2 | SLB | 8-K: 5.02 Executive/director change | 8-K - SLB LIMITED/NV (0000087347) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/87347/000119312526496712/0001193125-26-496712-index.htm) |
 | 12-14 17:22 | 2 | MTD | 8-K: 5.02 Executive/director change | 8-K - METTLER TOLEDO INTERNATIONAL INC/ (0001037646) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1037646/000103764626000124/0001037646-26-000124-index.htm) |
 | 12-14 17:22 | 2 | SNPS | 8-K: 5.02 Executive/director change | 8-K - SYNOPSYS INC (0000883241) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm) |
 | 12-14 17:22 | 2 | STLD | 8-K: 5.02 Executive/director change | 8-K - STEEL DYNAMICS INC (0001022671) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1022671/000110465926136965/0001104659-26-136965-index.htm) |
@@ -109,21 +116,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-14 17:22 | 2 | OLED | 8-K: 5.02 Executive/director change | 8-K - UNIVERSAL DISPLAY CORP \PA\ (0001005284) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1005284/000119312526495899/0001193125-26-495899-index.htm) |
 | 12-14 17:22 | 2 | LIVN | 8-K: 5.02 Executive/director change | 8-K - LivaNova PLC (0001639691) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1639691/000163969126000123/0001639691-26-000123-index.htm) |
 | 12-14 17:22 | 2 | ARWR | 8-K: 1.01 Material agreement | 8-K - ARROWHEAD PHARMACEUTICALS, INC. (0000879407) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/0000879407-26-000086-index.htm) |
-| 12-12 03:42 | 2 | CTRE | 8-K: 5.02 Executive/director change | 8-K - CareTrust REIT, Inc. (0001590717) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1590717/000114036126047847/0001140361-26-047847-index.htm) |
-| 12-12 03:42 | 2 | JCI | 8-K: 5.02 Executive/director change | 8-K - Johnson Controls International plc (0000833444) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/833444/000083344426000141/0000833444-26-000141-index.htm) |
-| 12-12 03:42 | 2 | PNW | 8-K: 5.02 Executive/director change | 8-K - PINNACLE WEST CAPITAL CORP (0000764622) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764622/000076462226000056/0000764622-26-000056-index.htm) |
-| 12-12 03:42 | 2 | NDAQ | 8-K: 5.02 Executive/director change | 8-K/A - NASDAQ, INC. (0001120193) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1120193/000119312526494468/0001193125-26-494468-index.htm) |
-| 12-12 03:42 | 2 | FNB | 8-K: 5.02 Executive/director change | 8-K - FNB CORP/PA/ (0000037808) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/37808/000003780826000032/0000037808-26-000032-index.htm) |
-| 12-12 03:42 | 2 | HSY | 8-K: 5.02 Executive/director change | 8-K - HERSHEY CO (0000047111) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/47111/000162828026078627/0001628280-26-078627-index.htm) |
-| 12-12 03:42 | 2 | SANM | 8-K: 5.02 Executive/director change | 8-K - SANMINA CORP (0000897723) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/897723/000110465926136550/0001104659-26-136550-index.htm) |
-| 12-12 03:42 | 2 | BBY | 8-K: 5.02 Executive/director change | 8-K - BEST BUY CO INC (0000764478) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764478/000076447826000052/0000764478-26-000052-index.htm) |
-| 12-12 03:42 | 2 | SWKS | 8-K: 5.02 Executive/director change | 8-K - SKYWORKS SOLUTIONS, INC. (0000004127) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/4127/000000412726000061/0000004127-26-000061-index.htm) |
-| 12-12 03:42 | 2 | WM | 8-K: 5.02 Executive/director change | 8-K/A - WASTE MANAGEMENT INC (0000823768) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/823768/000110465926136545/0001104659-26-136545-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-15 11:09 | 2 | — | Fed/rates | Gold pares gains as inflation fears keep Fed hike bets alive - Reuters | [link](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5) |
 | 12-14 17:22 | 2 | — | Policy/trade | EU adopts sanctions against Iran over French supermarket cyber attack - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS19EMFVONXJNR1RDcU50bWdDRjJEMTdjbnBhU084SFEtUzFLbnNJcUhDaHkyMlViVXUyazNfa2U4TVNBTjJtMEhSOHpENldtX3VBTDNIYWlaMHdrcEViUk9WMkoxT1FOU25aR1pXelh1QUl1VEMwcl96OUVFT1k2TDB4ZUMtb3RBR1ZDQmJSc0h4NHhfMHNtdVhjTzZxaDNDb19NZS1ROGpZUk9GVGdsSkUxNzIyM1JpbEh0OGdSckI?oc=5) |
 | 12-14 17:22 | 2 | — | Fed/rates | India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters | [link](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5) |
 | 12-14 17:22 | 2 | — | Market stress | Rio Tinto bets $4 billion on copper growth despite AI jitters | [link](https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html) |
