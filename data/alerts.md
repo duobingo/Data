@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-16 02:44 ET
+# Alerts — watcher run 2026-12-16 13:26 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,46 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-16 13:26 | 1 | AMD | Up 6.1% (regular) | AMD +6.1% at 441.21 vs 415.79 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | TMO | Up 4.3% (regular) | TMO +4.3% at 691.25 vs 662.67 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | ACN | Down 4.5% (regular) | ACN -4.5% at 217.43 vs 227.78 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | QCOM | Up 5.3% (regular) | QCOM +5.3% at 153.76 vs 145.98 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | TXN | Up 4.3% (regular) | TXN +4.3% at 270.12 vs 259.04 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | MU | Up 5.7% (regular) | MU +5.7% at 785.42 vs 743.26 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | LRCX | Up 5.7% (regular) | LRCX +5.7% at 181.10 vs 171.27 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | KLAC | Up 4.5% (regular) | KLAC +4.5% at 138.70 vs 132.71 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | ANET | Up 5.2% (regular) | ANET +5.2% at 200.47 vs 190.48 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | COIN | Down 5.9% (regular) | COIN -5.9% at 84.94 vs 90.30 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | RKLB | Down 10.1% (regular) | RKLB -10.1% at 51.26 vs 57.02 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | SMCI | Up 6.7% (regular) | SMCI +6.7% at 22.51 vs 21.09 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | ARM | Up 6.1% (regular) | ARM +6.1% at 166.04 vs 156.44 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 1 | ACHR | Down 5.4% (regular) | ACHR -5.4% at 2.58 vs 2.73 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 2 | NVDA | Legal/regulatory | Stock Market Today: Dow Edges Up After Sell-Off; Nvidia Faces New Probe (Live Coverage) | [link](https://finnhub.io/api/news?id=a2ba8e60d4038ff47946c98a2c6d2d287931173a02101a5a736529367f64fd7a) |
+| 12-16 13:26 | 2 | GOOGL | Legal/regulatory | Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns | [link](https://finnhub.io/api/news?id=3f38f893ff0bc6f6e3f2fd75f0058b713e116c1d70b58fd7600f3fe012c80def) |
+| 12-16 13:26 | 1 | UNH | Guidance | UnitedHealth lifts 2026 profit forecast, sets cautious revenue target | [link](https://finnhub.io/api/news?id=6b33033fce828409aebed68c1bf9da4ed223c4d5ce23dcf00374152f087b55c6) |
+| 12-16 13:26 | 2 | WMT | Legal/regulatory | Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread | [link](https://finnhub.io/api/news?id=6d2cc809c7fc98bfb7aba8a8cb0699c3a9971a7a0915b47d5c10287f546ac324) |
+| 12-16 13:26 | 2 | CRM | Analyst | Salesforce Stock Is Downgraded to Sell as AI Push Threatens Core Software | [link](https://finnhub.io/api/news?id=66230c18abe1eca002fc63b1e1698ad6d4aad832e6a3d2c4b01cf096d385c761) |
+| 12-16 13:26 | 2 | CRM | Analyst | This Salesforce Analyst Turns Bearish; Here Are Top 5 Downgrades For Wednesday | [link](https://finnhub.io/api/news?id=b696d6e12ea73fa33798d877ef5606021bc92bcd07305b8d43bec65041530811) |
+| 12-16 13:26 | 2 | KO | Leadership | PepsiCo Is Down 3.4% in 2026 While Coca-Cola Gained 35%. Now Its Board Is Weighing a New CEO | [link](https://finnhub.io/api/news?id=413804c959d113252e3f5b955788071f59a78d90d3f0a01edc44fceb4bc07cfe) |
+| 12-16 13:26 | 1 | PEP | Leadership | PepsiCo Is Down 3.4% in 2026 While Coca-Cola Gained 35%. Now Its Board Is Weighing a New CEO | [link](https://finnhub.io/api/news?id=413804c959d113252e3f5b955788071f59a78d90d3f0a01edc44fceb4bc07cfe) |
+| 12-16 13:26 | 2 | PEP | Analyst | Piper Sandler shakes up staples coverage, upgrades P&G and cuts Hershey, PepsiCo | [link](https://finnhub.io/api/news?id=b6743016d491116edbcef5e19ebcff995b3418098e1cc57d910afd81c929891c) |
+| 12-16 13:26 | 1 | PEP | Leadership, Deal | A stock slump, an activist, and the CEO’s wife in meetings: PepsiCo’s succession question gets urgent | [link](https://finnhub.io/api/news?id=1a072d3f4bb4842404b6047ee4f9e8746e0f54714348e46af9f8a5747fdc6b98) |
+| 12-16 13:26 | 2 | ADBE | Analyst | This Adobe Analyst Is No Longer Bearish; Here Are Top 5 Upgrades For Wednesday | [link](https://finnhub.io/api/news?id=05850c44e4dbb4046c52f4b43c19dab271c07efc68eebba5aa0667c16aa4b9b9) |
+| 12-16 13:26 | 1 | QCOM | Deal | Qualcomm wraps up acquisition of aiMotive from Stellantis | [link](https://finnhub.io/api/news?id=cdb424267593ead0607eae1857845d180d59fdcbd74de2134386d727973f43fc) |
+| 12-16 13:26 | 2 | CAT | Analyst | Barclays upgrades Caterpillar as machinery cycle broadens into 2027 | [link](https://finnhub.io/api/news?id=a157045c3302cae5305840f533ddec2bbfd8f3a78939da65976a0d1613c7533d) |
+| 12-16 13:26 | 2 | CAT | Analyst | Premarket movers: Caterpillar, Ciena Rise on analyst upgrades; Worthington soars | [link](https://finnhub.io/api/news?id=f8b2cf9d8659ee3b86ac421eb68c495e07d5f8118eff16f0bef93744dab61041) |
+| 12-16 13:26 | 2 | CAT | Analyst | CAT Stock Gets Barclays Upgrade: Analyst Says ‘Lagging’ ISM, Price Cost Relief Will Carry 2027 Earnings | [link](https://finnhub.io/api/news?id=212b92b8343611939e45aff3380fb5a51cf25472bc52c4b64748b2af1515aadb) |
+| 12-16 13:26 | 2 | CAT | Analyst | Barclays Upgrades Caterpillar to Overweight, Lowers Price Target to $625 | [link](https://finnhub.io/api/news?id=7ca7113501f8b81efb948f7bb17a918d7b5a2fcf83dbb24097a1bdf120237fa1) |
+| 12-16 13:26 | 2 | MS | Analyst | General Dynamics Stock Sees Double Downgrade, Morgan Stanley Shifts Defense Views | [link](https://finnhub.io/api/news?id=106998a68f40ef8d1a2b07f8e18d6b0a11acf5c746f567b11a833eee0370a483) |
+| 12-16 13:26 | 2 | BLK | Financing/distress | Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering | [link](https://finnhub.io/api/news?id=655f20f7c119636ffd2ce73c99a80b1d389684515467794394cde9ff3db2c380) |
+| 12-16 13:26 | 1 | CVS | Leadership | CVS Health (CVS) Could Be 37% Undervalued Following Omnicare CEO Change | [link](https://finnhub.io/api/news?id=47b9fe5a187158725c7ee85937784d051a278c248dc3501f1df1280a71fc5455) |
+| 12-16 13:26 | 1 | COIN | Financing/distress | Coinbase Adds 11 BlackRock ETFs to Its Tokenized Stock Offering | [link](https://finnhub.io/api/news?id=655f20f7c119636ffd2ce73c99a80b1d389684515467794394cde9ff3db2c380) |
+| 12-16 13:26 | 2 | APP | Buyback/dividend | AppLovin (APP) Posts Strong Q3 2026 Results And Expands $3.6 Billion Buyback | [link](https://finnhub.io/api/news?id=1aed80e2b8ab93e31983bb283ba0916df3b8c991a733eaf31f8ee268fb37c255) |
+| 12-16 13:26 | 1 | APP | Deal | CRTO Stock Hits Over 16-Month High After AppLovin Makes $1.5B Takeover Offer | [link](https://finnhub.io/api/news?id=6c5f5353058c7191bca0c446bb9800515ba527d4bab3aab3ab64d051499952a5) |
+| 12-16 13:26 | 1 | APP | Deal | AppLovin to acquire Criteo for $1.5 billion, shares rally | [link](https://finnhub.io/api/news?id=9527636192c03bf97be12f2ca98b81f735fd7d567d309994e65c12d180f9abe3) |
+| 12-16 13:26 | 1 | APP | Deal | AppLovin Submits Binding Offer to Acquire Criteo for $27.50 Per Share in Cash to Accelerate Growth of Consumer Advertising Business | [link](https://finnhub.io/api/news?id=6aa1784773b2c4ecc02e2a94959b475a74beac2ebd424f93a7f4c6471eee6d16) |
+| 12-16 13:26 | 2 | FIX | Analyst | Comfort Systems (FIX) Upgraded to Strong Buy: Here's Why | [link](https://finnhub.io/api/news?id=0160ae1336330fa1fdf09ac151dcd66532b38e65d85a37285cdfe070eb650e4e) |
+| 12-16 13:26 | 2 | APP | 8-K: 1.01 Material agreement | 8-K - AppLovin Corp (0001751008) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1751008/000119312526498548/0001193125-26-498548-index.htm) |
 | 12-16 02:44 | 2 | AMZN | Legal/regulatory | Amazon weighs lawsuit against NYC as city council nears vote on Delivery Protection Act: sources | [link](https://finnhub.io/api/news?id=31d16476596b92a065542b74df13965ac24d2ab779579a3ba04d8761991e924e) |
 | 12-16 02:44 | 1 | TSLA | Deal | The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027? | [link](https://finnhub.io/api/news?id=a6c09a31cbab22927a7bf1f22a95888f4c5a6e47bbd20ac1d0ab086bed538595) |
 | 12-16 02:44 | 1 | TSLA | Deal | Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger? | [link](https://finnhub.io/api/news?id=55dbea9413c456698488bd89e4d14edb238f58c742b3c7ef5e8a301b59c9c3fc) |
@@ -94,18 +134,22 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-13 23:59 | 1 | TSLA | Deal | Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027 | [link](https://finnhub.io/api/news?id=8d597bff7fd94fc00ec982a016d30fec7fb540e567b78226f3db2c4a59f09359) |
 | 12-13 23:59 | 1 | TSLA | Deal | Should You Buy Tesla Stock After the Failed Merger With SpaceX? | [link](https://finnhub.io/api/news?id=e8c5fd2d16181274d4343fbba350e0165de204a82b1ab8c3047da3ad6195b0c6) |
 | 12-13 23:59 | 1 | TSLA | Deal | Is a Tesla/SpaceX Mega-Merger Imminent? | [link](https://finnhub.io/api/news?id=af5495726a00c20d53bd5d2187f943b11a8aad17daacc23e58db6a8d96891441) |
-| 12-13 08:55 | 1 | TSLA | Deal | The Tesla-SpaceX Merger Is Off. Here's My Tesla Stock Prediction for 2027. | [link](https://finnhub.io/api/news?id=ab74fc8248cf05f4ed06d06316329281d8e87c005af8e53a35a202efa0641378) |
-| 12-13 08:55 | 2 | TSLA | Analyst | 5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled | [link](https://finnhub.io/api/news?id=8c2b898a0e4012e7bcac1fba2f51010c11a4df15c1d8b5a30c6298c641ed6a22) |
-| 12-13 08:55 | 1 | TSLA | Deal | Tesla and SpaceX Already Work Together. Does the Failed Merger Really Matter? | [link](https://finnhub.io/api/news?id=c23963ef4286bcf7cfcfbdffef40f01e835a18c40328b70a8b31b392d76f7ab3) |
-| 12-13 08:55 | 2 | ABT | Buyback/dividend | Is Abbott Laboratories (ABT) Undervalued After Its Latest Dividend Increase? | [link](https://finnhub.io/api/news?id=6a8a4a6dcccc69c478888736d153da9a8f401e746b147d5489bec55b18c8a4ef) |
-| 12-13 08:55 | 2 | MU | Analyst | 5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled | [link](https://finnhub.io/api/news?id=8c2b898a0e4012e7bcac1fba2f51010c11a4df15c1d8b5a30c6298c641ed6a22) |
-| 12-13 08:55 | 1 | MDT | Deal | Medtronic Pulled Off the Largest Spin-Off in Medtech History. Here's What Comes Next | [link](https://finnhub.io/api/news?id=4eb6e0ae60b50395d44371810a013fe999b6ca3931af7160325c2ccedf5871a1) |
-| 12-13 08:55 | 2 | COIN | Legal/regulatory | Coinbase Global (COIN) Gets Washington Ruling That Erases $4 Million Staking Fine | [link](https://finnhub.io/api/news?id=1fc54c65af8a3d831c052fdb3cf33e8a43c90cd78ee63466e781cf3bce246f72) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-16 13:26 | 2 | CIEN | Up 9.1% (regular) | CIEN +9.1% at 268.20 vs 245.79 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 2 | JBL | Up 14.3% (regular) | JBL +14.3% at 271.57 vs 237.56 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 2 | TRMB | Up 8.9% (regular) | TRMB +8.9% at 56.19 vs 51.60 close (regular, 13:25 ET) |  |
+| 12-16 13:26 | 2 | DBX | 8-K: 5.02 Executive/director change | 8-K - DROPBOX, INC. (0001467623) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1467623/000146762326000065/0001467623-26-000065-index.htm) |
+| 12-16 13:26 | 2 | SYY | 8-K: 2.01 Acquisition/disposition completed; 3.01 Delisting notice; 5.02 Executive/director change | 8-K - SYSCO CORP (0000096021) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/0001104659-26-137621-index.htm) |
+| 12-16 13:26 | 2 | TTC | 8-K: 2.02 Earnings results | 8-K - TORO CO (0000737758) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm) |
+| 12-16 13:26 | 2 | OMC | 8-K: 5.02 Executive/director change | 8-K - OMNICOM GROUP INC. (0000029989) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/29989/000121390026129927/0001213900-26-129927-index.htm) |
+| 12-16 13:26 | 2 | JBL | 8-K: 2.02 Earnings results | 8-K - JABIL INC (0000898293) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm) |
+| 12-16 13:26 | 2 | AEE | 8-K: 5.02 Executive/director change | 8-K - AMEREN CORP (0001002910) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1002910/000110465926137568/0001104659-26-137568-index.htm) |
+| 12-16 13:26 | 2 | TT | 8-K: 5.02 Executive/director change | 8-K - Trane Technologies plc (0001466258) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1466258/000162828026079447/0001628280-26-079447-index.htm) |
+| 12-16 13:26 | 2 | GWRE | 8-K: 1.01 Material agreement | 8-K - Guidewire Software, Inc. (0001528396) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/0001528396-26-000086-index.htm) |
 | 12-16 02:44 | 2 | NDSN | 8-K: 2.02 Earnings results | 8-K - NORDSON CORP (0000072331) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/0000072331-26-000085-index.htm) |
 | 12-16 02:44 | 2 | NTNX | 8-K: 5.02 Executive/director change | 8-K - Nutanix, Inc. (0001618732) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1618732/000119312526497500/0001193125-26-497500-index.htm) |
 | 12-16 02:44 | 2 | TRMB | 8-K: 1.01 Material agreement | 8-K - TRIMBLE INC. (0000864749) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/864749/000086474926000125/0000864749-26-000125-index.htm) |
@@ -131,6 +175,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-16 13:26 | 2 | — | Market stress | We're buying more of this high-quality stock as its sell-off continues | [link](https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html) |
 | 12-15 11:09 | 2 | — | Fed/rates | Gold pares gains as inflation fears keep Fed hike bets alive - Reuters | [link](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5) |
 | 12-14 17:22 | 2 | — | Policy/trade | EU adopts sanctions against Iran over French supermarket cyber attack - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS19EMFVONXJNR1RDcU50bWdDRjJEMTdjbnBhU084SFEtUzFLbnNJcUhDaHkyMlViVXUyazNfa2U4TVNBTjJtMEhSOHpENldtX3VBTDNIYWlaMHdrcEViUk9WMkoxT1FOU25aR1pXelh1QUl1VEMwcl96OUVFT1k2TDB4ZUMtb3RBR1ZDQmJSc0h4NHhfMHNtdVhjTzZxaDNDb19NZS1ROGpZUk9GVGdsSkUxNzIyM1JpbEh0OGdSckI?oc=5) |
 | 12-14 17:22 | 2 | — | Fed/rates | India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters | [link](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5) |
