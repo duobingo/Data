@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-15 11:09 ET
+# Alerts — watcher run 2026-12-16 02:44 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,25 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-16 02:44 | 2 | AMZN | Legal/regulatory | Amazon weighs lawsuit against NYC as city council nears vote on Delivery Protection Act: sources | [link](https://finnhub.io/api/news?id=31d16476596b92a065542b74df13965ac24d2ab779579a3ba04d8761991e924e) |
+| 12-16 02:44 | 1 | TSLA | Deal | The SpaceX and Tesla Merger Is No More. Which Is the Better Buy for 2027? | [link](https://finnhub.io/api/news?id=a6c09a31cbab22927a7bf1f22a95888f4c5a6e47bbd20ac1d0ab086bed538595) |
+| 12-16 02:44 | 1 | TSLA | Deal | Is Tesla Stock a Smart Buy After Its Failed SpaceX Merger? | [link](https://finnhub.io/api/news?id=55dbea9413c456698488bd89e4d14edb238f58c742b3c7ef5e8a301b59c9c3fc) |
+| 12-16 02:44 | 2 | AMD | Analyst | AMD Stock: Why You Should Consider Put Options (Rating Downgrade) | [link](https://finnhub.io/api/news?id=3b3ceba8ec4dc8c665940665b2496a251e4eb8e6afb6babae1e82f8234ba226e) |
+| 12-16 02:44 | 1 | ACN | Deal | Accenture to Acquire Global Security Experts in Japan | [link](https://finnhub.io/api/news?id=855e8e735a7eab0f5f7576b812adab358cd950f86b23488cd9c4ba51e6ea749d) |
+| 12-16 02:44 | 2 | MCD | Analyst | McDonald’s franchisees say corporate has them ‘by the balls’ over costly restaurant upgrades: report | [link](https://finnhub.io/api/news?id=e54bf893df882f91bf796571fb8c931d05420da3732a91a47960f50868fdae0d) |
+| 12-16 02:44 | 2 | IBM | Analyst | IBM: The AI That Sank It Just Mandated Its Next Upgrade Cycle | [link](https://finnhub.io/api/news?id=e188020d80c9c20810d0a297bbb8332ef029990180fe7f39bfdf5f2d188cc0fa) |
+| 12-16 02:44 | 1 | IBM | Legal/regulatory | IBM Stocks Fall 2.9% as U.S. Quantum Export Controls Take Effect | [link](https://finnhub.io/api/news?id=2082e9e3658a417c2c362cda4ecd5bd7ea9e5384e2777be75e5d1a1ba4d47091) |
+| 12-16 02:44 | 2 | VZ | Analyst | Verizon Stocks Move Lower After Wolfe Research Downgrades to Underperform | [link](https://finnhub.io/api/news?id=f22cd710a6175c6d6d8ccdfaada33fba3216b0847aaa71897a3d8a691e048e0a) |
+| 12-16 02:44 | 2 | MU | Buyback/dividend | Micron Just Unlocked a $35 Billion Buyback Days Before December 17 Earnings | [link](https://finnhub.io/api/news?id=15c606e722f189fbfb40d557e58292ea3a781592f55f1991d813b07f3df9b72e) |
+| 12-16 02:44 | 1 | MO | Deal | Update: Market Chatter: Altria and Japan Tobacco's Joint Takeover Bid Rejected by Imperial Brands | [link](https://finnhub.io/api/news?id=668dda876ca0f1f17168cbabed1551e40195700b49add4a442a7f702b8959786) |
+| 12-16 02:44 | 1 | MO | Deal | Market Chatter: Altria and Japan Tobacco's Joint Takeover Bid Rejected by Imperial Brands | [link](https://finnhub.io/api/news?id=ed7be66b96069e2641fa5d7dcd4e860ac5e4b287035f03b0b952ca23d7abb4d4) |
+| 12-16 02:44 | 1 | MO | Deal | Imperial Brands rejects takeover bid from Altria and Japan Tobacco, FT reports | [link](https://finnhub.io/api/news?id=efdd055b71a85470a51f493d7d55a0d0369258797a222a97a1bb42a096ece1f8) |
+| 12-16 02:44 | 2 | PLTR | Analyst | Palantir: Why Smarter AI Models Could Eventually Erode Its Biggest Moat (Rating Downgrade) | [link](https://finnhub.io/api/news?id=082199c19db174b13e4d1e5dbdfd7154c95eadc2747f7e4623fea7cd390bf176) |
+| 12-16 02:44 | 2 | APP | Analyst | How JPMorgan Upgrade Has Changed The Investment Story For AppLovin Stock | [link](https://finnhub.io/api/news?id=c09324230110f711989e6d3fb564afd8ddc9467a5da405669222e75277ab0b3e) |
+| 12-16 02:44 | 1 | DASH | Deal | DoorDash Is Back in the Hot Seat Over Its Planned Merger With Instacart | [link](https://finnhub.io/api/news?id=bc7fbab0471c8637c66e64d276045d026e760099a62aa1a08d3275c7a7b2004f) |
+| 12-16 02:44 | 1 | RKLB | Deal | RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover | [link](https://finnhub.io/api/news?id=5b58b9f2a4300f56d954d4eb58dcdb9d11547be4f9b573d3abb1c4ba87454610) |
+| 12-16 02:44 | 1 | RKLB | Deal | FCC Approves Rocket Lab’s Acquisition of Iridium Communications | [link](https://finnhub.io/api/news?id=f755127a46f2e21f82be97e3c9d6c467bb3b010615f9f93c51e4d8069fb9b278) |
+| 12-16 02:44 | 1 | LOW | 8-K: 5.02 Executive/director change | 8-K - LOWES COMPANIES INC (0000060667) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/60667/000006066726000143/0000060667-26-000143-index.htm) |
 | 12-15 11:09 | 1 | ORCL | Up 9.6% (regular) | ORCL +9.6% at 108.05 vs 98.60 close (regular, 11:05 ET) |  |
 | 12-15 11:09 | 1 | PFE | Down 4.3% (regular) | PFE -4.3% at 26.76 vs 27.96 close (regular, 11:05 ET) |  |
 | 12-15 11:09 | 1 | MU | Up 4.4% (regular) | MU +4.4% at 772.27 vs 739.65 close (regular, 11:05 ET) |  |
@@ -82,24 +101,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-13 08:55 | 2 | MU | Analyst | 5 big analyst AI moves: Micron and Tesla downgraded, 2027 top picks unveiled | [link](https://finnhub.io/api/news?id=8c2b898a0e4012e7bcac1fba2f51010c11a4df15c1d8b5a30c6298c641ed6a22) |
 | 12-13 08:55 | 1 | MDT | Deal | Medtronic Pulled Off the Largest Spin-Off in Medtech History. Here's What Comes Next | [link](https://finnhub.io/api/news?id=4eb6e0ae60b50395d44371810a013fe999b6ca3931af7160325c2ccedf5871a1) |
 | 12-13 08:55 | 2 | COIN | Legal/regulatory | Coinbase Global (COIN) Gets Washington Ruling That Erases $4 Million Staking Fine | [link](https://finnhub.io/api/news?id=1fc54c65af8a3d831c052fdb3cf33e8a43c90cd78ee63466e781cf3bce246f72) |
-| 12-12 19:37 | 2 | NVDA | Analyst | “Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade | [link](https://finnhub.io/api/news?id=407c2a5af64cf78fd51028216fd2587624e0e075a6c3c6c159439f30b13b051f) |
-| 12-12 19:37 | 1 | TSLA | Deal | Dan Ives Pegged the Odds of a SpaceX-Tesla Merger at 80% to 90%. Here's Why His Prediction Might Still Come True. | [link](https://finnhub.io/api/news?id=315027f106cdd856db1a4e63eb50a288216a0e22850c68316b7a86eeaf2260c4) |
-| 12-12 19:37 | 1 | TSLA | Deal | Is SpaceX Stock a Buy Now That a Merger With Tesla Is Off the Table? | [link](https://finnhub.io/api/news?id=eca3721f88cddabe9c6b0991e9a52ea5d64bb86d30a6a3619cd46460fcd032db) |
-| 12-12 19:37 | 1 | TSLA | Deal | “Fake News”: Musk Attacks Merger Report. And Now Tesla’s Slide Has Shrunk the Gap That Killed the SpaceX Deal | [link](https://finnhub.io/api/news?id=1efb9d80cf38e16216c5d2684a59028f1b478b1a862dce80c607e01bc3df6d1c) |
-| 12-12 19:37 | 2 | TSLA | Deal | Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week | [link](https://finnhub.io/api/news?id=d0837bfee335935d6fc3ae3077e0124eef8af9c8bd935b0e563940aee6b77443) |
-| 12-12 19:37 | 2 | MA | Buyback/dividend | Mastercard's $16 Billion Buyback Signals Confidence as Interest Rates Rise | [link](https://finnhub.io/api/news?id=2508d3aca689bf572a2165ba2472430d7bc1455982acfc10b4f33301e11e0ab3) |
-| 12-12 19:37 | 1 | PEP | Leadership | PepsiCo weighs CEO succession and strategic overhaul as stock, US sales lag - WSJ | [link](https://finnhub.io/api/news?id=cf9dd5cbacb7e505f6dd466665172f0f605c7a71255ddcaa62ac3dc028eb4531) |
-| 12-12 19:37 | 2 | GS | Analyst | Stephanie Link Says Don’t Sell Target After Goldman’s Downgrade | [link](https://finnhub.io/api/news?id=730acdee159345f820cfd3bf8be75e2d37e0e88dc3d8cf710ee1e1fb03301e0b) |
-| 12-12 19:37 | 2 | MS | Analyst | Morgan Stanley: Capital Gains Could Spike Return On High-Yielding Preferred Stock (Upgrade) | [link](https://finnhub.io/api/news?id=7eee2a401768ac0b9c04d55b47c3b8669190f13c4fc97741487e32443dce4c4e) |
-| 12-12 19:37 | 2 | UBER | Legal/regulatory | Uber accused of inflating driver insurance costs in class-action lawsuit | [link](https://finnhub.io/api/news?id=2778f7207727de2ae7b7bc1d61efcc6017ce6071f27177fa821fe02fe53d3346) |
-| 12-12 19:37 | 2 | MU | Buyback/dividend | Micron Just Unleashed Up to $35 Billion in Share Buybacks. Is the Stock a Buy Before Its Dec. 17 Report? | [link](https://finnhub.io/api/news?id=a352bbb6f6d66a48324e827a0b9fca6d1457de8e1c7bf9df3d2eda02536d841d) |
-| 12-12 19:37 | 1 | APP | Financing/distress | AppLovin Soars 16% in a Week as Wall Street Shrugs Off a Short Seller’s “Scam Storefronts” Claim | [link](https://finnhub.io/api/news?id=037bdbe61ca35a515c98e174640dbeb1e125af0af065633584ab9766069b01a8) |
-| 12-12 19:37 | 1 | SPCX | Deal | Jensen Huang Faces Congress, Elon Musk Mocks SPCX-TSLA Merger Collapse, Sundar Pichai Bets On Quantum: Mag 7 Voices This Week | [link](https://finnhub.io/api/news?id=d0837bfee335935d6fc3ae3077e0124eef8af9c8bd935b0e563940aee6b77443) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-16 02:44 | 2 | NDSN | 8-K: 2.02 Earnings results | 8-K - NORDSON CORP (0000072331) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/0000072331-26-000085-index.htm) |
+| 12-16 02:44 | 2 | NTNX | 8-K: 5.02 Executive/director change | 8-K - Nutanix, Inc. (0001618732) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1618732/000119312526497500/0001193125-26-497500-index.htm) |
+| 12-16 02:44 | 2 | TRMB | 8-K: 1.01 Material agreement | 8-K - TRIMBLE INC. (0000864749) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/864749/000086474926000125/0000864749-26-000125-index.htm) |
+| 12-16 02:44 | 2 | DTM | 8-K: 1.01 Material agreement; 1.02 Agreement terminated | 8-K - DT Midstream, Inc. (0001842022) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1842022/000114036126048160/0001140361-26-048160-index.htm) |
 | 12-15 11:09 | 2 | PRI | 8-K: 5.02 Executive/director change | 8-K - Primerica, Inc. (0001475922) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1475922/000119312526496806/0001193125-26-496806-index.htm) |
 | 12-15 11:09 | 2 | EHC | 8-K: 5.02 Executive/director change | 8-K - Encompass Health Corp (0000785161) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/785161/000078516126000254/0000785161-26-000254-index.htm) |
 | 12-15 11:09 | 2 | GM | 8-K: 5.02 Executive/director change | 8-K - General Motors Co (0001467858) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/0001193125-26-496757-index.htm) |
@@ -127,7 +137,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-14 17:22 | 2 | — | Market stress | Rio Tinto bets $4 billion on copper growth despite AI jitters | [link](https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html) |
 | 12-14 17:22 | 2 | — | Policy/trade | EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says - Reuters | [link](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNnhzaHM2U040S29EWTc3NzdSb3lGampYNEpCLTdsOFBYM0VNSF83RU55TGNETXpMUDJFa0VVTEppWVRQM1hFR0ZvMk13a21UbTFnMi1pNElROW55SkNoQjdodlJ5V0hUc3NvcG9ZZVIzTVFJRVduTEdvZy1PczUxY1Y1Sy0wdUoyRDBEZzBicElBYXRwanZCblplc3NFUTNBOXZZcWVkMmIzR1VwUVNLNUVrSFRHcjgtb3VHd1ZONFkyNHJOaEt3?oc=5) |
 | 12-13 23:59 | 2 | — | Inflation/jobs | Gold slips on Fed rate-hike fears; inflation data in focus - Reuters | [link](https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5) |
-| 12-12 19:37 | 2 | — | Market stress | Uganda to withdraw remaining air crew from Somalia after helicopter crash, military says - Reuters | [link](https://news.google.com/rss/articles/CBMixwFBVV95cUxQZGpoQjA3TzAtUEpWVElJb0tHNm40aXZXV1Zxc2g5OE1jX0hvNWhWSFBaWEwyNld1NV9ZS1RnN3p3bUtNVG5la1NLOTd4alVud2FicXdxZ3V4bjU0aHlYdkduQldsVjlON2V4Y3dleEZhZGpLbG1KOEpIcEpxVEg2ZFAwNUtUN254MGhDMEJaallTbWcyWUtJaGtOTGdlUW02YnV2ZWJ1UUZGLS1ZdUpKU0xJU2pyWXlyLWxoNDlNWnJCclRSSnNZ?oc=5) |
 
 ## Watcher health
 
