@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-16 19:31 ET
+# Alerts — watcher run 2026-12-17 01:41 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -133,12 +133,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-14 17:22 | 1 | KO | 8-K: 5.02 Executive/director change | 8-K - COCA COLA CO (0000021344) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/0001552781-26-000573-index.htm) |
 | 12-14 17:22 | 1 | PM | 8-K: 5.02 Executive/director change | 8-K - Philip Morris International Inc. (0001413329) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1413329/000162828026078899/0001628280-26-078899-index.htm) |
 | 12-14 17:22 | 1 | JNJ | 8-K: 5.02 Executive/director change | 8-K - JOHNSON & JOHNSON (0000200406) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/0000200406-26-000221-index.htm) |
-| 12-13 23:59 | 2 | NVDA | Analyst | The Market Says AI Capex Is “Being Downgraded for Next Year,” per David Rosenberg. That Hits Growth and Nvidia | [link](https://finnhub.io/api/news?id=03504079b97098bb5e3b7037d4dbde0087a79d782344520ecbbea9d6c61815ae) |
-| 12-13 23:59 | 1 | META | Legal/regulatory | Meta Platforms (META) Draws UK Antitrust Probe As Muse Rolls Across Services | [link](https://finnhub.io/api/news?id=0f34b45b59304791373afab86aac9a453782c321cc372f72ba3ac4bda7949afd) |
-| 12-13 23:59 | 1 | TSLA | Deal | Cathie Wood Keeps Buying SpaceX Stock as Tesla Merger Collapses | [link](https://finnhub.io/api/news?id=75eb9222da3134bd1d04ac4868dcea9cf627f38bd324cd86ab097a8180d9a363) |
-| 12-13 23:59 | 1 | TSLA | Deal | Prediction: Tesla and SpaceX Restart Merger Talks After June 12, 2027 | [link](https://finnhub.io/api/news?id=8d597bff7fd94fc00ec982a016d30fec7fb540e567b78226f3db2c4a59f09359) |
-| 12-13 23:59 | 1 | TSLA | Deal | Should You Buy Tesla Stock After the Failed Merger With SpaceX? | [link](https://finnhub.io/api/news?id=e8c5fd2d16181274d4343fbba350e0165de204a82b1ab8c3047da3ad6195b0c6) |
-| 12-13 23:59 | 1 | TSLA | Deal | Is a Tesla/SpaceX Mega-Merger Imminent? | [link](https://finnhub.io/api/news?id=af5495726a00c20d53bd5d2187f943b11a8aad17daacc23e58db6a8d96891441) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -192,7 +186,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-14 17:22 | 2 | — | Fed/rates | India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters | [link](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5) |
 | 12-14 17:22 | 2 | — | Market stress | Rio Tinto bets $4 billion on copper growth despite AI jitters | [link](https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html) |
 | 12-14 17:22 | 2 | — | Policy/trade | EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says - Reuters | [link](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNnhzaHM2U040S29EWTc3NzdSb3lGampYNEpCLTdsOFBYM0VNSF83RU55TGNETXpMUDJFa0VVTEppWVRQM1hFR0ZvMk13a21UbTFnMi1pNElROW55SkNoQjdodlJ5V0hUc3NvcG9ZZVIzTVFJRVduTEdvZy1PczUxY1Y1Sy0wdUoyRDBEZzBicElBYXRwanZCblplc3NFUTNBOXZZcWVkMmIzR1VwUVNLNUVrSFRHcjgtb3VHd1ZONFkyNHJOaEt3?oc=5) |
-| 12-13 23:59 | 2 | — | Inflation/jobs | Gold slips on Fed rate-hike fears; inflation data in focus - Reuters | [link](https://news.google.com/rss/articles/CBMilgFBVV95cUxNSXRObjVLaVl3djVRaFFNb2tlNm1ZM0hCNF9QN05aRVo4dk9FRGJlSmw2c3JqVUpuQzNzRUJyLVBmb3hTZzA4WkxqWEhDS0pOZjJoZXhJRU9SbDNaTVRwYjU1dUFnTEpobWl1WGtsWnJITEx1d1kweDBoSlFyanJTa0NYdGcyRUdteWZtNW1WMTdKcTBOenc?oc=5) |
 
 ## Watcher health
 
