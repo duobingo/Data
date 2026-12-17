@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-17 08:50 ET
+# Alerts — watcher run 2026-12-17 13:57 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,55 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-17 13:57 | 1 | MSFT | Up 4.2% (regular) | MSFT +4.2% at 440.19 vs 422.29 close (regular, 13:58 ET) |  |
+| 12-17 13:57 | 1 | NVDA | Up 11.5% (regular) | NVDA +11.5% at 137.51 vs 123.28 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | GOOGL | Up 5.1% (regular) | GOOGL +5.1% at 279.55 vs 266.00 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | META | Up 4.5% (regular) | META +4.5% at 708.12 vs 677.91 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | AVGO | Up 6.7% (regular) | AVGO +6.7% at 384.88 vs 360.68 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | ORCL | Up 7.2% (regular) | ORCL +7.2% at 120.46 vs 112.42 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | AMD | Up 10.2% (regular) | AMD +10.2% at 500.77 vs 454.45 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | CSCO | Up 4.1% (regular) | CSCO +4.1% at 125.03 vs 120.15 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | QCOM | Up 5.8% (regular) | QCOM +5.8% at 166.36 vs 157.21 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | TXN | Up 5.6% (regular) | TXN +5.6% at 288.44 vs 273.26 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | CAT | Up 4.4% (regular) | CAT +4.4% at 568.39 vs 544.63 close (regular, 13:58 ET) |  |
+| 12-17 13:57 | 1 | ETN | Up 4.9% (regular) | ETN +4.9% at 330.69 vs 315.24 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | MU | Up 4.2% (regular) | MU +4.2% at 835.38 vs 801.79 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | LRCX | Up 7.3% (regular) | LRCX +7.3% at 198.44 vs 184.87 close (regular, 13:58 ET) |  |
+| 12-17 13:57 | 1 | AMAT | Up 6.6% (regular) | AMAT +6.6% at 325.14 vs 304.90 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | KLAC | Up 5.9% (regular) | KLAC +5.9% at 149.27 vs 140.91 close (regular, 13:58 ET) |  |
+| 12-17 13:57 | 1 | ANET | Up 6.3% (regular) | ANET +6.3% at 217.00 vs 204.11 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | ADI | Up 5.6% (regular) | ADI +5.6% at 358.27 vs 339.24 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | PLTR | Up 5.9% (regular) | PLTR +5.9% at 193.77 vs 182.96 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | HOOD | Up 10.3% (regular) | HOOD +10.3% at 71.26 vs 64.60 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | SOFI | Up 6.2% (regular) | SOFI +6.2% at 12.72 vs 11.98 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | COIN | Up 6.7% (regular) | COIN +6.7% at 92.40 vs 86.57 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | RBLX | Up 4.4% (regular) | RBLX +4.4% at 72.50 vs 69.46 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | HIMS | Up 4.5% (regular) | HIMS +4.5% at 13.01 vs 12.45 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | IONQ | Up 7.3% (regular) | IONQ +7.3% at 32.15 vs 29.97 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | SMCI | Up 8.0% (regular) | SMCI +8.0% at 24.88 vs 23.04 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | ARM | Up 11.1% (regular) | ARM +11.1% at 189.82 vs 170.79 close (regular, 13:58 ET) |  |
+| 12-17 13:57 | 1 | TSM | Up 6.5% (regular) | TSM +6.5% at 355.15 vs 333.40 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | ASML | Up 4.6% (regular) | ASML +4.6% at 1390.95 vs 1329.46 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | VST | Up 4.3% (regular) | VST +4.3% at 135.87 vs 130.27 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | CEG | Up 5.5% (regular) | CEG +5.5% at 265.98 vs 252.00 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | FIX | Up 5.3% (regular) | FIX +5.3% at 1214.16 vs 1152.99 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | EME | Up 4.2% (regular) | EME +4.2% at 680.56 vs 653.24 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | KKR | Up 4.0% (regular) | KKR +4.0% at 89.44 vs 85.97 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | BFLY | Up 5.7% (regular) | BFLY +5.7% at 6.20 vs 5.87 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | SOUN | Up 9.4% (regular) | SOUN +9.4% at 2.56 vs 2.34 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | OKLO | Up 7.2% (regular) | OKLO +7.2% at 19.94 vs 18.60 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 1 | NVDA | Legal/regulatory | Nvidia Received US Licenses To Sell 127K H200 Chips To China, Highlights Lutnick – Says Jensen Huang Should Not Be Indicted | [link](https://finnhub.io/api/news?id=3850148e705d849bdc01742f6f6c901ee5c0c6c0c204ca6df4dfb336252292f4) |
+| 12-17 13:57 | 2 | AVGO | Restructuring | Broadcom cuts 122 jobs at Palo Alto headquarters, state filing shows | [link](https://finnhub.io/api/news?id=c18bc81efd18dc60da1e8cd1b90d24097223819f33a3453d4646292a7b728b66) |
+| 12-17 13:57 | 1 | JPM | Legal/regulatory | DOJ blasts JPMorgan, other banks in debanking report | [link](https://finnhub.io/api/news?id=1cde7e1fbcbea79dbd20f2c7248def4e191bdb8f54803fa2e0df74023ec33a07) |
+| 12-17 13:57 | 1 | KO | Deal | CCEP lines up Coca-Cola bottling takeover in Denmark, Finland | [link](https://finnhub.io/api/news?id=ecf362c280f1d4c65d36ff730d8afb1d453c58faf13335c31b99325338e719cc) |
+| 12-17 13:57 | 2 | ACN | Legal/regulatory | Accenture Stays in the Penalty Box. Here's Why. | [link](https://finnhub.io/api/news?id=23c68611413ea88e73be0703b5f6712ac82fe7d68c2c1838bf618e9b2f59d5e8) |
+| 12-17 13:57 | 2 | RTX | Contract/customer | RTX's Raytheon awarded $1.9 billion contract to produce truck-mounted Patriot interceptor configuration for Germany | [link](https://finnhub.io/api/news?id=5c9d3e12324ffd54cb2608de01db9e1759add2e41b4bf8650e625dd99e3c6e27) |
+| 12-17 13:57 | 2 | MU | Analyst | Wells Fargo’s Joe Quatrochi Just Downgraded Micron and Slashed Its Target to $860. The Stock Is Climbing 4% Anyway on a $600 Million Wolfspeed Deal | [link](https://finnhub.io/api/news?id=54218f194e20e4aa78328f302f4f16a652e6dd92ebc48c0f6203870552073a33) |
+| 12-17 13:57 | 2 | MU | Contract/customer | Wolfspeed shares jump 37% as Micron signs $600 million chip deal | [link](https://finnhub.io/api/news?id=bc4893f573a275f268b32ca43bf2bad50c3c50407bea7c18b992b1b91ea03c12) |
+| 12-17 13:57 | 2 | MU | Analyst | Wells Fargo downgrades Micron to Equal Weight ahead of earnings report | [link](https://finnhub.io/api/news?id=c28db34750874e51434b8096c0afde112dcfd59888575d26ae93dc5a8f339a06) |
+| 12-17 13:57 | 2 | KLAC | Analyst | KLA (KLAC) Upgraded to Strong Buy: Here's Why | [link](https://finnhub.io/api/news?id=f6876e0eea0b6c1230c2988faa0b89fb2cd063e4ddf81bdffde5ddf9d10dd3d1) |
+| 12-17 13:57 | 1 | PANW | Deal | Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise | [link](https://finnhub.io/api/news?id=b60c53b25fa315ff137c7c94fdaf426c347975ee2f75b4be9a9bae418c480729) |
+| 12-17 13:57 | 2 | RKLB | 8-K: 1.01 Material agreement; 2.01 Acquisition/disposition completed | 8-K - Rocket Lab Corp (0001819994) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm) |
 | 12-17 08:50 | 1 | NVDA | Up 4.8% (premarket) | NVDA +4.8% at 129.21 vs 123.28 close (premarket, 08:50 ET) |  |
 | 12-17 08:50 | 1 | LRCX | Up 4.1% (premarket) | LRCX +4.1% at 192.54 vs 184.87 close (premarket, 08:45 ET) |  |
 | 12-17 08:50 | 1 | KLAC | Up 4.2% (premarket) | KLAC +4.2% at 146.89 vs 140.91 close (premarket, 08:48 ET) |  |
@@ -107,49 +156,33 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-15 11:09 | 2 | ETN | Analyst | Wells Fargo Downgrades Eaton Corp to Equal-Weight, Lowers Price Target to $365 | [link](https://finnhub.io/api/news?id=40e63a1c549a79703a1ef1de691d920eadd71154a222f1abf108300483bdd808) |
 | 12-15 11:09 | 2 | NVO | Buyback/dividend | Novo Nordisk A/S – Share repurchase programme | [link](https://finnhub.io/api/news?id=25b0e0d7c66d889cd3d43beca20e1cba43a72acc0d4d611e4e3d036611bc391b) |
 | 12-15 11:09 | 2 | HIMS | Analyst | Is Hims & Hers Health (HIMS) Cheap On Weaker Guidance And A Barclays Downgrade? | [link](https://finnhub.io/api/news?id=351c8794eb46ef084d7bd9ddc566cad763eadb1cef4946e6fec94d13a4fdcfad) |
-| 12-14 17:22 | 2 | AAPL | Contract/customer | Apple Signs Deal With German Offshore Wind Power Firm Windkraft | [link](https://finnhub.io/api/news?id=998ea9d39124978e4154d1673b0013089d1e14de7a7c6e28b6d5ba824976bdcf) |
-| 12-14 17:22 | 1 | AAPL | Legal/regulatory | Can I still get money from Apple class action? How, when to claim | [link](https://finnhub.io/api/news?id=383e9c6af37351882f0408b146f4d7261264983fd996ae8ceafd5b7172dcec4c) |
-| 12-14 17:22 | 1 | TSLA | Deal | ‘Tesla Makes Great Cars,’ Says Elon Musk. The Stock Just Climbed 4%, but It’s Still Down 11% in a Week After the SpaceX Merger Talks Collapsed | [link](https://finnhub.io/api/news?id=76296ee70e5f6b040deb144c14888f550beb6f1ef07aa5a2b2b0bf236eaa2650) |
-| 12-14 17:22 | 1 | TSLA | Deal | A Small China Update Sends Tesla Stock 5% Higher After SpaceX Merger Collapse | [link](https://finnhub.io/api/news?id=1055766b4de83cf8daf31e9eddf076bc75a8493c2c4cb23399d47799140d325b) |
-| 12-14 17:22 | 1 | TSLA | Deal | Musk: “Access Your Grok Bots From Your Tesla!” The Merger Is Dead. So What Does Tesla Get Out of It? | [link](https://finnhub.io/api/news?id=f48ec7ff45a616095c050a4dfaa58011e47ec9a674910a8d278ed575ab241e98) |
-| 12-14 17:22 | 1 | TSLA | Deal | ‘That Elon Guy Is Really Difficult to Deal With,’ Says Elon Musk. Tesla Just Gained 5% a Week After SpaceX Merger Talks Collapsed | [link](https://finnhub.io/api/news?id=05d9f4bb5bbf300089b02cdf5c78572c3eb6f97c870709b7983e2fd063524dd1) |
-| 12-14 17:22 | 1 | TSLA | Deal | Tesla Trades at About 200 Times Earnings and Just Lost Its Takeover Premium. Here's the Price at Which I'd Finally Buy. | [link](https://finnhub.io/api/news?id=264f4910fe86bca0753a9063cb2d49ee9f12fbc062b29268c068c74303cf8a98) |
-| 12-14 17:22 | 1 | TSLA | Deal | Tesla's merger premium is gone. SpaceX has nearly erased its losses. | [link](https://finnhub.io/api/news?id=94e382c2807d8f08ff6720256d120d6d47a5aa71ba3e4837f23628587ef8ed9d) |
-| 12-14 17:22 | 1 | TSLA | Deal | Tesla Stock Lost $273 Billion After SpaceX Merger Talks Collapsed. Is It a Buy Now? | [link](https://finnhub.io/api/news?id=d7dde5edf2cc5687f5131e370734a27463881c46aab4b6794c8e83356e88903a) |
-| 12-14 17:22 | 2 | TSLA | Legal/regulatory | Trade Officials Probe Battery Imports. Tesla’s Megapack Business Has a Big Problem | [link](https://finnhub.io/api/news?id=6af58470092f55434d5678f9f163408c22bc12c1b217a165033585555aa39e4e) |
-| 12-14 17:22 | 2 | COST | Analyst | Costco Stocks Move Lower After Jefferies Downgrade to Hold | [link](https://finnhub.io/api/news?id=7524864f7d314aaba4b55a5a318705f307ad3ea4f682ede186fb5c33bf63fefd) |
-| 12-14 17:22 | 2 | COST | Analyst | Costco Stock Gets a Downgrade. Why Its Rally May Have Run Out of Road. | [link](https://finnhub.io/api/news?id=aa304af66288281d5775b475e1657847bdede61a98b165e72e12b4fc83b4df43) |
-| 12-14 17:22 | 2 | COST | Buyback/dividend | Costco Keeps Paying Special Dividends Instead of Splitting Its Stock. Will That Change in 2027? | [link](https://finnhub.io/api/news?id=201cf1a81103c4b0393c875e5eb966fa5145f31970c81bbf593f81cea39a99ea) |
-| 12-14 17:22 | 2 | COST | Analyst | This Costco Analyst Is No Longer Bullish; Here Are Top 5 Downgrades For Monday | [link](https://finnhub.io/api/news?id=79d42f8216f407ef84651228e8fbf0694bc56500d4e46f401dd318e3b2253527) |
-| 12-14 17:22 | 2 | COST | Analyst | Jefferies Downgrades Costco Wholesale to Hold, Announces $1100 Price Target | [link](https://finnhub.io/api/news?id=db25f2a40dd9ca13882a32ffa72bdc2bd378faab29d8213e72103329e5a309dd) |
-| 12-14 17:22 | 2 | WMT | Legal/regulatory | Walmart sued for allegedly keeping $3B in tariff refunds from customers | [link](https://finnhub.io/api/news?id=90e4cfeb09b600b281c5bbcbd66beb1a4de3cfd6905c19ab64499ad7bbb59da7) |
-| 12-14 17:22 | 2 | WMT | Legal/regulatory | Market Chatter: Walmart's Myntra Faces $535 Million Indian Penalty for Alleged Breach of E-Commerce Rules | [link](https://finnhub.io/api/news?id=be7496115b0786b23769b009d03880f45583ff21f9cc91d3e4923422328e713b) |
-| 12-14 17:22 | 2 | WMT | Legal/regulatory | Walmart Is Sued Over $2.9 Billion in Trump Tariff Refunds. That’s a Risk to Walmart’s Margin Windfall | [link](https://finnhub.io/api/news?id=d554188b4c626932a34795e4ad73636cf33237aa648660c2abae95765229698d) |
-| 12-14 17:22 | 2 | WMT | Legal/regulatory | 'India warns Walmart unit Myntra, Tiger Global of penalties in e-commerce probe' - Reuters Exclusive | [link](https://finnhub.io/api/news?id=9b860b023d61b8ac57ffe866feffa20b43437326d19fa9eab773b3a4c70dfbe2) |
-| 12-14 17:22 | 1 | ABBV | FDA/trial | AbbVie's Announces Phase 3 Results For RINVOQ In Biologic-Experienced HS Patients; RINVOQ Meets Primary And Secondary Endpoints | [link](https://finnhub.io/api/news?id=546d8989ee832b1816bd0d6d098392cd3eaf7d1e75f4e5b15746639282d0813c) |
-| 12-14 17:22 | 1 | ABBV | Deal | Viking Therapeutics Looks Pricey Without An AbbVie Buyout | [link](https://finnhub.io/api/news?id=212bfa76e914073d5ca083c58ae016b9028c55bfddd2c31930851ebdf69a0526) |
-| 12-14 17:22 | 2 | BAC | Analyst | Coherent Stocks Surge 7.54% on a Bank of America Upgrade and a $325 Target | [link](https://finnhub.io/api/news?id=1572d529ca99a2ab542c912ea4e92076a78a6a32662000313554214c92aabd16) |
-| 12-14 17:22 | 2 | BAC | Buyback/dividend | Fed Finalizes Capital Rules: Can Bank of America Accelerate Buybacks? | [link](https://finnhub.io/api/news?id=84a1522a58d879a3ec76866572a88190be75895baf0c64dcef0a4fe1d7e01f83) |
-| 12-14 17:22 | 1 | PEP | Leadership | PepsiCo board considering replacements for CEO Ramon Laguarta: WSJ | [link](https://finnhub.io/api/news?id=91b58f749dc1aeb2faaea234d6f365656ff83e06335f8b5ff9493a33c4440fca) |
-| 12-14 17:22 | 1 | PEP | Leadership | PepsiCo board ‘considers new CEO’ | [link](https://finnhub.io/api/news?id=e302dfd0000a91f33e88dd1455988e5d4d84625ce62a61f81b8c85ec99bf1578) |
-| 12-14 17:22 | 2 | CSCO | Analyst | Cisco Systems Sees $100 Billion Refresh Opportunity as AI and Security Drive Network Upgrades | [link](https://finnhub.io/api/news?id=e941b63eb4a35928eaff4c4302dfd630d265bb3d51970dec96e7f78f5e826244) |
-| 12-14 17:22 | 1 | NOW | Legal/regulatory | Is ServiceNow (NOW) Below Fair Value After The Securities Class Action? | [link](https://finnhub.io/api/news?id=f3834833815c07013272e8e57b5382225750d48321856354612f370a82236087) |
-| 12-14 17:22 | 2 | PFE | Analyst | HSBC Recently Upgraded Pfizer to Buy With a $35 Target. Here’s What Changed | [link](https://finnhub.io/api/news?id=c489a7c66b6f4449a999d5bd6164e6d581bf944c010827109cc154401e875aad) |
-| 12-14 17:22 | 1 | BMY | FDA/trial | Bristol Myers Squibb sinks 8% after Phase 3 stroke drug trial failure | [link](https://finnhub.io/api/news?id=9241d32684f2a1d89a09714f4732153bfafb910a0d638bbbff046b9d3e511cfc) |
-| 12-14 17:22 | 1 | MDT | Deal | Medtronic completes acquisition of Contego Medical, expanding leadership in next-generation carotid therapies | [link](https://finnhub.io/api/news?id=6004e3c7a2b5ed572a87b34442db9fc86190c022c6c8108a40cdefec16020f26) |
-| 12-14 17:22 | 2 | MDT | Analyst | Raymond James Upgrades Medtronic to Outperform, Announces $105 Price Target | [link](https://finnhub.io/api/news?id=637455255e9a949e02b07cb79393c42f3254f27c9d1e35f335b563b748579aa3) |
-| 12-14 17:22 | 2 | MO | Buyback/dividend | Can Altria's $1 Billion Buyback Expansion Boost Earnings Growth? | [link](https://finnhub.io/api/news?id=49210c1d1da016ac8673430f2f1320d1d7313acc5768baa8ef3de8aad243e764) |
-| 12-14 17:22 | 2 | DASH | Legal/regulatory | DoorDash is sued over AI-assisted cyberattack | [link](https://finnhub.io/api/news?id=75b8b902ef20689a6a3e32ac536a07a79753749cb8db9618535715113ea9a7bd) |
-| 12-14 17:22 | 2 | HIMS | Analyst | Barclays Downgrades Hims & Hers Health to Equal-Weight, Lowers Price Target to $14 | [link](https://finnhub.io/api/news?id=f8507262b1f138668cfb4ae1afce7368a277d987cd0d137ec3bb148b66dde9d5) |
-| 12-14 17:22 | 2 | ASML | Buyback/dividend | ASML reports transactions under its current share buyback program | [link](https://finnhub.io/api/news?id=832a308100c57cf9b5ca38de28602705fec05f26334ba4a7794f4b43cc21dbe4) |
-| 12-14 17:22 | 1 | KO | 8-K: 5.02 Executive/director change | 8-K - COCA COLA CO (0000021344) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/21344/000155278126000573/0001552781-26-000573-index.htm) |
-| 12-14 17:22 | 1 | PM | 8-K: 5.02 Executive/director change | 8-K - Philip Morris International Inc. (0001413329) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1413329/000162828026078899/0001628280-26-078899-index.htm) |
-| 12-14 17:22 | 1 | JNJ | 8-K: 5.02 Executive/director change | 8-K - JOHNSON & JOHNSON (0000200406) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/200406/000020040626000221/0000200406-26-000221-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-17 13:57 | 2 | BE | Up 11.4% (regular) | BE +11.4% at 213.97 vs 192.02 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | COHR | Up 10.1% (regular) | COHR +10.1% at 285.10 vs 258.98 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | DELL | Up 8.5% (regular) | DELL +8.5% at 350.07 vs 322.70 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | INTC | Up 8.5% (regular) | INTC +8.5% at 58.19 vs 53.65 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | LITE | Up 9.3% (regular) | LITE +9.3% at 688.91 vs 630.44 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | MRVL | Up 9.4% (regular) | MRVL +9.4% at 174.12 vs 159.15 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | MRNA | Up 19.1% (regular) | MRNA +19.1% at 263.00 vs 220.83 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | MPWR | Up 10.5% (regular) | MPWR +10.5% at 1528.26 vs 1382.66 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | STX | Up 10.3% (regular) | STX +10.3% at 625.74 vs 567.56 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | SKYD | Up 9.0% (regular) | SKYD +9.0% at 8.32 vs 7.64 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | WDC | Up 9.3% (regular) | WDC +9.3% at 380.23 vs 347.80 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | ALGM | Up 9.9% (regular) | ALGM +9.9% at 33.57 vs 30.54 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | FN | Up 8.4% (regular) | FN +8.4% at 391.65 vs 361.38 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | FORM | Up 8.3% (regular) | FORM +8.3% at 83.90 vs 77.47 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | MTSI | Up 9.0% (regular) | MTSI +9.0% at 269.99 vs 247.80 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | ONTO | Up 11.1% (regular) | ONTO +11.1% at 195.21 vs 175.66 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | RMBS | Up 8.3% (regular) | RMBS +8.3% at 95.18 vs 87.92 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | SITM | Up 14.8% (regular) | SITM +14.8% at 178.19 vs 155.24 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | SMTC | Up 8.1% (regular) | SMTC +8.1% at 124.90 vs 115.51 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | TTMI | Up 11.5% (regular) | TTMI +11.5% at 73.75 vs 66.17 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | VIAV | Up 9.8% (regular) | VIAV +9.8% at 36.52 vs 33.27 close (regular, 13:55 ET) |  |
+| 12-17 13:57 | 2 | VICR | Up 8.0% (regular) | VICR +8.0% at 147.98 vs 137.01 close (regular, 13:55 ET) |  |
 | 12-17 08:50 | 2 | MRNA | Up 23.2% (premarket) | MRNA +23.2% at 272.00 vs 220.83 close (premarket, 08:50 ET) |  |
 | 12-17 08:50 | 2 | WMS | Up 8.4% (premarket) | WMS +8.4% at 123.97 vs 114.33 close (premarket, 08:23 ET) |  |
 | 12-17 08:50 | 2 | CTAS | 8-K: 2.02 Earnings results | 8-K - CINTAS CORP (0000723254) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/0000723254-26-000052-index.htm) |
