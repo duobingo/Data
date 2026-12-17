@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-17 01:41 ET
+# Alerts — watcher run 2026-12-17 08:50 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,18 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-17 08:50 | 1 | NVDA | Up 4.8% (premarket) | NVDA +4.8% at 129.21 vs 123.28 close (premarket, 08:50 ET) |  |
+| 12-17 08:50 | 1 | LRCX | Up 4.1% (premarket) | LRCX +4.1% at 192.54 vs 184.87 close (premarket, 08:45 ET) |  |
+| 12-17 08:50 | 1 | KLAC | Up 4.2% (premarket) | KLAC +4.2% at 146.89 vs 140.91 close (premarket, 08:48 ET) |  |
+| 12-17 08:50 | 1 | HOOD | Up 4.6% (premarket) | HOOD +4.6% at 67.58 vs 64.60 close (premarket, 08:50 ET) |  |
+| 12-17 08:50 | 1 | COIN | Up 4.4% (premarket) | COIN +4.4% at 90.42 vs 86.57 close (premarket, 08:45 ET) |  |
+| 12-17 08:50 | 1 | ARM | Up 7.4% (premarket) | ARM +7.4% at 183.35 vs 170.79 close (premarket, 08:50 ET) |  |
+| 12-17 08:50 | 1 | BFLY | Up 4.4% (premarket) | BFLY +4.4% at 6.13 vs 5.87 close (premarket, 08:00 ET) |  |
+| 12-17 08:50 | 2 | GOOGL | Legal/regulatory | Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns | [link](https://finnhub.io/api/news?id=94d359c4fb88fa21e3a246b5f12306101f3e7f02daafaafddf9b0a82462ddc91) |
+| 12-17 08:50 | 2 | TSLA | Legal/regulatory | Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned | [link](https://finnhub.io/api/news?id=3657d324ff7cc6e5078d3b4620d32aed1fd760acb4b1b60c8528f38cb932d43b) |
+| 12-17 08:50 | 1 | SPGI | Deal | S&P Global (SPGI) Takes Majority Stake In African Ratings Firm | [link](https://finnhub.io/api/news?id=609c6b3cc68e0b93694bce83140217cf94a3badff8e8155018c01556bccb1949) |
+| 12-17 08:50 | 2 | MU | Buyback/dividend | Micron Just Opened Its Buyback Window. Should You Buy the Stock Before 2027? | [link](https://finnhub.io/api/news?id=33028fda41db5b3eb3ff0149fdbc1cb3429ce6ed79856ecf24bc5e52bc753501) |
+| 12-17 08:50 | 2 | ACN | 8-K: 2.02 Earnings results | 8-K - Accenture plc (0001467373) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm) |
 | 12-16 19:31 | 1 | JPM | Financing/distress | Dave Ramsey Warns About Sports Betting as JPMorgan Report Links Legalization to 25% Higher Bankruptcy Risk | [link](https://finnhub.io/api/news?id=15886acccaf416411af83503b33c2802ab9ebb56cf4f146f2f923a6783907b57) |
 | 12-16 19:31 | 2 | PG | Analyst | Procter & Gamble Stocks Move Lower Despite Piper Sandler Upgrade to Overweight | [link](https://finnhub.io/api/news?id=80acd692593c21c4ab09ed8f545711a192c4a1aa0d2f9a4d58e0e341fc1a2e09) |
 | 12-16 19:31 | 1 | MO | Deal | Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco | [link](https://finnhub.io/api/news?id=e221abda588ab1863b1712bb4b68171cf1803b9c57ba8812ac2e8e5637d898ce) |
@@ -138,6 +150,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-17 08:50 | 2 | MRNA | Up 23.2% (premarket) | MRNA +23.2% at 272.00 vs 220.83 close (premarket, 08:50 ET) |  |
+| 12-17 08:50 | 2 | WMS | Up 8.4% (premarket) | WMS +8.4% at 123.97 vs 114.33 close (premarket, 08:23 ET) |  |
+| 12-17 08:50 | 2 | CTAS | 8-K: 2.02 Earnings results | 8-K - CINTAS CORP (0000723254) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/0000723254-26-000052-index.htm) |
+| 12-17 08:50 | 2 | FDS | 8-K: 2.02 Earnings results | 8-K - FACTSET RESEARCH SYSTEMS INC (0001013237) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/0001628280-26-079909-index.htm) |
+| 12-17 08:50 | 2 | GIS | 8-K: 2.02 Earnings results | 8-K - GENERAL MILLS INC (0000040704) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/0001628280-26-079908-index.htm) |
+| 12-17 08:50 | 2 | R | 8-K: 5.02 Executive/director change | 8-K - RYDER SYSTEM INC (0000085961) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/85961/000008596126000025/0000085961-26-000025-index.htm) |
+| 12-17 08:50 | 2 | PSN | 8-K: 5.02 Executive/director change | 8-K - PARSONS CORP (0000275880) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/275880/000119312526500274/0001193125-26-500274-index.htm) |
+| 12-17 08:50 | 2 | HUBS | 8-K: 5.02 Executive/director change | 8-K/A - HUBSPOT INC (0001404655) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1404655/000119312526500224/0001193125-26-500224-index.htm) |
 | 12-16 19:31 | 2 | AZO | 8-K: 5.02 Executive/director change | 8-K - AUTOZONE INC (0000866787) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122-index.htm) |
 | 12-16 19:31 | 2 | CR | 8-K: 5.02 Executive/director change | 8-K - Crane Co (0001944013) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1944013/000119312526499476/0001193125-26-499476-index.htm) |
 | 12-16 19:31 | 2 | KBR | 8-K: 5.02 Executive/director change | 8-K - KBR, INC. (0001357615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1357615/000114036126048343/0001140361-26-048343-index.htm) |
@@ -180,6 +200,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-17 08:50 | 2 | — | Fed/rates | Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters | [link](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5) |
 | 12-16 13:26 | 2 | — | Market stress | We're buying more of this high-quality stock as its sell-off continues | [link](https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html) |
 | 12-15 11:09 | 2 | — | Fed/rates | Gold pares gains as inflation fears keep Fed hike bets alive - Reuters | [link](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5) |
 | 12-14 17:22 | 2 | — | Policy/trade | EU adopts sanctions against Iran over French supermarket cyber attack - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS19EMFVONXJNR1RDcU50bWdDRjJEMTdjbnBhU084SFEtUzFLbnNJcUhDaHkyMlViVXUyazNfa2U4TVNBTjJtMEhSOHpENldtX3VBTDNIYWlaMHdrcEViUk9WMkoxT1FOU25aR1pXelh1QUl1VEMwcl96OUVFT1k2TDB4ZUMtb3RBR1ZDQmJSc0h4NHhfMHNtdVhjTzZxaDNDb19NZS1ROGpZUk9GVGdsSkUxNzIyM1JpbEh0OGdSckI?oc=5) |
