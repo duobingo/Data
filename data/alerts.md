@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-16 13:26 ET
+# Alerts — watcher run 2026-12-16 19:31 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,11 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-16 19:31 | 1 | JPM | Financing/distress | Dave Ramsey Warns About Sports Betting as JPMorgan Report Links Legalization to 25% Higher Bankruptcy Risk | [link](https://finnhub.io/api/news?id=15886acccaf416411af83503b33c2802ab9ebb56cf4f146f2f923a6783907b57) |
+| 12-16 19:31 | 2 | PG | Analyst | Procter & Gamble Stocks Move Lower Despite Piper Sandler Upgrade to Overweight | [link](https://finnhub.io/api/news?id=80acd692593c21c4ab09ed8f545711a192c4a1aa0d2f9a4d58e0e341fc1a2e09) |
+| 12-16 19:31 | 1 | MO | Deal | Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco | [link](https://finnhub.io/api/news?id=e221abda588ab1863b1712bb4b68171cf1803b9c57ba8812ac2e8e5637d898ce) |
+| 12-16 19:31 | 1 | APP | Deal | AppLovin Makes Its Move: $1.5 Billion Takeover Offer For Parisian Ad Play Criteo | [link](https://finnhub.io/api/news?id=106f2948a73b1946d6e635d237363faea7d8a08afa5334f3ab67aecf2f40b0ce) |
+| 12-16 19:31 | 1 | RKLB | Deal | Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval | [link](https://finnhub.io/api/news?id=064c99ff366fd1952eed58f9fcddbad14260564af33aefdefcb3f244125fa8fd) |
 | 12-16 13:26 | 1 | AMD | Up 6.1% (regular) | AMD +6.1% at 441.21 vs 415.79 close (regular, 13:25 ET) |  |
 | 12-16 13:26 | 1 | TMO | Up 4.3% (regular) | TMO +4.3% at 691.25 vs 662.67 close (regular, 13:25 ET) |  |
 | 12-16 13:26 | 1 | ACN | Down 4.5% (regular) | ACN -4.5% at 217.43 vs 227.78 close (regular, 13:25 ET) |  |
@@ -139,6 +144,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-16 19:31 | 2 | AZO | 8-K: 5.02 Executive/director change | 8-K - AUTOZONE INC (0000866787) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122-index.htm) |
+| 12-16 19:31 | 2 | CR | 8-K: 5.02 Executive/director change | 8-K - Crane Co (0001944013) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1944013/000119312526499476/0001193125-26-499476-index.htm) |
+| 12-16 19:31 | 2 | KBR | 8-K: 5.02 Executive/director change | 8-K - KBR, INC. (0001357615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1357615/000114036126048343/0001140361-26-048343-index.htm) |
+| 12-16 19:31 | 2 | EXE | 8-K: 5.02 Executive/director change | 8-K - EXPAND ENERGY Corp (0000895126) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/895126/000110465926137888/0001104659-26-137888-index.htm) |
+| 12-16 19:31 | 2 | EOG | 8-K: 5.02 Executive/director change | 8-K - EOG RESOURCES INC (0000821189) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/821189/000119312526499372/0001193125-26-499372-index.htm) |
+| 12-16 19:31 | 2 | BCO | 8-K: 1.01 Material agreement | 8-K - BRINKS CO (0000078890) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/78890/000114036126048328/0001140361-26-048328-index.htm) |
 | 12-16 13:26 | 2 | CIEN | Up 9.1% (regular) | CIEN +9.1% at 268.20 vs 245.79 close (regular, 13:25 ET) |  |
 | 12-16 13:26 | 2 | JBL | Up 14.3% (regular) | JBL +14.3% at 271.57 vs 237.56 close (regular, 13:25 ET) |  |
 | 12-16 13:26 | 2 | TRMB | Up 8.9% (regular) | TRMB +8.9% at 56.19 vs 51.60 close (regular, 13:25 ET) |  |
