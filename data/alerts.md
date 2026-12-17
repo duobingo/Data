@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-17 13:57 ET
+# Alerts — watcher run 2026-12-17 17:45 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-17 17:45 | 1 | MU | Down 6.0% (after-hours) | MU -6.0% at 808.50 vs 859.81 close (after-hours, 17:45 ET) |  |
+| 12-17 17:45 | 2 | GOOGL | Legal/regulatory | $1 Billion Penalty Doesn’t Mean Anything To Google | [link](https://finnhub.io/api/news?id=89d2332213055d7a09eaa4c54995cc9c12fe6e1780201eff98cbb8091b0e5f5c) |
+| 12-17 17:45 | 2 | MU | Buyback/dividend | Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback | [link](https://finnhub.io/api/news?id=b7c8dfcf6e3341054f7f6ce12d3f2865a7bf6372e688aa56d54498f2c87c2f8a) |
+| 12-17 17:45 | 2 | MU | Analyst | Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860 | [link](https://finnhub.io/api/news?id=e647cfeeaf5caf8bab489d1b9e6bf5d58db96fee57358b73e124b1158fe5acc0) |
+| 12-17 17:45 | 1 | LRCX | Guidance | Lam Research Stocks Climb 5.48% as Texas Mega-Fabs Lift Equipment Outlook | [link](https://finnhub.io/api/news?id=fb21e0948c19e0272216fe0fffb357a073d17f4db5869f1457b618533e02e929) |
+| 12-17 17:45 | 2 | NKE | 8-K: 2.02 Earnings results | 8-K - NIKE, Inc. (0000320187) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222-index.htm) |
+| 12-17 17:45 | 1 | VRTX | 8-K: 5.02 Executive/director change | 8-K - VERTEX PHARMACEUTICALS INC / MA (0000875320) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/0000875320-26-000319-index.htm) |
+| 12-17 17:45 | 2 | MU | 8-K: 2.02 Earnings results | 8-K - MICRON TECHNOLOGY INC (0000723125) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm) |
 | 12-17 13:57 | 1 | MSFT | Up 4.2% (regular) | MSFT +4.2% at 440.19 vs 422.29 close (regular, 13:58 ET) |  |
 | 12-17 13:57 | 1 | NVDA | Up 11.5% (regular) | NVDA +11.5% at 137.51 vs 123.28 close (regular, 13:55 ET) |  |
 | 12-17 13:57 | 1 | GOOGL | Up 5.1% (regular) | GOOGL +5.1% at 279.55 vs 266.00 close (regular, 13:55 ET) |  |
@@ -148,19 +156,18 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-15 11:09 | 2 | WMT | Legal/regulatory | Walmart (WMT) Hit With $535 Million India Penalty Threat And $3 Billion Suit | [link](https://finnhub.io/api/news?id=59b4da8d56d8fca86a9e338330bcf5ee1dc74a35e6beaa51c3b7aa9bcb7ac064) |
 | 12-15 11:09 | 1 | ABBV | Deal | VKTX Stock Rallies 28% In Four Sessions As Buyout Speculation Builds – Here’s Why AbbVie’s Flight Trail Has Viking Traders Watching | [link](https://finnhub.io/api/news?id=f9d873f3ac57006ddcfc8427ecb4d6f4b84612ca7eea9a87822df43a21ebc925) |
 | 12-15 11:09 | 1 | MRK | FDA/trial | Merck Announces Phase 3 ATLAS-UC Results Showing Tulisokibart Met Primary And All Ranked Secondary Endpoints In Ulcerative Colitis | [link](https://finnhub.io/api/news?id=30fdcc3eab99ab2f7ac701b5dd23929db48246ec77a1b06bd541ee13e2e5ad7e) |
-| 12-15 11:09 | 2 | VZ | Analyst | This Verizon Analyst Turns Bearish; Here Are Top 5 Downgrades For Tuesday | [link](https://finnhub.io/api/news?id=8a3b0cf14c3eb1db87edf67f18c39e09966bc18d29761507379cbe8526f1c765) |
-| 12-15 11:09 | 2 | VZ | Analyst | Wolfe Research Downgrades Verizon Communications to Underperform, Announces $46 Price Target | [link](https://finnhub.io/api/news?id=d841365432da7a187d486bf7baf5a0bafbfe6f5569f27c25f75bf92d372d42ea) |
-| 12-15 11:09 | 1 | NOW | Legal/regulatory | Class Action Lawsuit Could Be A Big Test For ServiceNow Stock (NOW) | [link](https://finnhub.io/api/news?id=12ed343da2aa9e783499c3f75979c2f6a2edb639f2d1c90a1c0b2fe4b62d5d08) |
-| 12-15 11:09 | 2 | RTX | Contract/customer | RTX-Backed COMLOG Wins €2.42B NATO Patriot Missile Contract — Here Are The Takeaways | [link](https://finnhub.io/api/news?id=9f07c5e6b98c0331670d500a9b69f56d16bea023e6ec014d349963c6b9fb5ea2) |
-| 12-15 11:09 | 2 | RTX | Contract/customer | RTX Joint Venture Wins $2.67B NATO Deal To Boost Europe’s Patriot Production | [link](https://finnhub.io/api/news?id=ec051fa6a734acf99527962980cb68eb5f9442e40d6a9acadec049cd53485992) |
-| 12-15 11:09 | 2 | ETN | Analyst | Wells Fargo Downgrades Eaton Corp to Equal-Weight, Lowers Price Target to $365 | [link](https://finnhub.io/api/news?id=40e63a1c549a79703a1ef1de691d920eadd71154a222f1abf108300483bdd808) |
-| 12-15 11:09 | 2 | NVO | Buyback/dividend | Novo Nordisk A/S – Share repurchase programme | [link](https://finnhub.io/api/news?id=25b0e0d7c66d889cd3d43beca20e1cba43a72acc0d4d611e4e3d036611bc391b) |
-| 12-15 11:09 | 2 | HIMS | Analyst | Is Hims & Hers Health (HIMS) Cheap On Weaker Guidance And A Barclays Downgrade? | [link](https://finnhub.io/api/news?id=351c8794eb46ef084d7bd9ddc566cad763eadb1cef4946e6fec94d13a4fdcfad) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-17 17:45 | 2 | IESC | 8-K: 5.02 Executive/director change | 8-K - IES Holdings, Inc. (0001048268) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1048268/000104826826000219/0001048268-26-000219-index.htm) |
+| 12-17 17:45 | 2 | AGCO | 8-K: 5.02 Executive/director change | 8-K - AGCO CORP /DE (0000880266) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/880266/000088026626000087/0000880266-26-000087-index.htm) |
+| 12-17 17:45 | 2 | GWW | 8-K: 5.02 Executive/director change | 8-K - W.W. GRAINGER, INC. (0000277135) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/277135/000027713526000100/0000277135-26-000100-index.htm) |
+| 12-17 17:45 | 2 | CDP | 8-K: 5.02 Executive/director change | 8-K - COPT DEFENSE PROPERTIES (0000860546) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/860546/000086054626000057/0000860546-26-000057-index.htm) |
+| 12-17 17:45 | 2 | MP | 8-K: 5.02 Executive/director change | 8-K - MP Materials Corp. / DE (0001801368) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1801368/000180136826000059/0001801368-26-000059-index.htm) |
+| 12-17 17:45 | 2 | BROS | 8-K: 5.02 Executive/director change | 8-K - Dutch Bros Inc. (0001866581) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1866581/000186658126000214/0001866581-26-000214-index.htm) |
+| 12-17 17:45 | 2 | WTRG | 8-K: 1.01 Material agreement | 8-K - Essential Utilities, Inc. (0000078128) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/78128/000155278126000576/0001552781-26-000576-index.htm) |
 | 12-17 13:57 | 2 | BE | Up 11.4% (regular) | BE +11.4% at 213.97 vs 192.02 close (regular, 13:55 ET) |  |
 | 12-17 13:57 | 2 | COHR | Up 10.1% (regular) | COHR +10.1% at 285.10 vs 258.98 close (regular, 13:55 ET) |  |
 | 12-17 13:57 | 2 | DELL | Up 8.5% (regular) | DELL +8.5% at 350.07 vs 322.70 close (regular, 13:55 ET) |  |
@@ -217,17 +224,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-15 11:09 | 2 | GM | 8-K: 5.02 Executive/director change | 8-K - General Motors Co (0001467858) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1467858/000119312526496757/0001193125-26-496757-index.htm) |
 | 12-15 11:09 | 2 | NUE | 8-K: 5.02 Executive/director change | 8-K - NUCOR CORP (0000073309) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/73309/000119312526496745/0001193125-26-496745-index.htm) |
 | 12-15 11:09 | 2 | SLB | 8-K: 5.02 Executive/director change | 8-K - SLB LIMITED/NV (0000087347) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/87347/000119312526496712/0001193125-26-496712-index.htm) |
-| 12-14 17:22 | 2 | MTD | 8-K: 5.02 Executive/director change | 8-K - METTLER TOLEDO INTERNATIONAL INC/ (0001037646) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1037646/000103764626000124/0001037646-26-000124-index.htm) |
-| 12-14 17:22 | 2 | SNPS | 8-K: 5.02 Executive/director change | 8-K - SYNOPSYS INC (0000883241) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/883241/000119312526496038/0001193125-26-496038-index.htm) |
-| 12-14 17:22 | 2 | STLD | 8-K: 5.02 Executive/director change | 8-K - STEEL DYNAMICS INC (0001022671) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1022671/000110465926136965/0001104659-26-136965-index.htm) |
-| 12-14 17:22 | 2 | FTI | 8-K: 5.02 Executive/director change | 8-K - TechnipFMC plc (0001681459) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1681459/000114036126048026/0001140361-26-048026-index.htm) |
-| 12-14 17:22 | 2 | MZTI | 8-K: 5.02 Executive/director change | 8-K - MARZETTI CO (0000057515) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/57515/000005751526000034/0000057515-26-000034-index.htm) |
-| 12-14 17:22 | 2 | APD | 8-K: 5.02 Executive/director change | 8-K/A - Air Products & Chemicals, Inc. (0000002969) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/2969/000119312526495952/0001193125-26-495952-index.htm) |
-| 12-14 17:22 | 2 | ERIE | 8-K: 5.02 Executive/director change | 8-K/A - ERIE INDEMNITY CO (0000922621) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/922621/000162828026078898/0001628280-26-078898-index.htm) |
-| 12-14 17:22 | 2 | FLEX | 8-K: 5.02 Executive/director change | 8-K - FLEX LTD. (0000866374) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866374/000119312526495915/0001193125-26-495915-index.htm) |
-| 12-14 17:22 | 2 | OLED | 8-K: 5.02 Executive/director change | 8-K - UNIVERSAL DISPLAY CORP \PA\ (0001005284) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1005284/000119312526495899/0001193125-26-495899-index.htm) |
-| 12-14 17:22 | 2 | LIVN | 8-K: 5.02 Executive/director change | 8-K - LivaNova PLC (0001639691) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1639691/000163969126000123/0001639691-26-000123-index.htm) |
-| 12-14 17:22 | 2 | ARWR | 8-K: 1.01 Material agreement | 8-K - ARROWHEAD PHARMACEUTICALS, INC. (0000879407) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/879407/000087940726000086/0000879407-26-000086-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -236,10 +232,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-17 08:50 | 2 | — | Fed/rates | Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters | [link](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5) |
 | 12-16 13:26 | 2 | — | Market stress | We're buying more of this high-quality stock as its sell-off continues | [link](https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html) |
 | 12-15 11:09 | 2 | — | Fed/rates | Gold pares gains as inflation fears keep Fed hike bets alive - Reuters | [link](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5) |
-| 12-14 17:22 | 2 | — | Policy/trade | EU adopts sanctions against Iran over French supermarket cyber attack - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS19EMFVONXJNR1RDcU50bWdDRjJEMTdjbnBhU084SFEtUzFLbnNJcUhDaHkyMlViVXUyazNfa2U4TVNBTjJtMEhSOHpENldtX3VBTDNIYWlaMHdrcEViUk9WMkoxT1FOU25aR1pXelh1QUl1VEMwcl96OUVFT1k2TDB4ZUMtb3RBR1ZDQmJSc0h4NHhfMHNtdVhjTzZxaDNDb19NZS1ROGpZUk9GVGdsSkUxNzIyM1JpbEh0OGdSckI?oc=5) |
-| 12-14 17:22 | 2 | — | Fed/rates | India's inflation stays above tolerance band, backing RBI’s steep rate hike - Reuters | [link](https://news.google.com/rss/articles/CBMilwFBVV95cUxQNzhiUHVDYjc5QXhaUUt1Z3FWN2hFWEJnVVlOWDdycFluN05weEdadmNlNDM0X3F0SXpjTWI4Y3I1N0ZTZi1zWUhCV1JQTjNmVloxY1VmdFNQX0hGQnJ1U2R6NDh5YWRKUGdvSjYwN1FoRGp3cU9VeS1raDRaNHk1c3JDZzdvSUdHMWZDNHo0bldLWkFBQXp3?oc=5) |
-| 12-14 17:22 | 2 | — | Market stress | Rio Tinto bets $4 billion on copper growth despite AI jitters | [link](https://www.cnbc.com/2026/12/14/rio-tinto-copper-investment-ai-data-centers-simon-trott.html) |
-| 12-14 17:22 | 2 | — | Policy/trade | EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says - Reuters | [link](https://news.google.com/rss/articles/CBMixwFBVV95cUxQNnhzaHM2U040S29EWTc3NzdSb3lGampYNEpCLTdsOFBYM0VNSF83RU55TGNETXpMUDJFa0VVTEppWVRQM1hFR0ZvMk13a21UbTFnMi1pNElROW55SkNoQjdodlJ5V0hUc3NvcG9ZZVIzTVFJRVduTEdvZy1PczUxY1Y1Sy0wdUoyRDBEZzBicElBYXRwanZCblplc3NFUTNBOXZZcWVkMmIzR1VwUVNLNUVrSFRHcjgtb3VHd1ZONFkyNHJOaEt3?oc=5) |
 
 ## Watcher health
 
