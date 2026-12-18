@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-17 17:45 ET
+# Alerts — watcher run 2026-12-17 20:49 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-17 20:49 | 1 | NVO | FDA/trial | Novo Nordisk wins FDA approval for next-generation obesity shot Glemway | [link](https://finnhub.io/api/news?id=202bce30dddd60afae3e8eef8ea3aefc7ff4e8e439af131cc7cd05ac69e1afd5) |
 | 12-17 17:45 | 1 | MU | Down 6.0% (after-hours) | MU -6.0% at 808.50 vs 859.81 close (after-hours, 17:45 ET) |  |
 | 12-17 17:45 | 2 | GOOGL | Legal/regulatory | $1 Billion Penalty Doesn’t Mean Anything To Google | [link](https://finnhub.io/api/news?id=89d2332213055d7a09eaa4c54995cc9c12fe6e1780201eff98cbb8091b0e5f5c) |
 | 12-17 17:45 | 2 | MU | Buyback/dividend | Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback | [link](https://finnhub.io/api/news?id=b7c8dfcf6e3341054f7f6ce12d3f2865a7bf6372e688aa56d54498f2c87c2f8a) |
@@ -155,7 +156,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-15 11:09 | 2 | COST | Legal/regulatory | The Gold Eagle He Bought At Costco In March Is Worth About 30% Less Than He Paid For It. He Can Sell It Today To Harvest The Tax Loss And Buy It Back Tomorrow With No Penalty | [link](https://finnhub.io/api/news?id=ddcfcd78fae4e8df1aedf20edb1bc7141fe286de6a7a35ba4584b8852bbb9891) |
 | 12-15 11:09 | 2 | WMT | Legal/regulatory | Walmart (WMT) Hit With $535 Million India Penalty Threat And $3 Billion Suit | [link](https://finnhub.io/api/news?id=59b4da8d56d8fca86a9e338330bcf5ee1dc74a35e6beaa51c3b7aa9bcb7ac064) |
 | 12-15 11:09 | 1 | ABBV | Deal | VKTX Stock Rallies 28% In Four Sessions As Buyout Speculation Builds – Here’s Why AbbVie’s Flight Trail Has Viking Traders Watching | [link](https://finnhub.io/api/news?id=f9d873f3ac57006ddcfc8427ecb4d6f4b84612ca7eea9a87822df43a21ebc925) |
-| 12-15 11:09 | 1 | MRK | FDA/trial | Merck Announces Phase 3 ATLAS-UC Results Showing Tulisokibart Met Primary And All Ranked Secondary Endpoints In Ulcerative Colitis | [link](https://finnhub.io/api/news?id=30fdcc3eab99ab2f7ac701b5dd23929db48246ec77a1b06bd541ee13e2e5ad7e) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 

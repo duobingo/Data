@@ -1,34 +1,6 @@
 {
  "alerts": [
   {
-   "id": "48d3147e40b3600b",
-   "kind": "price",
-   "group": "universe",
-   "ticker": "GME",
-   "name": "GameStop",
-   "sector": "Consumer Discretionary",
-   "severity": 2,
-   "category": "Down 12.6% (after-hours)",
-   "title": "GME -12.6% at 22.06 vs 25.23 close (after-hours, 18:45 ET)",
-   "url": "",
-   "move_pct": -12.56,
-   "first_seen": "2026-12-10T18:44-05:00"
-  },
-  {
-   "id": "7f0d665311da4415",
-   "kind": "price",
-   "group": "universe",
-   "ticker": "RH",
-   "name": "RH",
-   "sector": "Consumer Discretionary",
-   "severity": 2,
-   "category": "Down 12.4% (after-hours)",
-   "title": "RH -12.4% at 72.99 vs 83.29 close (after-hours, 18:45 ET)",
-   "url": "",
-   "move_pct": -12.37,
-   "first_seen": "2026-12-10T18:44-05:00"
-  },
-  {
    "id": "ab3ecf304b5897f8",
    "kind": "price",
    "group": "universe",
@@ -5729,8 +5701,23 @@
    "url": "https://www.sec.gov/Archives/edgar/data/78128/000155278126000576/0001552781-26-000576-index.htm",
    "published": "2026-12-17 16:00",
    "first_seen": "2026-12-17T17:45-05:00"
+  },
+  {
+   "id": "c0e56071a300ad56",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "NVO",
+   "name": "",
+   "sector": "",
+   "severity": 1,
+   "category": "FDA/trial",
+   "title": "Novo Nordisk wins FDA approval for next-generation obesity shot Glemway",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=202bce30dddd60afae3e8eef8ea3aefc7ff4e8e439af131cc7cd05ac69e1afd5",
+   "published": "2026-12-17 18:12",
+   "first_seen": "2026-12-17T20:49-05:00"
   }
  ],
- "last_run": "2026-12-17T17:45-05:00",
+ "last_run": "2026-12-17T20:49-05:00",
  "errors": []
 }
