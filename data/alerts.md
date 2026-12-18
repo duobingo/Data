@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-18 03:04 ET
+# Alerts — watcher run 2026-12-18 09:58 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,28 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-18 09:58 | 1 | MU | Down 9.9% (regular) | MU -9.9% at 774.31 vs 859.81 close (regular, 09:55 ET) |  |
+| 12-18 09:58 | 1 | PANW | Up 4.8% (regular) | PANW +4.8% at 488.52 vs 465.99 close (regular, 09:55 ET) |  |
+| 12-18 09:58 | 1 | NKE | Down 4.6% (regular) | NKE -4.6% at 32.43 vs 34.01 close (regular, 09:55 ET) |  |
+| 12-18 09:58 | 1 | PLTR | Up 4.4% (regular) | PLTR +4.4% at 203.46 vs 194.80 close (regular, 09:55 ET) |  |
+| 12-18 09:58 | 1 | CRWD | Up 4.5% (regular) | CRWD +4.5% at 251.93 vs 241.10 close (regular, 09:55 ET) |  |
+| 12-18 09:58 | 1 | APP | Up 4.6% (regular) | APP +4.6% at 470.85 vs 450.08 close (regular, 09:55 ET) |  |
+| 12-18 09:58 | 1 | ACHR | Up 4.8% (regular) | ACHR +4.8% at 2.85 vs 2.72 close (regular, 09:55 ET) |  |
+| 12-18 09:58 | 2 | MSFT | Legal/regulatory | Microsoft (MSFT) Faces Lawsuit From Four States Over AI Safety | [link](https://finnhub.io/api/news?id=a0dfbf4e36dcecfc2843bb00dd0ec51f7bbd8e7705c9a666fc63dc23f7065604) |
+| 12-18 09:58 | 2 | NVDA | Legal/regulatory | Market Chatter: US Justice Department Sought to Question Senior Commerce Official Over Nvidia-China Probe | [link](https://finnhub.io/api/news?id=a085201b3f148667f7683bb8804ea6f5c508d44e712a1bf480b0dea8b6fa7557) |
+| 12-18 09:58 | 2 | META | Legal/regulatory | Meta Loses High Court Challenge Against Ofcom Over Online Safety Act Fees and Penalties | [link](https://finnhub.io/api/news?id=cdeca195d4d14bc2f6b75a0c2ec18bfce8a00b9956696cf23d756a7b6beed287) |
+| 12-18 09:58 | 2 | META | Legal/regulatory | Market Chatter: Meta Platforms Loses UK Legal Challenge Over Ofcom Fees and Potential Fines | [link](https://finnhub.io/api/news?id=ba1dbcac0bda0e8d0839f7ca014bc1fdddf72cff5b3f7d639175e4a8ee9a93b5) |
+| 12-18 09:58 | 2 | JPM | Analyst | Stellantis Shares Fall 5% as JPMorgan Downgrades Stock and Cuts Price Target to €2 | [link](https://finnhub.io/api/news?id=b259ad9538acf09d1ad585cafb9f93cbb86526580d3975017a21542bfca51b1c) |
+| 12-18 09:58 | 2 | COST | Buyback/dividend | Is Costco Stock a Buy If You Missed the Special Dividend? | [link](https://finnhub.io/api/news?id=696d52e2f30f1b5b86d39f177d8f13071dba1158d17298d27d86d1de13582129) |
+| 12-18 09:58 | 1 | WFC | Legal/regulatory | What Does Wells Fargo (WFC) Being Named In A DOJ Debanking Report Mean? | [link](https://finnhub.io/api/news?id=746fb148b874f81905b70b0e0f9c7087bc8f1a9e3c0375f410c9ef90edff3317) |
+| 12-18 09:58 | 2 | QCOM | Restructuring | Qualcomm's Latest Layoffs Expose a Bigger AI Challenge | [link](https://finnhub.io/api/news?id=5de6a4eda4f4952c40e044844f3b71b5ce86908673e4df54272bc77ef6399cbb) |
+| 12-18 09:58 | 1 | SYK | FDA/trial | Stryker (SYK) Could Be 7% Undervalued After FDA Clearance | [link](https://finnhub.io/api/news?id=2bfc22881f358b95f9acaf7d5597a2093049bbda475288572e5f32b706488dae) |
+| 12-18 09:58 | 2 | HOOD | Legal/regulatory | CFTC Sued by 24 States Over Prediction Markets: Is Robinhood at Risk? | [link](https://finnhub.io/api/news?id=0859fe3c606fac6924620d03258349069743427bb0b5e0fa925a9b5091925fb6) |
+| 12-18 09:58 | 1 | NVO | FDA/trial | What Does Novo Nordisk (NVO) FDA Approval Of Glemway Mean For Investors? | [link](https://finnhub.io/api/news?id=a361794fe2e6573999b88966aa02397c47a75928c1bf13e07297b6d71c68609f) |
+| 12-18 09:58 | 1 | NVO | FDA/trial | Novo Nordisk Receives FDA Approval for Glemway Obesity Treatment Ahead of January 2027 Launch | [link](https://finnhub.io/api/news?id=d47535c2d2bee8ea787d37789c4d1ebab214463b882674d8489bf17978143dcf) |
+| 12-18 09:58 | 1 | NVO | FDA/trial | Novo’s next-gen obesity drug Glemway gains FDA approval | [link](https://finnhub.io/api/news?id=692c18aadc01be4d15ebaf11a618b78d4de875b8760c83da04fa440c8d275048) |
+| 12-18 09:58 | 1 | RKLB | Deal | Rocket Lab's Iridium Takeover Could Nearly Double Revenue — And Its Stock Price, Analyst Says | [link](https://finnhub.io/api/news?id=4f7f8158220b397e825c36ef242615931c8b74d730c88b51a545accbd37acb0e) |
+| 12-18 09:58 | 1 | PGR | Deal | Progressive To Acquire Fetch Pet Insurance From Warburg Pincus For Approximately $1.2B In Cash, Expanding Coverage To More Than 600,000 Pets | [link](https://finnhub.io/api/news?id=02226d2f8e6d0b5ef81caea985718202eba6f2887c52cce8972ff9b01b6d5ef0) |
 | 12-18 03:04 | 2 | NVDA | Legal/regulatory | Foxconn cooperating with probe after report of Nvidia chip theft | [link](https://finnhub.io/api/news?id=58a950a32bbf6073a0abc08401234d874440951835a623dc887b38679267ad17) |
 | 12-18 03:04 | 2 | NVDA | Buyback/dividend | Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL | [link](https://finnhub.io/api/news?id=1b88a1d56008d85a0f795bb2c55ea73817e66812d2cee4fe1cf50bbbaaed5ffa) |
 | 12-18 03:04 | 1 | BAC | Legal/regulatory | What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift? | [link](https://finnhub.io/api/news?id=24bc2ff0f5578021d8b01a69fab64045b87eedbe26b395f675d9863fd3087420) |
@@ -134,33 +156,19 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-16 02:44 | 2 | IBM | Analyst | IBM: The AI That Sank It Just Mandated Its Next Upgrade Cycle | [link](https://finnhub.io/api/news?id=e188020d80c9c20810d0a297bbb8332ef029990180fe7f39bfdf5f2d188cc0fa) |
 | 12-16 02:44 | 1 | IBM | Legal/regulatory | IBM Stocks Fall 2.9% as U.S. Quantum Export Controls Take Effect | [link](https://finnhub.io/api/news?id=2082e9e3658a417c2c362cda4ecd5bd7ea9e5384e2777be75e5d1a1ba4d47091) |
 | 12-16 02:44 | 2 | VZ | Analyst | Verizon Stocks Move Lower After Wolfe Research Downgrades to Underperform | [link](https://finnhub.io/api/news?id=f22cd710a6175c6d6d8ccdfaada33fba3216b0847aaa71897a3d8a691e048e0a) |
-| 12-16 02:44 | 2 | MU | Buyback/dividend | Micron Just Unlocked a $35 Billion Buyback Days Before December 17 Earnings | [link](https://finnhub.io/api/news?id=15c606e722f189fbfb40d557e58292ea3a781592f55f1991d813b07f3df9b72e) |
-| 12-16 02:44 | 1 | MO | Deal | Update: Market Chatter: Altria and Japan Tobacco's Joint Takeover Bid Rejected by Imperial Brands | [link](https://finnhub.io/api/news?id=668dda876ca0f1f17168cbabed1551e40195700b49add4a442a7f702b8959786) |
-| 12-16 02:44 | 1 | MO | Deal | Market Chatter: Altria and Japan Tobacco's Joint Takeover Bid Rejected by Imperial Brands | [link](https://finnhub.io/api/news?id=ed7be66b96069e2641fa5d7dcd4e860ac5e4b287035f03b0b952ca23d7abb4d4) |
-| 12-16 02:44 | 1 | MO | Deal | Imperial Brands rejects takeover bid from Altria and Japan Tobacco, FT reports | [link](https://finnhub.io/api/news?id=efdd055b71a85470a51f493d7d55a0d0369258797a222a97a1bb42a096ece1f8) |
-| 12-16 02:44 | 2 | PLTR | Analyst | Palantir: Why Smarter AI Models Could Eventually Erode Its Biggest Moat (Rating Downgrade) | [link](https://finnhub.io/api/news?id=082199c19db174b13e4d1e5dbdfd7154c95eadc2747f7e4623fea7cd390bf176) |
-| 12-16 02:44 | 2 | APP | Analyst | How JPMorgan Upgrade Has Changed The Investment Story For AppLovin Stock | [link](https://finnhub.io/api/news?id=c09324230110f711989e6d3fb564afd8ddc9467a5da405669222e75277ab0b3e) |
-| 12-16 02:44 | 1 | DASH | Deal | DoorDash Is Back in the Hot Seat Over Its Planned Merger With Instacart | [link](https://finnhub.io/api/news?id=bc7fbab0471c8637c66e64d276045d026e760099a62aa1a08d3275c7a7b2004f) |
-| 12-16 02:44 | 1 | RKLB | Deal | RKLB, IRDM Stocks Edge Higher After FCC Clears Rocket Lab's $8B Iridium Takeover | [link](https://finnhub.io/api/news?id=5b58b9f2a4300f56d954d4eb58dcdb9d11547be4f9b573d3abb1c4ba87454610) |
-| 12-16 02:44 | 1 | RKLB | Deal | FCC Approves Rocket Lab’s Acquisition of Iridium Communications | [link](https://finnhub.io/api/news?id=f755127a46f2e21f82be97e3c9d6c467bb3b010615f9f93c51e4d8069fb9b278) |
-| 12-16 02:44 | 1 | LOW | 8-K: 5.02 Executive/director change | 8-K - LOWES COMPANIES INC (0000060667) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/60667/000006066726000143/0000060667-26-000143-index.htm) |
-| 12-15 11:09 | 1 | ORCL | Up 9.6% (regular) | ORCL +9.6% at 108.05 vs 98.60 close (regular, 11:05 ET) |  |
-| 12-15 11:09 | 1 | PFE | Down 4.3% (regular) | PFE -4.3% at 26.76 vs 27.96 close (regular, 11:05 ET) |  |
-| 12-15 11:09 | 1 | MU | Up 4.4% (regular) | MU +4.4% at 772.27 vs 739.65 close (regular, 11:05 ET) |  |
-| 12-15 11:09 | 1 | COIN | Down 4.0% (regular) | COIN -4.0% at 90.88 vs 94.69 close (regular, 11:05 ET) |  |
-| 12-15 11:09 | 1 | RKLB | Up 6.0% (regular) | RKLB +6.0% at 60.32 vs 56.92 close (regular, 11:05 ET) |  |
-| 12-15 11:09 | 1 | IONQ | Up 6.0% (regular) | IONQ +6.0% at 30.11 vs 28.40 close (regular, 11:05 ET) |  |
-| 12-15 11:09 | 1 | ARM | Up 6.6% (regular) | ARM +6.6% at 161.91 vs 151.90 close (regular, 11:05 ET) |  |
-| 12-15 11:09 | 2 | AAPL | Analyst | Apple: Rented AI, Hidden Costs, And A Premium Valuation (Rating Downgrade) | [link](https://finnhub.io/api/news?id=eaf3524eaa687b76746a691f643458328e180fc98e5eef03baedae1ad5a88d45) |
-| 12-15 11:09 | 2 | META | Legal/regulatory | Meta Hit With €275M French Antitrust Fine Over Ad Verification Rules — Watchdog Finds Discriminatory Treatment Of Adloox | [link](https://finnhub.io/api/news?id=78b24f64d39dcc4f7edc30e4e9353da277bb3e7d32151ef22ec60238c40f2751) |
-| 12-15 11:09 | 2 | META | Legal/regulatory | France Competition Authority Fines Meta €275M For Abusive Practices Against Independent Ad Verifiers | [link](https://finnhub.io/api/news?id=219c4c95c96d6bcb5cc928705902591800d4a19b5c5cabc42e557166b6b3be0b) |
-| 12-15 11:09 | 1 | TSLA | Deal | Jim Cramer Says SpaceX Shareholders Dodged a Bullet With Tesla Merger Collapse: ‘You Already Got Elon Musk’ | [link](https://finnhub.io/api/news?id=376fc17ba157b821a3381c37d7d30cea0a9e6a30daf2d71891b14fd00aaf3f76) |
-| 12-15 11:09 | 2 | LLY | Buyback/dividend | Eli Lilly Just Announced a $30 Billion Buyback and a Dividend Increase. Don’t Rush to Buy LLY Stock, Though. | [link](https://finnhub.io/api/news?id=41399e72699d2542960cc61dc800a00ca7311b2474c9ff7ab0f1ba8d5e2c396b) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-18 09:58 | 2 | SNDK | Down 9.4% (regular) | SNDK -9.4% at 87.44 vs 96.55 close (regular, 09:55 ET) |  |
+| 12-18 09:58 | 2 | CCL | 8-K: 2.02 Earnings results | 8-K - Carnival Corp Ltd. (0000815097) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/0000815097-26-000121-index.htm) |
+| 12-18 09:58 | 2 | ICE | 8-K: 2.01 Acquisition/disposition completed | 8-K - Intercontinental Exchange, Inc. (0001571949) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1571949/000119312526502195/0001193125-26-502195-index.htm) |
+| 12-18 09:58 | 2 | RVTY | 8-K: 5.02 Executive/director change | 8-K - REVVITY, INC. (0000031791) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/31791/000119312526502187/0001193125-26-502187-index.htm) |
+| 12-18 09:58 | 2 | MMS | 8-K: 5.02 Executive/director change | 8-K - MAXIMUS, INC. (0001032220) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1032220/000103222026000060/0001032220-26-000060-index.htm) |
+| 12-18 09:58 | 2 | JAZZ | 8-K: 5.02 Executive/director change | 8-K - Jazz Pharmaceuticals plc (0001232524) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1232524/000119312526502156/0001193125-26-502156-index.htm) |
+| 12-18 09:58 | 2 | DRI | 8-K: 2.02 Earnings results | 8-K - DARDEN RESTAURANTS INC (0000940944) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/0000940944-26-000079-index.htm) |
+| 12-18 09:58 | 2 | VYLR | 8-K: 5.02 Executive/director change | 8-K - Vylor Inc. (0002128626) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/2128626/000119312526502096/0001193125-26-502096-index.htm) |
 | 12-17 17:45 | 2 | IESC | 8-K: 5.02 Executive/director change | 8-K - IES Holdings, Inc. (0001048268) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1048268/000104826826000219/0001048268-26-000219-index.htm) |
 | 12-17 17:45 | 2 | AGCO | 8-K: 5.02 Executive/director change | 8-K - AGCO CORP /DE (0000880266) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/880266/000088026626000087/0000880266-26-000087-index.htm) |
 | 12-17 17:45 | 2 | GWW | 8-K: 5.02 Executive/director change | 8-K - W.W. GRAINGER, INC. (0000277135) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/277135/000027713526000100/0000277135-26-000100-index.htm) |
@@ -229,6 +237,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-18 09:58 | 2 | — | Policy/trade | Nvidia is making AI cloud providers police their customers’ customer, documents show | [link](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) |
 | 12-17 08:50 | 2 | — | Fed/rates | Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters | [link](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5) |
 | 12-16 13:26 | 2 | — | Market stress | We're buying more of this high-quality stock as its sell-off continues | [link](https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html) |
 | 12-15 11:09 | 2 | — | Fed/rates | Gold pares gains as inflation fears keep Fed hike bets alive - Reuters | [link](https://news.google.com/rss/articles/CBMilAFBVV95cUxQdjlDZGVwQXNYcTZPSVZkSldjRnhHclgtQ3FJOWJTTjdkUndZU1NDdUZ3SUxkUXNmUnREM0VlWjU5M1ctV3lRWDRtcldLMm5PSmVCVnhETTItZlFBTGx0b3ByYzU1WHRzZldCRlhva2tlMUZyRFh0QktjaWwtY0dSS1Jmdm9VclFnWE13Nm1uRDNaUnFh?oc=5) |
