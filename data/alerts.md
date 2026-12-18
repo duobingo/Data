@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-18 14:42 ET
+# Alerts — watcher run 2026-12-18 18:08 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-18 18:08 | 2 | META | Legal/regulatory | The EU Fined TikTok a Record $2 Billion Over Infinite Scroll. That’s a Warning for Meta | [link](https://finnhub.io/api/news?id=7f888bca75e7ef4802d8c94634fd714d99699dd2944792e2b2622d5f9261cc02) |
+| 12-18 18:08 | 2 | UBER | Contract/customer | Olive Garden signs exclusive Uber delivery deal | [link](https://finnhub.io/api/news?id=d649221bff1e2171ac525d6d19aff80b492c86aa190933d5653b297acd05a247) |
+| 12-18 18:08 | 1 | MU | Deal | FT: Lutnick Told Korea’s President the US Wanted “a 15 Per Cent Stake in Samsung.” Micron Might Not Stay Favorite | [link](https://finnhub.io/api/news?id=af6e19917a9b8b8b3f44402d65b6787cfb90c9ce54a4704241d0d075569e7fb0) |
+| 12-18 18:08 | 2 | MU | Buyback/dividend | Micron's DRAM Confidence Offsets NAND Softness, Buyback Pace Supports Buy Case, UBS Says | [link](https://finnhub.io/api/news?id=699c3b806e5b5b97b4657769518f6cc2c04916dbfb7594e99bb67f419a8e7fa1) |
+| 12-18 18:08 | 1 | DASH | Deal | “Block This Merger Now”: Schumer Pushes the FTC on DoorDash’s Instacart Deal. Is DoorDash’s Grocery Push at Risk? | [link](https://finnhub.io/api/news?id=705681e305f5a05a34d42f4993c0850345d7fbb089ec8adde4adf372040bd34b) |
+| 12-18 18:08 | 1 | HIMS | FDA/trial | Hims & Hers Adds Novo's Glemway® to Weight Loss Offering Following FDA Approval | [link](https://finnhub.io/api/news?id=d692d8f1c09b2559be0ed345caca8fb5e326018b4c3fbfbadd9983a599f1736b) |
+| 12-18 18:08 | 1 | DECK | Guidance | Is Lower Sales Guidance Altering The Investment Case For Deckers Outdoor (DECK)? | [link](https://finnhub.io/api/news?id=70483fdd3da52413113e68540efec621ae82892de10d2a145d9f29d3561e05bd) |
+| 12-18 18:08 | 1 | DASH | 8-K: 5.02 Executive/director change | 8-K - DoorDash, Inc. (0001792789) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1792789/000179278926000073/0001792789-26-000073-index.htm) |
+| 12-18 18:08 | 1 | FIX | 8-K: 5.02 Executive/director change | 8-K/A - COMFORT SYSTEMS USA INC (0001035983) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1035983/000110465926139134/0001104659-26-139134-index.htm) |
 | 12-18 14:42 | 1 | CSCO | Up 5.0% (regular) | CSCO +5.0% at 131.53 vs 125.22 close (regular, 14:40 ET) |  |
 | 12-18 14:42 | 1 | ACN | Up 4.3% (regular) | ACN +4.3% at 223.18 vs 213.98 close (regular, 14:40 ET) |  |
 | 12-18 14:42 | 1 | MU | Down 6.5% (regular) | MU -6.5% at 803.50 vs 859.81 close (regular, 14:40 ET) |  |
@@ -147,20 +156,19 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-16 13:26 | 1 | ACHR | Down 5.4% (regular) | ACHR -5.4% at 2.58 vs 2.73 close (regular, 13:25 ET) |  |
 | 12-16 13:26 | 2 | NVDA | Legal/regulatory | Stock Market Today: Dow Edges Up After Sell-Off; Nvidia Faces New Probe (Live Coverage) | [link](https://finnhub.io/api/news?id=a2ba8e60d4038ff47946c98a2c6d2d287931173a02101a5a736529367f64fd7a) |
 | 12-16 13:26 | 2 | GOOGL | Legal/regulatory | Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns | [link](https://finnhub.io/api/news?id=3f38f893ff0bc6f6e3f2fd75f0058b713e116c1d70b58fd7600f3fe012c80def) |
-| 12-16 13:26 | 1 | UNH | Guidance | UnitedHealth lifts 2026 profit forecast, sets cautious revenue target | [link](https://finnhub.io/api/news?id=6b33033fce828409aebed68c1bf9da4ed223c4d5ce23dcf00374152f087b55c6) |
-| 12-16 13:26 | 2 | WMT | Legal/regulatory | Flower Foods recalls 36 bread brands, affecting Walmart's private label, Dave's Killer Bread | [link](https://finnhub.io/api/news?id=6d2cc809c7fc98bfb7aba8a8cb0699c3a9971a7a0915b47d5c10287f546ac324) |
-| 12-16 13:26 | 2 | CRM | Analyst | Salesforce Stock Is Downgraded to Sell as AI Push Threatens Core Software | [link](https://finnhub.io/api/news?id=66230c18abe1eca002fc63b1e1698ad6d4aad832e6a3d2c4b01cf096d385c761) |
-| 12-16 13:26 | 2 | CRM | Analyst | This Salesforce Analyst Turns Bearish; Here Are Top 5 Downgrades For Wednesday | [link](https://finnhub.io/api/news?id=b696d6e12ea73fa33798d877ef5606021bc92bcd07305b8d43bec65041530811) |
-| 12-16 13:26 | 2 | KO | Leadership | PepsiCo Is Down 3.4% in 2026 While Coca-Cola Gained 35%. Now Its Board Is Weighing a New CEO | [link](https://finnhub.io/api/news?id=413804c959d113252e3f5b955788071f59a78d90d3f0a01edc44fceb4bc07cfe) |
-| 12-16 13:26 | 1 | PEP | Leadership | PepsiCo Is Down 3.4% in 2026 While Coca-Cola Gained 35%. Now Its Board Is Weighing a New CEO | [link](https://finnhub.io/api/news?id=413804c959d113252e3f5b955788071f59a78d90d3f0a01edc44fceb4bc07cfe) |
-| 12-16 13:26 | 2 | PEP | Analyst | Piper Sandler shakes up staples coverage, upgrades P&G and cuts Hershey, PepsiCo | [link](https://finnhub.io/api/news?id=b6743016d491116edbcef5e19ebcff995b3418098e1cc57d910afd81c929891c) |
-| 12-16 13:26 | 1 | PEP | Leadership, Deal | A stock slump, an activist, and the CEO’s wife in meetings: PepsiCo’s succession question gets urgent | [link](https://finnhub.io/api/news?id=1a072d3f4bb4842404b6047ee4f9e8746e0f54714348e46af9f8a5747fdc6b98) |
-| 12-16 13:26 | 2 | ADBE | Analyst | This Adobe Analyst Is No Longer Bearish; Here Are Top 5 Upgrades For Wednesday | [link](https://finnhub.io/api/news?id=05850c44e4dbb4046c52f4b43c19dab271c07efc68eebba5aa0667c16aa4b9b9) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-18 18:08 | 2 | HII | Down 11.7% (after-hours) | HII -11.7% at 272.54 vs 308.50 close (after-hours, 17:05 ET) |  |
+| 12-18 18:08 | 2 | CPRT | 8-K: 1.01 Material agreement | 8-K - COPART INC (0000900075) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/900075/000119312526503454/0001193125-26-503454-index.htm) |
+| 12-18 18:08 | 2 | CLF | 8-K: 1.01 Material agreement | 8-K - CLEVELAND-CLIFFS INC. (0000764065) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764065/000076406526000129/0000764065-26-000129-index.htm) |
+| 12-18 18:08 | 2 | WMG | 8-K: 5.02 Executive/director change | 8-K - Warner Music Group Corp. (0001319161) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1319161/000119312526503305/0001193125-26-503305-index.htm) |
+| 12-18 18:08 | 2 | KMB | 8-K: 5.02 Executive/director change | 8-K - KIMBERLY CLARK CORP (0000055785) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/55785/000162828026080397/0001628280-26-080397-index.htm) |
+| 12-18 18:08 | 2 | OKTA | 8-K: 5.02 Executive/director change | 8-K - Okta, Inc. (0001660134) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1660134/000166013426000089/0001660134-26-000089-index.htm) |
+| 12-18 18:08 | 2 | CHRW | 8-K: 5.02 Executive/director change | 8-K - C. H. ROBINSON WORLDWIDE, INC. (0001043277) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1043277/000119312526503242/0001193125-26-503242-index.htm) |
+| 12-18 18:08 | 2 | SLAB | 8-K: 5.02 Executive/director change | 8-K - SILICON LABORATORIES INC. (0001038074) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1038074/000119312526503103/0001193125-26-503103-index.htm) |
 | 12-18 14:42 | 2 | MTN | 8-K: 5.02 Executive/director change | 8-K - VAIL RESORTS INC (0000812011) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/812011/000081201126000190/0000812011-26-000190-index.htm) |
 | 12-18 09:58 | 2 | SNDK | Down 9.4% (regular) | SNDK -9.4% at 87.44 vs 96.55 close (regular, 09:55 ET) |  |
 | 12-18 09:58 | 2 | CCL | 8-K: 2.02 Earnings results | 8-K - Carnival Corp Ltd. (0000815097) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/815097/000081509726000121/0000815097-26-000121-index.htm) |
