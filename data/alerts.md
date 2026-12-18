@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-17 20:49 ET
+# Alerts — watcher run 2026-12-18 03:04 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-18 03:04 | 2 | NVDA | Legal/regulatory | Foxconn cooperating with probe after report of Nvidia chip theft | [link](https://finnhub.io/api/news?id=58a950a32bbf6073a0abc08401234d874440951835a623dc887b38679267ad17) |
+| 12-18 03:04 | 2 | NVDA | Buyback/dividend | Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL | [link](https://finnhub.io/api/news?id=1b88a1d56008d85a0f795bb2c55ea73817e66812d2cee4fe1cf50bbbaaed5ffa) |
+| 12-18 03:04 | 1 | BAC | Legal/regulatory | What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift? | [link](https://finnhub.io/api/news?id=24bc2ff0f5578021d8b01a69fab64045b87eedbe26b395f675d9863fd3087420) |
+| 12-18 03:04 | 2 | MU | Buyback/dividend | Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL | [link](https://finnhub.io/api/news?id=1b88a1d56008d85a0f795bb2c55ea73817e66812d2cee4fe1cf50bbbaaed5ffa) |
 | 12-17 20:49 | 1 | NVO | FDA/trial | Novo Nordisk wins FDA approval for next-generation obesity shot Glemway | [link](https://finnhub.io/api/news?id=202bce30dddd60afae3e8eef8ea3aefc7ff4e8e439af131cc7cd05ac69e1afd5) |
 | 12-17 17:45 | 1 | MU | Down 6.0% (after-hours) | MU -6.0% at 808.50 vs 859.81 close (after-hours, 17:45 ET) |  |
 | 12-17 17:45 | 2 | GOOGL | Legal/regulatory | $1 Billion Penalty Doesn’t Mean Anything To Google | [link](https://finnhub.io/api/news?id=89d2332213055d7a09eaa4c54995cc9c12fe6e1780201eff98cbb8091b0e5f5c) |
@@ -152,10 +156,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-15 11:09 | 2 | META | Legal/regulatory | France Competition Authority Fines Meta €275M For Abusive Practices Against Independent Ad Verifiers | [link](https://finnhub.io/api/news?id=219c4c95c96d6bcb5cc928705902591800d4a19b5c5cabc42e557166b6b3be0b) |
 | 12-15 11:09 | 1 | TSLA | Deal | Jim Cramer Says SpaceX Shareholders Dodged a Bullet With Tesla Merger Collapse: ‘You Already Got Elon Musk’ | [link](https://finnhub.io/api/news?id=376fc17ba157b821a3381c37d7d30cea0a9e6a30daf2d71891b14fd00aaf3f76) |
 | 12-15 11:09 | 2 | LLY | Buyback/dividend | Eli Lilly Just Announced a $30 Billion Buyback and a Dividend Increase. Don’t Rush to Buy LLY Stock, Though. | [link](https://finnhub.io/api/news?id=41399e72699d2542960cc61dc800a00ca7311b2474c9ff7ab0f1ba8d5e2c396b) |
-| 12-15 11:09 | 1 | UNH | Legal/regulatory | 'UnitedHealth Defeats DOJ’s $2.1 Billion Medicare Fraud Case' - Bloomberg | [link](https://finnhub.io/api/news?id=492f531ccf1d7bfb0b966cc599cbdae258843e3f76ac60215368eb6d028924f7) |
-| 12-15 11:09 | 2 | COST | Legal/regulatory | The Gold Eagle He Bought At Costco In March Is Worth About 30% Less Than He Paid For It. He Can Sell It Today To Harvest The Tax Loss And Buy It Back Tomorrow With No Penalty | [link](https://finnhub.io/api/news?id=ddcfcd78fae4e8df1aedf20edb1bc7141fe286de6a7a35ba4584b8852bbb9891) |
-| 12-15 11:09 | 2 | WMT | Legal/regulatory | Walmart (WMT) Hit With $535 Million India Penalty Threat And $3 Billion Suit | [link](https://finnhub.io/api/news?id=59b4da8d56d8fca86a9e338330bcf5ee1dc74a35e6beaa51c3b7aa9bcb7ac064) |
-| 12-15 11:09 | 1 | ABBV | Deal | VKTX Stock Rallies 28% In Four Sessions As Buyout Speculation Builds – Here’s Why AbbVie’s Flight Trail Has Viking Traders Watching | [link](https://finnhub.io/api/news?id=f9d873f3ac57006ddcfc8427ecb4d6f4b84612ca7eea9a87822df43a21ebc925) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
