@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-18 18:08 ET
+# Alerts — watcher run 2026-12-18 21:26 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-18 21:26 | 2 | AAPL | Analyst | Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027? | [link](https://finnhub.io/api/news?id=90cc47e061e7f4a1c9ba52a6a0f9f9595b49d6c74d184cd5fe485d3be2ec4aac) |
 | 12-18 18:08 | 2 | META | Legal/regulatory | The EU Fined TikTok a Record $2 Billion Over Infinite Scroll. That’s a Warning for Meta | [link](https://finnhub.io/api/news?id=7f888bca75e7ef4802d8c94634fd714d99699dd2944792e2b2622d5f9261cc02) |
 | 12-18 18:08 | 2 | UBER | Contract/customer | Olive Garden signs exclusive Uber delivery deal | [link](https://finnhub.io/api/news?id=d649221bff1e2171ac525d6d19aff80b492c86aa190933d5653b297acd05a247) |
 | 12-18 18:08 | 1 | MU | Deal | FT: Lutnick Told Korea’s President the US Wanted “a 15 Per Cent Stake in Samsung.” Micron Might Not Stay Favorite | [link](https://finnhub.io/api/news?id=af6e19917a9b8b8b3f44402d65b6787cfb90c9ce54a4704241d0d075569e7fb0) |
@@ -155,7 +156,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-16 13:26 | 1 | ARM | Up 6.1% (regular) | ARM +6.1% at 166.04 vs 156.44 close (regular, 13:25 ET) |  |
 | 12-16 13:26 | 1 | ACHR | Down 5.4% (regular) | ACHR -5.4% at 2.58 vs 2.73 close (regular, 13:25 ET) |  |
 | 12-16 13:26 | 2 | NVDA | Legal/regulatory | Stock Market Today: Dow Edges Up After Sell-Off; Nvidia Faces New Probe (Live Coverage) | [link](https://finnhub.io/api/news?id=a2ba8e60d4038ff47946c98a2c6d2d287931173a02101a5a736529367f64fd7a) |
-| 12-16 13:26 | 2 | GOOGL | Legal/regulatory | Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns | [link](https://finnhub.io/api/news?id=3f38f893ff0bc6f6e3f2fd75f0058b713e116c1d70b58fd7600f3fe012c80def) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
