@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-19 03:25 ET
+# Alerts — watcher run 2026-12-19 09:29 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -237,6 +237,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-19 09:29 | 2 | — | Policy/trade | US Treasury lifts sanctions on six companies and nine tankers - Reuters | [link](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5) |
 | 12-18 14:42 | 2 | — | Market stress | Bank stocks show signs off life after a bruising sell-off. What happened — and what's next | [link](https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html) |
 | 12-18 14:42 | 2 | — | Policy/trade | Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | [link](https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html) |
 | 12-18 09:58 | 2 | — | Policy/trade | Nvidia is making AI cloud providers police their customers’ customer, documents show | [link](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) |
