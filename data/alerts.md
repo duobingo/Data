@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-18 21:26 ET
+# Alerts — watcher run 2026-12-19 03:25 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -232,10 +232,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-16 13:26 | 2 | AEE | 8-K: 5.02 Executive/director change | 8-K - AMEREN CORP (0001002910) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1002910/000110465926137568/0001104659-26-137568-index.htm) |
 | 12-16 13:26 | 2 | TT | 8-K: 5.02 Executive/director change | 8-K - Trane Technologies plc (0001466258) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1466258/000162828026079447/0001628280-26-079447-index.htm) |
 | 12-16 13:26 | 2 | GWRE | 8-K: 1.01 Material agreement | 8-K - Guidewire Software, Inc. (0001528396) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/0001528396-26-000086-index.htm) |
-| 12-16 02:44 | 2 | NDSN | 8-K: 2.02 Earnings results | 8-K - NORDSON CORP (0000072331) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/72331/000007233126000085/0000072331-26-000085-index.htm) |
-| 12-16 02:44 | 2 | NTNX | 8-K: 5.02 Executive/director change | 8-K - Nutanix, Inc. (0001618732) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1618732/000119312526497500/0001193125-26-497500-index.htm) |
-| 12-16 02:44 | 2 | TRMB | 8-K: 1.01 Material agreement | 8-K - TRIMBLE INC. (0000864749) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/864749/000086474926000125/0000864749-26-000125-index.htm) |
-| 12-16 02:44 | 2 | DTM | 8-K: 1.01 Material agreement; 1.02 Agreement terminated | 8-K - DT Midstream, Inc. (0001842022) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1842022/000114036126048160/0001140361-26-048160-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
