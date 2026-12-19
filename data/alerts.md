@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-19 09:29 ET
+# Alerts — watcher run 2026-12-19 13:53 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-19 13:53 | 2 | NVDA | Legal/regulatory | Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat | [link](https://finnhub.io/api/news?id=871a00fab798865a4e231bc4f751ab1814f358cbfc9c7c5afd4740b627811462) |
+| 12-19 13:53 | 2 | META | Legal/regulatory | What Does Meta (META) Face From A New UK WhatsApp AI Probe? | [link](https://finnhub.io/api/news?id=bc96a040c017118af21840e166e9b76080eb1c477f055e833f9cc1ec9cabe6be) |
 | 12-18 21:26 | 2 | AAPL | Analyst | Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027? | [link](https://finnhub.io/api/news?id=90cc47e061e7f4a1c9ba52a6a0f9f9595b49d6c74d184cd5fe485d3be2ec4aac) |
 | 12-18 18:08 | 2 | META | Legal/regulatory | The EU Fined TikTok a Record $2 Billion Over Infinite Scroll. That’s a Warning for Meta | [link](https://finnhub.io/api/news?id=7f888bca75e7ef4802d8c94634fd714d99699dd2944792e2b2622d5f9261cc02) |
 | 12-18 18:08 | 2 | UBER | Contract/customer | Olive Garden signs exclusive Uber delivery deal | [link](https://finnhub.io/api/news?id=d649221bff1e2171ac525d6d19aff80b492c86aa190933d5653b297acd05a247) |
@@ -141,21 +143,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-16 19:31 | 1 | MO | Deal | Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco | [link](https://finnhub.io/api/news?id=e221abda588ab1863b1712bb4b68171cf1803b9c57ba8812ac2e8e5637d898ce) |
 | 12-16 19:31 | 1 | APP | Deal | AppLovin Makes Its Move: $1.5 Billion Takeover Offer For Parisian Ad Play Criteo | [link](https://finnhub.io/api/news?id=106f2948a73b1946d6e635d237363faea7d8a08afa5334f3ab67aecf2f40b0ce) |
 | 12-16 19:31 | 1 | RKLB | Deal | Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval | [link](https://finnhub.io/api/news?id=064c99ff366fd1952eed58f9fcddbad14260564af33aefdefcb3f244125fa8fd) |
-| 12-16 13:26 | 1 | AMD | Up 6.1% (regular) | AMD +6.1% at 441.21 vs 415.79 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | TMO | Up 4.3% (regular) | TMO +4.3% at 691.25 vs 662.67 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | ACN | Down 4.5% (regular) | ACN -4.5% at 217.43 vs 227.78 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | QCOM | Up 5.3% (regular) | QCOM +5.3% at 153.76 vs 145.98 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | TXN | Up 4.3% (regular) | TXN +4.3% at 270.12 vs 259.04 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | MU | Up 5.7% (regular) | MU +5.7% at 785.42 vs 743.26 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | LRCX | Up 5.7% (regular) | LRCX +5.7% at 181.10 vs 171.27 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | KLAC | Up 4.5% (regular) | KLAC +4.5% at 138.70 vs 132.71 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | ANET | Up 5.2% (regular) | ANET +5.2% at 200.47 vs 190.48 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | COIN | Down 5.9% (regular) | COIN -5.9% at 84.94 vs 90.30 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | RKLB | Down 10.1% (regular) | RKLB -10.1% at 51.26 vs 57.02 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | SMCI | Up 6.7% (regular) | SMCI +6.7% at 22.51 vs 21.09 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | ARM | Up 6.1% (regular) | ARM +6.1% at 166.04 vs 156.44 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 1 | ACHR | Down 5.4% (regular) | ACHR -5.4% at 2.58 vs 2.73 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 2 | NVDA | Legal/regulatory | Stock Market Today: Dow Edges Up After Sell-Off; Nvidia Faces New Probe (Live Coverage) | [link](https://finnhub.io/api/news?id=a2ba8e60d4038ff47946c98a2c6d2d287931173a02101a5a736529367f64fd7a) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -221,17 +208,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-16 19:31 | 2 | EXE | 8-K: 5.02 Executive/director change | 8-K - EXPAND ENERGY Corp (0000895126) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/895126/000110465926137888/0001104659-26-137888-index.htm) |
 | 12-16 19:31 | 2 | EOG | 8-K: 5.02 Executive/director change | 8-K - EOG RESOURCES INC (0000821189) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/821189/000119312526499372/0001193125-26-499372-index.htm) |
 | 12-16 19:31 | 2 | BCO | 8-K: 1.01 Material agreement | 8-K - BRINKS CO (0000078890) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/78890/000114036126048328/0001140361-26-048328-index.htm) |
-| 12-16 13:26 | 2 | CIEN | Up 9.1% (regular) | CIEN +9.1% at 268.20 vs 245.79 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 2 | JBL | Up 14.3% (regular) | JBL +14.3% at 271.57 vs 237.56 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 2 | TRMB | Up 8.9% (regular) | TRMB +8.9% at 56.19 vs 51.60 close (regular, 13:25 ET) |  |
-| 12-16 13:26 | 2 | DBX | 8-K: 5.02 Executive/director change | 8-K - DROPBOX, INC. (0001467623) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1467623/000146762326000065/0001467623-26-000065-index.htm) |
-| 12-16 13:26 | 2 | SYY | 8-K: 2.01 Acquisition/disposition completed; 3.01 Delisting notice; 5.02 Executive/director change | 8-K - SYSCO CORP (0000096021) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/96021/000110465926137621/0001104659-26-137621-index.htm) |
-| 12-16 13:26 | 2 | TTC | 8-K: 2.02 Earnings results | 8-K - TORO CO (0000737758) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/737758/000073775826000064/0000737758-26-000064-index.htm) |
-| 12-16 13:26 | 2 | OMC | 8-K: 5.02 Executive/director change | 8-K - OMNICOM GROUP INC. (0000029989) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/29989/000121390026129927/0001213900-26-129927-index.htm) |
-| 12-16 13:26 | 2 | JBL | 8-K: 2.02 Earnings results | 8-K - JABIL INC (0000898293) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/0001628280-26-079456-index.htm) |
-| 12-16 13:26 | 2 | AEE | 8-K: 5.02 Executive/director change | 8-K - AMEREN CORP (0001002910) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1002910/000110465926137568/0001104659-26-137568-index.htm) |
-| 12-16 13:26 | 2 | TT | 8-K: 5.02 Executive/director change | 8-K - Trane Technologies plc (0001466258) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1466258/000162828026079447/0001628280-26-079447-index.htm) |
-| 12-16 13:26 | 2 | GWRE | 8-K: 1.01 Material agreement | 8-K - Guidewire Software, Inc. (0001528396) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1528396/000152839626000086/0001528396-26-000086-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -242,7 +218,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-18 14:42 | 2 | — | Policy/trade | Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | [link](https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html) |
 | 12-18 09:58 | 2 | — | Policy/trade | Nvidia is making AI cloud providers police their customers’ customer, documents show | [link](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) |
 | 12-17 08:50 | 2 | — | Fed/rates | Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters | [link](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5) |
-| 12-16 13:26 | 2 | — | Market stress | We're buying more of this high-quality stock as its sell-off continues | [link](https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html) |
 
 ## Watcher health
 
