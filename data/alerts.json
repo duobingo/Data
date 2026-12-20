@@ -5422,8 +5422,25 @@
    "url": "https://finnhub.io/api/news?id=ffaff41663eed0ff0e006d7ad4ee0397e29098faeb711ed7a6bf1f002c746852",
    "published": "2026-12-20 05:49",
    "first_seen": "2026-12-20T07:44-05:00"
+  },
+  {
+   "id": "9bee36827b6fc0ea",
+   "kind": "macro",
+   "group": "market",
+   "ticker": "",
+   "name": "",
+   "sector": "",
+   "severity": 2,
+   "category": "Policy/trade",
+   "title": "Senate approves chip export control bills amid Nvidia scandal, sends to House",
+   "source": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "published": "2026-12-20 12:39",
+   "first_seen": "2026-12-20T15:47-05:00"
   }
  ],
- "last_run": "2026-12-20T12:31-05:00",
- "errors": []
+ "last_run": "2026-12-20T15:47-05:00",
+ "errors": [
+  "news/AAPL: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=20)"
+ ]
 }

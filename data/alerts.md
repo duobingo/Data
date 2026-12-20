@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-20 12:31 ET
+# Alerts — watcher run 2026-12-20 15:47 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -83,55 +83,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-17 17:45 | 2 | NKE | 8-K: 2.02 Earnings results | 8-K - NIKE, Inc. (0000320187) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222-index.htm) |
 | 12-17 17:45 | 1 | VRTX | 8-K: 5.02 Executive/director change | 8-K - VERTEX PHARMACEUTICALS INC / MA (0000875320) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/0000875320-26-000319-index.htm) |
 | 12-17 17:45 | 2 | MU | 8-K: 2.02 Earnings results | 8-K - MICRON TECHNOLOGY INC (0000723125) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm) |
-| 12-17 13:57 | 1 | MSFT | Up 4.2% (regular) | MSFT +4.2% at 440.19 vs 422.29 close (regular, 13:58 ET) |  |
-| 12-17 13:57 | 1 | NVDA | Up 11.5% (regular) | NVDA +11.5% at 137.51 vs 123.28 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | GOOGL | Up 5.1% (regular) | GOOGL +5.1% at 279.55 vs 266.00 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | META | Up 4.5% (regular) | META +4.5% at 708.12 vs 677.91 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | AVGO | Up 6.7% (regular) | AVGO +6.7% at 384.88 vs 360.68 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | ORCL | Up 7.2% (regular) | ORCL +7.2% at 120.46 vs 112.42 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | AMD | Up 10.2% (regular) | AMD +10.2% at 500.77 vs 454.45 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | CSCO | Up 4.1% (regular) | CSCO +4.1% at 125.03 vs 120.15 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | QCOM | Up 5.8% (regular) | QCOM +5.8% at 166.36 vs 157.21 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | TXN | Up 5.6% (regular) | TXN +5.6% at 288.44 vs 273.26 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | CAT | Up 4.4% (regular) | CAT +4.4% at 568.39 vs 544.63 close (regular, 13:58 ET) |  |
-| 12-17 13:57 | 1 | ETN | Up 4.9% (regular) | ETN +4.9% at 330.69 vs 315.24 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | MU | Up 4.2% (regular) | MU +4.2% at 835.38 vs 801.79 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | LRCX | Up 7.3% (regular) | LRCX +7.3% at 198.44 vs 184.87 close (regular, 13:58 ET) |  |
-| 12-17 13:57 | 1 | AMAT | Up 6.6% (regular) | AMAT +6.6% at 325.14 vs 304.90 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | KLAC | Up 5.9% (regular) | KLAC +5.9% at 149.27 vs 140.91 close (regular, 13:58 ET) |  |
-| 12-17 13:57 | 1 | ANET | Up 6.3% (regular) | ANET +6.3% at 217.00 vs 204.11 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | ADI | Up 5.6% (regular) | ADI +5.6% at 358.27 vs 339.24 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | PLTR | Up 5.9% (regular) | PLTR +5.9% at 193.77 vs 182.96 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | HOOD | Up 10.3% (regular) | HOOD +10.3% at 71.26 vs 64.60 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | SOFI | Up 6.2% (regular) | SOFI +6.2% at 12.72 vs 11.98 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | COIN | Up 6.7% (regular) | COIN +6.7% at 92.40 vs 86.57 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | RBLX | Up 4.4% (regular) | RBLX +4.4% at 72.50 vs 69.46 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | HIMS | Up 4.5% (regular) | HIMS +4.5% at 13.01 vs 12.45 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | IONQ | Up 7.3% (regular) | IONQ +7.3% at 32.15 vs 29.97 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | SMCI | Up 8.0% (regular) | SMCI +8.0% at 24.88 vs 23.04 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | ARM | Up 11.1% (regular) | ARM +11.1% at 189.82 vs 170.79 close (regular, 13:58 ET) |  |
-| 12-17 13:57 | 1 | TSM | Up 6.5% (regular) | TSM +6.5% at 355.15 vs 333.40 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | ASML | Up 4.6% (regular) | ASML +4.6% at 1390.95 vs 1329.46 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | VST | Up 4.3% (regular) | VST +4.3% at 135.87 vs 130.27 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | CEG | Up 5.5% (regular) | CEG +5.5% at 265.98 vs 252.00 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | FIX | Up 5.3% (regular) | FIX +5.3% at 1214.16 vs 1152.99 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | EME | Up 4.2% (regular) | EME +4.2% at 680.56 vs 653.24 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | KKR | Up 4.0% (regular) | KKR +4.0% at 89.44 vs 85.97 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | BFLY | Up 5.7% (regular) | BFLY +5.7% at 6.20 vs 5.87 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | SOUN | Up 9.4% (regular) | SOUN +9.4% at 2.56 vs 2.34 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | OKLO | Up 7.2% (regular) | OKLO +7.2% at 19.94 vs 18.60 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 1 | NVDA | Legal/regulatory | Nvidia Received US Licenses To Sell 127K H200 Chips To China, Highlights Lutnick – Says Jensen Huang Should Not Be Indicted | [link](https://finnhub.io/api/news?id=3850148e705d849bdc01742f6f6c901ee5c0c6c0c204ca6df4dfb336252292f4) |
-| 12-17 13:57 | 2 | AVGO | Restructuring | Broadcom cuts 122 jobs at Palo Alto headquarters, state filing shows | [link](https://finnhub.io/api/news?id=c18bc81efd18dc60da1e8cd1b90d24097223819f33a3453d4646292a7b728b66) |
-| 12-17 13:57 | 1 | JPM | Legal/regulatory | DOJ blasts JPMorgan, other banks in debanking report | [link](https://finnhub.io/api/news?id=1cde7e1fbcbea79dbd20f2c7248def4e191bdb8f54803fa2e0df74023ec33a07) |
-| 12-17 13:57 | 1 | KO | Deal | CCEP lines up Coca-Cola bottling takeover in Denmark, Finland | [link](https://finnhub.io/api/news?id=ecf362c280f1d4c65d36ff730d8afb1d453c58faf13335c31b99325338e719cc) |
-| 12-17 13:57 | 2 | ACN | Legal/regulatory | Accenture Stays in the Penalty Box. Here's Why. | [link](https://finnhub.io/api/news?id=23c68611413ea88e73be0703b5f6712ac82fe7d68c2c1838bf618e9b2f59d5e8) |
-| 12-17 13:57 | 2 | RTX | Contract/customer | RTX's Raytheon awarded $1.9 billion contract to produce truck-mounted Patriot interceptor configuration for Germany | [link](https://finnhub.io/api/news?id=5c9d3e12324ffd54cb2608de01db9e1759add2e41b4bf8650e625dd99e3c6e27) |
-| 12-17 13:57 | 2 | MU | Analyst | Wells Fargo’s Joe Quatrochi Just Downgraded Micron and Slashed Its Target to $860. The Stock Is Climbing 4% Anyway on a $600 Million Wolfspeed Deal | [link](https://finnhub.io/api/news?id=54218f194e20e4aa78328f302f4f16a652e6dd92ebc48c0f6203870552073a33) |
-| 12-17 13:57 | 2 | MU | Contract/customer | Wolfspeed shares jump 37% as Micron signs $600 million chip deal | [link](https://finnhub.io/api/news?id=bc4893f573a275f268b32ca43bf2bad50c3c50407bea7c18b992b1b91ea03c12) |
-| 12-17 13:57 | 2 | MU | Analyst | Wells Fargo downgrades Micron to Equal Weight ahead of earnings report | [link](https://finnhub.io/api/news?id=c28db34750874e51434b8096c0afde112dcfd59888575d26ae93dc5a8f339a06) |
-| 12-17 13:57 | 2 | KLAC | Analyst | KLA (KLAC) Upgraded to Strong Buy: Here's Why | [link](https://finnhub.io/api/news?id=f6876e0eea0b6c1230c2988faa0b89fb2cd063e4ddf81bdffde5ddf9d10dd3d1) |
-| 12-17 13:57 | 1 | PANW | Deal | Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise | [link](https://finnhub.io/api/news?id=b60c53b25fa315ff137c7c94fdaf426c347975ee2f75b4be9a9bae418c480729) |
-| 12-17 13:57 | 2 | RKLB | 8-K: 1.01 Material agreement; 2.01 Acquisition/disposition completed | 8-K - Rocket Lab Corp (0001819994) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -161,33 +112,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-17 17:45 | 2 | MP | 8-K: 5.02 Executive/director change | 8-K - MP Materials Corp. / DE (0001801368) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1801368/000180136826000059/0001801368-26-000059-index.htm) |
 | 12-17 17:45 | 2 | BROS | 8-K: 5.02 Executive/director change | 8-K - Dutch Bros Inc. (0001866581) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1866581/000186658126000214/0001866581-26-000214-index.htm) |
 | 12-17 17:45 | 2 | WTRG | 8-K: 1.01 Material agreement | 8-K - Essential Utilities, Inc. (0000078128) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/78128/000155278126000576/0001552781-26-000576-index.htm) |
-| 12-17 13:57 | 2 | BE | Up 11.4% (regular) | BE +11.4% at 213.97 vs 192.02 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | COHR | Up 10.1% (regular) | COHR +10.1% at 285.10 vs 258.98 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | DELL | Up 8.5% (regular) | DELL +8.5% at 350.07 vs 322.70 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | INTC | Up 8.5% (regular) | INTC +8.5% at 58.19 vs 53.65 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | LITE | Up 9.3% (regular) | LITE +9.3% at 688.91 vs 630.44 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | MRVL | Up 9.4% (regular) | MRVL +9.4% at 174.12 vs 159.15 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | MRNA | Up 19.1% (regular) | MRNA +19.1% at 263.00 vs 220.83 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | MPWR | Up 10.5% (regular) | MPWR +10.5% at 1528.26 vs 1382.66 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | STX | Up 10.3% (regular) | STX +10.3% at 625.74 vs 567.56 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | SKYD | Up 9.0% (regular) | SKYD +9.0% at 8.32 vs 7.64 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | WDC | Up 9.3% (regular) | WDC +9.3% at 380.23 vs 347.80 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | ALGM | Up 9.9% (regular) | ALGM +9.9% at 33.57 vs 30.54 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | FN | Up 8.4% (regular) | FN +8.4% at 391.65 vs 361.38 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | FORM | Up 8.3% (regular) | FORM +8.3% at 83.90 vs 77.47 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | MTSI | Up 9.0% (regular) | MTSI +9.0% at 269.99 vs 247.80 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | ONTO | Up 11.1% (regular) | ONTO +11.1% at 195.21 vs 175.66 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | RMBS | Up 8.3% (regular) | RMBS +8.3% at 95.18 vs 87.92 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | SITM | Up 14.8% (regular) | SITM +14.8% at 178.19 vs 155.24 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | SMTC | Up 8.1% (regular) | SMTC +8.1% at 124.90 vs 115.51 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | TTMI | Up 11.5% (regular) | TTMI +11.5% at 73.75 vs 66.17 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | VIAV | Up 9.8% (regular) | VIAV +9.8% at 36.52 vs 33.27 close (regular, 13:55 ET) |  |
-| 12-17 13:57 | 2 | VICR | Up 8.0% (regular) | VICR +8.0% at 147.98 vs 137.01 close (regular, 13:55 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-20 15:47 | 2 | — | Policy/trade | Senate approves chip export control bills amid Nvidia scandal, sends to House | [link](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) |
 | 12-19 09:29 | 2 | — | Policy/trade | US Treasury lifts sanctions on six companies and nine tankers - Reuters | [link](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5) |
 | 12-18 14:42 | 2 | — | Market stress | Bank stocks show signs off life after a bruising sell-off. What happened — and what's next | [link](https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html) |
 | 12-18 14:42 | 2 | — | Policy/trade | Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | [link](https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html) |
@@ -195,4 +125,4 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 ## Watcher health
 
-- All checks ran.
+- news/AAPL: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=20)
