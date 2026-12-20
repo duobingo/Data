@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-20 07:44 ET
+# Alerts — watcher run 2026-12-20 12:31 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -132,18 +132,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-17 13:57 | 2 | KLAC | Analyst | KLA (KLAC) Upgraded to Strong Buy: Here's Why | [link](https://finnhub.io/api/news?id=f6876e0eea0b6c1230c2988faa0b89fb2cd063e4ddf81bdffde5ddf9d10dd3d1) |
 | 12-17 13:57 | 1 | PANW | Deal | Palo Alto Networks to Acquire Clutch Security to Discover and Secure All AI Agent Identities Across the Enterprise | [link](https://finnhub.io/api/news?id=b60c53b25fa315ff137c7c94fdaf426c347975ee2f75b4be9a9bae418c480729) |
 | 12-17 13:57 | 2 | RKLB | 8-K: 1.01 Material agreement; 2.01 Acquisition/disposition completed | 8-K - Rocket Lab Corp (0001819994) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1819994/000175392626002444/0001753926-26-002444-index.htm) |
-| 12-17 08:50 | 1 | NVDA | Up 4.8% (premarket) | NVDA +4.8% at 129.21 vs 123.28 close (premarket, 08:50 ET) |  |
-| 12-17 08:50 | 1 | LRCX | Up 4.1% (premarket) | LRCX +4.1% at 192.54 vs 184.87 close (premarket, 08:45 ET) |  |
-| 12-17 08:50 | 1 | KLAC | Up 4.2% (premarket) | KLAC +4.2% at 146.89 vs 140.91 close (premarket, 08:48 ET) |  |
-| 12-17 08:50 | 1 | HOOD | Up 4.6% (premarket) | HOOD +4.6% at 67.58 vs 64.60 close (premarket, 08:50 ET) |  |
-| 12-17 08:50 | 1 | COIN | Up 4.4% (premarket) | COIN +4.4% at 90.42 vs 86.57 close (premarket, 08:45 ET) |  |
-| 12-17 08:50 | 1 | ARM | Up 7.4% (premarket) | ARM +7.4% at 183.35 vs 170.79 close (premarket, 08:50 ET) |  |
-| 12-17 08:50 | 1 | BFLY | Up 4.4% (premarket) | BFLY +4.4% at 6.13 vs 5.87 close (premarket, 08:00 ET) |  |
-| 12-17 08:50 | 2 | GOOGL | Legal/regulatory | Update: Alphabet, SpaceX, Anthropic Among AI Firms Sued by States Over Safety Concerns | [link](https://finnhub.io/api/news?id=94d359c4fb88fa21e3a246b5f12306101f3e7f02daafaafddf9b0a82462ddc91) |
-| 12-17 08:50 | 2 | TSLA | Legal/regulatory | Elon Musk Recalls Berkshire Legend Charlie Munger Calling Tesla A ‘Dumb Idea’ — And The BYD Bet He Never Mentioned | [link](https://finnhub.io/api/news?id=3657d324ff7cc6e5078d3b4620d32aed1fd760acb4b1b60c8528f38cb932d43b) |
-| 12-17 08:50 | 1 | SPGI | Deal | S&P Global (SPGI) Takes Majority Stake In African Ratings Firm | [link](https://finnhub.io/api/news?id=609c6b3cc68e0b93694bce83140217cf94a3badff8e8155018c01556bccb1949) |
-| 12-17 08:50 | 2 | MU | Buyback/dividend | Micron Just Opened Its Buyback Window. Should You Buy the Stock Before 2027? | [link](https://finnhub.io/api/news?id=33028fda41db5b3eb3ff0149fdbc1cb3429ce6ed79856ecf24bc5e52bc753501) |
-| 12-17 08:50 | 2 | ACN | 8-K: 2.02 Earnings results | 8-K - Accenture plc (0001467373) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -195,14 +183,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-17 13:57 | 2 | TTMI | Up 11.5% (regular) | TTMI +11.5% at 73.75 vs 66.17 close (regular, 13:55 ET) |  |
 | 12-17 13:57 | 2 | VIAV | Up 9.8% (regular) | VIAV +9.8% at 36.52 vs 33.27 close (regular, 13:55 ET) |  |
 | 12-17 13:57 | 2 | VICR | Up 8.0% (regular) | VICR +8.0% at 147.98 vs 137.01 close (regular, 13:55 ET) |  |
-| 12-17 08:50 | 2 | MRNA | Up 23.2% (premarket) | MRNA +23.2% at 272.00 vs 220.83 close (premarket, 08:50 ET) |  |
-| 12-17 08:50 | 2 | WMS | Up 8.4% (premarket) | WMS +8.4% at 123.97 vs 114.33 close (premarket, 08:23 ET) |  |
-| 12-17 08:50 | 2 | CTAS | 8-K: 2.02 Earnings results | 8-K - CINTAS CORP (0000723254) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/723254/000072325426000052/0000723254-26-000052-index.htm) |
-| 12-17 08:50 | 2 | FDS | 8-K: 2.02 Earnings results | 8-K - FACTSET RESEARCH SYSTEMS INC (0001013237) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1013237/000162828026079909/0001628280-26-079909-index.htm) |
-| 12-17 08:50 | 2 | GIS | 8-K: 2.02 Earnings results | 8-K - GENERAL MILLS INC (0000040704) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/40704/000162828026079908/0001628280-26-079908-index.htm) |
-| 12-17 08:50 | 2 | R | 8-K: 5.02 Executive/director change | 8-K - RYDER SYSTEM INC (0000085961) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/85961/000008596126000025/0000085961-26-000025-index.htm) |
-| 12-17 08:50 | 2 | PSN | 8-K: 5.02 Executive/director change | 8-K - PARSONS CORP (0000275880) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/275880/000119312526500274/0001193125-26-500274-index.htm) |
-| 12-17 08:50 | 2 | HUBS | 8-K: 5.02 Executive/director change | 8-K/A - HUBSPOT INC (0001404655) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1404655/000119312526500224/0001193125-26-500224-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -212,7 +192,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-18 14:42 | 2 | — | Market stress | Bank stocks show signs off life after a bruising sell-off. What happened — and what's next | [link](https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html) |
 | 12-18 14:42 | 2 | — | Policy/trade | Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | [link](https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html) |
 | 12-18 09:58 | 2 | — | Policy/trade | Nvidia is making AI cloud providers police their customers’ customer, documents show | [link](https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html) |
-| 12-17 08:50 | 2 | — | Fed/rates | Indian shares end flat as higher crude, Fed rate hike worries weigh - Reuters | [link](https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3?oc=5) |
 
 ## Watcher health
 
