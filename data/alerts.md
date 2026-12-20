@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-19 17:02 ET
+# Alerts — watcher run 2026-12-19 19:51 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-19 19:51 | 1 | TSLA | Deal | Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now. | [link](https://finnhub.io/api/news?id=2188bc53bec05b729a30601970a1ce6efe3f480968f4ac230306d68fd8c20d19) |
 | 12-19 13:53 | 2 | NVDA | Legal/regulatory | Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat | [link](https://finnhub.io/api/news?id=871a00fab798865a4e231bc4f751ab1814f358cbfc9c7c5afd4740b627811462) |
 | 12-19 13:53 | 2 | META | Legal/regulatory | What Does Meta (META) Face From A New UK WhatsApp AI Probe? | [link](https://finnhub.io/api/news?id=bc96a040c017118af21840e166e9b76080eb1c477f055e833f9cc1ec9cabe6be) |
 | 12-18 21:26 | 2 | AAPL | Analyst | Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027? | [link](https://finnhub.io/api/news?id=90cc47e061e7f4a1c9ba52a6a0f9f9595b49d6c74d184cd5fe485d3be2ec4aac) |
@@ -138,11 +139,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-17 08:50 | 1 | SPGI | Deal | S&P Global (SPGI) Takes Majority Stake In African Ratings Firm | [link](https://finnhub.io/api/news?id=609c6b3cc68e0b93694bce83140217cf94a3badff8e8155018c01556bccb1949) |
 | 12-17 08:50 | 2 | MU | Buyback/dividend | Micron Just Opened Its Buyback Window. Should You Buy the Stock Before 2027? | [link](https://finnhub.io/api/news?id=33028fda41db5b3eb3ff0149fdbc1cb3429ce6ed79856ecf24bc5e52bc753501) |
 | 12-17 08:50 | 2 | ACN | 8-K: 2.02 Earnings results | 8-K - Accenture plc (0001467373) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1467373/000146737326000056/0001467373-26-000056-index.htm) |
-| 12-16 19:31 | 1 | JPM | Financing/distress | Dave Ramsey Warns About Sports Betting as JPMorgan Report Links Legalization to 25% Higher Bankruptcy Risk | [link](https://finnhub.io/api/news?id=15886acccaf416411af83503b33c2802ab9ebb56cf4f146f2f923a6783907b57) |
-| 12-16 19:31 | 2 | PG | Analyst | Procter & Gamble Stocks Move Lower Despite Piper Sandler Upgrade to Overweight | [link](https://finnhub.io/api/news?id=80acd692593c21c4ab09ed8f545711a192c4a1aa0d2f9a4d58e0e341fc1a2e09) |
-| 12-16 19:31 | 1 | MO | Deal | Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco | [link](https://finnhub.io/api/news?id=e221abda588ab1863b1712bb4b68171cf1803b9c57ba8812ac2e8e5637d898ce) |
-| 12-16 19:31 | 1 | APP | Deal | AppLovin Makes Its Move: $1.5 Billion Takeover Offer For Parisian Ad Play Criteo | [link](https://finnhub.io/api/news?id=106f2948a73b1946d6e635d237363faea7d8a08afa5334f3ab67aecf2f40b0ce) |
-| 12-16 19:31 | 1 | RKLB | Deal | Investor Alert: Rocket Lab's $8 Billion Acquisition of Iridium Communications Just Received FCC Approval | [link](https://finnhub.io/api/news?id=064c99ff366fd1952eed58f9fcddbad14260564af33aefdefcb3f244125fa8fd) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -202,12 +198,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-17 08:50 | 2 | R | 8-K: 5.02 Executive/director change | 8-K - RYDER SYSTEM INC (0000085961) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/85961/000008596126000025/0000085961-26-000025-index.htm) |
 | 12-17 08:50 | 2 | PSN | 8-K: 5.02 Executive/director change | 8-K - PARSONS CORP (0000275880) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/275880/000119312526500274/0001193125-26-500274-index.htm) |
 | 12-17 08:50 | 2 | HUBS | 8-K: 5.02 Executive/director change | 8-K/A - HUBSPOT INC (0001404655) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1404655/000119312526500224/0001193125-26-500224-index.htm) |
-| 12-16 19:31 | 2 | AZO | 8-K: 5.02 Executive/director change | 8-K - AUTOZONE INC (0000866787) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866787/000117184326008122/0001171843-26-008122-index.htm) |
-| 12-16 19:31 | 2 | CR | 8-K: 5.02 Executive/director change | 8-K - Crane Co (0001944013) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1944013/000119312526499476/0001193125-26-499476-index.htm) |
-| 12-16 19:31 | 2 | KBR | 8-K: 5.02 Executive/director change | 8-K - KBR, INC. (0001357615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1357615/000114036126048343/0001140361-26-048343-index.htm) |
-| 12-16 19:31 | 2 | EXE | 8-K: 5.02 Executive/director change | 8-K - EXPAND ENERGY Corp (0000895126) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/895126/000110465926137888/0001104659-26-137888-index.htm) |
-| 12-16 19:31 | 2 | EOG | 8-K: 5.02 Executive/director change | 8-K - EOG RESOURCES INC (0000821189) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/821189/000119312526499372/0001193125-26-499372-index.htm) |
-| 12-16 19:31 | 2 | BCO | 8-K: 1.01 Material agreement | 8-K - BRINKS CO (0000078890) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/78890/000114036126048328/0001140361-26-048328-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
