@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-19 19:51 ET
+# Alerts — watcher run 2026-12-20 01:10 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-20 01:10 | 2 | CVX | Contract/customer | Chevron (CVX) Signs Iraq Oilfield Deal Covering Three Major Southern Fields | [link](https://finnhub.io/api/news?id=1c00d0b30656b2587af0422747b8022a8d7ecbbe95e133955bd4ad20f0c05085) |
 | 12-19 19:51 | 1 | TSLA | Deal | Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now. | [link](https://finnhub.io/api/news?id=2188bc53bec05b729a30601970a1ce6efe3f480968f4ac230306d68fd8c20d19) |
 | 12-19 13:53 | 2 | NVDA | Legal/regulatory | Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat | [link](https://finnhub.io/api/news?id=871a00fab798865a4e231bc4f751ab1814f358cbfc9c7c5afd4740b627811462) |
 | 12-19 13:53 | 2 | META | Legal/regulatory | What Does Meta (META) Face From A New UK WhatsApp AI Probe? | [link](https://finnhub.io/api/news?id=bc96a040c017118af21840e166e9b76080eb1c477f055e833f9cc1ec9cabe6be) |
