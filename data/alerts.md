@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-20 01:10 ET
+# Alerts — watcher run 2026-12-20 07:44 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-20 07:44 | 1 | TSLA | Deal | SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill | [link](https://finnhub.io/api/news?id=cf710ea91bc00b91d922ed8176e00f8d6984b285aa441d7cfb2cbc725418f586) |
+| 12-20 07:44 | 2 | LLY | FDA/trial | The FDA Approved Novo’s Glemway, and Novo’s Stock Still Fell. That’s Good News for Eli Lilly | [link](https://finnhub.io/api/news?id=66a74914a6af54aea811625719e301b829ecc00e5d3e56f409b0fd3e981017cd) |
+| 12-20 07:44 | 1 | JPM | Legal/regulatory | Trump’s DOJ Names JPMorgan and Bank of America in a Debanking Report. Bank Stocks Just Got a New Overhang | [link](https://finnhub.io/api/news?id=ffaff41663eed0ff0e006d7ad4ee0397e29098faeb711ed7a6bf1f002c746852) |
+| 12-20 07:44 | 2 | BAC | Legal/regulatory | Trump’s DOJ Names JPMorgan and Bank of America in a Debanking Report. Bank Stocks Just Got a New Overhang | [link](https://finnhub.io/api/news?id=ffaff41663eed0ff0e006d7ad4ee0397e29098faeb711ed7a6bf1f002c746852) |
 | 12-20 01:10 | 2 | CVX | Contract/customer | Chevron (CVX) Signs Iraq Oilfield Deal Covering Three Major Southern Fields | [link](https://finnhub.io/api/news?id=1c00d0b30656b2587af0422747b8022a8d7ecbbe95e133955bd4ad20f0c05085) |
 | 12-19 19:51 | 1 | TSLA | Deal | Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now. | [link](https://finnhub.io/api/news?id=2188bc53bec05b729a30601970a1ce6efe3f480968f4ac230306d68fd8c20d19) |
 | 12-19 13:53 | 2 | NVDA | Legal/regulatory | Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat | [link](https://finnhub.io/api/news?id=871a00fab798865a4e231bc4f751ab1814f358cbfc9c7c5afd4740b627811462) |
