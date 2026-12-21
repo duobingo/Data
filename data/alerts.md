@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-21 09:58 ET
+# Alerts — watcher run 2026-12-21 17:32 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,17 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-21 17:32 | 2 | AMZN | Contract/customer | Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5% | [link](https://finnhub.io/api/news?id=0539d6c3ba90353c46eadb0d3d385605ba7496f81151e1780589bb7dab16b585) |
+| 12-21 17:32 | 2 | GOOGL | Legal/regulatory | Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried? | [link](https://finnhub.io/api/news?id=b946f6f311529d6d388329abc8b467542fd9d141389924cbcbbac0d295f44b0a) |
+| 12-21 17:32 | 2 | TSLA | Analyst | Tesla Investor Ross Gerber Upgrades FSD Verdict: ‘Pretty Good’ Becomes ‘Very Good’ | [link](https://finnhub.io/api/news?id=6d48db24ad40a1878522ca4eee1e6e1d0c7632e7d2fd4312344441bf76cd453f) |
+| 12-21 17:32 | 2 | UNH | Legal/regulatory | UnitedHealth hit with $2M fine for overcharging MA patients | [link](https://finnhub.io/api/news?id=230ddae631b993522d7b993ee2faabc9a26906653b4ea493e4b73a744d6fae33) |
+| 12-21 17:32 | 1 | WMT | Guidance | Walmart Raises Fiscal 2027 Outlook: Can Profit Growth Outpace Sales? | [link](https://finnhub.io/api/news?id=fa5074b21b6fc078ec8b9adc132790736b265f97b072db3859fedbe8d9571e87) |
+| 12-21 17:32 | 2 | ABBV | Contract/customer | Viking Therapeutics stock plummets as AbbVie signs deal for Chinese obesity drug | [link](https://finnhub.io/api/news?id=3b2242f2fcf46bfe55f7a535f2e2d971e5c567f12b3df2e4600f95475eaff490) |
+| 12-21 17:32 | 1 | ABBV | Deal | Viking Therapeutics Sinks 26% as AbbVie’s $2.2 Billion Obesity Deal Dents Takeover Hopes | [link](https://finnhub.io/api/news?id=254866fb29b6e10778b59dd6d68c5259d35319ab24a446c992755dbbe1df97ec) |
+| 12-21 17:32 | 2 | CRM | Analyst | Salesforce Downgraded at KeyBanc on AI Concerns | [link](https://finnhub.io/api/news?id=f48822fa7d84845c074555b39b827b5f27c5f86f10ba54a322a8501fa598e00a) |
+| 12-21 17:32 | 2 | UBER | Analyst | Darden wins Jefferies price target upgrade as Uber Eats deal boosts growth prospects | [link](https://finnhub.io/api/news?id=f2a5aa9d7f8687fd85862f08d9b4f816385cc437684cf3c6dba279f4e9efdca2) |
+| 12-21 17:32 | 2 | MU | Buyback/dividend | “Less of a Propensity to Buy the Dip” in AI Stocks. Micron’s Own Buyback Has Stepped In | [link](https://finnhub.io/api/news?id=0b5276b6ecb7459b6559f58452a8268d026860fdd2292ed80273b74df8802757) |
+| 12-21 17:32 | 2 | VST | Contract/customer | Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5% | [link](https://finnhub.io/api/news?id=0539d6c3ba90353c46eadb0d3d385605ba7496f81151e1780589bb7dab16b585) |
 | 12-21 09:58 | 1 | AMAT | Down 4.1% (regular) | AMAT -4.1% at 314.89 vs 328.26 close (regular, 09:55 ET) |  |
 | 12-21 09:58 | 1 | KLAC | Down 4.5% (regular) | KLAC -4.5% at 145.92 vs 152.82 close (regular, 09:55 ET) |  |
 | 12-21 09:58 | 1 | RBLX | Up 6.7% (regular) | RBLX +6.7% at 76.64 vs 71.85 close (regular, 09:55 ET) |  |
@@ -42,35 +53,17 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-18 18:08 | 1 | DECK | Guidance | Is Lower Sales Guidance Altering The Investment Case For Deckers Outdoor (DECK)? | [link](https://finnhub.io/api/news?id=70483fdd3da52413113e68540efec621ae82892de10d2a145d9f29d3561e05bd) |
 | 12-18 18:08 | 1 | DASH | 8-K: 5.02 Executive/director change | 8-K - DoorDash, Inc. (0001792789) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1792789/000179278926000073/0001792789-26-000073-index.htm) |
 | 12-18 18:08 | 1 | FIX | 8-K: 5.02 Executive/director change | 8-K/A - COMFORT SYSTEMS USA INC (0001035983) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1035983/000110465926139134/0001104659-26-139134-index.htm) |
-| 12-18 14:42 | 1 | CSCO | Up 5.0% (regular) | CSCO +5.0% at 131.53 vs 125.22 close (regular, 14:40 ET) |  |
-| 12-18 14:42 | 1 | ACN | Up 4.3% (regular) | ACN +4.3% at 223.18 vs 213.98 close (regular, 14:40 ET) |  |
-| 12-18 14:42 | 1 | MU | Down 6.5% (regular) | MU -6.5% at 803.50 vs 859.81 close (regular, 14:40 ET) |  |
-| 12-18 14:42 | 1 | APP | Up 7.8% (regular) | APP +7.8% at 485.33 vs 450.08 close (regular, 14:40 ET) |  |
-| 12-18 14:42 | 1 | RKLB | Up 4.1% (regular) | RKLB +4.1% at 59.05 vs 56.75 close (regular, 14:40 ET) |  |
-| 12-18 14:42 | 1 | IONQ | Up 9.5% (regular) | IONQ +9.5% at 36.18 vs 33.05 close (regular, 14:43 ET) |  |
-| 12-18 14:42 | 1 | TMUS | Up 5.0% (regular) | TMUS +5.0% at 164.26 vs 156.48 close (regular, 14:40 ET) |  |
-| 12-18 14:42 | 1 | BFLY | Up 4.4% (regular) | BFLY +4.4% at 6.61 vs 6.33 close (regular, 14:40 ET) |  |
-| 12-18 14:42 | 1 | RIVN | Up 4.8% (regular) | RIVN +4.8% at 12.39 vs 11.82 close (regular, 14:40 ET) |  |
-| 12-18 14:42 | 1 | ACHR | Up 6.8% (regular) | ACHR +6.8% at 2.90 vs 2.72 close (regular, 14:40 ET) |  |
-| 12-18 14:42 | 1 | OKLO | Up 5.2% (regular) | OKLO +5.2% at 21.27 vs 20.22 close (regular, 14:40 ET) |  |
-| 12-18 14:42 | 2 | AAPL | Buyback/dividend | MU Q1 Earnings: Buybacks, GARP Appeal, & Apple Deal | [link](https://finnhub.io/api/news?id=519d3e52dbe5c3e5015225acfc2cad8ba5f97ff40ab77fc0789c527303b93497) |
-| 12-18 14:42 | 2 | NVDA | Legal/regulatory | Top Midday Stories: Micron Q1 Earnings Top Estimates, Shares Fall; DOJ Sought to Question Commerce Official Over Alleged Nvidia Chip Smuggling to China | [link](https://finnhub.io/api/news?id=3b812cbc286af20a968789a796b31715f6ac3b86ea6b9b7ed25248d0cc06fcff) |
-| 12-18 14:42 | 2 | COST | Buyback/dividend | Costco Just Paid Its Biggest Special Dividend Ever. History Says What the Stock Did After the Last 3. | [link](https://finnhub.io/api/news?id=ace96fa08a0a405896a6ac9c9e66f3ce8bbc11c1eaf0c62435a6e0191ace99bb) |
-| 12-18 14:42 | 2 | ACN | Analyst | Accenture Soars 6% on Twin Upgrades as Jefferies Says AI Is Getting “Harder for Clients to Ignore” | [link](https://finnhub.io/api/news?id=47274d1ea8bedd926ba8c84f13e98c5fb99016ae47eb1407d8f8f75cc9a12821) |
-| 12-18 14:42 | 1 | GE | Deal | GE Vernova, GE Aerospace, and GE HealthCare: One Spinoff Left the Others Behind | [link](https://finnhub.io/api/news?id=411595c440ec3ffdb388f91a1e86346ac64a6ae0c8635abcbef5ae90c2de3bb6) |
-| 12-18 14:42 | 2 | QCOM | Restructuring | Qualcomm Stock Slips as Company Reveals Fresh Layoffs Across Global Workforce | [link](https://finnhub.io/api/news?id=875497b48e7b67c96c4bbbbfa52a2fe1653f70522c98de582578d3f84378aebe) |
-| 12-18 14:42 | 1 | MU | Legal/regulatory | Top Midday Stories: Micron Q1 Earnings Top Estimates, Shares Fall; DOJ Sought to Question Commerce Official Over Alleged Nvidia Chip Smuggling to China | [link](https://finnhub.io/api/news?id=3b812cbc286af20a968789a796b31715f6ac3b86ea6b9b7ed25248d0cc06fcff) |
-| 12-18 14:42 | 2 | MU | Buyback/dividend | ‘It Needed to Do a Much Bigger Number and Give You a Much Bigger Buyback,’ Says Jim Cramer. Micron Just Tumbled 9% Despite a Record Quarter | [link](https://finnhub.io/api/news?id=782427a105631cfd981e5b19d1e5e256ce5b718efd77442180fb10dbd1f45d35) |
-| 12-18 14:42 | 2 | MU | Buyback/dividend | Micron’s Big Stock Buyback Plan Comes With a Catch | [link](https://finnhub.io/api/news?id=acd2afb1c4dd357509c2df101fdd8eee3f6d8d3ff5c65c1c9823eba56a894edd) |
-| 12-18 14:42 | 2 | MU | Buyback/dividend | Micron Buybacks? “I Want to See Well Over 50 Billion Buyback.” Its Free Cash Flow Should Cover It | [link](https://finnhub.io/api/news?id=d32630e10caaef902356bdb49836e1b48c6d5c45969b99a0fc65a16ff3ecb74c) |
-| 12-18 14:42 | 1 | MU | Legal/regulatory | SanDisk Plunges 10% After Micron Says Export Curbs and Weak Consumer Demand Are Hitting NAND Harder Than DRAM. Micron Is Sinking 10% Too Despite a Record Quarter | [link](https://finnhub.io/api/news?id=7d3048fea182e80475c9727dda8fc56600becfc041c2368a550808e564e07c5f) |
-| 12-18 14:42 | 1 | CRWD | Deal | Zscaler Stocks Jump 8.63%, Tracking CrowdStrike Under Their Merger Deal | [link](https://finnhub.io/api/news?id=8c1fe4ae835cc70801c9e19bd7cb675b6f9b812591ae5b88cf383de97ea24e18) |
-| 12-18 14:42 | 1 | PGR | Deal | The Progressive Corporation Announces Agreement to Acquire Fetch Pet Insurance | [link](https://finnhub.io/api/news?id=5b7ea0c45033e09cc6331e6a59f0ff22e62a90cd5d4d967b9283d7e811af4ff3) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-21 17:32 | 2 | AZO | 8-K: 1.01 Material agreement | 8-K - AUTOZONE INC (0000866787) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866787/000117184326008203/0001171843-26-008203-index.htm) |
+| 12-21 17:32 | 2 | IFF | 8-K: 1.02 Agreement terminated; 5.02 Executive/director change | 8-K - INTERNATIONAL FLAVORS & FRAGRANCES INC (0000051253) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/51253/000114036126049057/0001140361-26-049057-index.htm) |
+| 12-21 17:32 | 2 | FIS | 8-K: 5.02 Executive/director change | 8-K - Fidelity National Information Services, Inc. (0001136893) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1136893/000113689326000066/0001136893-26-000066-index.htm) |
+| 12-21 17:32 | 2 | UAL | 8-K: 5.02 Executive/director change | 8-K - United Airlines Holdings, Inc. (0000100517) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/100517/000110465926139611/0001104659-26-139611-index.htm) |
+| 12-21 17:32 | 2 | TT | 8-K: 1.01 Material agreement | 8-K/A - Trane Technologies plc (0001466258) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/0001628280-26-080656-index.htm) |
+| 12-21 17:32 | 2 | CHDN | 8-K: 1.01 Material agreement | 8-K - Churchill Downs Inc (0000020212) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/20212/000119312526505224/0001193125-26-505224-index.htm) |
 | 12-21 09:58 | 2 | TT | 8-K: 1.01 Material agreement | 8-K - Trane Technologies plc (0001466258) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/0001628280-26-080525-index.htm) |
 | 12-21 09:58 | 2 | CPAY | 8-K: 5.02 Executive/director change | 8-K - CORPAY, INC. (0001175454) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1175454/000117545426000071/0001175454-26-000071-index.htm) |
 | 12-21 09:58 | 2 | TRGP | 8-K: 1.01 Material agreement | 8-K - Targa Resources Corp. (0001389170) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1389170/000119312526503758/0001193125-26-503758-index.htm) |
@@ -82,16 +75,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-18 18:08 | 2 | OKTA | 8-K: 5.02 Executive/director change | 8-K - Okta, Inc. (0001660134) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1660134/000166013426000089/0001660134-26-000089-index.htm) |
 | 12-18 18:08 | 2 | CHRW | 8-K: 5.02 Executive/director change | 8-K - C. H. ROBINSON WORLDWIDE, INC. (0001043277) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1043277/000119312526503242/0001193125-26-503242-index.htm) |
 | 12-18 18:08 | 2 | SLAB | 8-K: 5.02 Executive/director change | 8-K - SILICON LABORATORIES INC. (0001038074) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1038074/000119312526503103/0001193125-26-503103-index.htm) |
-| 12-18 14:42 | 2 | MTN | 8-K: 5.02 Executive/director change | 8-K - VAIL RESORTS INC (0000812011) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/812011/000081201126000190/0000812011-26-000190-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-21 17:32 | 2 | — | Market stress | Investors sue Australian data centre developer NextDC over 42% share price crash - Reuters | [link](https://news.google.com/rss/articles/CBMizAFBVV95cUxON3JlaHVJczRJQldqczN2VkhHRXU5MXBnUEExTlNLdEF1dlpzaWtwS1hQdF9qNFIxTlZaZkJySXBfem9tUzhCOXdVRDJFeThzOG1TQnlmVXRxdU9hTU1YRkctQjltWkZ2anZiTFRqNGlKN2psMkxfOFVVeloxZkFoT2ZJM1ZYWHhHYjlmVnczdHJJZ0JaVS1SNXM1UFBmbXAyR3NEd2VXYTlxVlpsWkV3dHkxMEFFcGowNHVBM2w5dGh5dEh2c3MwUmIwTGo?oc=5) |
 | 12-20 15:47 | 2 | — | Policy/trade | Senate approves chip export control bills amid Nvidia scandal, sends to House | [link](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) |
 | 12-19 09:29 | 2 | — | Policy/trade | US Treasury lifts sanctions on six companies and nine tankers - Reuters | [link](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5) |
-| 12-18 14:42 | 2 | — | Market stress | Bank stocks show signs off life after a bruising sell-off. What happened — and what's next | [link](https://www.cnbc.com/investingclub/2026/12/18/bank-stocks-show-signs-of-life-after-a-bruising-sell-off-what-happened-and-whats-next.html) |
-| 12-18 14:42 | 2 | — | Policy/trade | Prediction market odds of Lutnick leaving Commerce fall after Senate hearing | [link](https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html) |
 
 ## Watcher health
 
