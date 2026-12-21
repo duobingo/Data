@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-20 15:47 ET
+# Alerts — watcher run 2026-12-20 19:21 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -75,14 +75,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-18 03:04 | 1 | BAC | Legal/regulatory | What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift? | [link](https://finnhub.io/api/news?id=24bc2ff0f5578021d8b01a69fab64045b87eedbe26b395f675d9863fd3087420) |
 | 12-18 03:04 | 2 | MU | Buyback/dividend | Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL | [link](https://finnhub.io/api/news?id=1b88a1d56008d85a0f795bb2c55ea73817e66812d2cee4fe1cf50bbbaaed5ffa) |
 | 12-17 20:49 | 1 | NVO | FDA/trial | Novo Nordisk wins FDA approval for next-generation obesity shot Glemway | [link](https://finnhub.io/api/news?id=202bce30dddd60afae3e8eef8ea3aefc7ff4e8e439af131cc7cd05ac69e1afd5) |
-| 12-17 17:45 | 1 | MU | Down 6.0% (after-hours) | MU -6.0% at 808.50 vs 859.81 close (after-hours, 17:45 ET) |  |
-| 12-17 17:45 | 2 | GOOGL | Legal/regulatory | $1 Billion Penalty Doesn’t Mean Anything To Google | [link](https://finnhub.io/api/news?id=89d2332213055d7a09eaa4c54995cc9c12fe6e1780201eff98cbb8091b0e5f5c) |
-| 12-17 17:45 | 2 | MU | Buyback/dividend | Micron Stock Falls 5% Despite Record Quarter and $36 Billion Buyback | [link](https://finnhub.io/api/news?id=b7c8dfcf6e3341054f7f6ce12d3f2865a7bf6372e688aa56d54498f2c87c2f8a) |
-| 12-17 17:45 | 2 | MU | Analyst | Micron Stock (MU) Faces Wells Fargo Downgrade Ahead of Q1 Earnings; Price Target Slashed to $860 | [link](https://finnhub.io/api/news?id=e647cfeeaf5caf8bab489d1b9e6bf5d58db96fee57358b73e124b1158fe5acc0) |
-| 12-17 17:45 | 1 | LRCX | Guidance | Lam Research Stocks Climb 5.48% as Texas Mega-Fabs Lift Equipment Outlook | [link](https://finnhub.io/api/news?id=fb21e0948c19e0272216fe0fffb357a073d17f4db5869f1457b618533e02e929) |
-| 12-17 17:45 | 2 | NKE | 8-K: 2.02 Earnings results | 8-K - NIKE, Inc. (0000320187) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/320187/000032018726000222/0000320187-26-000222-index.htm) |
-| 12-17 17:45 | 1 | VRTX | 8-K: 5.02 Executive/director change | 8-K - VERTEX PHARMACEUTICALS INC / MA (0000875320) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/875320/000087532026000319/0000875320-26-000319-index.htm) |
-| 12-17 17:45 | 2 | MU | 8-K: 2.02 Earnings results | 8-K - MICRON TECHNOLOGY INC (0000723125) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/0000723125-26-000042-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -105,13 +97,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-18 09:58 | 2 | JAZZ | 8-K: 5.02 Executive/director change | 8-K - Jazz Pharmaceuticals plc (0001232524) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1232524/000119312526502156/0001193125-26-502156-index.htm) |
 | 12-18 09:58 | 2 | DRI | 8-K: 2.02 Earnings results | 8-K - DARDEN RESTAURANTS INC (0000940944) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/940944/000094094426000079/0000940944-26-000079-index.htm) |
 | 12-18 09:58 | 2 | VYLR | 8-K: 5.02 Executive/director change | 8-K - Vylor Inc. (0002128626) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/2128626/000119312526502096/0001193125-26-502096-index.htm) |
-| 12-17 17:45 | 2 | IESC | 8-K: 5.02 Executive/director change | 8-K - IES Holdings, Inc. (0001048268) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1048268/000104826826000219/0001048268-26-000219-index.htm) |
-| 12-17 17:45 | 2 | AGCO | 8-K: 5.02 Executive/director change | 8-K - AGCO CORP /DE (0000880266) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/880266/000088026626000087/0000880266-26-000087-index.htm) |
-| 12-17 17:45 | 2 | GWW | 8-K: 5.02 Executive/director change | 8-K - W.W. GRAINGER, INC. (0000277135) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/277135/000027713526000100/0000277135-26-000100-index.htm) |
-| 12-17 17:45 | 2 | CDP | 8-K: 5.02 Executive/director change | 8-K - COPT DEFENSE PROPERTIES (0000860546) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/860546/000086054626000057/0000860546-26-000057-index.htm) |
-| 12-17 17:45 | 2 | MP | 8-K: 5.02 Executive/director change | 8-K - MP Materials Corp. / DE (0001801368) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1801368/000180136826000059/0001801368-26-000059-index.htm) |
-| 12-17 17:45 | 2 | BROS | 8-K: 5.02 Executive/director change | 8-K - Dutch Bros Inc. (0001866581) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1866581/000186658126000214/0001866581-26-000214-index.htm) |
-| 12-17 17:45 | 2 | WTRG | 8-K: 1.01 Material agreement | 8-K - Essential Utilities, Inc. (0000078128) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/78128/000155278126000576/0001552781-26-000576-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -125,4 +110,4 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 ## Watcher health
 
-- news/AAPL: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=20)
+- All checks ran.

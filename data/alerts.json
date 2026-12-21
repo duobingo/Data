@@ -5439,8 +5439,6 @@
    "first_seen": "2026-12-20T15:47-05:00"
   }
  ],
- "last_run": "2026-12-20T15:47-05:00",
- "errors": [
-  "news/AAPL: HTTPSConnectionPool(host='finnhub.io', port=443): Read timed out. (read timeout=20)"
- ]
+ "last_run": "2026-12-20T19:21-05:00",
+ "errors": []
 }
