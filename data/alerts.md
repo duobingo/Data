@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-20 19:21 ET
+# Alerts — watcher run 2026-12-21 01:00 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -74,7 +74,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-18 03:04 | 2 | NVDA | Buyback/dividend | Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL | [link](https://finnhub.io/api/news?id=1b88a1d56008d85a0f795bb2c55ea73817e66812d2cee4fe1cf50bbbaaed5ffa) |
 | 12-18 03:04 | 1 | BAC | Legal/regulatory | What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift? | [link](https://finnhub.io/api/news?id=24bc2ff0f5578021d8b01a69fab64045b87eedbe26b395f675d9863fd3087420) |
 | 12-18 03:04 | 2 | MU | Buyback/dividend | Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL | [link](https://finnhub.io/api/news?id=1b88a1d56008d85a0f795bb2c55ea73817e66812d2cee4fe1cf50bbbaaed5ffa) |
-| 12-17 20:49 | 1 | NVO | FDA/trial | Novo Nordisk wins FDA approval for next-generation obesity shot Glemway | [link](https://finnhub.io/api/news?id=202bce30dddd60afae3e8eef8ea3aefc7ff4e8e439af131cc7cd05ac69e1afd5) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
