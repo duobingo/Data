@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-21 22:33 ET
+# Alerts — watcher run 2026-12-22 05:50 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,21 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-22 05:50 | 1 | NVDA | Down 4.8% (premarket) | NVDA -4.8% at 134.68 vs 141.44 close (premarket, 05:50 ET) |  |
+| 12-22 05:50 | 1 | AMD | Down 4.9% (premarket) | AMD -4.9% at 480.00 vs 504.94 close (premarket, 05:50 ET) |  |
+| 12-22 05:50 | 1 | LRCX | Down 5.3% (premarket) | LRCX -5.3% at 181.00 vs 191.13 close (premarket, 05:50 ET) |  |
+| 12-22 05:50 | 1 | AMAT | Down 4.7% (premarket) | AMAT -4.7% at 302.79 vs 317.75 close (premarket, 05:50 ET) |  |
+| 12-22 05:50 | 1 | KLAC | Down 4.7% (premarket) | KLAC -4.7% at 140.20 vs 147.04 close (premarket, 05:25 ET) |  |
+| 12-22 05:50 | 1 | IONQ | Down 4.8% (premarket) | IONQ -4.8% at 34.48 vs 36.23 close (premarket, 05:50 ET) |  |
+| 12-22 05:50 | 1 | SMCI | Down 4.1% (premarket) | SMCI -4.1% at 25.37 vs 26.45 close (premarket, 05:45 ET) |  |
+| 12-22 05:50 | 1 | ARM | Down 5.6% (premarket) | ARM -5.6% at 186.06 vs 197.20 close (premarket, 05:50 ET) |  |
+| 12-22 05:50 | 1 | TSM | Down 4.2% (premarket) | TSM -4.2% at 342.95 vs 358.04 close (premarket, 05:50 ET) |  |
+| 12-22 05:50 | 1 | ASML | Down 4.6% (premarket) | ASML -4.6% at 1343.11 vs 1408.56 close (premarket, 05:45 ET) |  |
+| 12-22 05:50 | 2 | NVDA | Legal/regulatory | China fines fintech firm Tansun over Nvidia chip purchase disclosure | [link](https://finnhub.io/api/news?id=d1c88bae596c7d5fc89495c4bcc52093bdd09755d65c5fe3f39e57c33b7799e4) |
+| 12-22 05:50 | 1 | NVDA | Deal | Nvidia Reportedly Faces Activist Investors' Heat Over Governance — Crypto Bettors Eye Another Boardroom Shakeup | [link](https://finnhub.io/api/news?id=7385501ed207522b1694282bb37553a1ffad8b2653cc7b47186718c85cdb0220) |
+| 12-22 05:50 | 2 | AVGO | Analyst | Broadcom: Forget Margin Fears, The Real Story Is Just Beginning (Rating Upgrade) | [link](https://finnhub.io/api/news?id=7b1e687adfda5cd707b5e67e57018f5263a9f28eff90c72959c53ad055c07901) |
+| 12-22 05:50 | 1 | ABBV | Deal | VKTX Stock Faces Worst Year Since COVID Hit — AbbVie Deal Could Delay Buyout Hopes Until 2027, Says Analyst | [link](https://finnhub.io/api/news?id=b97c735597e4381872deb439d3d31171a4840a5243d60eae751c048f3b855011) |
+| 12-22 05:50 | 2 | MU | Buyback/dividend | Does Micron’s Massive Share Repurchase Plan Make the Stock a Buy? Here’s What Warren Buffett Might Have Said. | [link](https://finnhub.io/api/news?id=476f677c4249f4e190f0a80cc84beab8c1cef0c02e0d81b3f58dc2b4ef5074f5) |
 | 12-21 22:33 | 2 | AAPL | Analyst | With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off? | [link](https://finnhub.io/api/news?id=46049abc8d013006ee02d558cd642a8d32fc9b481bbeb9442ffa650dae21a01e) |
 | 12-21 17:32 | 2 | AMZN | Contract/customer | Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5% | [link](https://finnhub.io/api/news?id=0539d6c3ba90353c46eadb0d3d385605ba7496f81151e1780589bb7dab16b585) |
 | 12-21 17:32 | 2 | GOOGL | Legal/regulatory | Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried? | [link](https://finnhub.io/api/news?id=b946f6f311529d6d388329abc8b467542fd9d141389924cbcbbac0d295f44b0a) |
@@ -63,6 +78,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-22 05:50 | 2 | — | Policy/trade | China summons chipmakers over threat from new US export controls, FT reports - Reuters | [link](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5) |
+| 12-22 05:50 | 2 | — | Policy/trade | Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5) |
 | 12-21 17:32 | 2 | — | Market stress | Investors sue Australian data centre developer NextDC over 42% share price crash - Reuters | [link](https://news.google.com/rss/articles/CBMizAFBVV95cUxON3JlaHVJczRJQldqczN2VkhHRXU5MXBnUEExTlNLdEF1dlpzaWtwS1hQdF9qNFIxTlZaZkJySXBfem9tUzhCOXdVRDJFeThzOG1TQnlmVXRxdU9hTU1YRkctQjltWkZ2anZiTFRqNGlKN2psMkxfOFVVeloxZkFoT2ZJM1ZYWHhHYjlmVnczdHJJZ0JaVS1SNXM1UFBmbXAyR3NEd2VXYTlxVlpsWkV3dHkxMEFFcGowNHVBM2w5dGh5dEh2c3MwUmIwTGo?oc=5) |
 | 12-20 15:47 | 2 | — | Policy/trade | Senate approves chip export control bills amid Nvidia scandal, sends to House | [link](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) |
 | 12-19 09:29 | 2 | — | Policy/trade | US Treasury lifts sanctions on six companies and nine tankers - Reuters | [link](https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5) |
