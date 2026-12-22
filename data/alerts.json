@@ -5120,8 +5120,23 @@
    "url": "https://www.sec.gov/Archives/edgar/data/20212/000119312526505224/0001193125-26-505224-index.htm",
    "published": "2026-12-21 16:00",
    "first_seen": "2026-12-21T17:32-05:00"
+  },
+  {
+   "id": "fad3734e62760069",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "AAPL",
+   "name": "Apple Inc.",
+   "sector": "Information Technology",
+   "severity": 2,
+   "category": "Analyst",
+   "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=46049abc8d013006ee02d558cd642a8d32fc9b481bbeb9442ffa650dae21a01e",
+   "published": "2026-12-21 18:20",
+   "first_seen": "2026-12-21T22:33-05:00"
   }
  ],
- "last_run": "2026-12-21T17:32-05:00",
+ "last_run": "2026-12-21T22:33-05:00",
  "errors": []
 }

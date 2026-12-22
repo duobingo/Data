@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-21 17:32 ET
+# Alerts — watcher run 2026-12-21 22:33 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-21 22:33 | 2 | AAPL | Analyst | With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off? | [link](https://finnhub.io/api/news?id=46049abc8d013006ee02d558cd642a8d32fc9b481bbeb9442ffa650dae21a01e) |
 | 12-21 17:32 | 2 | AMZN | Contract/customer | Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5% | [link](https://finnhub.io/api/news?id=0539d6c3ba90353c46eadb0d3d385605ba7496f81151e1780589bb7dab16b585) |
 | 12-21 17:32 | 2 | GOOGL | Legal/regulatory | Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried? | [link](https://finnhub.io/api/news?id=b946f6f311529d6d388329abc8b467542fd9d141389924cbcbbac0d295f44b0a) |
 | 12-21 17:32 | 2 | TSLA | Analyst | Tesla Investor Ross Gerber Upgrades FSD Verdict: ‘Pretty Good’ Becomes ‘Very Good’ | [link](https://finnhub.io/api/news?id=6d48db24ad40a1878522ca4eee1e6e1d0c7632e7d2fd4312344441bf76cd453f) |
@@ -43,16 +44,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-19 19:51 | 1 | TSLA | Deal | Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now. | [link](https://finnhub.io/api/news?id=2188bc53bec05b729a30601970a1ce6efe3f480968f4ac230306d68fd8c20d19) |
 | 12-19 13:53 | 2 | NVDA | Legal/regulatory | Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat | [link](https://finnhub.io/api/news?id=871a00fab798865a4e231bc4f751ab1814f358cbfc9c7c5afd4740b627811462) |
 | 12-19 13:53 | 2 | META | Legal/regulatory | What Does Meta (META) Face From A New UK WhatsApp AI Probe? | [link](https://finnhub.io/api/news?id=bc96a040c017118af21840e166e9b76080eb1c477f055e833f9cc1ec9cabe6be) |
-| 12-18 21:26 | 2 | AAPL | Analyst | Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027? | [link](https://finnhub.io/api/news?id=90cc47e061e7f4a1c9ba52a6a0f9f9595b49d6c74d184cd5fe485d3be2ec4aac) |
-| 12-18 18:08 | 2 | META | Legal/regulatory | The EU Fined TikTok a Record $2 Billion Over Infinite Scroll. That’s a Warning for Meta | [link](https://finnhub.io/api/news?id=7f888bca75e7ef4802d8c94634fd714d99699dd2944792e2b2622d5f9261cc02) |
-| 12-18 18:08 | 2 | UBER | Contract/customer | Olive Garden signs exclusive Uber delivery deal | [link](https://finnhub.io/api/news?id=d649221bff1e2171ac525d6d19aff80b492c86aa190933d5653b297acd05a247) |
-| 12-18 18:08 | 1 | MU | Deal | FT: Lutnick Told Korea’s President the US Wanted “a 15 Per Cent Stake in Samsung.” Micron Might Not Stay Favorite | [link](https://finnhub.io/api/news?id=af6e19917a9b8b8b3f44402d65b6787cfb90c9ce54a4704241d0d075569e7fb0) |
-| 12-18 18:08 | 2 | MU | Buyback/dividend | Micron's DRAM Confidence Offsets NAND Softness, Buyback Pace Supports Buy Case, UBS Says | [link](https://finnhub.io/api/news?id=699c3b806e5b5b97b4657769518f6cc2c04916dbfb7594e99bb67f419a8e7fa1) |
-| 12-18 18:08 | 1 | DASH | Deal | “Block This Merger Now”: Schumer Pushes the FTC on DoorDash’s Instacart Deal. Is DoorDash’s Grocery Push at Risk? | [link](https://finnhub.io/api/news?id=705681e305f5a05a34d42f4993c0850345d7fbb089ec8adde4adf372040bd34b) |
-| 12-18 18:08 | 1 | HIMS | FDA/trial | Hims & Hers Adds Novo's Glemway® to Weight Loss Offering Following FDA Approval | [link](https://finnhub.io/api/news?id=d692d8f1c09b2559be0ed345caca8fb5e326018b4c3fbfbadd9983a599f1736b) |
-| 12-18 18:08 | 1 | DECK | Guidance | Is Lower Sales Guidance Altering The Investment Case For Deckers Outdoor (DECK)? | [link](https://finnhub.io/api/news?id=70483fdd3da52413113e68540efec621ae82892de10d2a145d9f29d3561e05bd) |
-| 12-18 18:08 | 1 | DASH | 8-K: 5.02 Executive/director change | 8-K - DoorDash, Inc. (0001792789) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1792789/000179278926000073/0001792789-26-000073-index.htm) |
-| 12-18 18:08 | 1 | FIX | 8-K: 5.02 Executive/director change | 8-K/A - COMFORT SYSTEMS USA INC (0001035983) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1035983/000110465926139134/0001104659-26-139134-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -67,14 +58,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-21 09:58 | 2 | TT | 8-K: 1.01 Material agreement | 8-K - Trane Technologies plc (0001466258) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/0001628280-26-080525-index.htm) |
 | 12-21 09:58 | 2 | CPAY | 8-K: 5.02 Executive/director change | 8-K - CORPAY, INC. (0001175454) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1175454/000117545426000071/0001175454-26-000071-index.htm) |
 | 12-21 09:58 | 2 | TRGP | 8-K: 1.01 Material agreement | 8-K - Targa Resources Corp. (0001389170) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1389170/000119312526503758/0001193125-26-503758-index.htm) |
-| 12-18 18:08 | 2 | HII | Down 11.7% (after-hours) | HII -11.7% at 272.54 vs 308.50 close (after-hours, 17:05 ET) |  |
-| 12-18 18:08 | 2 | CPRT | 8-K: 1.01 Material agreement | 8-K - COPART INC (0000900075) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/900075/000119312526503454/0001193125-26-503454-index.htm) |
-| 12-18 18:08 | 2 | CLF | 8-K: 1.01 Material agreement | 8-K - CLEVELAND-CLIFFS INC. (0000764065) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764065/000076406526000129/0000764065-26-000129-index.htm) |
-| 12-18 18:08 | 2 | WMG | 8-K: 5.02 Executive/director change | 8-K - Warner Music Group Corp. (0001319161) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1319161/000119312526503305/0001193125-26-503305-index.htm) |
-| 12-18 18:08 | 2 | KMB | 8-K: 5.02 Executive/director change | 8-K - KIMBERLY CLARK CORP (0000055785) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/55785/000162828026080397/0001628280-26-080397-index.htm) |
-| 12-18 18:08 | 2 | OKTA | 8-K: 5.02 Executive/director change | 8-K - Okta, Inc. (0001660134) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1660134/000166013426000089/0001660134-26-000089-index.htm) |
-| 12-18 18:08 | 2 | CHRW | 8-K: 5.02 Executive/director change | 8-K - C. H. ROBINSON WORLDWIDE, INC. (0001043277) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1043277/000119312526503242/0001193125-26-503242-index.htm) |
-| 12-18 18:08 | 2 | SLAB | 8-K: 5.02 Executive/director change | 8-K - SILICON LABORATORIES INC. (0001038074) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1038074/000119312526503103/0001193125-26-503103-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
