@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-22 12:56 ET
+# Alerts — watcher run 2026-12-22 17:57 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,20 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-22 17:57 | 1 | NEE | Down 5.0% (after-hours) | NEE -5.0% at 78.87 vs 83.04 close (after-hours, 16:45 ET) |  |
+| 12-22 17:57 | 1 | COIN | Up 4.4% (after-hours) | COIN +4.4% at 101.37 vs 97.08 close (after-hours, 17:55 ET) |  |
+| 12-22 17:57 | 1 | NVDA | Analyst, Financing/distress | Nvidia’s credit downgrade tightens financing risks for neoclouds: analysis | [link](https://finnhub.io/api/news?id=1a70ded0a2e69021f88361ec095cfdcb46251ccafe6803de4ad7624bd16286a7) |
+| 12-22 17:57 | 2 | NVDA | Analyst | Jensen Huang's Controversy Has Put Pressure on Nvidia. The Company's Credit Rating Sees a Downgrade. | [link](https://finnhub.io/api/news?id=a6244ffb88884835cca385f5defa26c6698db3e3d1bc9a320e262316bf786867) |
+| 12-22 17:57 | 1 | NVDA | Legal/regulatory | Nvidia Falls 4% as Congress Passes Chip Export Curbs: Schumer Warns of “The First Step of Many” | [link](https://finnhub.io/api/news?id=791883d90f0b8364d98c78e6c9f2e0a49229c766ff3180e3e883acfa7e75b16e) |
+| 12-22 17:57 | 2 | AVGO | Analyst | Broadcom Stock Gets Buy Upgrade on Custom AI Chip Potential | [link](https://finnhub.io/api/news?id=6ae9b37ca4baf5780732bece5e17bc3ffc2716650033fe64ecb39344e1a21a1f) |
+| 12-22 17:57 | 1 | AMD | Legal/regulatory | AMD Sinks 8% as Chip Export Bill Clears House 331-0: “Most Sweeping Export Control Legislation in History” | [link](https://finnhub.io/api/news?id=5272a78d6f7daf2a6bea0e69a14f87898995d3abbe5c08aab36431bbc6895cd3) |
+| 12-22 17:57 | 1 | PEP | Deal | PepsiCo Has Lost Its Fizz—Can a 4% Dividend and Activist Pressure Bring It Back? | [link](https://finnhub.io/api/news?id=593faf7e405aeaa5783e8f23f9712611a705dadb1c01b24bcec6cd5729909077) |
+| 12-22 17:57 | 1 | MU | Legal/regulatory | Micron Falls 3% as Congress Sends Trump the “Strongest Package of Export Controls of All Time” | [link](https://finnhub.io/api/news?id=b12a4ea61eb001087bff3c40f546ad1d028d28e41ced25647e826130b14ea9f7) |
+| 12-22 17:57 | 1 | GILD | FDA/trial | FDA Approves Gilead's Zenddmya, the Cancer Drug Behind a $7 Billion Charge | [link](https://finnhub.io/api/news?id=94cd462310a113b8557d52a1da547b757858c5852826ce32f018fcffdbe98b7d) |
+| 12-22 17:57 | 1 | NKE | Deal | Nike Ended Kevin Durant’s Lifetime Deal Over His Stake in a Youth Basketball League. LeBron James Is Expected to Exit the Same League to Stay With Nike. The Stock Is Down 82% From Its 2021 Record | [link](https://finnhub.io/api/news?id=5988a82118bf0487e915125b17e62211c0fe681331bb7fc2ce370dc7adf598f0) |
+| 12-22 17:57 | 1 | CRWD | Deal | CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks | [link](https://finnhub.io/api/news?id=b530a02f169bf31dc910049d0d8ae6b85143520d1b8a142ab9aa9941ebd30088) |
+| 12-22 17:57 | 1 | SMCI | Legal/regulatory | Super Micro Falls 2% on “Most Comprehensive” Chip Export Curbs | [link](https://finnhub.io/api/news?id=35e18cab769cad38119ee6b0ec2907ed25f86617568743b8173021f4a48b5019) |
+| 12-22 17:57 | 1 | ASML | Legal/regulatory | ASML China export curbs outlook: scenarios, odds, and key triggers | [link](https://finnhub.io/api/news?id=093062c8bc82a8b8d5d5c091faf71dc3852067250c590ef1c380c47c0aa6df38) |
 | 12-22 12:56 | 1 | NVDA | Down 4.9% (regular) | NVDA -4.9% at 134.55 vs 141.44 close (regular, 12:55 ET) |  |
 | 12-22 12:56 | 1 | AMD | Down 7.5% (regular) | AMD -7.5% at 466.95 vs 504.94 close (regular, 12:55 ET) |  |
 | 12-22 12:56 | 1 | LRCX | Down 7.6% (regular) | LRCX -7.6% at 176.60 vs 191.13 close (regular, 12:55 ET) |  |
@@ -85,13 +99,19 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-20 07:44 | 2 | BAC | Legal/regulatory | Trump’s DOJ Names JPMorgan and Bank of America in a Debanking Report. Bank Stocks Just Got a New Overhang | [link](https://finnhub.io/api/news?id=ffaff41663eed0ff0e006d7ad4ee0397e29098faeb711ed7a6bf1f002c746852) |
 | 12-20 01:10 | 2 | CVX | Contract/customer | Chevron (CVX) Signs Iraq Oilfield Deal Covering Three Major Southern Fields | [link](https://finnhub.io/api/news?id=1c00d0b30656b2587af0422747b8022a8d7ecbbe95e133955bd4ad20f0c05085) |
 | 12-19 19:51 | 1 | TSLA | Deal | Bought Tesla Stock for the SpaceX Merger? Here Are Your 3 Options Now. | [link](https://finnhub.io/api/news?id=2188bc53bec05b729a30601970a1ce6efe3f480968f4ac230306d68fd8c20d19) |
-| 12-19 13:53 | 2 | NVDA | Legal/regulatory | Nvidia Can Pay a “$50 Billion Fine,” per Josh Brown. A Data Center Moratorium Is the Real Threat | [link](https://finnhub.io/api/news?id=871a00fab798865a4e231bc4f751ab1814f358cbfc9c7c5afd4740b627811462) |
-| 12-19 13:53 | 2 | META | Legal/regulatory | What Does Meta (META) Face From A New UK WhatsApp AI Probe? | [link](https://finnhub.io/api/news?id=bc96a040c017118af21840e166e9b76080eb1c477f055e833f9cc1ec9cabe6be) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-22 17:57 | 2 | MTZ | 8-K: 5.02 Executive/director change | 8-K - MASTEC INC (0000015615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/15615/000119312526507024/0001193125-26-507024-index.htm) |
+| 12-22 17:57 | 2 | TXNM | 8-K: 1.01 Material agreement | 8-K - TXNM ENERGY INC (0001108426) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1108426/000110842626000074/0001108426-26-000074-index.htm) |
+| 12-22 17:57 | 2 | WING | 8-K: 5.02 Executive/director change | 8-K - Wingstop Inc. (0001636222) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1636222/000162828026080897/0001628280-26-080897-index.htm) |
+| 12-22 17:57 | 2 | OPCH | 8-K: 5.02 Executive/director change | 8-K - Option Care Health, Inc. (0001014739) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1014739/000110465926140090/0001104659-26-140090-index.htm) |
+| 12-22 17:57 | 2 | KBH | 8-K: 2.02 Earnings results | 8-K - KB HOME (0000795266) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/795266/000079526626000085/0000795266-26-000085-index.htm) |
+| 12-22 17:57 | 2 | TXRH | 8-K: 5.02 Executive/director change | 8-K - Texas Roadhouse, Inc. (0001289460) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1289460/000162828026080892/0001628280-26-080892-index.htm) |
+| 12-22 17:57 | 2 | AFL | 8-K: 2.02 Earnings results | 8-K - AFLAC INC (0000004977) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/0001628280-26-080871-index.htm) |
+| 12-22 17:57 | 2 | BYD | 8-K: 1.01 Material agreement | 8-K - BOYD GAMING CORP (0000906553) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/906553/000119312526506831/0001193125-26-506831-index.htm) |
 | 12-22 12:56 | 2 | CDNS | Down 12.7% (regular) | CDNS -12.7% at 281.44 vs 322.41 close (regular, 12:55 ET) |  |
 | 12-22 12:56 | 2 | CIEN | Down 8.4% (regular) | CIEN -8.4% at 268.94 vs 293.56 close (regular, 12:55 ET) |  |
 | 12-22 12:56 | 2 | COHR | Down 14.4% (regular) | COHR -14.4% at 243.45 vs 284.54 close (regular, 12:55 ET) |  |
