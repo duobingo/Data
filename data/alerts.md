@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-23 05:38 ET
+# Alerts — watcher run 2026-12-23 12:37 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,34 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-23 12:37 | 1 | AMD | Down 6.0% (regular) | AMD -6.0% at 474.83 vs 504.94 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | MU | Down 4.5% (regular) | MU -4.5% at 764.17 vs 800.00 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | LRCX | Down 7.3% (regular) | LRCX -7.3% at 177.10 vs 191.13 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | AMAT | Down 7.2% (regular) | AMAT -7.2% at 294.95 vs 317.75 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | KLAC | Down 6.4% (regular) | KLAC -6.4% at 137.57 vs 147.04 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | LULU | Up 4.5% (regular) | LULU +4.5% at 94.00 vs 89.94 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | RKLB | Down 7.7% (regular) | RKLB -7.7% at 56.40 vs 61.12 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | IONQ | Down 14.8% (regular) | IONQ -14.8% at 30.85 vs 36.23 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | ARM | Down 6.4% (regular) | ARM -6.4% at 184.54 vs 197.20 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | ASML | Down 4.4% (regular) | ASML -4.4% at 1346.56 vs 1408.56 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | BFLY | Down 12.1% (regular) | BFLY -12.1% at 5.65 vs 6.43 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | RIVN | Down 5.0% (regular) | RIVN -5.0% at 13.17 vs 13.86 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | LCID | Down 7.4% (regular) | LCID -7.4% at 2.89 vs 3.12 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | SOUN | Down 10.9% (regular) | SOUN -10.9% at 2.52 vs 2.83 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 1 | OKLO | Down 7.4% (regular) | OKLO -7.4% at 20.27 vs 21.88 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | NVDA | Analyst | S&P Downgrades Nvidia Credit Rating as Jensen Huang Reveals Emergency Succession Plan | [link](https://finnhub.io/api/news?id=a80fd20162e95a3a2f7894f3e96f55a939b0016e094ba4a2493570467bb2cae8) |
+| 12-23 12:37 | 2 | GOOGL | Legal/regulatory | Alphabet's Waymo Faces $2.5 Million California Penalty Over Rides by Minors | [link](https://finnhub.io/api/news?id=4f4aa1071be3416a7126b65724b87ff0fd2cd9c9a4b419a520861ddb7a8ee957) |
+| 12-23 12:37 | 2 | AVGO | Analyst | Erste upgrades Broadcom, SpaceX and Inditex, sees positive 2027 for stocks | [link](https://finnhub.io/api/news?id=15e4ccc3aae6d6c1b618cc0b56b45ef05584da40ad9575f29dc3c4dfb386b31b) |
+| 12-23 12:37 | 1 | TSLA | Financing/distress | Musk Calls Cybercab “Something Special.” Tesla Halted It in Two Texas Suburbs After a Crash. Bulls Need a Restart Date | [link](https://finnhub.io/api/news?id=8c4bbb307fc1594584e2acf4dc1c58601b9ad703a8d87530a0b0ff70f38a85b7) |
+| 12-23 12:37 | 1 | TSLA | Deal | Dan Ives Raises His SpaceX Stock Price Target to $250 and Still Expects a Tesla Merger in 2027 | [link](https://finnhub.io/api/news?id=0d3dc051f8f50f30c3af520e2c7424f45822aa00ad5840ad64302cb7f0497b5b) |
+| 12-23 12:37 | 1 | ORCL | Guidance | TrendForce Cuts AI Server Growth Forecast, Warns of Risks to Oracle | [link](https://finnhub.io/api/news?id=f9b0ad439e1308d1ccf78355aca71230d6303e250b1922696abbf2c8a6baf2d2) |
+| 12-23 12:37 | 2 | AXP | Legal/regulatory | American Express Faces a Major Test Amid CEO Lawsuit | [link](https://finnhub.io/api/news?id=296f2fe2266da7fe524090d85b5232d6775b6486ad6f8803c1cc5c9cd810eb75) |
+| 12-23 12:37 | 2 | MU | Analyst | Micron: The Memory Rally Has More Fuel In 2027, Don't Miss Out (Rating Upgrade) | [link](https://finnhub.io/api/news?id=6c7abe17433aa0689b402c384e68d78f1bb9c0488468c149f6ada6b62e94b7aa) |
+| 12-23 12:37 | 1 | PANW | Deal | Palo Alto Networks To Acquire Terra Security To Strengthen AI Cybersecurity Push As AI Attacks Accelerate | [link](https://finnhub.io/api/news?id=d399979c87014de93617ecfa36a9fcfc93ccc3efc871794421d1deeb5dfbf802) |
+| 12-23 12:37 | 1 | PANW | Deal | Palo Alto Networks to Acquire Terra Security, Bringing Agentic Offensive Security to Defenders | [link](https://finnhub.io/api/news?id=def6b734ce30279755479ccf2daed25025d86002371fcbc58965d692c02565a7) |
+| 12-23 12:37 | 2 | NKE | Buyback/dividend | Down 49% in 2026, Can Nike Stock Rally in 2027, or Will a Dividend Cut Take It Lower? | [link](https://finnhub.io/api/news?id=459203ab85dfc19b0ccc0bad2140c075fb6d62f6e41f972c7ba1c2eb6cfbc611) |
+| 12-23 12:37 | 1 | APP | Deal | AppLovin to Acquire Criteo in $1.5 Billion All-Cash Deal | [link](https://finnhub.io/api/news?id=abe24d3f3221a7b10f5e7be3e3029d0940ea20d85d8a5d809ff718e7c154c4bd) |
+| 12-23 12:37 | 2 | NVO | Buyback/dividend | Novo Nordisk A/S – Share repurchase programme | [link](https://finnhub.io/api/news?id=7a34252b0fb491ec33b6abd408b214246dd93ec398a8d316ce179bf1d3715279) |
 | 12-23 05:38 | 1 | AMD | Down 6.2% (premarket) | AMD -6.2% at 473.70 vs 504.94 close (premarket, 05:35 ET) |  |
 | 12-23 05:38 | 1 | LRCX | Down 6.6% (premarket) | LRCX -6.6% at 178.51 vs 191.13 close (premarket, 05:30 ET) |  |
 | 12-23 05:38 | 1 | AMAT | Down 6.1% (premarket) | AMAT -6.1% at 298.30 vs 317.75 close (premarket, 05:10 ET) |  |
@@ -111,15 +139,25 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-21 09:58 | 2 | ASML | Buyback/dividend | ASML reports transactions and completion of its current share buyback program | [link](https://finnhub.io/api/news?id=de7e0d89dff80c93b56b63d0ad3fce7d6ec0cc457e741de53e0b46d312f492a9) |
 | 12-21 09:58 | 1 | PGR | Deal | Progressive to acquire Fetch Pet Insurance for $1.2bn | [link](https://finnhub.io/api/news?id=a6eeb5b35dd7c550fe0234e0ff1c81c514538a88a50b3883c2a2d96c9200dc15) |
 | 12-21 09:58 | 2 | AMGN | 8-K: 1.01 Material agreement | 8-K - AMGEN INC (0000318154) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/0001193125-26-504465-index.htm) |
-| 12-20 07:44 | 1 | TSLA | Deal | SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill | [link](https://finnhub.io/api/news?id=cf710ea91bc00b91d922ed8176e00f8d6984b285aa441d7cfb2cbc725418f586) |
-| 12-20 07:44 | 2 | LLY | FDA/trial | The FDA Approved Novo’s Glemway, and Novo’s Stock Still Fell. That’s Good News for Eli Lilly | [link](https://finnhub.io/api/news?id=66a74914a6af54aea811625719e301b829ecc00e5d3e56f409b0fd3e981017cd) |
-| 12-20 07:44 | 1 | JPM | Legal/regulatory | Trump’s DOJ Names JPMorgan and Bank of America in a Debanking Report. Bank Stocks Just Got a New Overhang | [link](https://finnhub.io/api/news?id=ffaff41663eed0ff0e006d7ad4ee0397e29098faeb711ed7a6bf1f002c746852) |
-| 12-20 07:44 | 2 | BAC | Legal/regulatory | Trump’s DOJ Names JPMorgan and Bank of America in a Debanking Report. Bank Stocks Just Got a New Overhang | [link](https://finnhub.io/api/news?id=ffaff41663eed0ff0e006d7ad4ee0397e29098faeb711ed7a6bf1f002c746852) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-23 12:37 | 2 | CDNS | Down 14.5% (regular) | CDNS -14.5% at 275.70 vs 322.41 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | CIEN | Down 8.1% (regular) | CIEN -8.1% at 269.85 vs 293.56 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | COHR | Down 11.5% (regular) | COHR -11.5% at 251.90 vs 284.54 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | LITE | Down 8.6% (regular) | LITE -8.6% at 629.49 vs 688.78 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | MRVL | Down 8.3% (regular) | MRVL -8.3% at 160.42 vs 174.90 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | SNPS | Down 11.4% (regular) | SNPS -11.4% at 418.82 vs 472.57 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | TER | Down 9.6% (regular) | TER -9.6% at 220.93 vs 244.31 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | FN | Down 8.1% (regular) | FN -8.1% at 344.62 vs 375.00 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | FORM | Down 8.7% (regular) | FORM -8.7% at 74.43 vs 81.51 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | MKSI | Down 8.3% (regular) | MKSI -8.3% at 189.90 vs 207.19 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | MP | Up 25.2% (regular) | MP +25.2% at 44.86 vs 35.83 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | ONTO | Down 9.1% (regular) | ONTO -9.1% at 167.12 vs 183.84 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | TTMI | Down 8.2% (regular) | TTMI -8.2% at 68.66 vs 74.77 close (regular, 12:35 ET) |  |
+| 12-23 12:37 | 2 | CHH | 8-K: 5.02 Executive/director change | 8-K - CHOICE HOTELS INTERNATIONAL INC /DE (0001046311) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1046311/000119312526507357/0001193125-26-507357-index.htm) |
 | 12-23 05:38 | 2 | CDNS | Down 13.9% (premarket) | CDNS -13.9% at 277.74 vs 322.41 close (premarket, 04:05 ET) |  |
 | 12-23 05:38 | 2 | COHR | Down 12.7% (premarket) | COHR -12.7% at 248.38 vs 284.54 close (premarket, 05:35 ET) |  |
 | 12-23 05:38 | 2 | LITE | Down 8.2% (premarket) | LITE -8.2% at 631.97 vs 688.78 close (premarket, 05:26 ET) |  |
@@ -165,6 +203,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-23 12:37 | 2 | — | Inflation/jobs | Our top 10 things to watch in the stock market Wednesday | [link](https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html) |
+| 12-23 12:37 | 2 | — | Inflation/jobs | Global shares rise ahead of US inflation data as AI doubts linger - Reuters | [link](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5) |
+| 12-23 12:37 | 2 | — | Inflation/jobs | Dollar sits near 21-month high before last US inflation data of the year - Reuters | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5) |
 | 12-23 05:38 | 2 | — | Inflation/jobs | Gold edges higher as oil prices ease; US inflation data eyed - Reuters | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5) |
 | 12-22 12:56 | 2 | — | Policy/trade | Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation | [link](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html) |
 | 12-22 05:50 | 2 | — | Policy/trade | China summons chipmakers over threat from new US export controls, FT reports - Reuters | [link](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5) |
