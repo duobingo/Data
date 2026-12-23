@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-23 12:37 ET
+# Alerts — watcher run 2026-12-23 17:15 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-23 17:15 | 1 | SNOW | Down 4.5% (after-hours) | SNOW -4.5% at 279.74 vs 292.95 close (after-hours, 16:58 ET) |  |
+| 12-23 17:15 | 2 | GOOGL | Legal/regulatory | Alphabet's Waymo Faces $2.5 Million California Penalty | [link](https://finnhub.io/api/news?id=0913de336a04ebde98dd82a01a2f03c6903c55361b83376ef48b7e5d09545f0e) |
+| 12-23 17:15 | 2 | AVGO | Analyst | Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast | [link](https://finnhub.io/api/news?id=74ffae3254231022d2b500dcf7f4be73646f41ebd67f6ffbb549ce0acb76585a) |
+| 12-23 17:15 | 2 | TSLA | Legal/regulatory | Elon Musk’s Tesla delivers first Cybercab to private customer, hitting major milestone despite probe | [link](https://finnhub.io/api/news?id=1d3be50a4191cc1a17c19445cb9f03379d1186dcf059b73dbf8c6362bdd63cfc) |
+| 12-23 17:15 | 1 | UNP | Deal | Union Pacific fumbles latest STB directives for Norfolk Southern merger | [link](https://finnhub.io/api/news?id=7085c7dd586dfa33e762dc5afc52530f23a825065b71b156fbed5324f30261fd) |
+| 12-23 17:15 | 2 | MU | Buyback/dividend | Micron’s Own Buyback Was About 8% of All Trading During a 29% Run. The Bounce Had One Very Big Buyer | [link](https://finnhub.io/api/news?id=87049edb01877a541de4fc9b2be3b662eeeb63385e2d0bcc05f4c2dd4351f313) |
+| 12-23 17:15 | 1 | PANW | Deal | Palo Alto Networks to acquire Terra Security to tackle AI security threats | [link](https://finnhub.io/api/news?id=a89a997c96238fa0ae9fb3a9477f3fbe0cd0c7315f55a34c952278e8191a9d1c) |
+| 12-23 17:15 | 1 | BMY | FDA/trial | Bristol Myers Squibb (BMY) Wins FDA Approval For First Augtyro Companion Diagnostic | [link](https://finnhub.io/api/news?id=1f1c0d88bfe4af499741260b75233f671c72ce2961b2d66b0ac77d62e4c4ffbd) |
+| 12-23 17:15 | 1 | CRWD | 8-K: 5.02 Executive/director change | 8-K - CrowdStrike Holdings, Inc. (0001535527) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/0001104659-26-140602-index.htm) |
+| 12-23 17:15 | 1 | HOOD | 8-K: 5.02 Executive/director change | 8-K - Robinhood Markets, Inc. (0001783879) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000181/0001783879-26-000181-index.htm) |
 | 12-23 12:37 | 1 | AMD | Down 6.0% (regular) | AMD -6.0% at 474.83 vs 504.94 close (regular, 12:35 ET) |  |
 | 12-23 12:37 | 1 | MU | Down 4.5% (regular) | MU -4.5% at 764.17 vs 800.00 close (regular, 12:35 ET) |  |
 | 12-23 12:37 | 1 | LRCX | Down 7.3% (regular) | LRCX -7.3% at 177.10 vs 191.13 close (regular, 12:35 ET) |  |
@@ -144,6 +154,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-23 17:15 | 2 | AR | 8-K: 5.02 Executive/director change | 8-K - ANTERO RESOURCES Corp (0001433270) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1433270/000110465926140668/0001104659-26-140668-index.htm) |
+| 12-23 17:15 | 2 | AM | 8-K: 5.02 Executive/director change | 8-K - Antero Midstream Corp (0001623925) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1623925/000110465926140667/0001104659-26-140667-index.htm) |
+| 12-23 17:15 | 2 | CHD | 8-K: 5.02 Executive/director change | 8-K - CHURCH & DWIGHT CO INC /DE/ (0000313927) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/313927/000119312526508751/0001193125-26-508751-index.htm) |
+| 12-23 17:15 | 2 | JEF | 8-K: 5.02 Executive/director change | 8-K - Jefferies Financial Group Inc. (0000096223) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/96223/000114036126049464/0001140361-26-049464-index.htm) |
+| 12-23 17:15 | 2 | WYNN | 8-K: 5.02 Executive/director change | 8-K - WYNN RESORTS LTD (0001174922) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1174922/000117492226000083/0001174922-26-000083-index.htm) |
+| 12-23 17:15 | 2 | AVTR | 8-K: 2.06 Impairment | 8-K - Avantor, Inc. (0001722482) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1722482/000162828026081155/0001628280-26-081155-index.htm) |
+| 12-23 17:15 | 2 | CACI | 8-K: 1.01 Material agreement | 8-K - CACI INTERNATIONAL INC /DE/ (0000016058) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/16058/000162828026081141/0001628280-26-081141-index.htm) |
+| 12-23 17:15 | 2 | IDCC | 8-K: 1.01 Material agreement | 8-K - InterDigital, Inc. (0001405495) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1405495/000140549526000090/0001405495-26-000090-index.htm) |
+| 12-23 17:15 | 2 | BILL | 8-K: 5.02 Executive/director change | 8-K - BILL Holdings, Inc. (0001786352) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1786352/000162828026081127/0001628280-26-081127-index.htm) |
 | 12-23 12:37 | 2 | CDNS | Down 14.5% (regular) | CDNS -14.5% at 275.70 vs 322.41 close (regular, 12:35 ET) |  |
 | 12-23 12:37 | 2 | CIEN | Down 8.1% (regular) | CIEN -8.1% at 269.85 vs 293.56 close (regular, 12:35 ET) |  |
 | 12-23 12:37 | 2 | COHR | Down 11.5% (regular) | COHR -11.5% at 251.90 vs 284.54 close (regular, 12:35 ET) |  |
@@ -211,7 +230,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-22 05:50 | 2 | — | Policy/trade | China summons chipmakers over threat from new US export controls, FT reports - Reuters | [link](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5) |
 | 12-22 05:50 | 2 | — | Policy/trade | Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5) |
 | 12-21 17:32 | 2 | — | Market stress | Investors sue Australian data centre developer NextDC over 42% share price crash - Reuters | [link](https://news.google.com/rss/articles/CBMizAFBVV95cUxON3JlaHVJczRJQldqczN2VkhHRXU5MXBnUEExTlNLdEF1dlpzaWtwS1hQdF9qNFIxTlZaZkJySXBfem9tUzhCOXdVRDJFeThzOG1TQnlmVXRxdU9hTU1YRkctQjltWkZ2anZiTFRqNGlKN2psMkxfOFVVeloxZkFoT2ZJM1ZYWHhHYjlmVnczdHJJZ0JaVS1SNXM1UFBmbXAyR3NEd2VXYTlxVlpsWkV3dHkxMEFFcGowNHVBM2w5dGh5dEh2c3MwUmIwTGo?oc=5) |
-| 12-20 15:47 | 2 | — | Policy/trade | Senate approves chip export control bills amid Nvidia scandal, sends to House | [link](https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html) |
 
 ## Watcher health
 
