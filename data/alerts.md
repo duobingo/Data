@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-22 22:16 ET
+# Alerts — watcher run 2026-12-23 05:38 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,23 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-23 05:38 | 1 | AMD | Down 6.2% (premarket) | AMD -6.2% at 473.70 vs 504.94 close (premarket, 05:35 ET) |  |
+| 12-23 05:38 | 1 | LRCX | Down 6.6% (premarket) | LRCX -6.6% at 178.51 vs 191.13 close (premarket, 05:30 ET) |  |
+| 12-23 05:38 | 1 | AMAT | Down 6.1% (premarket) | AMAT -6.1% at 298.30 vs 317.75 close (premarket, 05:10 ET) |  |
+| 12-23 05:38 | 1 | ADI | Down 4.1% (premarket) | ADI -4.1% at 353.29 vs 368.22 close (premarket, 05:17 ET) |  |
+| 12-23 05:38 | 1 | RBLX | Down 4.5% (premarket) | RBLX -4.5% at 74.59 vs 78.08 close (premarket, 05:33 ET) |  |
+| 12-23 05:38 | 1 | RKLB | Down 7.5% (premarket) | RKLB -7.5% at 56.53 vs 61.12 close (premarket, 05:36 ET) |  |
+| 12-23 05:38 | 1 | IONQ | Down 9.4% (premarket) | IONQ -9.4% at 32.83 vs 36.23 close (premarket, 05:36 ET) |  |
+| 12-23 05:38 | 1 | ARM | Down 5.2% (premarket) | ARM -5.2% at 186.89 vs 197.20 close (premarket, 05:27 ET) |  |
+| 12-23 05:38 | 1 | TSM | Down 4.8% (premarket) | TSM -4.8% at 340.85 vs 358.04 close (premarket, 05:35 ET) |  |
+| 12-23 05:38 | 1 | ASML | Down 4.7% (premarket) | ASML -4.7% at 1343.00 vs 1408.56 close (premarket, 05:30 ET) |  |
+| 12-23 05:38 | 1 | FIX | Down 4.4% (premarket) | FIX -4.4% at 1163.58 vs 1217.41 close (premarket, 05:20 ET) |  |
+| 12-23 05:38 | 1 | BFLY | Down 8.6% (premarket) | BFLY -8.6% at 5.88 vs 6.43 close (premarket, 04:35 ET) |  |
+| 12-23 05:38 | 1 | RIVN | Down 5.1% (premarket) | RIVN -5.1% at 13.16 vs 13.86 close (premarket, 04:40 ET) |  |
+| 12-23 05:38 | 1 | SOUN | Down 7.8% (premarket) | SOUN -7.8% at 2.61 vs 2.83 close (premarket, 05:36 ET) |  |
+| 12-23 05:38 | 1 | OKLO | Down 6.6% (premarket) | OKLO -6.6% at 20.43 vs 21.88 close (premarket, 05:05 ET) |  |
+| 12-23 05:38 | 2 | GOOGL | Analyst | Alphabet: With Stock Down And Fair Value Up, I'm Back On Board With This Strategy (Rating Upgrade) | [link](https://finnhub.io/api/news?id=0f1fa7596fa39123839732856027a230d1a0d117e68e8e80feda867a696286e5) |
+| 12-23 05:38 | 2 | MU | Buyback/dividend | Micron Has Said It Will “Distribute 100% of Free Cash Flow,” per Jim Lebenthal. So Why Call Its Buyback Opportunistic? | [link](https://finnhub.io/api/news?id=5c24dbe20e8ab1882b75b3bdbefec6f5db1e94320374188d85a04835c77a5b44) |
 | 12-22 22:16 | 2 | AXP | Legal/regulatory | American Express CEO Steve Squeri sued by his bodyguard, who alleges he heard racist, sexist and antisemitic remarks | [link](https://finnhub.io/api/news?id=aa17c4a514b5ee14615b65f5b311b445a339faad32f7a5d9b283186bf02742af) |
 | 12-22 17:57 | 1 | NEE | Down 5.0% (after-hours) | NEE -5.0% at 78.87 vs 83.04 close (after-hours, 16:45 ET) |  |
 | 12-22 17:57 | 1 | COIN | Up 4.4% (after-hours) | COIN +4.4% at 101.37 vs 97.08 close (after-hours, 17:55 ET) |  |
@@ -98,12 +115,18 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-20 07:44 | 2 | LLY | FDA/trial | The FDA Approved Novo’s Glemway, and Novo’s Stock Still Fell. That’s Good News for Eli Lilly | [link](https://finnhub.io/api/news?id=66a74914a6af54aea811625719e301b829ecc00e5d3e56f409b0fd3e981017cd) |
 | 12-20 07:44 | 1 | JPM | Legal/regulatory | Trump’s DOJ Names JPMorgan and Bank of America in a Debanking Report. Bank Stocks Just Got a New Overhang | [link](https://finnhub.io/api/news?id=ffaff41663eed0ff0e006d7ad4ee0397e29098faeb711ed7a6bf1f002c746852) |
 | 12-20 07:44 | 2 | BAC | Legal/regulatory | Trump’s DOJ Names JPMorgan and Bank of America in a Debanking Report. Bank Stocks Just Got a New Overhang | [link](https://finnhub.io/api/news?id=ffaff41663eed0ff0e006d7ad4ee0397e29098faeb711ed7a6bf1f002c746852) |
-| 12-20 01:10 | 2 | CVX | Contract/customer | Chevron (CVX) Signs Iraq Oilfield Deal Covering Three Major Southern Fields | [link](https://finnhub.io/api/news?id=1c00d0b30656b2587af0422747b8022a8d7ecbbe95e133955bd4ad20f0c05085) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-23 05:38 | 2 | CDNS | Down 13.9% (premarket) | CDNS -13.9% at 277.74 vs 322.41 close (premarket, 04:05 ET) |  |
+| 12-23 05:38 | 2 | COHR | Down 12.7% (premarket) | COHR -12.7% at 248.38 vs 284.54 close (premarket, 05:35 ET) |  |
+| 12-23 05:38 | 2 | LITE | Down 8.2% (premarket) | LITE -8.2% at 631.97 vs 688.78 close (premarket, 05:26 ET) |  |
+| 12-23 05:38 | 2 | MRVL | Down 8.4% (premarket) | MRVL -8.4% at 160.24 vs 174.90 close (premarket, 05:30 ET) |  |
+| 12-23 05:38 | 2 | TER | Down 9.1% (premarket) | TER -9.1% at 222.15 vs 244.31 close (premarket, 05:00 ET) |  |
+| 12-23 05:38 | 2 | MP | Up 19.1% (premarket) | MP +19.1% at 42.66 vs 35.83 close (premarket, 05:35 ET) |  |
+| 12-23 05:38 | 2 | ONTO | Down 8.1% (premarket) | ONTO -8.1% at 168.98 vs 183.84 close (premarket, 04:10 ET) |  |
 | 12-22 17:57 | 2 | MTZ | 8-K: 5.02 Executive/director change | 8-K - MASTEC INC (0000015615) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/15615/000119312526507024/0001193125-26-507024-index.htm) |
 | 12-22 17:57 | 2 | TXNM | 8-K: 1.01 Material agreement | 8-K - TXNM ENERGY INC (0001108426) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1108426/000110842626000074/0001108426-26-000074-index.htm) |
 | 12-22 17:57 | 2 | WING | 8-K: 5.02 Executive/director change | 8-K - Wingstop Inc. (0001636222) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1636222/000162828026080897/0001628280-26-080897-index.htm) |
@@ -142,6 +165,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-23 05:38 | 2 | — | Inflation/jobs | Gold edges higher as oil prices ease; US inflation data eyed - Reuters | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5) |
 | 12-22 12:56 | 2 | — | Policy/trade | Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation | [link](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html) |
 | 12-22 05:50 | 2 | — | Policy/trade | China summons chipmakers over threat from new US export controls, FT reports - Reuters | [link](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5) |
 | 12-22 05:50 | 2 | — | Policy/trade | Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5) |
