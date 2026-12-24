@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-23 21:51 ET
+# Alerts — watcher run 2026-12-24 05:09 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-24 05:09 | 2 | GOOGL | Analyst | Alphabet: Buy The Pullback Despite The $1 Trillion Elephant (Rating Upgrade) | [link](https://finnhub.io/api/news?id=1981c7ad88e4d7bd6ef1271bb98c9980a9a317b385c7ce6287afe8f595b14788) |
+| 12-24 05:09 | 1 | COIN | Guidance | Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars | [link](https://finnhub.io/api/news?id=60ec99c029059dbbbd449968546d25fd935680e8aa521506d82e2f90cc78bb6f) |
 | 12-23 21:51 | 2 | META | Legal/regulatory | Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms | [link](https://finnhub.io/api/news?id=cbb6d105a03b3b870dfe379251071d97182ba84fb1f229233ba32fe49d644180) |
 | 12-23 21:51 | 2 | AMAT | Analyst | Why Applied Materials (AMAT) Drew a Downgrade After Record Sales | [link](https://finnhub.io/api/news?id=9b203c37d81158ba5fda63c8994e2aea37cdd1117ab6137b3c3472914281bf5f) |
 | 12-23 21:51 | 2 | ASML | Analyst | ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help? | [link](https://finnhub.io/api/news?id=e42b8891a2f083397f5fc4dfd17ab62c151dbc0b2153ff988c66ee59568ceaf4) |

@@ -5972,8 +5972,38 @@
    "url": "https://finnhub.io/api/news?id=e42b8891a2f083397f5fc4dfd17ab62c151dbc0b2153ff988c66ee59568ceaf4",
    "published": "2026-12-23 18:32",
    "first_seen": "2026-12-23T21:51-05:00"
+  },
+  {
+   "id": "6fe2e04bad35e213",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
+   "sector": "Communication Services",
+   "severity": 2,
+   "category": "Analyst",
+   "title": "Alphabet: Buy The Pullback Despite The $1 Trillion Elephant (Rating Upgrade)",
+   "source": "SeekingAlpha",
+   "url": "https://finnhub.io/api/news?id=1981c7ad88e4d7bd6ef1271bb98c9980a9a317b385c7ce6287afe8f595b14788",
+   "published": "2026-12-23 23:01",
+   "first_seen": "2026-12-24T05:09-05:00"
+  },
+  {
+   "id": "4ce4ff849c06f329",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "COIN",
+   "name": "Coinbase",
+   "sector": "Financials",
+   "severity": 1,
+   "category": "Guidance",
+   "title": "Coinbase Cuts Stablecoin Forecast By 60% \u2014 Now Higher Treasury Yields Are Vying For Investors\u2019 Dollars",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=60ec99c029059dbbbd449968546d25fd935680e8aa521506d82e2f90cc78bb6f",
+   "published": "2026-12-24 04:34",
+   "first_seen": "2026-12-24T05:09-05:00"
   }
  ],
- "last_run": "2026-12-23T21:51-05:00",
+ "last_run": "2026-12-24T05:09-05:00",
  "errors": []
 }
