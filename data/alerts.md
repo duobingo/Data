@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-24 05:09 ET
+# Alerts — watcher run 2026-12-24 12:23 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,16 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-24 12:23 | 1 | SOUN | Up 5.3% (regular) | SOUN +5.3% at 2.67 vs 2.54 close (regular, 12:20 ET) |  |
+| 12-24 12:23 | 2 | NVDA | Analyst | Now, right after the downgrade, is not the time to buy Nvidia | [link](https://finnhub.io/api/news?id=32ea920e9ed8101c8923cb3dad2c8c15c2dbed8414be83a12bcd9646805d72bd) |
+| 12-24 12:23 | 2 | AMZN | Legal/regulatory | Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns” | [link](https://finnhub.io/api/news?id=45c28acc216ff8e911f90b11913ce1d45783d31cd8118748b16d600fb2cf3029) |
+| 12-24 12:23 | 2 | GOOGL | Buyback/dividend | AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero | [link](https://finnhub.io/api/news?id=590ceaa2361d2698e361751c35cd7ca0080672e629ad7b40d98d446e97801701) |
+| 12-24 12:23 | 2 | META | Buyback/dividend | AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero | [link](https://finnhub.io/api/news?id=590ceaa2361d2698e361751c35cd7ca0080672e629ad7b40d98d446e97801701) |
+| 12-24 12:23 | 2 | META | Legal/regulatory | Louisiana family rejected Entergy's $2K offer for power lines to Meta's $50B data center — now they're being sued | [link](https://finnhub.io/api/news?id=62f3efe5fee7f9993adab5b70d4484e3c55f70fa0fd4e3966f5a872bea48e933) |
+| 12-24 12:23 | 2 | META | Legal/regulatory | Meta Faces $10.7 Million Penalty Risk Over Smart Glasses | [link](https://finnhub.io/api/news?id=0450ebf77ffca9a1cabed461fbf90d2a0e6921a798fe79e6ba896ee6f6b6e91e) |
+| 12-24 12:23 | 1 | KLAC | Legal/regulatory | Did Export Curbs Just Shift KLA's (KLAC) Investment Narrative? | [link](https://finnhub.io/api/news?id=dd2cdfc23fa57894e7341e5b1eb4269fdc43383445d3b2ac21a23529851b6c34) |
+| 12-24 12:23 | 1 | RKLB | Financing/distress | What Would A Short Seller Say About Rocket Lab? | [link](https://finnhub.io/api/news?id=bf457ba4d91d9c5cf68f62efc5939ac9459526857207ab22dce4dbedb14d09bc) |
+| 12-24 12:23 | 1 | ASML | Legal/regulatory | ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs | [link](https://finnhub.io/api/news?id=6442d1683f8f997e566aeb39ef118aab6df4679aab52c506fdab0957ecc80444) |
 | 12-24 05:09 | 2 | GOOGL | Analyst | Alphabet: Buy The Pullback Despite The $1 Trillion Elephant (Rating Upgrade) | [link](https://finnhub.io/api/news?id=1981c7ad88e4d7bd6ef1271bb98c9980a9a317b385c7ce6287afe8f595b14788) |
 | 12-24 05:09 | 1 | COIN | Guidance | Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars | [link](https://finnhub.io/api/news?id=60ec99c029059dbbbd449968546d25fd935680e8aa521506d82e2f90cc78bb6f) |
 | 12-23 21:51 | 2 | META | Legal/regulatory | Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms | [link](https://finnhub.io/api/news?id=cbb6d105a03b3b870dfe379251071d97182ba84fb1f229233ba32fe49d644180) |
@@ -136,24 +146,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-21 17:32 | 2 | UBER | Analyst | Darden wins Jefferies price target upgrade as Uber Eats deal boosts growth prospects | [link](https://finnhub.io/api/news?id=f2a5aa9d7f8687fd85862f08d9b4f816385cc437684cf3c6dba279f4e9efdca2) |
 | 12-21 17:32 | 2 | MU | Buyback/dividend | “Less of a Propensity to Buy the Dip” in AI Stocks. Micron’s Own Buyback Has Stepped In | [link](https://finnhub.io/api/news?id=0b5276b6ecb7459b6559f58452a8268d026860fdd2292ed80273b74df8802757) |
 | 12-21 17:32 | 2 | VST | Contract/customer | Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5% | [link](https://finnhub.io/api/news?id=0539d6c3ba90353c46eadb0d3d385605ba7496f81151e1780589bb7dab16b585) |
-| 12-21 09:58 | 1 | AMAT | Down 4.1% (regular) | AMAT -4.1% at 314.89 vs 328.26 close (regular, 09:55 ET) |  |
-| 12-21 09:58 | 1 | KLAC | Down 4.5% (regular) | KLAC -4.5% at 145.92 vs 152.82 close (regular, 09:55 ET) |  |
-| 12-21 09:58 | 1 | RBLX | Up 6.7% (regular) | RBLX +6.7% at 76.64 vs 71.85 close (regular, 09:55 ET) |  |
-| 12-21 09:58 | 1 | VST | Up 5.2% (regular) | VST +5.2% at 147.16 vs 139.86 close (regular, 09:55 ET) |  |
-| 12-21 09:58 | 1 | RIVN | Up 4.9% (regular) | RIVN +4.9% at 13.19 vs 12.57 close (regular, 09:55 ET) |  |
-| 12-21 09:58 | 1 | OKLO | Up 4.5% (regular) | OKLO +4.5% at 22.89 vs 21.89 close (regular, 09:55 ET) |  |
-| 12-21 09:58 | 2 | AAPL | Legal/regulatory | Apple lawsuit: How to claim part of $250m iPhone 16 settlement | [link](https://finnhub.io/api/news?id=c71329be23a3233d95c592aac008c124c6ac98a53512a6225b44d95f1e62549f) |
-| 12-21 09:58 | 2 | NVDA | Legal/regulatory | China Imported $31.4 Billion More AI Chips Than Taiwan Exported: “Probably All Smuggled Chips.” Nvidia Could Face a Fine | [link](https://finnhub.io/api/news?id=9c87ea0953d45cee62b58258cbefd9122a16fbd5cda2a4c133c9d80a23573061) |
-| 12-21 09:58 | 2 | AMZN | Contract/customer | Amazon signs Zipline deal for drone deliveries from 2027 | [link](https://finnhub.io/api/news?id=ffffd16a07a90889062ad7b84369526ef0c77caa6cd2ad9d11dbd967806dbc5d) |
-| 12-21 09:58 | 2 | MU | Buyback/dividend | Micron’s Buyback Authorization Is “Like Four Months of Free Cash Flow,” per Melius’s Ben Reitzes. It Can Afford Much More | [link](https://finnhub.io/api/news?id=746fa88077bced328c004836610635e657276f0dd43af35873d0bb8b0a7b5871) |
-| 12-21 09:58 | 1 | PANW | Deal | PANW to Acquire Clutch Security: Can It Secure AI Agent Identities? | [link](https://finnhub.io/api/news?id=d70f5911b094bbf3d83fd8ae02280b5a7e4b58e0158bff22df4b528e8bab0cf0) |
-| 12-21 09:58 | 1 | GILD | Deal | Tentarix Announces Gilead’s Exercise of Option to Acquire Immuno-Oncology Program | [link](https://finnhub.io/api/news?id=7209215982450cb8ad7a1e0bae35b1b12fdc67a5c7ccb336244262d8e2dee242) |
-| 12-21 09:58 | 1 | MO | Deal | Imperial Brands Weighs Fresh $37B Takeover Offer From Altria, Japan Tobacco After Rejecting Three Previous Bids | [link](https://finnhub.io/api/news?id=62671be26dffc50303c777c2e127072b1c1fb26c638b1ef36eaedf5265e6b927) |
-| 12-21 09:58 | 1 | MO | Deal | Altria Raises Imperial Brands Takeover Bid to Around $49.14 a Share | [link](https://finnhub.io/api/news?id=cd8942fe859cc805e408e7a6d48d80ce40ede275169787c6732946b4c0d62c7b) |
-| 12-21 09:58 | 2 | NKE | Analyst | NKE Stock Downgraded On North America Outlook Being ‘Shakier’ Than ‘Previously Anticipated’ By Williams Trading | [link](https://finnhub.io/api/news?id=e2fef4735ad02ec1e97bf965d90886733c6dc4f6e8fb6c869f7bc1b924f69ca3) |
-| 12-21 09:58 | 2 | ASML | Buyback/dividend | ASML reports transactions and completion of its current share buyback program | [link](https://finnhub.io/api/news?id=de7e0d89dff80c93b56b63d0ad3fce7d6ec0cc457e741de53e0b46d312f492a9) |
-| 12-21 09:58 | 1 | PGR | Deal | Progressive to acquire Fetch Pet Insurance for $1.2bn | [link](https://finnhub.io/api/news?id=a6eeb5b35dd7c550fe0234e0ff1c81c514538a88a50b3883c2a2d96c9200dc15) |
-| 12-21 09:58 | 2 | AMGN | 8-K: 1.01 Material agreement | 8-K - AMGEN INC (0000318154) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/318154/000119312526504465/0001193125-26-504465-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -219,9 +211,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-21 17:32 | 2 | UAL | 8-K: 5.02 Executive/director change | 8-K - United Airlines Holdings, Inc. (0000100517) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/100517/000110465926139611/0001104659-26-139611-index.htm) |
 | 12-21 17:32 | 2 | TT | 8-K: 1.01 Material agreement | 8-K/A - Trane Technologies plc (0001466258) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/0001628280-26-080656-index.htm) |
 | 12-21 17:32 | 2 | CHDN | 8-K: 1.01 Material agreement | 8-K - Churchill Downs Inc (0000020212) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/20212/000119312526505224/0001193125-26-505224-index.htm) |
-| 12-21 09:58 | 2 | TT | 8-K: 1.01 Material agreement | 8-K - Trane Technologies plc (0001466258) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/0001628280-26-080525-index.htm) |
-| 12-21 09:58 | 2 | CPAY | 8-K: 5.02 Executive/director change | 8-K - CORPAY, INC. (0001175454) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1175454/000117545426000071/0001175454-26-000071-index.htm) |
-| 12-21 09:58 | 2 | TRGP | 8-K: 1.01 Material agreement | 8-K - Targa Resources Corp. (0001389170) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1389170/000119312526503758/0001193125-26-503758-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
