@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-23 17:15 ET
+# Alerts — watcher run 2026-12-23 21:51 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-23 21:51 | 2 | META | Legal/regulatory | Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms | [link](https://finnhub.io/api/news?id=cbb6d105a03b3b870dfe379251071d97182ba84fb1f229233ba32fe49d644180) |
+| 12-23 21:51 | 2 | AMAT | Analyst | Why Applied Materials (AMAT) Drew a Downgrade After Record Sales | [link](https://finnhub.io/api/news?id=9b203c37d81158ba5fda63c8994e2aea37cdd1117ab6137b3c3472914281bf5f) |
+| 12-23 21:51 | 2 | ASML | Analyst | ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help? | [link](https://finnhub.io/api/news?id=e42b8891a2f083397f5fc4dfd17ab62c151dbc0b2153ff988c66ee59568ceaf4) |
 | 12-23 17:15 | 1 | SNOW | Down 4.5% (after-hours) | SNOW -4.5% at 279.74 vs 292.95 close (after-hours, 16:58 ET) |  |
 | 12-23 17:15 | 2 | GOOGL | Legal/regulatory | Alphabet's Waymo Faces $2.5 Million California Penalty | [link](https://finnhub.io/api/news?id=0913de336a04ebde98dd82a01a2f03c6903c55361b83376ef48b7e5d09545f0e) |
 | 12-23 17:15 | 2 | AVGO | Analyst | Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast | [link](https://finnhub.io/api/news?id=74ffae3254231022d2b500dcf7f4be73646f41ebd67f6ffbb549ce0acb76585a) |
