@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-24 12:23 ET
+# Alerts — watcher run 2026-12-24 17:06 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-24 17:06 | 1 | KKR | Down 5.4% (after-hours) | KKR -5.4% at 89.06 vs 94.18 close (after-hours, 14:00 ET) |  |
+| 12-24 17:06 | 1 | NVDA | Legal/regulatory | Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls) | [link](https://finnhub.io/api/news?id=c0c0f1de3fbce5cc720d568fc142efbd007982dc06ec66f09e300a3bd1ac3ebf) |
+| 12-24 17:06 | 1 | GOOGL | Deal | Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap) | [link](https://finnhub.io/api/news?id=74cc863ce8fd5f5085cbe6f01c7129cdcbee9b9aab987b27b38cac3f27d72112) |
+| 12-24 17:06 | 1 | TSLA | Deal | ‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week | [link](https://finnhub.io/api/news?id=d7dc66921d8acf0cb63625546b16c16499096fb6084020216c249ba8515a1401) |
 | 12-24 12:23 | 1 | SOUN | Up 5.3% (regular) | SOUN +5.3% at 2.67 vs 2.54 close (regular, 12:20 ET) |  |
 | 12-24 12:23 | 2 | NVDA | Analyst | Now, right after the downgrade, is not the time to buy Nvidia | [link](https://finnhub.io/api/news?id=32ea920e9ed8101c8923cb3dad2c8c15c2dbed8414be83a12bcd9646805d72bd) |
 | 12-24 12:23 | 2 | AMZN | Legal/regulatory | Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns” | [link](https://finnhub.io/api/news?id=45c28acc216ff8e911f90b11913ce1d45783d31cd8118748b16d600fb2cf3029) |
