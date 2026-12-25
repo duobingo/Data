@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-24 17:06 ET
+# Alerts — watcher run 2026-12-24 21:30 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -139,17 +139,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-22 05:50 | 1 | ABBV | Deal | VKTX Stock Faces Worst Year Since COVID Hit — AbbVie Deal Could Delay Buyout Hopes Until 2027, Says Analyst | [link](https://finnhub.io/api/news?id=b97c735597e4381872deb439d3d31171a4840a5243d60eae751c048f3b855011) |
 | 12-22 05:50 | 2 | MU | Buyback/dividend | Does Micron’s Massive Share Repurchase Plan Make the Stock a Buy? Here’s What Warren Buffett Might Have Said. | [link](https://finnhub.io/api/news?id=476f677c4249f4e190f0a80cc84beab8c1cef0c02e0d81b3f58dc2b4ef5074f5) |
 | 12-21 22:33 | 2 | AAPL | Analyst | With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off? | [link](https://finnhub.io/api/news?id=46049abc8d013006ee02d558cd642a8d32fc9b481bbeb9442ffa650dae21a01e) |
-| 12-21 17:32 | 2 | AMZN | Contract/customer | Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5% | [link](https://finnhub.io/api/news?id=0539d6c3ba90353c46eadb0d3d385605ba7496f81151e1780589bb7dab16b585) |
-| 12-21 17:32 | 2 | GOOGL | Legal/regulatory | Sundar Pichai's Alphabet Just Got Hit With a $1 Billion FTC Penalty. Should Shareholders Be Worried? | [link](https://finnhub.io/api/news?id=b946f6f311529d6d388329abc8b467542fd9d141389924cbcbbac0d295f44b0a) |
-| 12-21 17:32 | 2 | TSLA | Analyst | Tesla Investor Ross Gerber Upgrades FSD Verdict: ‘Pretty Good’ Becomes ‘Very Good’ | [link](https://finnhub.io/api/news?id=6d48db24ad40a1878522ca4eee1e6e1d0c7632e7d2fd4312344441bf76cd453f) |
-| 12-21 17:32 | 2 | UNH | Legal/regulatory | UnitedHealth hit with $2M fine for overcharging MA patients | [link](https://finnhub.io/api/news?id=230ddae631b993522d7b993ee2faabc9a26906653b4ea493e4b73a744d6fae33) |
-| 12-21 17:32 | 1 | WMT | Guidance | Walmart Raises Fiscal 2027 Outlook: Can Profit Growth Outpace Sales? | [link](https://finnhub.io/api/news?id=fa5074b21b6fc078ec8b9adc132790736b265f97b072db3859fedbe8d9571e87) |
-| 12-21 17:32 | 2 | ABBV | Contract/customer | Viking Therapeutics stock plummets as AbbVie signs deal for Chinese obesity drug | [link](https://finnhub.io/api/news?id=3b2242f2fcf46bfe55f7a535f2e2d971e5c567f12b3df2e4600f95475eaff490) |
-| 12-21 17:32 | 1 | ABBV | Deal | Viking Therapeutics Sinks 26% as AbbVie’s $2.2 Billion Obesity Deal Dents Takeover Hopes | [link](https://finnhub.io/api/news?id=254866fb29b6e10778b59dd6d68c5259d35319ab24a446c992755dbbe1df97ec) |
-| 12-21 17:32 | 2 | CRM | Analyst | Salesforce Downgraded at KeyBanc on AI Concerns | [link](https://finnhub.io/api/news?id=f48822fa7d84845c074555b39b827b5f27c5f86f10ba54a322a8501fa598e00a) |
-| 12-21 17:32 | 2 | UBER | Analyst | Darden wins Jefferies price target upgrade as Uber Eats deal boosts growth prospects | [link](https://finnhub.io/api/news?id=f2a5aa9d7f8687fd85862f08d9b4f816385cc437684cf3c6dba279f4e9efdca2) |
-| 12-21 17:32 | 2 | MU | Buyback/dividend | “Less of a Propensity to Buy the Dip” in AI Stocks. Micron’s Own Buyback Has Stepped In | [link](https://finnhub.io/api/news?id=0b5276b6ecb7459b6559f58452a8268d026860fdd2292ed80273b74df8802757) |
-| 12-21 17:32 | 2 | VST | Contract/customer | Amazon Signs a 20-Year, 1,872 MW Nuclear Deal, Sending Vistra Stock Up 5% | [link](https://finnhub.io/api/news?id=0539d6c3ba90353c46eadb0d3d385605ba7496f81151e1780589bb7dab16b585) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -209,12 +198,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-22 12:56 | 2 | NOV | 8-K: 5.02 Executive/director change | 8-K - NOV Inc. (0001021860) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1021860/000119312526506506/0001193125-26-506506-index.htm) |
 | 12-22 12:56 | 2 | FBIN | 8-K: 5.02 Executive/director change | 8-K - Fortune Brands Innovations, Inc. (0001519751) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1519751/000119312526506225/0001193125-26-506225-index.htm) |
 | 12-22 12:56 | 2 | PAYX | 8-K: 2.02 Earnings results | 8-K - PAYCHEX INC (0000723531) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/0000723531-26-000011-index.htm) |
-| 12-21 17:32 | 2 | AZO | 8-K: 1.01 Material agreement | 8-K - AUTOZONE INC (0000866787) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866787/000117184326008203/0001171843-26-008203-index.htm) |
-| 12-21 17:32 | 2 | IFF | 8-K: 1.02 Agreement terminated; 5.02 Executive/director change | 8-K - INTERNATIONAL FLAVORS & FRAGRANCES INC (0000051253) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/51253/000114036126049057/0001140361-26-049057-index.htm) |
-| 12-21 17:32 | 2 | FIS | 8-K: 5.02 Executive/director change | 8-K - Fidelity National Information Services, Inc. (0001136893) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1136893/000113689326000066/0001136893-26-000066-index.htm) |
-| 12-21 17:32 | 2 | UAL | 8-K: 5.02 Executive/director change | 8-K - United Airlines Holdings, Inc. (0000100517) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/100517/000110465926139611/0001104659-26-139611-index.htm) |
-| 12-21 17:32 | 2 | TT | 8-K: 1.01 Material agreement | 8-K/A - Trane Technologies plc (0001466258) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1466258/000162828026080656/0001628280-26-080656-index.htm) |
-| 12-21 17:32 | 2 | CHDN | 8-K: 1.01 Material agreement | 8-K - Churchill Downs Inc (0000020212) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/20212/000119312526505224/0001193125-26-505224-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -227,7 +210,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-22 12:56 | 2 | — | Policy/trade | Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation | [link](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html) |
 | 12-22 05:50 | 2 | — | Policy/trade | China summons chipmakers over threat from new US export controls, FT reports - Reuters | [link](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5) |
 | 12-22 05:50 | 2 | — | Policy/trade | Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5) |
-| 12-21 17:32 | 2 | — | Market stress | Investors sue Australian data centre developer NextDC over 42% share price crash - Reuters | [link](https://news.google.com/rss/articles/CBMizAFBVV95cUxON3JlaHVJczRJQldqczN2VkhHRXU5MXBnUEExTlNLdEF1dlpzaWtwS1hQdF9qNFIxTlZaZkJySXBfem9tUzhCOXdVRDJFeThzOG1TQnlmVXRxdU9hTU1YRkctQjltWkZ2anZiTFRqNGlKN2psMkxfOFVVeloxZkFoT2ZJM1ZYWHhHYjlmVnczdHJJZ0JaVS1SNXM1UFBmbXAyR3NEd2VXYTlxVlpsWkV3dHkxMEFFcGowNHVBM2w5dGh5dEh2c3MwUmIwTGo?oc=5) |
 
 ## Watcher health
 
