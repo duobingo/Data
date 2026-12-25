@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-25 04:33 ET
+# Alerts — watcher run 2026-12-25 11:53 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-25 11:53 | 1 | KKR | Down 5.4% (regular) | KKR -5.4% at 89.06 vs 94.18 close (regular, 14:00 ET) |  |
+| 12-25 11:53 | 2 | GOOGL | Buyback/dividend | NIQ Q3: Google Partnership and a New Buyback | [link](https://finnhub.io/api/news?id=32fca14a3bc73cc21f243db595be225fdeff5809044346349462b3a169a341ad) |
+| 12-25 11:53 | 1 | MU | Deal | Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide | [link](https://finnhub.io/api/news?id=5d54374d208e53a87bfa88fd93353a7ee8bb180a975b593e007fd524cc6d72d6) |
+| 12-25 11:53 | 1 | DASH | Legal/regulatory | DoorDash Is Down 19% in 2026. The DOJ Just Made Its $17 Billion Instacart Deal a Longer Wait | [link](https://finnhub.io/api/news?id=44f64112bc0a1a462c92414fc0949254244962c4e2f51437521ce247cea874c7) |
 | 12-25 04:33 | 1 | KKR | Down 5.4% (premarket) | KKR -5.4% at 89.06 vs 94.18 close (premarket, 14:00 ET) |  |
 | 12-24 17:06 | 1 | KKR | Down 5.4% (after-hours) | KKR -5.4% at 89.06 vs 94.18 close (after-hours, 14:00 ET) |  |
 | 12-24 17:06 | 1 | NVDA | Legal/regulatory | Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls) | [link](https://finnhub.io/api/news?id=c0c0f1de3fbce5cc720d568fc142efbd007982dc06ec66f09e300a3bd1ac3ebf) |
@@ -124,21 +128,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-22 12:56 | 2 | COIN | Restructuring | Wedbush sees Coinbase exchange restructuring as positive, maintains $127 target | [link](https://finnhub.io/api/news?id=847515ed9d71743a219a690247c1bc21ab61cd76cae9741844076dba4bd2fa87) |
 | 12-22 12:56 | 2 | RKLB | Analyst | Rocket Lab: The Other Space Company That Is Quietly Assembling An Empire (Upgrade) | [link](https://finnhub.io/api/news?id=4d369998b0d25b1fc2c04921e38ff83bfd9314ae5ab9a11a8db5cf77b8bd11ea) |
 | 12-22 12:56 | 1 | ASML | Legal/regulatory | Senate Passes “the Most Sweeping Export Control Legislation in History.” ASML’s China Sales Face a House Vote Today | [link](https://finnhub.io/api/news?id=dba5cafe3e9e6c2f295d6a6ee6a372820d12ec05c72f86a2175cc561edd390a8) |
-| 12-22 05:50 | 1 | NVDA | Down 4.8% (premarket) | NVDA -4.8% at 134.68 vs 141.44 close (premarket, 05:50 ET) |  |
-| 12-22 05:50 | 1 | AMD | Down 4.9% (premarket) | AMD -4.9% at 480.00 vs 504.94 close (premarket, 05:50 ET) |  |
-| 12-22 05:50 | 1 | LRCX | Down 5.3% (premarket) | LRCX -5.3% at 181.00 vs 191.13 close (premarket, 05:50 ET) |  |
-| 12-22 05:50 | 1 | AMAT | Down 4.7% (premarket) | AMAT -4.7% at 302.79 vs 317.75 close (premarket, 05:50 ET) |  |
-| 12-22 05:50 | 1 | KLAC | Down 4.7% (premarket) | KLAC -4.7% at 140.20 vs 147.04 close (premarket, 05:25 ET) |  |
-| 12-22 05:50 | 1 | IONQ | Down 4.8% (premarket) | IONQ -4.8% at 34.48 vs 36.23 close (premarket, 05:50 ET) |  |
-| 12-22 05:50 | 1 | SMCI | Down 4.1% (premarket) | SMCI -4.1% at 25.37 vs 26.45 close (premarket, 05:45 ET) |  |
-| 12-22 05:50 | 1 | ARM | Down 5.6% (premarket) | ARM -5.6% at 186.06 vs 197.20 close (premarket, 05:50 ET) |  |
-| 12-22 05:50 | 1 | TSM | Down 4.2% (premarket) | TSM -4.2% at 342.95 vs 358.04 close (premarket, 05:50 ET) |  |
-| 12-22 05:50 | 1 | ASML | Down 4.6% (premarket) | ASML -4.6% at 1343.11 vs 1408.56 close (premarket, 05:45 ET) |  |
-| 12-22 05:50 | 2 | NVDA | Legal/regulatory | China fines fintech firm Tansun over Nvidia chip purchase disclosure | [link](https://finnhub.io/api/news?id=d1c88bae596c7d5fc89495c4bcc52093bdd09755d65c5fe3f39e57c33b7799e4) |
-| 12-22 05:50 | 1 | NVDA | Deal | Nvidia Reportedly Faces Activist Investors' Heat Over Governance — Crypto Bettors Eye Another Boardroom Shakeup | [link](https://finnhub.io/api/news?id=7385501ed207522b1694282bb37553a1ffad8b2653cc7b47186718c85cdb0220) |
-| 12-22 05:50 | 2 | AVGO | Analyst | Broadcom: Forget Margin Fears, The Real Story Is Just Beginning (Rating Upgrade) | [link](https://finnhub.io/api/news?id=7b1e687adfda5cd707b5e67e57018f5263a9f28eff90c72959c53ad055c07901) |
-| 12-22 05:50 | 1 | ABBV | Deal | VKTX Stock Faces Worst Year Since COVID Hit — AbbVie Deal Could Delay Buyout Hopes Until 2027, Says Analyst | [link](https://finnhub.io/api/news?id=b97c735597e4381872deb439d3d31171a4840a5243d60eae751c048f3b855011) |
-| 12-22 05:50 | 2 | MU | Buyback/dividend | Does Micron’s Massive Share Repurchase Plan Make the Stock a Buy? Here’s What Warren Buffett Might Have Said. | [link](https://finnhub.io/api/news?id=476f677c4249f4e190f0a80cc84beab8c1cef0c02e0d81b3f58dc2b4ef5074f5) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -208,8 +197,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-23 12:37 | 2 | — | Inflation/jobs | Dollar sits near 21-month high before last US inflation data of the year - Reuters | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5) |
 | 12-23 05:38 | 2 | — | Inflation/jobs | Gold edges higher as oil prices ease; US inflation data eyed - Reuters | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5) |
 | 12-22 12:56 | 2 | — | Policy/trade | Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation | [link](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html) |
-| 12-22 05:50 | 2 | — | Policy/trade | China summons chipmakers over threat from new US export controls, FT reports - Reuters | [link](https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5) |
-| 12-22 05:50 | 2 | — | Policy/trade | Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters | [link](https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5) |
 
 ## Watcher health
 
