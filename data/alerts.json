@@ -1,66 +1,6 @@
 {
  "alerts": [
   {
-   "id": "23c3c6b5a42bed85",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Legal/regulatory",
-   "title": "Foxconn cooperating with probe after report of Nvidia chip theft",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=58a950a32bbf6073a0abc08401234d874440951835a623dc887b38679267ad17",
-   "published": "2026-12-17 23:02",
-   "first_seen": "2026-12-18T03:04-05:00"
-  },
-  {
-   "id": "7beae523840a28be",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Buyback/dividend",
-   "title": "Micron \u2018Needed A Much Bigger Number, Buyback\u2019, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=1b88a1d56008d85a0f795bb2c55ea73817e66812d2cee4fe1cf50bbbaaed5ffa",
-   "published": "2026-12-17 21:44",
-   "first_seen": "2026-12-18T03:04-05:00"
-  },
-  {
-   "id": "d67d97fc3a7bfb7b",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "BAC",
-   "name": "Bank of America",
-   "sector": "Financials",
-   "severity": 1,
-   "category": "Legal/regulatory",
-   "title": "What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift?",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=24bc2ff0f5578021d8b01a69fab64045b87eedbe26b395f675d9863fd3087420",
-   "published": "2026-12-17 22:23",
-   "first_seen": "2026-12-18T03:04-05:00"
-  },
-  {
-   "id": "ae4faf400f135fe1",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "MU",
-   "name": "Micron Technology",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Buyback/dividend",
-   "title": "Micron \u2018Needed A Much Bigger Number, Buyback\u2019, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=1b88a1d56008d85a0f795bb2c55ea73817e66812d2cee4fe1cf50bbbaaed5ffa",
-   "published": "2026-12-17 21:44",
-   "first_seen": "2026-12-18T03:04-05:00"
-  },
-  {
    "id": "88eb51cd4db112ed",
    "kind": "price",
    "group": "tracked",
@@ -4677,8 +4617,22 @@
    "url": "https://finnhub.io/api/news?id=d7dc66921d8acf0cb63625546b16c16499096fb6084020216c249ba8515a1401",
    "published": "2026-12-24 12:55",
    "first_seen": "2026-12-24T17:06-05:00"
+  },
+  {
+   "id": "aefc0451eccafa15",
+   "kind": "price",
+   "group": "tracked",
+   "ticker": "KKR",
+   "name": "KKR & Co.",
+   "sector": "Financials",
+   "severity": 1,
+   "category": "Down 5.4% (premarket)",
+   "title": "KKR -5.4% at 89.06 vs 94.18 close (premarket, 14:00 ET)",
+   "url": "",
+   "move_pct": -5.44,
+   "first_seen": "2026-12-25T04:33-05:00"
   }
  ],
- "last_run": "2026-12-24T21:30-05:00",
+ "last_run": "2026-12-25T04:33-05:00",
  "errors": []
 }

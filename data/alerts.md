@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-24 21:30 ET
+# Alerts — watcher run 2026-12-25 04:33 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-25 04:33 | 1 | KKR | Down 5.4% (premarket) | KKR -5.4% at 89.06 vs 94.18 close (premarket, 14:00 ET) |  |
 | 12-24 17:06 | 1 | KKR | Down 5.4% (after-hours) | KKR -5.4% at 89.06 vs 94.18 close (after-hours, 14:00 ET) |  |
 | 12-24 17:06 | 1 | NVDA | Legal/regulatory | Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls) | [link](https://finnhub.io/api/news?id=c0c0f1de3fbce5cc720d568fc142efbd007982dc06ec66f09e300a3bd1ac3ebf) |
 | 12-24 17:06 | 1 | GOOGL | Deal | Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap) | [link](https://finnhub.io/api/news?id=74cc863ce8fd5f5085cbe6f01c7129cdcbee9b9aab987b27b38cac3f27d72112) |
@@ -138,7 +139,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-22 05:50 | 2 | AVGO | Analyst | Broadcom: Forget Margin Fears, The Real Story Is Just Beginning (Rating Upgrade) | [link](https://finnhub.io/api/news?id=7b1e687adfda5cd707b5e67e57018f5263a9f28eff90c72959c53ad055c07901) |
 | 12-22 05:50 | 1 | ABBV | Deal | VKTX Stock Faces Worst Year Since COVID Hit — AbbVie Deal Could Delay Buyout Hopes Until 2027, Says Analyst | [link](https://finnhub.io/api/news?id=b97c735597e4381872deb439d3d31171a4840a5243d60eae751c048f3b855011) |
 | 12-22 05:50 | 2 | MU | Buyback/dividend | Does Micron’s Massive Share Repurchase Plan Make the Stock a Buy? Here’s What Warren Buffett Might Have Said. | [link](https://finnhub.io/api/news?id=476f677c4249f4e190f0a80cc84beab8c1cef0c02e0d81b3f58dc2b4ef5074f5) |
-| 12-21 22:33 | 2 | AAPL | Analyst | With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off? | [link](https://finnhub.io/api/news?id=46049abc8d013006ee02d558cd642a8d32fc9b481bbeb9442ffa650dae21a01e) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
