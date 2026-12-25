@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-25 11:53 ET
+# Alerts — watcher run 2026-12-25 16:55 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-25 16:55 | 1 | KKR | Down 5.4% (after-hours) | KKR -5.4% at 89.06 vs 94.18 close (after-hours, 14:00 ET) |  |
+| 12-25 16:55 | 1 | NEE | Deal | NextEra Is the Quiet Winner in Ares’ $11-a-Unit XPLR Buyout | [link](https://finnhub.io/api/news?id=819e157d162b79684b0ebe122941a7558c5244ca35e6628f7e34ec3614d86b96) |
 | 12-25 11:53 | 1 | KKR | Down 5.4% (regular) | KKR -5.4% at 89.06 vs 94.18 close (regular, 14:00 ET) |  |
 | 12-25 11:53 | 2 | GOOGL | Buyback/dividend | NIQ Q3: Google Partnership and a New Buyback | [link](https://finnhub.io/api/news?id=32fca14a3bc73cc21f243db595be225fdeff5809044346349462b3a169a341ad) |
 | 12-25 11:53 | 1 | MU | Deal | Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide | [link](https://finnhub.io/api/news?id=5d54374d208e53a87bfa88fd93353a7ee8bb180a975b593e007fd524cc6d72d6) |
@@ -100,34 +102,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-22 17:57 | 1 | CRWD | Deal | CrowdStrike’s $43.9B all-stock acquisition of Zscaler: deal math, synergies and risks | [link](https://finnhub.io/api/news?id=b530a02f169bf31dc910049d0d8ae6b85143520d1b8a142ab9aa9941ebd30088) |
 | 12-22 17:57 | 1 | SMCI | Legal/regulatory | Super Micro Falls 2% on “Most Comprehensive” Chip Export Curbs | [link](https://finnhub.io/api/news?id=35e18cab769cad38119ee6b0ec2907ed25f86617568743b8173021f4a48b5019) |
 | 12-22 17:57 | 1 | ASML | Legal/regulatory | ASML China export curbs outlook: scenarios, odds, and key triggers | [link](https://finnhub.io/api/news?id=093062c8bc82a8b8d5d5c091faf71dc3852067250c590ef1c380c47c0aa6df38) |
-| 12-22 12:56 | 1 | NVDA | Down 4.9% (regular) | NVDA -4.9% at 134.55 vs 141.44 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 1 | AMD | Down 7.5% (regular) | AMD -7.5% at 466.95 vs 504.94 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 1 | LRCX | Down 7.6% (regular) | LRCX -7.6% at 176.60 vs 191.13 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 1 | AMAT | Down 7.3% (regular) | AMAT -7.3% at 294.61 vs 317.75 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 1 | KLAC | Down 7.3% (regular) | KLAC -7.3% at 136.27 vs 147.04 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 1 | RKLB | Down 8.0% (regular) | RKLB -8.0% at 56.22 vs 61.12 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 1 | IONQ | Down 9.5% (regular) | IONQ -9.5% at 32.79 vs 36.23 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 1 | ARM | Down 5.4% (regular) | ARM -5.4% at 186.57 vs 197.20 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 1 | TSM | Down 4.4% (regular) | TSM -4.4% at 342.43 vs 358.04 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 1 | ASML | Down 5.0% (regular) | ASML -5.0% at 1338.59 vs 1408.56 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 1 | BFLY | Down 9.1% (regular) | BFLY -9.1% at 5.84 vs 6.43 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 1 | SOUN | Down 8.5% (regular) | SOUN -8.5% at 2.59 vs 2.83 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 1 | OKLO | Down 7.1% (regular) | OKLO -7.1% at 20.33 vs 21.88 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | GOOGL | Legal/regulatory | Market Chatter: Spotify, Google, TikTok Under Investigation in Italy Over Unpaid VAT | [link](https://finnhub.io/api/news?id=f19b32cfc6309c76b1ac00158c7521c8206ff24a64291fb1b15ed2d9c0b0063a) |
-| 12-22 12:56 | 1 | TSLA | Guidance | Tesla’s EU Registrations Soar 141% In November, But Piper Sandler Cuts Q4 Delivery Forecast On China Weakness | [link](https://finnhub.io/api/news?id=40877133aabac20a3e65423bc15abb9353debaca94c1d9c1d515a70234b3e7a2) |
-| 12-22 12:56 | 2 | CRM | Analyst | Salesforce: A Christmas Present For Claude (Rating Downgrade) | [link](https://finnhub.io/api/news?id=09475a9ada899adfc19cfdabdea1d84ae24ecdd63d5e4850be4def9cdbfce501) |
-| 12-22 12:56 | 2 | AMD | Legal/regulatory | ‘I Think AMD Does Fine and MU Does, Too,’ Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill | [link](https://finnhub.io/api/news?id=bec141e4b665389141da65e548e7670576505ee5e4ca44c8b6bac5a5d69b906b) |
-| 12-22 12:56 | 1 | MCD | Deal | French fry heiress sues family, claiming they won’t let her cash out $1.2B stake in McDonald’s supplier | [link](https://finnhub.io/api/news?id=1ee89d3abf2520d936d5715cf60a19df76f08513676c322c73d98d6dd47be6a1) |
-| 12-22 12:56 | 2 | MU | Legal/regulatory | ‘I Think AMD Does Fine and MU Does, Too,’ Says Jim Cramer. Micron Just Dropped 6% as China Threatens to Hit Back Over U.S. Chip Bill | [link](https://finnhub.io/api/news?id=bec141e4b665389141da65e548e7670576505ee5e4ca44c8b6bac5a5d69b906b) |
-| 12-22 12:56 | 2 | MU | Buyback/dividend | “You Won’t See Multiple Expansion” for Micron, per Bloomberg Intelligence. Buybacks Will Have to Do the Lifting | [link](https://finnhub.io/api/news?id=3ea17f33aa964228506ff9dc2947180aebbc7a28253bd568a85d2ce65ab563b6) |
-| 12-22 12:56 | 2 | PANW | Analyst | Encryption Upgrades Now Run on “AI Timelines,” Not Quantum, Warns a Palo Alto Executive. That Pulls Demand Forward | [link](https://finnhub.io/api/news?id=97b9d2765288d6cc42e3760176db3f193658e511e7d12e9e07246694e481e583) |
-| 12-22 12:56 | 1 | GILD | FDA/trial | Gilead Sciences shares jump 3% after FDA approves blood cancer treatment | [link](https://finnhub.io/api/news?id=345f0172c1df47c7a9f5f8510f6e4a84c696da477a48ccbc19caaee02c4d0307) |
-| 12-22 12:56 | 1 | GILD | FDA/trial | Legend Biotech plunges after FDA approves rival Gilead’s Arcellx-developed therapy | [link](https://finnhub.io/api/news?id=13c60739db2f283c3bbc072d43660f6cf4e02849d1d21fcdc077668c6588b50b) |
-| 12-22 12:56 | 1 | GILD | FDA/trial | GILD Stock Climbs After FDA Clears Myeloma Drug At The Center Of Its $7.8B Arcellx Acquisition | [link](https://finnhub.io/api/news?id=5b6c6dc5cd288d3d94770725863a5a8422be8baf8ebc3cd08db8616ea0ed69b6) |
-| 12-22 12:56 | 1 | COIN | Leadership | “Most Crypto Tokens Were Noise and Speculation,” Admits Coinbase’s CEO. Now Coinbase Has to Prove What Replaces Them | [link](https://finnhub.io/api/news?id=c5b33b45697d6778459af6fc111dfb74c02c4c418e5b3b2ef5a38b0b9de62341) |
-| 12-22 12:56 | 2 | COIN | Restructuring | Wedbush sees Coinbase exchange restructuring as positive, maintains $127 target | [link](https://finnhub.io/api/news?id=847515ed9d71743a219a690247c1bc21ab61cd76cae9741844076dba4bd2fa87) |
-| 12-22 12:56 | 2 | RKLB | Analyst | Rocket Lab: The Other Space Company That Is Quietly Assembling An Empire (Upgrade) | [link](https://finnhub.io/api/news?id=4d369998b0d25b1fc2c04921e38ff83bfd9314ae5ab9a11a8db5cf77b8bd11ea) |
-| 12-22 12:56 | 1 | ASML | Legal/regulatory | Senate Passes “the Most Sweeping Export Control Legislation in History.” ASML’s China Sales Face a House Vote Today | [link](https://finnhub.io/api/news?id=dba5cafe3e9e6c2f295d6a6ee6a372820d12ec05c72f86a2175cc561edd390a8) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -171,22 +145,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-22 17:57 | 2 | TXRH | 8-K: 5.02 Executive/director change | 8-K - Texas Roadhouse, Inc. (0001289460) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1289460/000162828026080892/0001628280-26-080892-index.htm) |
 | 12-22 17:57 | 2 | AFL | 8-K: 2.02 Earnings results | 8-K - AFLAC INC (0000004977) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/4977/000162828026080871/0001628280-26-080871-index.htm) |
 | 12-22 17:57 | 2 | BYD | 8-K: 1.01 Material agreement | 8-K - BOYD GAMING CORP (0000906553) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/906553/000119312526506831/0001193125-26-506831-index.htm) |
-| 12-22 12:56 | 2 | CDNS | Down 12.7% (regular) | CDNS -12.7% at 281.44 vs 322.41 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | CIEN | Down 8.4% (regular) | CIEN -8.4% at 268.94 vs 293.56 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | COHR | Down 14.4% (regular) | COHR -14.4% at 243.45 vs 284.54 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | LITE | Down 10.2% (regular) | LITE -10.2% at 618.66 vs 688.78 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | MRVL | Down 9.4% (regular) | MRVL -9.4% at 158.46 vs 174.90 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | MPWR | Down 8.3% (regular) | MPWR -8.3% at 1405.75 vs 1532.54 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | SNPS | Down 10.7% (regular) | SNPS -10.7% at 422.02 vs 472.57 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | TER | Down 9.3% (regular) | TER -9.3% at 221.50 vs 244.31 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | AMKR | Down 8.3% (regular) | AMKR -8.3% at 29.72 vs 32.41 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | ENTG | Down 8.7% (regular) | ENTG -8.7% at 143.25 vs 156.83 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | FORM | Down 8.3% (regular) | FORM -8.3% at 74.71 vs 81.51 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | MP | Up 12.0% (regular) | MP +12.0% at 40.12 vs 35.83 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | ONTO | Down 8.2% (regular) | ONTO -8.2% at 168.73 vs 183.84 close (regular, 12:55 ET) |  |
-| 12-22 12:56 | 2 | NOV | 8-K: 5.02 Executive/director change | 8-K - NOV Inc. (0001021860) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1021860/000119312526506506/0001193125-26-506506-index.htm) |
-| 12-22 12:56 | 2 | FBIN | 8-K: 5.02 Executive/director change | 8-K - Fortune Brands Innovations, Inc. (0001519751) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1519751/000119312526506225/0001193125-26-506225-index.htm) |
-| 12-22 12:56 | 2 | PAYX | 8-K: 2.02 Earnings results | 8-K - PAYCHEX INC (0000723531) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/723531/000072353126000011/0000723531-26-000011-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -196,7 +154,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-23 12:37 | 2 | — | Inflation/jobs | Global shares rise ahead of US inflation data as AI doubts linger - Reuters | [link](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5) |
 | 12-23 12:37 | 2 | — | Inflation/jobs | Dollar sits near 21-month high before last US inflation data of the year - Reuters | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5) |
 | 12-23 05:38 | 2 | — | Inflation/jobs | Gold edges higher as oil prices ease; US inflation data eyed - Reuters | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5) |
-| 12-22 12:56 | 2 | — | Policy/trade | Op-ed: The part of the U.S. chip export controls bill most likely to trigger Chinese retaliation | [link](https://www.cnbc.com/2026/12/22/chip-export-controls-china.html) |
 
 ## Watcher health
 
