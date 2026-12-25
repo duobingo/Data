@@ -1,25 +1,25 @@
-# Intraday snapshot — 2026-12-24 14:41 ET
+# Intraday snapshot — 2026-12-25 12:53 ET
 Prices from Yahoo Finance (may lag the market by up to ~15 minutes). Not used for orders; for checking where things stand during the day. Full universe in data/universe_intraday.csv.
 
 | Group | Ticker | Last | Day % | Day low | Day high |
 |---|---|---|---|---|---|
 | Tracked | AAPL | 345.67 | 0.95 | 342.60 | 345.83 |
-| Tracked | MSFT | 466.63 | 1.40 | 462.58 | 466.84 |
+| Tracked | MSFT | 466.63 | 1.40 | 462.58 | 466.88 |
 | Tracked | NVDA | 141.83 | 0.72 | 139.88 | 143.57 |
-| Tracked | AMZN | 274.21 | 0.35 | 273.16 | 275.58 |
+| Tracked | AMZN | 274.21 | 0.35 | 273.15 | 275.60 |
 | Tracked | GOOGL | 292.91 | 1.21 | 290.90 | 293.52 |
 | Tracked | META | 736.89 | 0.91 | 729.51 | 744.64 |
 | Tracked | AVGO | 398.38 | -0.32 | 396.32 | 401.18 |
-| Tracked | TSLA | 393.52 | -0.13 | 393.03 | 399.41 |
+| Tracked | TSLA | 393.52 | -0.13 | 393.00 | 399.50 |
 | Tracked | BRK-B | 587.84 | 0.41 | 585.76 | 588.50 |
 | Tracked | LLY | 1,349.81 | 1.55 | 1,332.50 | 1,351.11 |
 | Tracked | JPM | 311.50 | 0.81 | 309.92 | 312.15 |
-| Tracked | V | 447.41 | 1.51 | 442.02 | 447.50 |
+| Tracked | V | 447.41 | 1.51 | 442.02 | 447.54 |
 | Tracked | MA | 685.49 | 1.80 | 675.03 | 685.49 |
 | Tracked | UNH | 350.35 | 1.17 | 346.00 | 353.64 |
 | Tracked | XOM | 160.16 | 0.62 | 159.27 | 160.24 |
 | Tracked | ORCL | 120.04 | 1.88 | 118.90 | 120.81 |
-| Tracked | COST | 1,051.81 | 0.50 | 1,047.38 | 1,053.08 |
+| Tracked | COST | 1,051.81 | 0.50 | 1,047.38 | 1,053.09 |
 | Tracked | WMT | 124.71 | 1.10 | 123.36 | 124.82 |
 | Tracked | HD | 332.40 | 0.30 | 330.63 | 333.23 |
 | Tracked | PG | 176.49 | 0.78 | 175.14 | 176.49 |
@@ -41,17 +41,17 @@ Prices from Yahoo Finance (may lag the market by up to ~15 minutes). Not used fo
 | Tracked | MCD | 287.03 | 0.77 | 284.80 | 287.45 |
 | Tracked | ABT | 108.03 | 1.18 | 106.75 | 108.12 |
 | Tracked | WFC | 79.84 | 0.54 | 79.32 | 79.92 |
-| Tracked | IBM | 284.53 | 1.59 | 280.98 | 285.78 |
+| Tracked | IBM | 284.53 | 1.59 | 280.99 | 285.78 |
 | Tracked | GE | 360.12 | 1.14 | 355.29 | 361.61 |
-| Tracked | QCOM | 164.86 | 0.41 | 163.02 | 166.20 |
-| Tracked | DIS | 136.27 | 0.99 | 135.25 | 136.63 |
-| Tracked | TXN | 293.69 | -0.00 | 291.56 | 298.32 |
-| Tracked | INTU | 284.41 | 1.94 | 280.42 | 286.20 |
+| Tracked | QCOM | 164.86 | 0.41 | 163.00 | 166.20 |
+| Tracked | DIS | 136.27 | 0.99 | 135.25 | 136.64 |
+| Tracked | TXN | 293.69 | -0.00 | 291.52 | 298.32 |
+| Tracked | INTU | 284.41 | 1.94 | 280.05 | 286.20 |
 | Tracked | AMGN | 476.44 | 0.54 | 474.10 | 477.68 |
 | Tracked | CAT | 588.78 | 0.41 | 584.40 | 591.45 |
-| Tracked | PM | 184.37 | 0.27 | 182.15 | 184.55 |
+| Tracked | PM | 184.37 | 0.27 | 182.16 | 184.55 |
 | Tracked | VZ | 51.29 | 0.85 | 50.86 | 51.42 |
-| Tracked | ISRG | 438.28 | 0.52 | 436.07 | 440.00 |
+| Tracked | ISRG | 438.28 | 0.52 | 436.07 | 440.01 |
 | Tracked | NOW | 80.26 | 2.79 | 78.50 | 80.27 |
 | Tracked | GS | 819.19 | 0.44 | 815.77 | 822.48 |
 | Tracked | MS | 168.66 | 0.56 | 167.60 | 169.28 |
@@ -60,28 +60,28 @@ Prices from Yahoo Finance (may lag the market by up to ~15 minutes). Not used fo
 | Tracked | PFE | 26.71 | 0.98 | 26.46 | 26.75 |
 | Tracked | RTX | 211.38 | 0.95 | 209.15 | 211.56 |
 | Tracked | T | 24.44 | 1.08 | 24.13 | 24.48 |
-| Tracked | BKNG | 153.00 | 1.18 | 152.20 | 153.91 |
+| Tracked | BKNG | 153.00 | 1.18 | 152.16 | 153.91 |
 | Tracked | AXP | 306.66 | 1.36 | 302.55 | 307.12 |
-| Tracked | LOW | 219.40 | 0.58 | 217.84 | 219.79 |
-| Tracked | HON | 234.48 | 1.15 | 231.08 | 235.03 |
+| Tracked | LOW | 219.40 | 0.58 | 217.84 | 219.80 |
+| Tracked | HON | 234.48 | 1.15 | 231.07 | 235.03 |
 | Tracked | UNP | 290.10 | 0.42 | 288.61 | 290.68 |
 | Tracked | BLK | 1,142.03 | 1.09 | 1,130.60 | 1,145.95 |
-| Tracked | NEE | 83.95 | 0.50 | 83.50 | 84.00 |
+| Tracked | NEE | 83.95 | 0.50 | 83.50 | 84.01 |
 | Tracked | SYK | 298.98 | 1.20 | 295.04 | 299.72 |
-| Tracked | PLD | 133.04 | 1.02 | 131.85 | 133.25 |
+| Tracked | PLD | 133.04 | 1.02 | 131.86 | 133.25 |
 | Tracked | COP | 136.24 | 0.64 | 135.21 | 136.89 |
-| Tracked | DE | 641.24 | 0.50 | 636.59 | 644.65 |
+| Tracked | DE | 641.24 | 0.50 | 636.60 | 644.65 |
 | Tracked | ETN | 335.28 | -0.18 | 334.12 | 336.81 |
-| Tracked | MU | 760.19 | -1.41 | 755.34 | 783.12 |
+| Tracked | MU | 760.19 | -1.41 | 755.28 | 783.35 |
 | Tracked | LRCX | 179.05 | -1.23 | 177.36 | 181.70 |
-| Tracked | AMAT | 297.52 | -1.52 | 294.51 | 302.48 |
+| Tracked | AMAT | 297.52 | -1.52 | 294.43 | 302.48 |
 | Tracked | KLAC | 138.60 | -1.40 | 137.18 | 140.86 |
 | Tracked | PANW | 500.95 | 0.88 | 496.80 | 506.91 |
 | Tracked | ANET | 234.54 | 1.17 | 231.45 | 236.23 |
 | Tracked | ADI | 359.32 | -0.91 | 356.87 | 366.86 |
-| Tracked | REGN | 1,049.51 | 0.59 | 1,045.00 | 1,055.04 |
+| Tracked | REGN | 1,049.51 | 0.59 | 1,045.00 | 1,055.05 |
 | Tracked | VRTX | 525.41 | 0.59 | 521.45 | 526.83 |
-| Tracked | GILD | 163.33 | 0.84 | 162.01 | 163.44 |
+| Tracked | GILD | 163.33 | 0.84 | 162.01 | 163.45 |
 | Tracked | BMY | 56.53 | 0.77 | 55.95 | 56.56 |
 | Tracked | MDT | 94.26 | 0.99 | 93.26 | 94.41 |
 | Tracked | CVS | 80.43 | 1.37 | 79.38 | 80.50 |
@@ -93,7 +93,7 @@ Prices from Yahoo Finance (may lag the market by up to ~15 minutes). Not used fo
 | Tracked | SBUX | 106.66 | 1.20 | 105.52 | 106.70 |
 | Tracked | NKE | 33.29 | 0.85 | 32.89 | 33.42 |
 | Tracked | LULU | 96.18 | 0.74 | 95.02 | 96.71 |
-| Tracked | TJX | 139.58 | 0.46 | 138.93 | 140.04 |
+| Tracked | TJX | 139.58 | 0.46 | 138.93 | 140.05 |
 | Tracked | ORLY | 89.67 | 1.15 | 88.55 | 89.80 |
 | Tracked | MCK | 1,092.86 | 0.59 | 1,084.94 | 1,094.21 |
 | Tracked | PLTR | 208.16 | 0.16 | 206.94 | 209.55 |
@@ -113,7 +113,7 @@ Prices from Yahoo Finance (may lag the market by up to ~15 minutes). Not used fo
 | Tracked | RKLB | 56.44 | -1.66 | 56.09 | 57.47 |
 | Tracked | IONQ | 31.02 | -0.61 | 30.53 | 31.75 |
 | Tracked | SMCI | 27.68 | 1.02 | 27.26 | 28.30 |
-| Tracked | ARM | 184.79 | -1.50 | 183.35 | 187.08 |
+| Tracked | ARM | 184.79 | -1.50 | 183.32 | 187.08 |
 | Tracked | TSM | 348.11 | -0.50 | 346.88 | 352.81 |
 | Tracked | ASML | 1,344.54 | -1.50 | 1,334.28 | 1,363.46 |
 | Tracked | VST | 148.74 | 0.55 | 147.02 | 149.69 |
@@ -121,13 +121,13 @@ Prices from Yahoo Finance (may lag the market by up to ~15 minutes). Not used fo
 | Tracked | FIX | 1,191.33 | -1.37 | 1,189.24 | 1,209.05 |
 | Tracked | DECK | 76.37 | 1.33 | 75.10 | 76.68 |
 | Tracked | EME | 690.09 | -0.27 | 686.68 | 696.00 |
-| Tracked | TMUS | 172.89 | 2.01 | 169.70 | 173.09 |
+| Tracked | TMUS | 172.89 | 2.01 | 169.70 | 173.11 |
 | Tracked | SPCX | 155.15 | 0.15 | 154.90 | 157.20 |
 | Tracked | ADP | 317.59 | 1.63 | 312.79 | 317.89 |
 | Tracked | PGR | 230.46 | 1.31 | 227.83 | 230.46 |
 | Tracked | BX | 115.67 | 1.88 | 113.71 | 115.97 |
-| Tracked | KKR | 94.18 | 1.27 | 92.92 | 94.54 |
-| Tracked | MELI | 1,529.80 | 0.82 | 1,523.30 | 1,540.75 |
+| Tracked | KKR | 94.18 | 1.27 | 92.92 | 94.55 |
+| Tracked | MELI | 1,529.80 | 0.82 | 1,517.51 | 1,540.75 |
 | Tracked | ETN | 335.28 | -0.18 | 334.12 | 336.81 |
 | Tracked | BFLY | 5.68 | 2.53 | 5.48 | 5.76 |
 | Tracked | HIMS | 13.26 | -0.82 | 13.19 | 13.51 |
@@ -139,8 +139,8 @@ Prices from Yahoo Finance (may lag the market by up to ~15 minutes). Not used fo
 | Tracked | SOUN | 2.65 | 4.33 | 2.55 | 2.72 |
 | Tracked | ACHR | 2.99 | 2.05 | 2.89 | 3.00 |
 | Tracked | OKLO | 20.72 | 1.17 | 20.09 | 21.20 |
-| Benchmark | SPY | 740.23 | 0.79 | 736.28 | 740.46 |
-| Benchmark | QQQ | 680.84 | 0.53 | 678.54 | 683.47 |
+| Benchmark | SPY | 740.23 | 0.79 | 736.27 | 740.47 |
+| Benchmark | QQQ | 680.84 | 0.53 | 678.54 | 683.49 |
 
 **Biggest losers so far (universe)**: SMTC -3.75%, FORM -3.14%, CAVA -2.91%, FIVE -2.73%, TER -2.67%, CIEN -2.56%, BURL -2.56%, RMBS -2.51%, MKSI -2.44%, MRVL -2.41%
 
