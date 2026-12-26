@@ -1,36 +1,6 @@
 {
  "alerts": [
   {
-   "id": "12ecfd24051f25b5",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "NVDA",
-   "name": "Nvidia",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Legal/regulatory",
-   "title": "Nvidia Can Pay a \u201c$50 Billion Fine,\u201d per Josh Brown. A Data Center Moratorium Is the Real Threat",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=871a00fab798865a4e231bc4f751ab1814f358cbfc9c7c5afd4740b627811462",
-   "published": "2026-12-19 10:21",
-   "first_seen": "2026-12-19T13:53-05:00"
-  },
-  {
-   "id": "8e4e099db169cd87",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "META",
-   "name": "Meta Platforms",
-   "sector": "Communication Services",
-   "severity": 2,
-   "category": "Legal/regulatory",
-   "title": "What Does Meta (META) Face From A New UK WhatsApp AI Probe?",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=bc96a040c017118af21840e166e9b76080eb1c477f055e833f9cc1ec9cabe6be",
-   "published": "2026-12-19 11:07",
-   "first_seen": "2026-12-19T13:53-05:00"
-  },
-  {
    "id": "7dd9338cf7bbd991",
    "kind": "news",
    "group": "tracked",
@@ -3661,8 +3631,23 @@
    "url": "https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5",
    "published": "2026-12-26 07:50",
    "first_seen": "2026-12-26T10:39-05:00"
+  },
+  {
+   "id": "8360701f0c35530d",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "COST",
+   "name": "Costco",
+   "sector": "Consumer Staples",
+   "severity": 1,
+   "category": "Financing/distress",
+   "title": "Costco and Nordstrom supplier files for Chapter 11 bankruptcy",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=121a33a59d4617928f10320827f447d45507e7aace5d4508a03099c19d49bc87",
+   "published": "2026-12-26 11:33",
+   "first_seen": "2026-12-26T14:45-05:00"
   }
  ],
- "last_run": "2026-12-26T10:39-05:00",
+ "last_run": "2026-12-26T14:45-05:00",
  "errors": []
 }
