@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-26 14:45 ET
+# Alerts — watcher run 2026-12-26 18:07 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-26 18:07 | 2 | WFC | Analyst | Why JP Morgan and Oppenheimer Upgraded Wells Fargo (WFC) Within Two Days | [link](https://finnhub.io/api/news?id=fb250829721d398c1653101016650fad4147b42b0e24f8076c8f445baeb4692f) |
+| 12-26 18:07 | 2 | GS | Analyst | Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk | [link](https://finnhub.io/api/news?id=a4ec120b7d13856d47495b329c47aac8135ec65f6b803874396e73083ae04ec6) |
 | 12-26 14:45 | 1 | COST | Financing/distress | Costco and Nordstrom supplier files for Chapter 11 bankruptcy | [link](https://finnhub.io/api/news?id=121a33a59d4617928f10320827f447d45507e7aace5d4508a03099c19d49bc87) |
 | 12-26 10:39 | 2 | NVDA | Buyback/dividend | Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect | [link](https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5) |
 | 12-26 10:39 | 2 | AVGO | Buyback/dividend | Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect | [link](https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5) |
@@ -37,30 +39,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-23 21:51 | 2 | META | Legal/regulatory | Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms | [link](https://finnhub.io/api/news?id=cbb6d105a03b3b870dfe379251071d97182ba84fb1f229233ba32fe49d644180) |
 | 12-23 21:51 | 2 | AMAT | Analyst | Why Applied Materials (AMAT) Drew a Downgrade After Record Sales | [link](https://finnhub.io/api/news?id=9b203c37d81158ba5fda63c8994e2aea37cdd1117ab6137b3c3472914281bf5f) |
 | 12-23 21:51 | 2 | ASML | Analyst | ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help? | [link](https://finnhub.io/api/news?id=e42b8891a2f083397f5fc4dfd17ab62c151dbc0b2153ff988c66ee59568ceaf4) |
-| 12-23 17:15 | 1 | SNOW | Down 4.5% (after-hours) | SNOW -4.5% at 279.74 vs 292.95 close (after-hours, 16:58 ET) |  |
-| 12-23 17:15 | 2 | GOOGL | Legal/regulatory | Alphabet's Waymo Faces $2.5 Million California Penalty | [link](https://finnhub.io/api/news?id=0913de336a04ebde98dd82a01a2f03c6903c55361b83376ef48b7e5d09545f0e) |
-| 12-23 17:15 | 2 | AVGO | Analyst | Erste Upgrades Broadcom Stock to Buy on a $26 Billion AI Chip Forecast | [link](https://finnhub.io/api/news?id=74ffae3254231022d2b500dcf7f4be73646f41ebd67f6ffbb549ce0acb76585a) |
-| 12-23 17:15 | 2 | TSLA | Legal/regulatory | Elon Musk’s Tesla delivers first Cybercab to private customer, hitting major milestone despite probe | [link](https://finnhub.io/api/news?id=1d3be50a4191cc1a17c19445cb9f03379d1186dcf059b73dbf8c6362bdd63cfc) |
-| 12-23 17:15 | 1 | UNP | Deal | Union Pacific fumbles latest STB directives for Norfolk Southern merger | [link](https://finnhub.io/api/news?id=7085c7dd586dfa33e762dc5afc52530f23a825065b71b156fbed5324f30261fd) |
-| 12-23 17:15 | 2 | MU | Buyback/dividend | Micron’s Own Buyback Was About 8% of All Trading During a 29% Run. The Bounce Had One Very Big Buyer | [link](https://finnhub.io/api/news?id=87049edb01877a541de4fc9b2be3b662eeeb63385e2d0bcc05f4c2dd4351f313) |
-| 12-23 17:15 | 1 | PANW | Deal | Palo Alto Networks to acquire Terra Security to tackle AI security threats | [link](https://finnhub.io/api/news?id=a89a997c96238fa0ae9fb3a9477f3fbe0cd0c7315f55a34c952278e8191a9d1c) |
-| 12-23 17:15 | 1 | BMY | FDA/trial | Bristol Myers Squibb (BMY) Wins FDA Approval For First Augtyro Companion Diagnostic | [link](https://finnhub.io/api/news?id=1f1c0d88bfe4af499741260b75233f671c72ce2961b2d66b0ac77d62e4c4ffbd) |
-| 12-23 17:15 | 1 | CRWD | 8-K: 5.02 Executive/director change | 8-K - CrowdStrike Holdings, Inc. (0001535527) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1535527/000110465926140602/0001104659-26-140602-index.htm) |
-| 12-23 17:15 | 1 | HOOD | 8-K: 5.02 Executive/director change | 8-K - Robinhood Markets, Inc. (0001783879) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1783879/000178387926000181/0001783879-26-000181-index.htm) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
-| First seen (ET) | Sev | Ticker | Type | What | Link |
-|---|---|---|---|---|---|
-| 12-23 17:15 | 2 | AR | 8-K: 5.02 Executive/director change | 8-K - ANTERO RESOURCES Corp (0001433270) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1433270/000110465926140668/0001104659-26-140668-index.htm) |
-| 12-23 17:15 | 2 | AM | 8-K: 5.02 Executive/director change | 8-K - Antero Midstream Corp (0001623925) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1623925/000110465926140667/0001104659-26-140667-index.htm) |
-| 12-23 17:15 | 2 | CHD | 8-K: 5.02 Executive/director change | 8-K - CHURCH & DWIGHT CO INC /DE/ (0000313927) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/313927/000119312526508751/0001193125-26-508751-index.htm) |
-| 12-23 17:15 | 2 | JEF | 8-K: 5.02 Executive/director change | 8-K - Jefferies Financial Group Inc. (0000096223) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/96223/000114036126049464/0001140361-26-049464-index.htm) |
-| 12-23 17:15 | 2 | WYNN | 8-K: 5.02 Executive/director change | 8-K - WYNN RESORTS LTD (0001174922) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1174922/000117492226000083/0001174922-26-000083-index.htm) |
-| 12-23 17:15 | 2 | AVTR | 8-K: 2.06 Impairment | 8-K - Avantor, Inc. (0001722482) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1722482/000162828026081155/0001628280-26-081155-index.htm) |
-| 12-23 17:15 | 2 | CACI | 8-K: 1.01 Material agreement | 8-K - CACI INTERNATIONAL INC /DE/ (0000016058) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/16058/000162828026081141/0001628280-26-081141-index.htm) |
-| 12-23 17:15 | 2 | IDCC | 8-K: 1.01 Material agreement | 8-K - InterDigital, Inc. (0001405495) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1405495/000140549526000090/0001405495-26-000090-index.htm) |
-| 12-23 17:15 | 2 | BILL | 8-K: 5.02 Executive/director change | 8-K - BILL Holdings, Inc. (0001786352) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1786352/000162828026081127/0001628280-26-081127-index.htm) |
+- none
 
 ## Market-wide news (Fed, data, policy)
 

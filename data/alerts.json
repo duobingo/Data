@@ -3646,8 +3646,38 @@
    "url": "https://finnhub.io/api/news?id=121a33a59d4617928f10320827f447d45507e7aace5d4508a03099c19d49bc87",
    "published": "2026-12-26 11:33",
    "first_seen": "2026-12-26T14:45-05:00"
+  },
+  {
+   "id": "6e947692b54e54bb",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "WFC",
+   "name": "Wells Fargo",
+   "sector": "Financials",
+   "severity": 2,
+   "category": "Analyst",
+   "title": "Why JP Morgan and Oppenheimer Upgraded Wells Fargo (WFC) Within Two Days",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=fb250829721d398c1653101016650fad4147b42b0e24f8076c8f445baeb4692f",
+   "published": "2026-12-26 16:30",
+   "first_seen": "2026-12-26T18:07-05:00"
+  },
+  {
+   "id": "14343fa44c93d5fa",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "GS",
+   "name": "Goldman Sachs",
+   "sector": "Financials",
+   "severity": 2,
+   "category": "Analyst",
+   "title": "Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a4ec120b7d13856d47495b329c47aac8135ec65f6b803874396e73083ae04ec6",
+   "published": "2026-12-26 16:30",
+   "first_seen": "2026-12-26T18:07-05:00"
   }
  ],
- "last_run": "2026-12-26T14:45-05:00",
+ "last_run": "2026-12-26T18:07-05:00",
  "errors": []
 }
