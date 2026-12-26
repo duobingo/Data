@@ -1,21 +1,6 @@
 {
  "alerts": [
   {
-   "id": "a35a7373c83bbeef",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "AAPL",
-   "name": "Apple Inc.",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Analyst",
-   "title": "Apple's Newest iPhone Could Kick Off a Big Upgrade Cycle. Is the Stock a Buy Before 2027?",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=90cc47e061e7f4a1c9ba52a6a0f9f9595b49d6c74d184cd5fe485d3be2ec4aac",
-   "published": "2026-12-18 18:30",
-   "first_seen": "2026-12-18T21:26-05:00"
-  },
-  {
    "id": "e233b19ebf9b92ba",
    "kind": "macro",
    "group": "market",
@@ -3631,8 +3616,38 @@
    "url": "https://finnhub.io/api/news?id=819e157d162b79684b0ebe122941a7558c5244ca35e6628f7e34ec3614d86b96",
    "published": "2026-12-25 12:58",
    "first_seen": "2026-12-25T16:55-05:00"
+  },
+  {
+   "id": "d6c5b4b260470819",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "GOOGL",
+   "name": "Alphabet Inc. (Class A)",
+   "sector": "Communication Services",
+   "severity": 2,
+   "category": "Legal/regulatory",
+   "title": "Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=eed45adc3cf627859637d7a39baf1f3ad553348f5454c7b7fcf18531cde1687a",
+   "published": "2026-12-25 21:05",
+   "first_seen": "2026-12-26T03:53-05:00"
+  },
+  {
+   "id": "26ffdbf65aeeb823",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "TSLA",
+   "name": "Tesla, Inc.",
+   "sector": "Consumer Discretionary",
+   "severity": 1,
+   "category": "Deal",
+   "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=a27848b3d99e502309416fde833b0c706fbd2542e42ce8ad824a44673439b90f",
+   "published": "2026-12-25 21:30",
+   "first_seen": "2026-12-26T03:53-05:00"
   }
  ],
- "last_run": "2026-12-25T21:15-05:00",
+ "last_run": "2026-12-26T03:53-05:00",
  "errors": []
 }

@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-25 21:15 ET
+# Alerts — watcher run 2026-12-26 03:53 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-26 03:53 | 2 | GOOGL | Legal/regulatory | Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides | [link](https://finnhub.io/api/news?id=eed45adc3cf627859637d7a39baf1f3ad553348f5454c7b7fcf18531cde1687a) |
+| 12-26 03:53 | 1 | TSLA | Deal | Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger | [link](https://finnhub.io/api/news?id=a27848b3d99e502309416fde833b0c706fbd2542e42ce8ad824a44673439b90f) |
 | 12-25 16:55 | 1 | KKR | Down 5.4% (after-hours) | KKR -5.4% at 89.06 vs 94.18 close (after-hours, 14:00 ET) |  |
 | 12-25 16:55 | 1 | NEE | Deal | NextEra Is the Quiet Winner in Ares’ $11-a-Unit XPLR Buyout | [link](https://finnhub.io/api/news?id=819e157d162b79684b0ebe122941a7558c5244ca35e6628f7e34ec3614d86b96) |
 | 12-25 11:53 | 1 | KKR | Down 5.4% (regular) | KKR -5.4% at 89.06 vs 94.18 close (regular, 14:00 ET) |  |
@@ -87,7 +89,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-23 05:38 | 1 | OKLO | Down 6.6% (premarket) | OKLO -6.6% at 20.43 vs 21.88 close (premarket, 05:05 ET) |  |
 | 12-23 05:38 | 2 | GOOGL | Analyst | Alphabet: With Stock Down And Fair Value Up, I'm Back On Board With This Strategy (Rating Upgrade) | [link](https://finnhub.io/api/news?id=0f1fa7596fa39123839732856027a230d1a0d117e68e8e80feda867a696286e5) |
 | 12-23 05:38 | 2 | MU | Buyback/dividend | Micron Has Said It Will “Distribute 100% of Free Cash Flow,” per Jim Lebenthal. So Why Call Its Buyback Opportunistic? | [link](https://finnhub.io/api/news?id=5c24dbe20e8ab1882b75b3bdbefec6f5db1e94320374188d85a04835c77a5b44) |
-| 12-22 22:16 | 2 | AXP | Legal/regulatory | American Express CEO Steve Squeri sued by his bodyguard, who alleges he heard racist, sexist and antisemitic remarks | [link](https://finnhub.io/api/news?id=aa17c4a514b5ee14615b65f5b311b445a339faad32f7a5d9b283186bf02742af) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
