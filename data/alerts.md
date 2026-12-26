@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-26 03:53 ET
+# Alerts — watcher run 2026-12-26 10:39 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-26 10:39 | 2 | NVDA | Buyback/dividend | Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect | [link](https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5) |
+| 12-26 10:39 | 2 | AVGO | Buyback/dividend | Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect | [link](https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5) |
 | 12-26 03:53 | 2 | GOOGL | Legal/regulatory | Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides | [link](https://finnhub.io/api/news?id=eed45adc3cf627859637d7a39baf1f3ad553348f5454c7b7fcf18531cde1687a) |
 | 12-26 03:53 | 1 | TSLA | Deal | Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger | [link](https://finnhub.io/api/news?id=a27848b3d99e502309416fde833b0c706fbd2542e42ce8ad824a44673439b90f) |
 | 12-25 16:55 | 1 | KKR | Down 5.4% (after-hours) | KKR -5.4% at 89.06 vs 94.18 close (after-hours, 14:00 ET) |  |
@@ -72,23 +74,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-23 12:37 | 2 | NKE | Buyback/dividend | Down 49% in 2026, Can Nike Stock Rally in 2027, or Will a Dividend Cut Take It Lower? | [link](https://finnhub.io/api/news?id=459203ab85dfc19b0ccc0bad2140c075fb6d62f6e41f972c7ba1c2eb6cfbc611) |
 | 12-23 12:37 | 1 | APP | Deal | AppLovin to Acquire Criteo in $1.5 Billion All-Cash Deal | [link](https://finnhub.io/api/news?id=abe24d3f3221a7b10f5e7be3e3029d0940ea20d85d8a5d809ff718e7c154c4bd) |
 | 12-23 12:37 | 2 | NVO | Buyback/dividend | Novo Nordisk A/S – Share repurchase programme | [link](https://finnhub.io/api/news?id=7a34252b0fb491ec33b6abd408b214246dd93ec398a8d316ce179bf1d3715279) |
-| 12-23 05:38 | 1 | AMD | Down 6.2% (premarket) | AMD -6.2% at 473.70 vs 504.94 close (premarket, 05:35 ET) |  |
-| 12-23 05:38 | 1 | LRCX | Down 6.6% (premarket) | LRCX -6.6% at 178.51 vs 191.13 close (premarket, 05:30 ET) |  |
-| 12-23 05:38 | 1 | AMAT | Down 6.1% (premarket) | AMAT -6.1% at 298.30 vs 317.75 close (premarket, 05:10 ET) |  |
-| 12-23 05:38 | 1 | ADI | Down 4.1% (premarket) | ADI -4.1% at 353.29 vs 368.22 close (premarket, 05:17 ET) |  |
-| 12-23 05:38 | 1 | RBLX | Down 4.5% (premarket) | RBLX -4.5% at 74.59 vs 78.08 close (premarket, 05:33 ET) |  |
-| 12-23 05:38 | 1 | RKLB | Down 7.5% (premarket) | RKLB -7.5% at 56.53 vs 61.12 close (premarket, 05:36 ET) |  |
-| 12-23 05:38 | 1 | IONQ | Down 9.4% (premarket) | IONQ -9.4% at 32.83 vs 36.23 close (premarket, 05:36 ET) |  |
-| 12-23 05:38 | 1 | ARM | Down 5.2% (premarket) | ARM -5.2% at 186.89 vs 197.20 close (premarket, 05:27 ET) |  |
-| 12-23 05:38 | 1 | TSM | Down 4.8% (premarket) | TSM -4.8% at 340.85 vs 358.04 close (premarket, 05:35 ET) |  |
-| 12-23 05:38 | 1 | ASML | Down 4.7% (premarket) | ASML -4.7% at 1343.00 vs 1408.56 close (premarket, 05:30 ET) |  |
-| 12-23 05:38 | 1 | FIX | Down 4.4% (premarket) | FIX -4.4% at 1163.58 vs 1217.41 close (premarket, 05:20 ET) |  |
-| 12-23 05:38 | 1 | BFLY | Down 8.6% (premarket) | BFLY -8.6% at 5.88 vs 6.43 close (premarket, 04:35 ET) |  |
-| 12-23 05:38 | 1 | RIVN | Down 5.1% (premarket) | RIVN -5.1% at 13.16 vs 13.86 close (premarket, 04:40 ET) |  |
-| 12-23 05:38 | 1 | SOUN | Down 7.8% (premarket) | SOUN -7.8% at 2.61 vs 2.83 close (premarket, 05:36 ET) |  |
-| 12-23 05:38 | 1 | OKLO | Down 6.6% (premarket) | OKLO -6.6% at 20.43 vs 21.88 close (premarket, 05:05 ET) |  |
-| 12-23 05:38 | 2 | GOOGL | Analyst | Alphabet: With Stock Down And Fair Value Up, I'm Back On Board With This Strategy (Rating Upgrade) | [link](https://finnhub.io/api/news?id=0f1fa7596fa39123839732856027a230d1a0d117e68e8e80feda867a696286e5) |
-| 12-23 05:38 | 2 | MU | Buyback/dividend | Micron Has Said It Will “Distribute 100% of Free Cash Flow,” per Jim Lebenthal. So Why Call Its Buyback Opportunistic? | [link](https://finnhub.io/api/news?id=5c24dbe20e8ab1882b75b3bdbefec6f5db1e94320374188d85a04835c77a5b44) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -117,13 +102,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-23 12:37 | 2 | ONTO | Down 9.1% (regular) | ONTO -9.1% at 167.12 vs 183.84 close (regular, 12:35 ET) |  |
 | 12-23 12:37 | 2 | TTMI | Down 8.2% (regular) | TTMI -8.2% at 68.66 vs 74.77 close (regular, 12:35 ET) |  |
 | 12-23 12:37 | 2 | CHH | 8-K: 5.02 Executive/director change | 8-K - CHOICE HOTELS INTERNATIONAL INC /DE (0001046311) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1046311/000119312526507357/0001193125-26-507357-index.htm) |
-| 12-23 05:38 | 2 | CDNS | Down 13.9% (premarket) | CDNS -13.9% at 277.74 vs 322.41 close (premarket, 04:05 ET) |  |
-| 12-23 05:38 | 2 | COHR | Down 12.7% (premarket) | COHR -12.7% at 248.38 vs 284.54 close (premarket, 05:35 ET) |  |
-| 12-23 05:38 | 2 | LITE | Down 8.2% (premarket) | LITE -8.2% at 631.97 vs 688.78 close (premarket, 05:26 ET) |  |
-| 12-23 05:38 | 2 | MRVL | Down 8.4% (premarket) | MRVL -8.4% at 160.24 vs 174.90 close (premarket, 05:30 ET) |  |
-| 12-23 05:38 | 2 | TER | Down 9.1% (premarket) | TER -9.1% at 222.15 vs 244.31 close (premarket, 05:00 ET) |  |
-| 12-23 05:38 | 2 | MP | Up 19.1% (premarket) | MP +19.1% at 42.66 vs 35.83 close (premarket, 05:35 ET) |  |
-| 12-23 05:38 | 2 | ONTO | Down 8.1% (premarket) | ONTO -8.1% at 168.98 vs 183.84 close (premarket, 04:10 ET) |  |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -132,7 +110,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-23 12:37 | 2 | — | Inflation/jobs | Our top 10 things to watch in the stock market Wednesday | [link](https://www.cnbc.com/investingclub/2026/12/23/our-top-10-things-to-watch-in-the-stock-market-wednesday.html) |
 | 12-23 12:37 | 2 | — | Inflation/jobs | Global shares rise ahead of US inflation data as AI doubts linger - Reuters | [link](https://news.google.com/rss/articles/CBMigwFBVV95cUxPZkVpNUNmLWpGYWNOQzdMQ29vOHptMjRhZ011bTZkc0pjbVVCaENwTTV2X1cybC1xSFc3SDRXMS1SZGVCc2s0V0xzLVBzd0Q3TzFHcnEzcElWdzBLclVRY1dCd1VVSy1RQkVPTUZRc1c2N045OHdFV1pIWE5pRjZlNVlMbw?oc=5) |
 | 12-23 12:37 | 2 | — | Inflation/jobs | Dollar sits near 21-month high before last US inflation data of the year - Reuters | [link](https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5) |
-| 12-23 05:38 | 2 | — | Inflation/jobs | Gold edges higher as oil prices ease; US inflation data eyed - Reuters | [link](https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5) |
 
 ## Watcher health
 

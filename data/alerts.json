@@ -1,21 +1,6 @@
 {
  "alerts": [
   {
-   "id": "e233b19ebf9b92ba",
-   "kind": "macro",
-   "group": "market",
-   "ticker": "",
-   "name": "",
-   "sector": "",
-   "severity": 2,
-   "category": "Policy/trade",
-   "title": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
-   "source": "Reuters",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
-   "published": "2026-12-19 04:17",
-   "first_seen": "2026-12-19T09:29-05:00"
-  },
-  {
    "id": "12ecfd24051f25b5",
    "kind": "news",
    "group": "tracked",
@@ -3646,8 +3631,38 @@
    "url": "https://finnhub.io/api/news?id=a27848b3d99e502309416fde833b0c706fbd2542e42ce8ad824a44673439b90f",
    "published": "2026-12-25 21:30",
    "first_seen": "2026-12-26T03:53-05:00"
+  },
+  {
+   "id": "af1de2080458b54e",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "NVDA",
+   "name": "Nvidia",
+   "sector": "Information Technology",
+   "severity": 2,
+   "category": "Buyback/dividend",
+   "title": "Opinion: Semis Are \u201cthe Area That Could See More Buybacks\u201d This Year. Nvidia and Broadcom Holders Should Collect",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5",
+   "published": "2026-12-26 07:50",
+   "first_seen": "2026-12-26T10:39-05:00"
+  },
+  {
+   "id": "0e267d4d6acb4eee",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "AVGO",
+   "name": "Broadcom",
+   "sector": "Information Technology",
+   "severity": 2,
+   "category": "Buyback/dividend",
+   "title": "Opinion: Semis Are \u201cthe Area That Could See More Buybacks\u201d This Year. Nvidia and Broadcom Holders Should Collect",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5",
+   "published": "2026-12-26 07:50",
+   "first_seen": "2026-12-26T10:39-05:00"
   }
  ],
- "last_run": "2026-12-26T03:53-05:00",
+ "last_run": "2026-12-26T10:39-05:00",
  "errors": []
 }
