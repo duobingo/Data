@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-26 21:42 ET
+# Alerts — watcher run 2026-12-27 04:30 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-27 04:30 | 1 | MRK | FDA/trial | Could Merck (MRK) Be Near The First FDA Approved Personalized mRNA Cancer Therapy? | [link](https://finnhub.io/api/news?id=6ba66b9dce3765210e7abf7c2beacb6c00bab29df84448664709b97f77e2e0f8) |
+| 12-27 04:30 | 1 | PEP | Leadership | PepsiCo (PEP) Board Is Weighing CEO Succession Options | [link](https://finnhub.io/api/news?id=c26b79f605e5aa7f9587d5e91d43a882cb0481e8960e8dfa1e7f8c14ca6680eb) |
 | 12-26 21:42 | 2 | MU | Buyback/dividend | “The Company Is Paying You to Wait”: Micron’s Buyback Lets Holders Sit Through the Cycle Debate | [link](https://finnhub.io/api/news?id=704e9ce13a0acdb7f1100cb4daf7f6e624b825feb80129076a1ca2eaa782ea4f) |
 | 12-26 18:07 | 2 | WFC | Analyst | Why JP Morgan and Oppenheimer Upgraded Wells Fargo (WFC) Within Two Days | [link](https://finnhub.io/api/news?id=fb250829721d398c1653101016650fad4147b42b0e24f8076c8f445baeb4692f) |
 | 12-26 18:07 | 2 | GS | Analyst | Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk | [link](https://finnhub.io/api/news?id=a4ec120b7d13856d47495b329c47aac8135ec65f6b803874396e73083ae04ec6) |
@@ -37,9 +39,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-24 12:23 | 1 | ASML | Legal/regulatory | ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs | [link](https://finnhub.io/api/news?id=6442d1683f8f997e566aeb39ef118aab6df4679aab52c506fdab0957ecc80444) |
 | 12-24 05:09 | 2 | GOOGL | Analyst | Alphabet: Buy The Pullback Despite The $1 Trillion Elephant (Rating Upgrade) | [link](https://finnhub.io/api/news?id=1981c7ad88e4d7bd6ef1271bb98c9980a9a317b385c7ce6287afe8f595b14788) |
 | 12-24 05:09 | 1 | COIN | Guidance | Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars | [link](https://finnhub.io/api/news?id=60ec99c029059dbbbd449968546d25fd935680e8aa521506d82e2f90cc78bb6f) |
-| 12-23 21:51 | 2 | META | Legal/regulatory | Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms | [link](https://finnhub.io/api/news?id=cbb6d105a03b3b870dfe379251071d97182ba84fb1f229233ba32fe49d644180) |
-| 12-23 21:51 | 2 | AMAT | Analyst | Why Applied Materials (AMAT) Drew a Downgrade After Record Sales | [link](https://finnhub.io/api/news?id=9b203c37d81158ba5fda63c8994e2aea37cdd1117ab6137b3c3472914281bf5f) |
-| 12-23 21:51 | 2 | ASML | Analyst | ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help? | [link](https://finnhub.io/api/news?id=e42b8891a2f083397f5fc4dfd17ab62c151dbc0b2153ff988c66ee59568ceaf4) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 

@@ -1,21 +1,6 @@
 {
  "alerts": [
   {
-   "id": "f26bf5f533e8344a",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "CVX",
-   "name": "Chevron Corporation",
-   "sector": "Energy",
-   "severity": 2,
-   "category": "Contract/customer",
-   "title": "Chevron (CVX) Signs Iraq Oilfield Deal Covering Three Major Southern Fields",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=1c00d0b30656b2587af0422747b8022a8d7ecbbe95e133955bd4ad20f0c05085",
-   "published": "2026-12-19 22:11",
-   "first_seen": "2026-12-20T01:10-05:00"
-  },
-  {
    "id": "d69e89dfab42a68b",
    "kind": "news",
    "group": "tracked",
@@ -3676,8 +3661,38 @@
    "url": "https://finnhub.io/api/news?id=704e9ce13a0acdb7f1100cb4daf7f6e624b825feb80129076a1ca2eaa782ea4f",
    "published": "2026-12-26 18:58",
    "first_seen": "2026-12-26T21:42-05:00"
+  },
+  {
+   "id": "8359c54c420ee328",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "MRK",
+   "name": "Merck & Co.",
+   "sector": "Health Care",
+   "severity": 1,
+   "category": "FDA/trial",
+   "title": "Could Merck (MRK) Be Near The First FDA Approved Personalized mRNA Cancer Therapy?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6ba66b9dce3765210e7abf7c2beacb6c00bab29df84448664709b97f77e2e0f8",
+   "published": "2026-12-26 22:10",
+   "first_seen": "2026-12-27T04:30-05:00"
+  },
+  {
+   "id": "3159376f92cc2137",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "sector": "Consumer Staples",
+   "severity": 1,
+   "category": "Leadership",
+   "title": "PepsiCo (PEP) Board Is Weighing CEO Succession Options",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=c26b79f605e5aa7f9587d5e91d43a882cb0481e8960e8dfa1e7f8c14ca6680eb",
+   "published": "2026-12-27 02:06",
+   "first_seen": "2026-12-27T04:30-05:00"
   }
  ],
- "last_run": "2026-12-26T21:42-05:00",
+ "last_run": "2026-12-27T04:30-05:00",
  "errors": []
 }
