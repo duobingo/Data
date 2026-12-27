@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-27 04:30 ET
+# Alerts — watcher run 2026-12-27 11:40 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-27 11:40 | 1 | ORCL | Financing/distress | Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns | [link](https://finnhub.io/api/news?id=949394918caac90e715107db629b0cf03b4fbf99d2534f1f56dd960ef91dbebe) |
 | 12-27 04:30 | 1 | MRK | FDA/trial | Could Merck (MRK) Be Near The First FDA Approved Personalized mRNA Cancer Therapy? | [link](https://finnhub.io/api/news?id=6ba66b9dce3765210e7abf7c2beacb6c00bab29df84448664709b97f77e2e0f8) |
 | 12-27 04:30 | 1 | PEP | Leadership | PepsiCo (PEP) Board Is Weighing CEO Succession Options | [link](https://finnhub.io/api/news?id=c26b79f605e5aa7f9587d5e91d43a882cb0481e8960e8dfa1e7f8c14ca6680eb) |
 | 12-26 21:42 | 2 | MU | Buyback/dividend | “The Company Is Paying You to Wait”: Micron’s Buyback Lets Holders Sit Through the Cycle Debate | [link](https://finnhub.io/api/news?id=704e9ce13a0acdb7f1100cb4daf7f6e624b825feb80129076a1ca2eaa782ea4f) |
@@ -37,8 +38,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-24 12:23 | 1 | KLAC | Legal/regulatory | Did Export Curbs Just Shift KLA's (KLAC) Investment Narrative? | [link](https://finnhub.io/api/news?id=dd2cdfc23fa57894e7341e5b1eb4269fdc43383445d3b2ac21a23529851b6c34) |
 | 12-24 12:23 | 1 | RKLB | Financing/distress | What Would A Short Seller Say About Rocket Lab? | [link](https://finnhub.io/api/news?id=bf457ba4d91d9c5cf68f62efc5939ac9459526857207ab22dce4dbedb14d09bc) |
 | 12-24 12:23 | 1 | ASML | Legal/regulatory | ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs | [link](https://finnhub.io/api/news?id=6442d1683f8f997e566aeb39ef118aab6df4679aab52c506fdab0957ecc80444) |
-| 12-24 05:09 | 2 | GOOGL | Analyst | Alphabet: Buy The Pullback Despite The $1 Trillion Elephant (Rating Upgrade) | [link](https://finnhub.io/api/news?id=1981c7ad88e4d7bd6ef1271bb98c9980a9a317b385c7ce6287afe8f595b14788) |
-| 12-24 05:09 | 1 | COIN | Guidance | Coinbase Cuts Stablecoin Forecast By 60% — Now Higher Treasury Yields Are Vying For Investors’ Dollars | [link](https://finnhub.io/api/news?id=60ec99c029059dbbbd449968546d25fd935680e8aa521506d82e2f90cc78bb6f) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -46,7 +45,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 ## Market-wide news (Fed, data, policy)
 
-- none
+| First seen (ET) | Sev | Ticker | Type | What | Link |
+|---|---|---|---|---|---|
+| 12-27 11:40 | 2 | — | Market stress | Four killed in Nepal helicopter crash - Reuters | [link](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5) |
 
 ## Watcher health
 
