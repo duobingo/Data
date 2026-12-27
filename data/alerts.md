@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-26 18:07 ET
+# Alerts — watcher run 2026-12-26 21:42 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-26 21:42 | 2 | MU | Buyback/dividend | “The Company Is Paying You to Wait”: Micron’s Buyback Lets Holders Sit Through the Cycle Debate | [link](https://finnhub.io/api/news?id=704e9ce13a0acdb7f1100cb4daf7f6e624b825feb80129076a1ca2eaa782ea4f) |
 | 12-26 18:07 | 2 | WFC | Analyst | Why JP Morgan and Oppenheimer Upgraded Wells Fargo (WFC) Within Two Days | [link](https://finnhub.io/api/news?id=fb250829721d398c1653101016650fad4147b42b0e24f8076c8f445baeb4692f) |
 | 12-26 18:07 | 2 | GS | Analyst | Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk | [link](https://finnhub.io/api/news?id=a4ec120b7d13856d47495b329c47aac8135ec65f6b803874396e73083ae04ec6) |
 | 12-26 14:45 | 1 | COST | Financing/distress | Costco and Nordstrom supplier files for Chapter 11 bankruptcy | [link](https://finnhub.io/api/news?id=121a33a59d4617928f10320827f447d45507e7aace5d4508a03099c19d49bc87) |
