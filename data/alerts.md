@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-27 11:40 ET
+# Alerts — watcher run 2026-12-27 16:06 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-27 16:06 | 2 | META | Contract/customer | Pixelworks Signs TrueCut Licensing Deal With Meta | [link](https://finnhub.io/api/news?id=c82d103b69c9c93159d2f815773b46844e9daa129d0d77e14f415f30bedf6fed) |
 | 12-27 11:40 | 1 | ORCL | Financing/distress | Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns | [link](https://finnhub.io/api/news?id=949394918caac90e715107db629b0cf03b4fbf99d2534f1f56dd960ef91dbebe) |
 | 12-27 04:30 | 1 | MRK | FDA/trial | Could Merck (MRK) Be Near The First FDA Approved Personalized mRNA Cancer Therapy? | [link](https://finnhub.io/api/news?id=6ba66b9dce3765210e7abf7c2beacb6c00bab29df84448664709b97f77e2e0f8) |
 | 12-27 04:30 | 1 | PEP | Leadership | PepsiCo (PEP) Board Is Weighing CEO Succession Options | [link](https://finnhub.io/api/news?id=c26b79f605e5aa7f9587d5e91d43a882cb0481e8960e8dfa1e7f8c14ca6680eb) |
@@ -28,16 +29,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-24 17:06 | 1 | NVDA | Legal/regulatory | Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls) | [link](https://finnhub.io/api/news?id=c0c0f1de3fbce5cc720d568fc142efbd007982dc06ec66f09e300a3bd1ac3ebf) |
 | 12-24 17:06 | 1 | GOOGL | Deal | Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap) | [link](https://finnhub.io/api/news?id=74cc863ce8fd5f5085cbe6f01c7129cdcbee9b9aab987b27b38cac3f27d72112) |
 | 12-24 17:06 | 1 | TSLA | Deal | ‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week | [link](https://finnhub.io/api/news?id=d7dc66921d8acf0cb63625546b16c16499096fb6084020216c249ba8515a1401) |
-| 12-24 12:23 | 1 | SOUN | Up 5.3% (regular) | SOUN +5.3% at 2.67 vs 2.54 close (regular, 12:20 ET) |  |
-| 12-24 12:23 | 2 | NVDA | Analyst | Now, right after the downgrade, is not the time to buy Nvidia | [link](https://finnhub.io/api/news?id=32ea920e9ed8101c8923cb3dad2c8c15c2dbed8414be83a12bcd9646805d72bd) |
-| 12-24 12:23 | 2 | AMZN | Legal/regulatory | Shareholder Lawsuit Alleges Jeff Bezos Sold Nearly $37 Billion Of Amazon Stock At Prices Inflated By Prime “Dark Patterns” | [link](https://finnhub.io/api/news?id=45c28acc216ff8e911f90b11913ce1d45783d31cd8118748b16d600fb2cf3029) |
-| 12-24 12:23 | 2 | GOOGL | Buyback/dividend | AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero | [link](https://finnhub.io/api/news?id=590ceaa2361d2698e361751c35cd7ca0080672e629ad7b40d98d446e97801701) |
-| 12-24 12:23 | 2 | META | Buyback/dividend | AI Ate the Buybacks: Alphabet and Meta Went From $66 Billion to Zero | [link](https://finnhub.io/api/news?id=590ceaa2361d2698e361751c35cd7ca0080672e629ad7b40d98d446e97801701) |
-| 12-24 12:23 | 2 | META | Legal/regulatory | Louisiana family rejected Entergy's $2K offer for power lines to Meta's $50B data center — now they're being sued | [link](https://finnhub.io/api/news?id=62f3efe5fee7f9993adab5b70d4484e3c55f70fa0fd4e3966f5a872bea48e933) |
-| 12-24 12:23 | 2 | META | Legal/regulatory | Meta Faces $10.7 Million Penalty Risk Over Smart Glasses | [link](https://finnhub.io/api/news?id=0450ebf77ffca9a1cabed461fbf90d2a0e6921a798fe79e6ba896ee6f6b6e91e) |
-| 12-24 12:23 | 1 | KLAC | Legal/regulatory | Did Export Curbs Just Shift KLA's (KLAC) Investment Narrative? | [link](https://finnhub.io/api/news?id=dd2cdfc23fa57894e7341e5b1eb4269fdc43383445d3b2ac21a23529851b6c34) |
-| 12-24 12:23 | 1 | RKLB | Financing/distress | What Would A Short Seller Say About Rocket Lab? | [link](https://finnhub.io/api/news?id=bf457ba4d91d9c5cf68f62efc5939ac9459526857207ab22dce4dbedb14d09bc) |
-| 12-24 12:23 | 1 | ASML | Legal/regulatory | ASML Holding (NasdaqGS:ASML) After Congress Passed China AI Chip Export Curbs | [link](https://finnhub.io/api/news?id=6442d1683f8f997e566aeb39ef118aab6df4679aab52c506fdab0957ecc80444) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
