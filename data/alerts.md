@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-27 16:06 ET
+# Alerts — watcher run 2026-12-27 20:00 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -25,10 +25,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-25 11:53 | 1 | MU | Deal | Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide | [link](https://finnhub.io/api/news?id=5d54374d208e53a87bfa88fd93353a7ee8bb180a975b593e007fd524cc6d72d6) |
 | 12-25 11:53 | 1 | DASH | Legal/regulatory | DoorDash Is Down 19% in 2026. The DOJ Just Made Its $17 Billion Instacart Deal a Longer Wait | [link](https://finnhub.io/api/news?id=44f64112bc0a1a462c92414fc0949254244962c4e2f51437521ce247cea874c7) |
 | 12-25 04:33 | 1 | KKR | Down 5.4% (premarket) | KKR -5.4% at 89.06 vs 94.18 close (premarket, 14:00 ET) |  |
-| 12-24 17:06 | 1 | KKR | Down 5.4% (after-hours) | KKR -5.4% at 89.06 vs 94.18 close (after-hours, 14:00 ET) |  |
-| 12-24 17:06 | 1 | NVDA | Legal/regulatory | Nvidia May Have a Big Problem (And No It Has Nothing to Do With the Jensen Huang Scandal or Violating Export Controls) | [link](https://finnhub.io/api/news?id=c0c0f1de3fbce5cc720d568fc142efbd007982dc06ec66f09e300a3bd1ac3ebf) |
-| 12-24 17:06 | 1 | GOOGL | Deal | Here's How Much Alphabet's Stake in SpaceX and Anthropic Is Worth Now (Hint: It's a Significant Part of Its Market Cap) | [link](https://finnhub.io/api/news?id=74cc863ce8fd5f5085cbe6f01c7129cdcbee9b9aab987b27b38cac3f27d72112) |
-| 12-24 17:06 | 1 | TSLA | Deal | ‘We Could See Deal Talks Resume After the New Year,’ Says The Future Fund’s Gary Black of a SpaceX Merger. Tesla Is Up 9% in a Week | [link](https://finnhub.io/api/news?id=d7dc66921d8acf0cb63625546b16c16499096fb6084020216c249ba8515a1401) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
