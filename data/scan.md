@@ -1,4 +1,4 @@
-# Short-term scan — 2026-12-25 18:50 ET
+# Short-term scan — 2026-12-27 20:24 ET
 Universe: S&P 500 + S&P 400 (903 names, 906 priced). Filters: price ≥ $10, avg daily dollar volume ≥ $20M, no semiconductors, no names from the tracked list. These are candidates; check news, catalysts and the trading rules before proposing a trade.
 
 ## Market regime
@@ -22,14 +22,12 @@ Universe: S&P 500 + S&P 400 (903 names, 906 priced). Filters: price ≥ $10, avg
 ## 4. Insider cluster buys (open-market, not 10b5-1, last 14 days: ≥2 insiders or ≥$500K)
 | Ticker | Company | Insiders | Total bought | Avg insider price | Close | vs insider price % | Last buy | Who |
 |---|---|---|---|---|---|---|---|---|
-| MTDR | Matador Resources · Energy | 7 | $897.2K | 43.25 | 45.35 | 4.90 | 2026-12-18 | Appel Shelley F (Director); Baty Robert Gaines (Director); Colodney Benjamin T (SVP & Chief Accounting Officer); Ehrman Monika U (Director); Elsener William Thomas (EVP, Reservoir Engineering); Foran  |
+| MTDR | Matador Resources · Energy | 4 | $282.6K | 42.52 | 45.35 | 6.70 | 2026-12-18 | Appel Shelley F (Director); Baty Robert Gaines (Director); Ehrman Monika U (Director); Foran Joseph Wm (Director, Chairman and CEO) |
 | DAL | Delta Air Lines · Industrials | 1 | $308.4M | 80.83 | 84.25 | 4.20 | 2026-12-18 | Berkshire Hathaway Inc (10% owner) |
-| FLG | Flagstar Bank · Financials | 1 | $50.1M | 9.19 | 9.48 | 3.20 | 2026-12-15 | Liberty 77 Capital L.P. (Director, 10% owner) |
+| FLG | Flagstar Bank · Financials | 1 | $40.9M | 9.2 | 9.48 | 3.00 | 2026-12-15 | Liberty 77 Capital L.P. (Director, 10% owner) |
 | CRH | CRH plc · Materials | 1 | $5.3M | 85.01 | 88.50 | 4.10 | 2026-12-17 | Buckley Peter J. (See Remarks) |
 | MCHP | Microchip Technology · Information Technology | 1 | $2.0M | 63.79 | 67.30 | 5.50 | 2026-12-18 | Sanghi Steve (Director, President, CEO and Chair of Bd) |
 | APA | APA Corporation · Energy | 1 | $1.1M | 38.09 | 41.91 | 10.00 | 2026-12-16 | Joung Chansoo (Director) |
-| GEV | GE Vernova · Industrials | 1 | $1.0M | 695.4 | 813.74 | 17.00 | 2026-12-11 | Angel Stephen F (Director) |
-| SF | Stifel · Financials | 1 | $1.0M | 62.5 | 64.98 | 4.00 | 2026-12-11 | Kruszewski Ronald J (Director, Chief Executive Officer) |
 | CLF | Cleveland-Cliffs · Materials | 1 | $510.9K | 10.22 | 13.65 | 33.60 | 2026-12-15 | Goncalves Celso L Jr (Director, President and CFO) |
 | NTRS | Northern Trust · Financials | 1 | $503.4K | 155.85 | 156.54 | 0.40 | 2026-12-14 | Smith David Byron Jr (Director) |
 
@@ -39,26 +37,26 @@ Insider history builds up over the first two weeks of runs.
 Sorted by a value-and-quality score. 'Turning' = RSI rising from below 35 or price above its 20-day low by 5%+ (selling may be exhausting). Insider ✓ = in the insider list above.
 | Ticker | Company | Close | From high % | RSI | Turning | P/E TTM | P/FCF | Rev growth % | Op margin % | ROE % | Debt/Equity | Insider | Score |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| SNDK | Sandisk · Information Technology | 87.46 | -70.3 | 42.5 | ✓ | 5.39 | 6.03 | 272.38 | 72.46 | 134.27 | 0 |  | 53.2 |
+| SNDK | Sandisk · Information Technology | 87.46 | -70.3 | 42.5 | ✓ | 5.13 | 5.73 | 272.38 | 72.46 | 134.27 | 0 |  | 53.3 |
+| STRL | Sterling Infrastructure · Industrials | 292.81 | -70.9 | 46.7 | ✓ | 16.11 | 18.95 | 93.14 | 18.14 | 42.94 | 0.06 |  | 49.6 |
 | PBF | PBF Energy · Energy | 60.92 | -34.1 | 48.8 | ✓ | 2.69 | 2.05 | 31.51 | 9.70 | 43.05 | 0.27 |  | 47.7 |
-| RDDT | Reddit · Communication Services | 115.27 | -56.3 | 67.2 | ✓ | 19.05 | 15.77 | 62.18 | 29.40 | 30.57 | 0 |  | 45.7 |
-| WDC | Western Digital · Information Technology | 359.77 | -55.0 | 57.3 | ✓ | 12.22 | 28.54 | 43.02 | 33.14 | 113.77 | 0.08 |  | 45.1 |
-| STRL | Sterling Infrastructure · Industrials | 292.81 | -70.9 | 46.7 | ✓ | 17.73 | 20.86 | 93.14 | 18.14 | 42.94 | 0.06 |  | 44.1 |
-| GEV | GE Vernova · Industrials | 813.74 | -32.0 | 55.0 | ✓ | 20.99 | 12.72 | 16.91 | 16.82 | 85.61 | 0.25 | ✓ | 42.6 |
-| HLNE | Hamilton Lane · Financials | 76.21 | -51.0 | 40.0 | ✓ | 14.81 | 15.39 | 18.94 | 43.70 | 30.26 | 0.27 |  | 40.9 |
-| FIS | Fidelity National Information Services · Financials | 25.01 | -63.4 | 43.1 | ✓ | 3.42 | 6.52 | 23.64 | 16.36 | 22.29 | 1.28 |  | 40.3 |
+| WDC | Western Digital · Information Technology | 359.77 | -55.0 | 57.3 | ✓ | 11.78 | 27.52 | 43.02 | 33.14 | 113.77 | 0.08 |  | 45.2 |
+| RDDT | Reddit · Communication Services | 115.27 | -56.3 | 67.2 | ✓ | 22.44 | 18.58 | 62.18 | 29.40 | 30.57 | 0 |  | 44.5 |
+| HLNE | Hamilton Lane · Financials | 76.21 | -51.0 | 40.0 | ✓ | 15.04 | 15.63 | 18.94 | 43.70 | 30.26 | 0.27 |  | 40.8 |
+| FIS | Fidelity National Information Services · Financials | 25.01 | -63.4 | 43.1 | ✓ | 3.72 | 7.09 | 23.64 | 16.36 | 22.29 | 1.28 |  | 40.2 |
+| IESC | IES Holdings · Industrials | 178.02 | -56.4 | 45.2 |  | 13.24 | 35.27 | 66.70 | 13.53 | 45.94 | 0.00 |  | 40.0 |
 | HWC | Hancock Whitney · Financials | 51.44 | -35.8 | 23.4 | ✓ | 9.88 | 6.14 | 49.43 | 41.91 | 9.34 | 0.18 |  | 40.0 |
-| IESC | IES Holdings · Industrials | 178.02 | -56.4 | 45.2 |  | 13.65 | 36.37 | 66.70 | 13.53 | 45.94 | 0.00 |  | 39.8 |
-| SFM | Sprouts Farmers Market · Consumer Staples | 49.56 | -47.8 | 46.7 | ✓ | 8.66 | 12.74 | 5.25 | 7.30 | 33.82 | 0.09 |  | 39.8 |
+| SFM | Sprouts Farmers Market · Consumer Staples | 49.56 | -47.8 | 46.7 | ✓ | 9.21 | 13.55 | 5.25 | 7.30 | 33.82 | 0.09 |  | 39.7 |
 | COF | Capital One · Financials | 171.88 | -33.8 | 40.1 | ✓ | 9.46 | 3.91 | 38.19 | 18.33 | 9.67 | 0.44 |  | 39.4 |
-| PEGA | Pegasystems · Information Technology | 28.26 | -55.1 | 45.5 | ✓ | 15.23 | 10.15 | 0.93 | 9.90 | 45.30 | 0 |  | 39.3 |
-| DY | Dycom Industries · Industrials | 179.63 | -68.3 | 42.8 | ✓ | 16.24 | 9.20 | 44.69 | 7.28 | 16.20 | 1.36 |  | 38.6 |
-| ALB | Albemarle Corporation · Materials | 82.71 | -62.6 | 47.5 | ✓ | 13.55 | 6.39 | 24.40 | 11.04 | 6.78 | 0.18 |  | 38.3 |
-| LOPE | Grand Canyon Education · Consumer Discretionary | 112.23 | -38.4 | 44.2 | ✓ | 11.07 | 9.23 | 5.30 | 27.27 | 36.47 | 0 |  | 38.2 |
+| PEGA | Pegasystems · Information Technology | 28.26 | -55.1 | 45.5 | ✓ | 15.69 | 10.46 | 0.93 | 9.90 | 45.30 | 0 |  | 39.2 |
+| DY | Dycom Industries · Industrials | 179.63 | -68.3 | 42.8 | ✓ | 16.77 | 9.51 | 44.69 | 7.28 | 16.20 | 1.36 |  | 38.5 |
+| ALB | Albemarle Corporation · Materials | 82.71 | -62.6 | 47.5 | ✓ | 14.32 | 6.76 | 24.40 | 11.04 | 6.78 | 0.18 |  | 38.0 |
+| LOPE | Grand Canyon Education · Consumer Discretionary | 112.23 | -38.4 | 44.2 | ✓ | 11.41 | 9.52 | 5.30 | 27.27 | 36.47 | 0 |  | 38.0 |
+| GEV | GE Vernova · Industrials | 813.74 | -32.0 | 55.0 | ✓ | 20.99 | 12.72 | 16.91 | 16.82 | 85.61 | 0.25 |  | 37.6 |
 | WAL | Western Alliance Bancorporation · Financials | 63.94 | -34.2 | 42.6 | ✓ | 7.41 | 10.00 | 69.87 | 41.21 | 13 | 0.87 |  | 36.5 |
 | NTNX | Nutanix · Information Technology | 50.28 | -33.8 | 47.2 | ✓ | 8.55 | 15.51 | 12.91 | 12.43 | 185.16 | 1.64 |  | 36.0 |
-| AA | Alcoa · Materials | 35.89 | -57.5 | 47.4 | ✓ | 6.04 | 7.77 | 11.22 | 13.33 | 21.40 | 0.58 |  | 35.7 |
-| VICR | Vicor Corporation · Industrials | 130.57 | -65.9 | 42.7 | ✓ | 36.51 | 114.41 | 41.38 | 25.15 | 22.49 | 0 |  | 35.6 |
+| AA | Alcoa · Materials | 35.89 | -57.5 | 47.4 | ✓ | 6.20 | 7.97 | 11.22 | 13.33 | 21.40 | 0.58 |  | 35.7 |
+| VICR | Vicor Corporation · Industrials | 130.57 | -65.9 | 42.7 | ✓ | 32.24 | 101.03 | 41.38 | 25.15 | 22.49 | 0 |  | 35.6 |
 
 ## 6. Daily movers (top 10 up and down among liquid S&P 500/400 names)
 How to use: for each loser, find the reason. If it's fear, a sector selloff or a one-off, and the business is intact, check setup F (quality under fear) or C (oversold bounce); skip it if estimates are being cut or the business is broken. For each gainer, find the reason. If it's real news (earnings, guidance, a contract, an upgrade) on heavy volume, check setups A or B; skip pure hype or short squeezes. Tracked = on the tracked list. Semi = semiconductor.
