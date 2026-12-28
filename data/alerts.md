@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-28 02:59 ET
+# Alerts — watcher run 2026-12-28 13:55 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,21 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-28 13:55 | 1 | COIN | Down 4.0% (regular) | COIN -4.0% at 97.62 vs 101.72 close (regular, 13:55 ET) |  |
+| 12-28 13:55 | 1 | IONQ | Down 5.5% (regular) | IONQ -5.5% at 29.33 vs 31.02 close (regular, 13:55 ET) |  |
+| 12-28 13:55 | 1 | BFLY | Down 12.5% (regular) | BFLY -12.5% at 4.97 vs 5.68 close (regular, 13:55 ET) |  |
+| 12-28 13:55 | 1 | RIVN | Down 4.5% (regular) | RIVN -4.5% at 12.56 vs 13.15 close (regular, 13:55 ET) |  |
+| 12-28 13:55 | 1 | SOUN | Down 5.7% (regular) | SOUN -5.7% at 2.50 vs 2.65 close (regular, 13:55 ET) |  |
+| 12-28 13:55 | 1 | ACHR | Down 4.7% (regular) | ACHR -4.7% at 2.85 vs 2.99 close (regular, 13:55 ET) |  |
+| 12-28 13:55 | 2 | MSFT | Buyback/dividend | Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex? | [link](https://finnhub.io/api/news?id=e102cc85888c639e4d4039c9c966241a102b91f3b3712044922b07730d6914ee) |
+| 12-28 13:55 | 1 | NVDA | Legal/regulatory | US Stocks Fall In Morning Trade –  NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike | [link](https://finnhub.io/api/news?id=dab0772530e7984283932718d81585518cde9d516350275ffef1527103507005) |
+| 12-28 13:55 | 2 | AMZN | Restructuring | Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts | [link](https://finnhub.io/api/news?id=a9777d9dc0766b7e1cc17c113066441c32e1d8ed4df1e6fa5671f5f259fef9e4) |
+| 12-28 13:55 | 1 | JNJ | Deal | Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline | [link](https://finnhub.io/api/news?id=60418092a5d9e5e2fb949a216174ece6a75812c59a34c80c5b800ae1fa192c10) |
+| 12-28 13:55 | 1 | GS | Deal | Update: Goldman Sachs Alternatives to Take Controlling Stake in Korean Navigation Service | [link](https://finnhub.io/api/news?id=3ad4cdc2e3a0ad2cc17e99b9021f8faab952857e3ad28c184b0f9ca146cf980c) |
+| 12-28 13:55 | 1 | T | Deal | Her Father Gave Her $6,626 of AT&T Stock Between 1955 and 1962. She Reinvested the Dividends and Kept Every Spinoff. By 1999 She Had 10 Stocks Worth More Than $1 Million | [link](https://finnhub.io/api/news?id=33cf1979cc58bd991835f400feadc0046fe18e3e8a0c9a85bcd4951427e37e29) |
+| 12-28 13:55 | 2 | MU | Analyst | Micron: This Is The Perfect Time To Sell (Rating Downgrade) | [link](https://finnhub.io/api/news?id=07a29f451190770357ddcd89bbc7c8358358bc6dfd509a883b93a05523ab0e3a) |
+| 12-28 13:55 | 2 | RBLX | Analyst | Roblox: Audience Growth Has Moderated, Now Is The Time To Sell (Rating Downgrade) | [link](https://finnhub.io/api/news?id=60bb012b0d07b6644b0f119dddb1ac0978da42ef78d5e8a5536893cd03147853) |
+| 12-28 13:55 | 1 | SMCI | Financing/distress | A 64-Year-Old Who Bought 1,000 Super Micro Shares at $4 Just Watched a Dilution Plan Send It Down 6%. Here’s What’s Left of His $23,000 Gain | [link](https://finnhub.io/api/news?id=f7a79a84c9d399a314d902a409b6b87bd6dfec3726a1d200df1686e702aae79b) |
 | 12-27 16:06 | 2 | META | Contract/customer | Pixelworks Signs TrueCut Licensing Deal With Meta | [link](https://finnhub.io/api/news?id=c82d103b69c9c93159d2f815773b46844e9daa129d0d77e14f415f30bedf6fed) |
 | 12-27 11:40 | 1 | ORCL | Financing/distress | Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns | [link](https://finnhub.io/api/news?id=949394918caac90e715107db629b0cf03b4fbf99d2534f1f56dd960ef91dbebe) |
 | 12-27 04:30 | 1 | MRK | FDA/trial | Could Merck (MRK) Be Near The First FDA Approved Personalized mRNA Cancer Therapy? | [link](https://finnhub.io/api/news?id=6ba66b9dce3765210e7abf7c2beacb6c00bab29df84448664709b97f77e2e0f8) |
@@ -20,20 +35,19 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-26 03:53 | 1 | TSLA | Deal | Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger | [link](https://finnhub.io/api/news?id=a27848b3d99e502309416fde833b0c706fbd2542e42ce8ad824a44673439b90f) |
 | 12-25 16:55 | 1 | KKR | Down 5.4% (after-hours) | KKR -5.4% at 89.06 vs 94.18 close (after-hours, 14:00 ET) |  |
 | 12-25 16:55 | 1 | NEE | Deal | NextEra Is the Quiet Winner in Ares’ $11-a-Unit XPLR Buyout | [link](https://finnhub.io/api/news?id=819e157d162b79684b0ebe122941a7558c5244ca35e6628f7e34ec3614d86b96) |
-| 12-25 11:53 | 1 | KKR | Down 5.4% (regular) | KKR -5.4% at 89.06 vs 94.18 close (regular, 14:00 ET) |  |
-| 12-25 11:53 | 2 | GOOGL | Buyback/dividend | NIQ Q3: Google Partnership and a New Buyback | [link](https://finnhub.io/api/news?id=32fca14a3bc73cc21f243db595be225fdeff5809044346349462b3a169a341ad) |
-| 12-25 11:53 | 1 | MU | Deal | Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide | [link](https://finnhub.io/api/news?id=5d54374d208e53a87bfa88fd93353a7ee8bb180a975b593e007fd524cc6d72d6) |
-| 12-25 11:53 | 1 | DASH | Legal/regulatory | DoorDash Is Down 19% in 2026. The DOJ Just Made Its $17 Billion Instacart Deal a Longer Wait | [link](https://finnhub.io/api/news?id=44f64112bc0a1a462c92414fc0949254244962c4e2f51437521ce247cea874c7) |
-| 12-25 04:33 | 1 | KKR | Down 5.4% (premarket) | KKR -5.4% at 89.06 vs 94.18 close (premarket, 14:00 ET) |  |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
-- none
+| First seen (ET) | Sev | Ticker | Type | What | Link |
+|---|---|---|---|---|---|
+| 12-28 13:55 | 2 | YUM | 8-K: 1.01 Material agreement | 8-K - YUM BRANDS INC (0001041061) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1041061/000110465926140715/0001104659-26-140715-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-28 13:55 | 2 | — | Policy/trade | Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 | [link](https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html) |
+| 12-28 13:55 | 2 | — | Policy/trade | Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters | [link](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5) |
 | 12-27 11:40 | 2 | — | Market stress | Four killed in Nepal helicopter crash - Reuters | [link](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5) |
 
 ## Watcher health
