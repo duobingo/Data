@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-29 04:50 ET
+# Alerts — watcher run 2026-12-29 12:55 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,18 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-29 12:55 | 1 | IONQ | Up 8.9% (regular) | IONQ +8.9% at 32.21 vs 29.57 close (regular, 12:55 ET) |  |
+| 12-29 12:55 | 1 | TSLA | Deal | ‘Combined They Would Be a More Powerful Force,’ Says ARK’s Brett Winton. Tesla Has Sunk 14% This Year. Here’s When He Expects Merger Talks to Resume | [link](https://finnhub.io/api/news?id=7bd1cd4624937780e317dfc2c2eb72fdd54394bf99cb2c268fc0b6ed3c72821c) |
+| 12-29 12:55 | 2 | TSLA | Legal/regulatory | Tesla faces possible US recall as door probe reaches five models | [link](https://finnhub.io/api/news?id=e712a04a874a706d1f83702a6fc8aac72d45442bc4e56bbfc69b5973b142ddcf) |
+| 12-29 12:55 | 2 | TSLA | Legal/regulatory | US dramatically expands Tesla door handle investigation to include all 5 models | [link](https://finnhub.io/api/news?id=ff0e51b98ff27e180f1de6d855f4c3b47d40bc47e69fd959aef332ad8cbfa00a) |
+| 12-29 12:55 | 2 | TSLA | Legal/regulatory | Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles | [link](https://finnhub.io/api/news?id=fb8a4ff45b31832834af258cfae765677a6d6ee6ae73788a4b67852cbc6d43bc) |
+| 12-29 12:55 | 2 | TSLA | Legal/regulatory | Tesla Faces NHTSA Engineering Probe Over Electronic Door Handle Malfunctions | [link](https://finnhub.io/api/news?id=8b9df4285e27317231eed2aeadc1fca38516639f61243596cf6b415f1e618048) |
+| 12-29 12:55 | 2 | V | Analyst | Visa: The Upside Is Already Priced In (Rating Downgrade) | [link](https://finnhub.io/api/news?id=d063219f4bf90abe6a62ef11b3d8d0ab24b7dfce736420cd79205a6f0d727d95) |
+| 12-29 12:55 | 2 | PEP | Analyst | PepsiCo Trades at 17x Earnings, Below Its 21x Average. Is Freedom Broker Wrong to Downgrade It? | [link](https://finnhub.io/api/news?id=a346a74982590402f049eb506e3745ae91ba8e8882cf12f5167181da318071fe) |
+| 12-29 12:55 | 1 | GS | Deal | Merger Backlogs Are at “Record Levels,” Says Evercore’s CEO. That’s Great News for Goldman Sachs and Morgan Stanley | [link](https://finnhub.io/api/news?id=9557f7a70216186c9a3874bfdb95c9d92afa436ee6733349e0da2da6643b4a53) |
+| 12-29 12:55 | 2 | NKE | Analyst | Nike: After Years Of Price Decline, Valuation Shoe Now Fits (Rating Upgrade) | [link](https://finnhub.io/api/news?id=bd6b5babc56c2bc64d0bc35c3bd4230db78b4b52fab06c041ba1455bff1b53a0) |
+| 12-29 12:55 | 2 | COIN | Analyst | Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I’m Buying | [link](https://finnhub.io/api/news?id=07e89ec8263ce29af4506feeef40be00cb27a20fbe0cb6a102ac43043ab84f0d) |
+| 12-29 12:55 | 2 | COIN | Analyst | Quantum Means “a Weakening of Elliptic Curve Cryptography,” Not a Break. Coinbase Still Has Time to Upgrade | [link](https://finnhub.io/api/news?id=34956cee0e462a342bc930a6701e24de4d1e6133649585e7a0e5177c52906e30) |
 | 12-29 04:50 | 1 | IONQ | Up 5.1% (premarket) | IONQ +5.1% at 31.08 vs 29.57 close (premarket, 04:50 ET) |  |
 | 12-28 21:20 | 2 | VZ | Buyback/dividend | Verizon's stock buyback has a perk for dividend investors | [link](https://finnhub.io/api/news?id=1ba3d096d4fd1fa8c559764644d8e096f045bf9847b467773b93b311f9f7ff1c) |
 | 12-28 13:55 | 1 | COIN | Down 4.0% (regular) | COIN -4.0% at 97.62 vs 101.72 close (regular, 13:55 ET) |  |
@@ -31,13 +43,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-26 18:07 | 2 | WFC | Analyst | Why JP Morgan and Oppenheimer Upgraded Wells Fargo (WFC) Within Two Days | [link](https://finnhub.io/api/news?id=fb250829721d398c1653101016650fad4147b42b0e24f8076c8f445baeb4692f) |
 | 12-26 18:07 | 2 | GS | Analyst | Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk | [link](https://finnhub.io/api/news?id=a4ec120b7d13856d47495b329c47aac8135ec65f6b803874396e73083ae04ec6) |
 | 12-26 14:45 | 1 | COST | Financing/distress | Costco and Nordstrom supplier files for Chapter 11 bankruptcy | [link](https://finnhub.io/api/news?id=121a33a59d4617928f10320827f447d45507e7aace5d4508a03099c19d49bc87) |
-| 12-26 10:39 | 2 | NVDA | Buyback/dividend | Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect | [link](https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5) |
-| 12-26 10:39 | 2 | AVGO | Buyback/dividend | Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect | [link](https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-29 12:55 | 2 | FLEX | 8-K: 1.01 Material agreement | 8-K - FLEX LTD. (0000866374) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866374/000110465926141180/0001104659-26-141180-index.htm) |
 | 12-28 21:20 | 2 | DVN | 8-K: 5.02 Executive/director change | 8-K - DEVON ENERGY CORP/DE (0001090012) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1090012/000119312526510730/0001193125-26-510730-index.htm) |
 | 12-28 13:55 | 2 | YUM | 8-K: 1.01 Material agreement | 8-K - YUM BRANDS INC (0001041061) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1041061/000110465926140715/0001104659-26-140715-index.htm) |
 
