@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-28 13:55 ET
+# Alerts — watcher run 2026-12-28 21:20 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-28 21:20 | 2 | VZ | Buyback/dividend | Verizon's stock buyback has a perk for dividend investors | [link](https://finnhub.io/api/news?id=1ba3d096d4fd1fa8c559764644d8e096f045bf9847b467773b93b311f9f7ff1c) |
 | 12-28 13:55 | 1 | COIN | Down 4.0% (regular) | COIN -4.0% at 97.62 vs 101.72 close (regular, 13:55 ET) |  |
 | 12-28 13:55 | 1 | IONQ | Down 5.5% (regular) | IONQ -5.5% at 29.33 vs 31.02 close (regular, 13:55 ET) |  |
 | 12-28 13:55 | 1 | BFLY | Down 12.5% (regular) | BFLY -12.5% at 4.97 vs 5.68 close (regular, 13:55 ET) |  |
@@ -33,13 +34,12 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-26 10:39 | 2 | AVGO | Buyback/dividend | Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect | [link](https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5) |
 | 12-26 03:53 | 2 | GOOGL | Legal/regulatory | Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides | [link](https://finnhub.io/api/news?id=eed45adc3cf627859637d7a39baf1f3ad553348f5454c7b7fcf18531cde1687a) |
 | 12-26 03:53 | 1 | TSLA | Deal | Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger | [link](https://finnhub.io/api/news?id=a27848b3d99e502309416fde833b0c706fbd2542e42ce8ad824a44673439b90f) |
-| 12-25 16:55 | 1 | KKR | Down 5.4% (after-hours) | KKR -5.4% at 89.06 vs 94.18 close (after-hours, 14:00 ET) |  |
-| 12-25 16:55 | 1 | NEE | Deal | NextEra Is the Quiet Winner in Ares’ $11-a-Unit XPLR Buyout | [link](https://finnhub.io/api/news?id=819e157d162b79684b0ebe122941a7558c5244ca35e6628f7e34ec3614d86b96) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-28 21:20 | 2 | DVN | 8-K: 5.02 Executive/director change | 8-K - DEVON ENERGY CORP/DE (0001090012) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1090012/000119312526510730/0001193125-26-510730-index.htm) |
 | 12-28 13:55 | 2 | YUM | 8-K: 1.01 Material agreement | 8-K - YUM BRANDS INC (0001041061) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1041061/000110465926140715/0001104659-26-140715-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
