@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-29 12:55 ET
+# Alerts — watcher run 2026-12-29 18:28 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-29 18:28 | 2 | AVGO | Analyst | Erste Upgrades Broadcom Stock to Buy as Contracted Revenue Reaches $186 Billion | [link](https://finnhub.io/api/news?id=156260b6d0640e9e7829ca49be00c1d254652e1a189eb762b568e6dec188415d) |
+| 12-29 18:28 | 2 | TSLA | Legal/regulatory | Tesla Stock Dips as NHTSA Expands Door Handle Probe to 3.7 Million Vehicles | [link](https://finnhub.io/api/news?id=81b49abedfaac43e54b866d8d033881a09109b3c89ac668cdec52132185f9f0c) |
+| 12-29 18:28 | 2 | TSLA | Legal/regulatory | Tesla Stock Faces a Fresh Multimillion-Vehicle Recall Risk | [link](https://finnhub.io/api/news?id=c5d3b6bb95539b0a0ea00481ce2697890d2d911a249e4f1c2d56987925783df0) |
+| 12-29 18:28 | 2 | TSLA | Legal/regulatory | Tesla Door-Handle Probe Grows to 3.7 Million Vehicles From 174,000 | [link](https://finnhub.io/api/news?id=3ba8edd3e1f3a40cb877a590eda53e8f322071c51929c6a20316b2a2b5135a22) |
+| 12-29 18:28 | 2 | PEP | Analyst | PepsiCo Stock Gets a Downgrade amid ‘Expanding Adoption of GLP-1 Medications’ | [link](https://finnhub.io/api/news?id=30a574a3993dd8a7d3201c095cf5ea231c6e4f507af546fc1f4d82e0dfba155d) |
+| 12-29 18:28 | 2 | PEP | Analyst | PepsiCo Stock Has Little Room to Run -- Wall Street Slaps It With a Downgrade | [link](https://finnhub.io/api/news?id=7ac40e63c5d821766a975f7ecab0385259bd9b00570b539aaf6ae5109817e526) |
+| 12-29 18:28 | 2 | NOW | Legal/regulatory | ServiceNow (NOW) Stock May Be Overvalued On AI Lawsuit Claims | [link](https://finnhub.io/api/news?id=3cab0247041a7db0650cdecc098158d91f548c628c7dcedecfbe5c9dec8ee8c4) |
+| 12-29 18:28 | 1 | MU | Financing/distress | Micron Falls 5% on Softer Memory Price Outlook as Pentagon Delists China Rival | [link](https://finnhub.io/api/news?id=e2a7b772863e4d32055e185dab7056d05d0bc14c2921fb3f3125ee38364ff40c) |
+| 12-29 18:28 | 1 | LRCX | Legal/regulatory | Lam Research (LRCX) Stock May Be Near Fair Value After Export Control Law | [link](https://finnhub.io/api/news?id=5c503932fb2bc426150550662c320de46403f82506793752f0125a14c01a0bb4) |
 | 12-29 12:55 | 1 | IONQ | Up 8.9% (regular) | IONQ +8.9% at 32.21 vs 29.57 close (regular, 12:55 ET) |  |
 | 12-29 12:55 | 1 | TSLA | Deal | ‘Combined They Would Be a More Powerful Force,’ Says ARK’s Brett Winton. Tesla Has Sunk 14% This Year. Here’s When He Expects Merger Talks to Resume | [link](https://finnhub.io/api/news?id=7bd1cd4624937780e317dfc2c2eb72fdd54394bf99cb2c268fc0b6ed3c72821c) |
 | 12-29 12:55 | 2 | TSLA | Legal/regulatory | Tesla faces possible US recall as door probe reaches five models | [link](https://finnhub.io/api/news?id=e712a04a874a706d1f83702a6fc8aac72d45442bc4e56bbfc69b5973b142ddcf) |
@@ -40,14 +49,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-27 04:30 | 1 | MRK | FDA/trial | Could Merck (MRK) Be Near The First FDA Approved Personalized mRNA Cancer Therapy? | [link](https://finnhub.io/api/news?id=6ba66b9dce3765210e7abf7c2beacb6c00bab29df84448664709b97f77e2e0f8) |
 | 12-27 04:30 | 1 | PEP | Leadership | PepsiCo (PEP) Board Is Weighing CEO Succession Options | [link](https://finnhub.io/api/news?id=c26b79f605e5aa7f9587d5e91d43a882cb0481e8960e8dfa1e7f8c14ca6680eb) |
 | 12-26 21:42 | 2 | MU | Buyback/dividend | “The Company Is Paying You to Wait”: Micron’s Buyback Lets Holders Sit Through the Cycle Debate | [link](https://finnhub.io/api/news?id=704e9ce13a0acdb7f1100cb4daf7f6e624b825feb80129076a1ca2eaa782ea4f) |
-| 12-26 18:07 | 2 | WFC | Analyst | Why JP Morgan and Oppenheimer Upgraded Wells Fargo (WFC) Within Two Days | [link](https://finnhub.io/api/news?id=fb250829721d398c1653101016650fad4147b42b0e24f8076c8f445baeb4692f) |
-| 12-26 18:07 | 2 | GS | Analyst | Oppenheimer Upgraded Goldman Sachs (GS), but Flagged One Risk | [link](https://finnhub.io/api/news?id=a4ec120b7d13856d47495b329c47aac8135ec65f6b803874396e73083ae04ec6) |
-| 12-26 14:45 | 1 | COST | Financing/distress | Costco and Nordstrom supplier files for Chapter 11 bankruptcy | [link](https://finnhub.io/api/news?id=121a33a59d4617928f10320827f447d45507e7aace5d4508a03099c19d49bc87) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-29 18:28 | 2 | CLF | 8-K: 5.02 Executive/director change | 8-K/A - CLEVELAND-CLIFFS INC. (0000764065) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764065/000076406526000132/0000764065-26-000132-index.htm) |
+| 12-29 18:28 | 2 | AXON | 8-K: 2.01 Acquisition/disposition completed | 8-K - AXON ENTERPRISE, INC. (0001069183) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/0001628280-26-081411-index.htm) |
+| 12-29 18:28 | 2 | PODD | 8-K: 1.01 Material agreement | 8-K - INSULET CORP (0001145197) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1145197/000114519726000231/0001145197-26-000231-index.htm) |
 | 12-29 12:55 | 2 | FLEX | 8-K: 1.01 Material agreement | 8-K - FLEX LTD. (0000866374) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866374/000110465926141180/0001104659-26-141180-index.htm) |
 | 12-28 21:20 | 2 | DVN | 8-K: 5.02 Executive/director change | 8-K - DEVON ENERGY CORP/DE (0001090012) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1090012/000119312526510730/0001193125-26-510730-index.htm) |
 | 12-28 13:55 | 2 | YUM | 8-K: 1.01 Material agreement | 8-K - YUM BRANDS INC (0001041061) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1041061/000110465926140715/0001104659-26-140715-index.htm) |
