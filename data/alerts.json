@@ -1,21 +1,6 @@
 {
  "alerts": [
   {
-   "id": "fad3734e62760069",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "AAPL",
-   "name": "Apple Inc.",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Analyst",
-   "title": "With Services Growth Slowing, Apple Is Capping Free Siri AI Usage to Push iCloud+ Upgrades. Will It Pay Off?",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=46049abc8d013006ee02d558cd642a8d32fc9b481bbeb9442ffa650dae21a01e",
-   "published": "2026-12-21 18:20",
-   "first_seen": "2026-12-21T22:33-05:00"
-  },
-  {
    "id": "f6939c8a0548be34",
    "kind": "price",
    "group": "tracked",
@@ -3384,8 +3369,37 @@
    "url": "https://www.sec.gov/Archives/edgar/data/1090012/000119312526510730/0001193125-26-510730-index.htm",
    "published": "2026-12-28 16:11",
    "first_seen": "2026-12-28T21:20-05:00"
+  },
+  {
+   "id": "131e5a9d8cfecb10",
+   "kind": "price",
+   "group": "tracked",
+   "ticker": "IONQ",
+   "name": "",
+   "sector": "",
+   "severity": 1,
+   "category": "Up 5.1% (premarket)",
+   "title": "IONQ +5.1% at 31.08 vs 29.57 close (premarket, 04:50 ET)",
+   "url": "",
+   "move_pct": 5.11,
+   "first_seen": "2026-12-29T04:50-05:00"
+  },
+  {
+   "id": "e52cea8b5356bd78",
+   "kind": "macro",
+   "group": "market",
+   "ticker": "",
+   "name": "",
+   "sector": "",
+   "severity": 2,
+   "category": "Market stress",
+   "title": "Truck crash kills at least 41 in Nigeria - Reuters",
+   "source": "Reuters",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHVlUWQyTTFUeWxHWWFHNG5odlMzTGhCejRvWm94ODRFM3cxMmNBLU9vYm9NWnlkTUp4WEMycmhacXRkdWxZZS15WFNOdmtnNUpMeU1LQVlsRkZEZEp3X1JHMHB6MXU2NWFXMXJ4OWhrZk1HeWxxZUlENUFMNmw5eUZMRVNROTM1dHow?oc=5",
+   "published": "2026-12-29 02:25",
+   "first_seen": "2026-12-29T04:50-05:00"
   }
  ],
- "last_run": "2026-12-28T21:20-05:00",
+ "last_run": "2026-12-29T04:50-05:00",
  "errors": []
 }

@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-28 21:20 ET
+# Alerts — watcher run 2026-12-29 04:50 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-29 04:50 | 1 | IONQ | Up 5.1% (premarket) | IONQ +5.1% at 31.08 vs 29.57 close (premarket, 04:50 ET) |  |
 | 12-28 21:20 | 2 | VZ | Buyback/dividend | Verizon's stock buyback has a perk for dividend investors | [link](https://finnhub.io/api/news?id=1ba3d096d4fd1fa8c559764644d8e096f045bf9847b467773b93b311f9f7ff1c) |
 | 12-28 13:55 | 1 | COIN | Down 4.0% (regular) | COIN -4.0% at 97.62 vs 101.72 close (regular, 13:55 ET) |  |
 | 12-28 13:55 | 1 | IONQ | Down 5.5% (regular) | IONQ -5.5% at 29.33 vs 31.02 close (regular, 13:55 ET) |  |
@@ -32,8 +33,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-26 14:45 | 1 | COST | Financing/distress | Costco and Nordstrom supplier files for Chapter 11 bankruptcy | [link](https://finnhub.io/api/news?id=121a33a59d4617928f10320827f447d45507e7aace5d4508a03099c19d49bc87) |
 | 12-26 10:39 | 2 | NVDA | Buyback/dividend | Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect | [link](https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5) |
 | 12-26 10:39 | 2 | AVGO | Buyback/dividend | Opinion: Semis Are “the Area That Could See More Buybacks” This Year. Nvidia and Broadcom Holders Should Collect | [link](https://finnhub.io/api/news?id=0d735d9af5611d651d7e380fb1872825eb334b986d3a3e45200962067f719af5) |
-| 12-26 03:53 | 2 | GOOGL | Legal/regulatory | Alphabet (GOOGL) Draws $2.5 Million Fine Proposal Over Unaccompanied Minors Rides | [link](https://finnhub.io/api/news?id=eed45adc3cf627859637d7a39baf1f3ad553348f5454c7b7fcf18531cde1687a) |
-| 12-26 03:53 | 1 | TSLA | Deal | Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger | [link](https://finnhub.io/api/news?id=a27848b3d99e502309416fde833b0c706fbd2542e42ce8ad824a44673439b90f) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -46,6 +45,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-29 04:50 | 2 | — | Market stress | Truck crash kills at least 41 in Nigeria - Reuters | [link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHVlUWQyTTFUeWxHWWFHNG5odlMzTGhCejRvWm94ODRFM3cxMmNBLU9vYm9NWnlkTUp4WEMycmhacXRkdWxZZS15WFNOdmtnNUpMeU1LQVlsRkZEZEp3X1JHMHB6MXU2NWFXMXJ4OWhrZk1HeWxxZUlENUFMNmw5eUZMRVNROTM1dHow?oc=5) |
 | 12-28 13:55 | 2 | — | Policy/trade | Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 | [link](https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html) |
 | 12-28 13:55 | 2 | — | Policy/trade | Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters | [link](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5) |
 | 12-27 11:40 | 2 | — | Market stress | Four killed in Nepal helicopter crash - Reuters | [link](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5) |
