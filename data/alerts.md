@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-29 18:28 ET
+# Alerts — watcher run 2026-12-29 22:46 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -48,7 +48,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-27 11:40 | 1 | ORCL | Financing/distress | Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns | [link](https://finnhub.io/api/news?id=949394918caac90e715107db629b0cf03b4fbf99d2534f1f56dd960ef91dbebe) |
 | 12-27 04:30 | 1 | MRK | FDA/trial | Could Merck (MRK) Be Near The First FDA Approved Personalized mRNA Cancer Therapy? | [link](https://finnhub.io/api/news?id=6ba66b9dce3765210e7abf7c2beacb6c00bab29df84448664709b97f77e2e0f8) |
 | 12-27 04:30 | 1 | PEP | Leadership | PepsiCo (PEP) Board Is Weighing CEO Succession Options | [link](https://finnhub.io/api/news?id=c26b79f605e5aa7f9587d5e91d43a882cb0481e8960e8dfa1e7f8c14ca6680eb) |
-| 12-26 21:42 | 2 | MU | Buyback/dividend | “The Company Is Paying You to Wait”: Micron’s Buyback Lets Holders Sit Through the Cycle Debate | [link](https://finnhub.io/api/news?id=704e9ce13a0acdb7f1100cb4daf7f6e624b825feb80129076a1ca2eaa782ea4f) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
