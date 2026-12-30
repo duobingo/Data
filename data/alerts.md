@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-29 22:46 ET
+# Alerts — watcher run 2026-12-30 06:22 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-30 06:22 | 1 | IONQ | Up 4.1% (premarket) | IONQ +4.1% at 33.37 vs 32.05 close (premarket, 06:20 ET) |  |
+| 12-30 06:22 | 2 | WMT | Buyback/dividend | Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity | [link](https://finnhub.io/api/news?id=36cfc23edb75a89f90098732cb9c7fa83cac2636f8dce9d98a2cc1746786f779) |
+| 12-30 06:22 | 2 | MU | Buyback/dividend | Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity | [link](https://finnhub.io/api/news?id=36cfc23edb75a89f90098732cb9c7fa83cac2636f8dce9d98a2cc1746786f779) |
+| 12-30 06:22 | 2 | MO | Buyback/dividend | Altria Group (MO) Dividend Raise And Deal Talk Put Valuation Back In Focus | [link](https://finnhub.io/api/news?id=f7dfa2bd6e5f28a5b53985f48ad70dfb25377daa63b9c60777ce00c840dd763f) |
 | 12-29 18:28 | 2 | AVGO | Analyst | Erste Upgrades Broadcom Stock to Buy as Contracted Revenue Reaches $186 Billion | [link](https://finnhub.io/api/news?id=156260b6d0640e9e7829ca49be00c1d254652e1a189eb762b568e6dec188415d) |
 | 12-29 18:28 | 2 | TSLA | Legal/regulatory | Tesla Stock Dips as NHTSA Expands Door Handle Probe to 3.7 Million Vehicles | [link](https://finnhub.io/api/news?id=81b49abedfaac43e54b866d8d033881a09109b3c89ac668cdec52132185f9f0c) |
 | 12-29 18:28 | 2 | TSLA | Legal/regulatory | Tesla Stock Faces a Fresh Multimillion-Vehicle Recall Risk | [link](https://finnhub.io/api/news?id=c5d3b6bb95539b0a0ea00481ce2697890d2d911a249e4f1c2d56987925783df0) |
@@ -46,8 +50,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-28 13:55 | 1 | SMCI | Financing/distress | A 64-Year-Old Who Bought 1,000 Super Micro Shares at $4 Just Watched a Dilution Plan Send It Down 6%. Here’s What’s Left of His $23,000 Gain | [link](https://finnhub.io/api/news?id=f7a79a84c9d399a314d902a409b6b87bd6dfec3726a1d200df1686e702aae79b) |
 | 12-27 16:06 | 2 | META | Contract/customer | Pixelworks Signs TrueCut Licensing Deal With Meta | [link](https://finnhub.io/api/news?id=c82d103b69c9c93159d2f815773b46844e9daa129d0d77e14f415f30bedf6fed) |
 | 12-27 11:40 | 1 | ORCL | Financing/distress | Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns | [link](https://finnhub.io/api/news?id=949394918caac90e715107db629b0cf03b4fbf99d2534f1f56dd960ef91dbebe) |
-| 12-27 04:30 | 1 | MRK | FDA/trial | Could Merck (MRK) Be Near The First FDA Approved Personalized mRNA Cancer Therapy? | [link](https://finnhub.io/api/news?id=6ba66b9dce3765210e7abf7c2beacb6c00bab29df84448664709b97f77e2e0f8) |
-| 12-27 04:30 | 1 | PEP | Leadership | PepsiCo (PEP) Board Is Weighing CEO Succession Options | [link](https://finnhub.io/api/news?id=c26b79f605e5aa7f9587d5e91d43a882cb0481e8960e8dfa1e7f8c14ca6680eb) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -64,6 +66,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-30 06:22 | 2 | — | Market stress | UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5) |
 | 12-29 04:50 | 2 | — | Market stress | Truck crash kills at least 41 in Nigeria - Reuters | [link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHVlUWQyTTFUeWxHWWFHNG5odlMzTGhCejRvWm94ODRFM3cxMmNBLU9vYm9NWnlkTUp4WEMycmhacXRkdWxZZS15WFNOdmtnNUpMeU1LQVlsRkZEZEp3X1JHMHB6MXU2NWFXMXJ4OWhrZk1HeWxxZUlENUFMNmw5eUZMRVNROTM1dHow?oc=5) |
 | 12-28 13:55 | 2 | — | Policy/trade | Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 | [link](https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html) |
 | 12-28 13:55 | 2 | — | Policy/trade | Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters | [link](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5) |
