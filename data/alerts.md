@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-30 06:22 ET
+# Alerts — watcher run 2026-12-30 13:38 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,23 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-30 13:38 | 1 | CRWD | Up 4.5% (regular) | CRWD +4.5% at 274.94 vs 263.13 close (regular, 13:35 ET) |  |
+| 12-30 13:38 | 1 | IONQ | Up 6.1% (regular) | IONQ +6.1% at 34.02 vs 32.05 close (regular, 13:35 ET) |  |
+| 12-30 13:38 | 1 | BFLY | Down 5.4% (regular) | BFLY -5.4% at 4.84 vs 5.11 close (regular, 13:35 ET) |  |
+| 12-30 13:38 | 1 | LCID | Down 4.6% (regular) | LCID -4.6% at 2.69 vs 2.82 close (regular, 13:35 ET) |  |
+| 12-30 13:38 | 1 | SOUN | Down 5.4% (regular) | SOUN -5.4% at 2.54 vs 2.68 close (regular, 13:35 ET) |  |
+| 12-30 13:38 | 1 | OKLO | Down 4.6% (regular) | OKLO -4.6% at 19.31 vs 20.23 close (regular, 13:35 ET) |  |
+| 12-30 13:38 | 2 | MSFT | Restructuring | Microsoft Could Cut 111,500 Jobs By 2028. History Says It Won't | [link](https://finnhub.io/api/news?id=48bb3b326bbd76f6d82314f392c612cb05aefeb8b1893a9755cca4a0f727885c) |
+| 12-30 13:38 | 1 | MSFT | Deal | CoreWeave Could Become a Microsoft Takeover Target Near Build Cost. Its $62 Billion of Debt Is the Catch | [link](https://finnhub.io/api/news?id=ddda0a0569ffcaaca71629f02d3d5e1397eee8433ec3fc14d8aa7c49ee07dd64) |
+| 12-30 13:38 | 2 | META | Restructuring | Meta Canceled 6,000 Open Roles on Top of 8,000 Layoffs as AI Replaces Hiring. That’s Great News for Meta’s Margins | [link](https://finnhub.io/api/news?id=0d15f443c8919eaf3427c20e01021932a75a2be30be63e4466a22be95759abb2) |
+| 12-30 13:38 | 2 | META | Analyst | Meta’s S&P Warning vs. Oracle’s Downgrade Risk: Which AI Spender Hits the Credit Wall First? | [link](https://finnhub.io/api/news?id=6e316c9f80bce38e5bc36ca5c9aac46ebfa6c7317f0155907b34e53d4890da15) |
+| 12-30 13:38 | 2 | TSLA | Legal/regulatory | Tesla Faces Potential Recall of 3.7 Million Vehicles | [link](https://finnhub.io/api/news?id=a5331f3086fdd8a4324e1db719e9a7be23ff7c2f35a6bf296fe622b7448555da) |
+| 12-30 13:38 | 2 | ORCL | Analyst | Meta’s S&P Warning vs. Oracle’s Downgrade Risk: Which AI Spender Hits the Credit Wall First? | [link](https://finnhub.io/api/news?id=6e316c9f80bce38e5bc36ca5c9aac46ebfa6c7317f0155907b34e53d4890da15) |
+| 12-30 13:38 | 2 | INTU | Buyback/dividend | Intuit Boosts Buybacks to $1.5B: Will Returns Improve? | [link](https://finnhub.io/api/news?id=09ea3c4f132342b29ed7edabd75bae8a687be6e372501fb9d5c921ed88d74831) |
+| 12-30 13:38 | 1 | UNP | Deal | Union Pacific (UNP) Stock Could Be 11% Overvalued After Merger Scrutiny | [link](https://finnhub.io/api/news?id=e4eee36a584be45aa6b9c76d6f4ed731008a37e8c244525f9d8e57093375b7ec) |
+| 12-30 13:38 | 2 | PANW | Analyst | Palo Alto Networks gets a rare downgrade amid "increasingly demanding valuation" | [link](https://finnhub.io/api/news?id=b64fa6cc791ee6278c9c97a693cc73e29ccb4503e500e622f85e127f0df2e947) |
+| 12-30 13:38 | 2 | PANW | Analyst | PANW Stock Hits Record High In Premarket — StoneX Downgrades Shares Over Capital Allocation Strategy | [link](https://finnhub.io/api/news?id=83d28e45f112aaded8a5dcaff2f5dad4b6c53f68cb455eae4b67a0044244d438) |
+| 12-30 13:38 | 2 | ORLY | Analyst | O'Reilly Automotive (ORLY) Upgraded to Buy: Here's What You Should Know | [link](https://finnhub.io/api/news?id=4de380c5adad29e305e29a32a1fd9e212b4129f925883e645351c3141b19def8) |
 | 12-30 06:22 | 1 | IONQ | Up 4.1% (premarket) | IONQ +4.1% at 33.37 vs 32.05 close (premarket, 06:20 ET) |  |
 | 12-30 06:22 | 2 | WMT | Buyback/dividend | Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity | [link](https://finnhub.io/api/news?id=36cfc23edb75a89f90098732cb9c7fa83cac2636f8dce9d98a2cc1746786f779) |
 | 12-30 06:22 | 2 | MU | Buyback/dividend | Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity | [link](https://finnhub.io/api/news?id=36cfc23edb75a89f90098732cb9c7fa83cac2636f8dce9d98a2cc1746786f779) |
@@ -49,7 +66,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-28 13:55 | 2 | RBLX | Analyst | Roblox: Audience Growth Has Moderated, Now Is The Time To Sell (Rating Downgrade) | [link](https://finnhub.io/api/news?id=60bb012b0d07b6644b0f119dddb1ac0978da42ef78d5e8a5536893cd03147853) |
 | 12-28 13:55 | 1 | SMCI | Financing/distress | A 64-Year-Old Who Bought 1,000 Super Micro Shares at $4 Just Watched a Dilution Plan Send It Down 6%. Here’s What’s Left of His $23,000 Gain | [link](https://finnhub.io/api/news?id=f7a79a84c9d399a314d902a409b6b87bd6dfec3726a1d200df1686e702aae79b) |
 | 12-27 16:06 | 2 | META | Contract/customer | Pixelworks Signs TrueCut Licensing Deal With Meta | [link](https://finnhub.io/api/news?id=c82d103b69c9c93159d2f815773b46844e9daa129d0d77e14f415f30bedf6fed) |
-| 12-27 11:40 | 1 | ORCL | Financing/distress | Arthur Hayes Says An Oracle Or SoftBank Bankruptcy Would Signal The AI Bubble Has Popped — He'd Bet On Crypto And Gold For 5x Returns | [link](https://finnhub.io/api/news?id=949394918caac90e715107db629b0cf03b4fbf99d2534f1f56dd960ef91dbebe) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -66,11 +82,11 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-30 13:38 | 2 | — | Fed/rates | Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5) |
 | 12-30 06:22 | 2 | — | Market stress | UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5) |
 | 12-29 04:50 | 2 | — | Market stress | Truck crash kills at least 41 in Nigeria - Reuters | [link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHVlUWQyTTFUeWxHWWFHNG5odlMzTGhCejRvWm94ODRFM3cxMmNBLU9vYm9NWnlkTUp4WEMycmhacXRkdWxZZS15WFNOdmtnNUpMeU1LQVlsRkZEZEp3X1JHMHB6MXU2NWFXMXJ4OWhrZk1HeWxxZUlENUFMNmw5eUZMRVNROTM1dHow?oc=5) |
 | 12-28 13:55 | 2 | — | Policy/trade | Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 | [link](https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html) |
 | 12-28 13:55 | 2 | — | Policy/trade | Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters | [link](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5) |
-| 12-27 11:40 | 2 | — | Market stress | Four killed in Nepal helicopter crash - Reuters | [link](https://news.google.com/rss/articles/CBMikwFBVV95cUxNVW1Vc1VaN09BMG9MVXpaZDBSTk1sR0hpeUJKcWtqRnZ6MG1VNXhUYzdIazQ3SG05aWdiRGxVOGhnYVE2OVFIQ2EzUktNU1Fub1Rla040S1RzaEhSREJWWFc2TGV1RVhJSjBreGYxUkVMVkVnRUtrTklXNGpzRHNjUENVMFIzRVVBUlRqeU9PT25fVzA?oc=5) |
 
 ## Watcher health
 
