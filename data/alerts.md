@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-31 10:14 ET
+# Alerts — watcher run 2026-12-31 16:29 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-31 16:29 | 2 | WFC | Analyst | Wells Fargo Downgraded Freeport and Its Chairman Filed to Sell | [link](https://finnhub.io/api/news?id=113c6c52a5bdd1442ddd87a10eb9b5fcc77bc3321045db83e90ab544fc956ed5) |
 | 12-31 10:14 | 2 | NVDA | Legal/regulatory | Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers | [link](https://finnhub.io/api/news?id=2464e26279544c5a6cbe95ac6a20bc48d0d43560c8ded32f5bde4a720caaabc0) |
 | 12-31 10:14 | 1 | COST | Legal/regulatory | Costco to Pay $15M in Class Action Labor Settlement | [link](https://finnhub.io/api/news?id=6add71893e6b7a02d1ae2b614f1cd20a07b57b4a640d374daaa998f48b2288db) |
 | 12-31 10:14 | 1 | AMD | Legal/regulatory | AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes | [link](https://finnhub.io/api/news?id=ae003dd7f0675f0be9a99c211ad4e6308607dfba9f0754bb14bceec7450d7b19) |
@@ -63,26 +64,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-29 12:55 | 2 | COIN | Analyst | Quantum Means “a Weakening of Elliptic Curve Cryptography,” Not a Break. Coinbase Still Has Time to Upgrade | [link](https://finnhub.io/api/news?id=34956cee0e462a342bc930a6701e24de4d1e6133649585e7a0e5177c52906e30) |
 | 12-29 04:50 | 1 | IONQ | Up 5.1% (premarket) | IONQ +5.1% at 31.08 vs 29.57 close (premarket, 04:50 ET) |  |
 | 12-28 21:20 | 2 | VZ | Buyback/dividend | Verizon's stock buyback has a perk for dividend investors | [link](https://finnhub.io/api/news?id=1ba3d096d4fd1fa8c559764644d8e096f045bf9847b467773b93b311f9f7ff1c) |
-| 12-28 13:55 | 1 | COIN | Down 4.0% (regular) | COIN -4.0% at 97.62 vs 101.72 close (regular, 13:55 ET) |  |
-| 12-28 13:55 | 1 | IONQ | Down 5.5% (regular) | IONQ -5.5% at 29.33 vs 31.02 close (regular, 13:55 ET) |  |
-| 12-28 13:55 | 1 | BFLY | Down 12.5% (regular) | BFLY -12.5% at 4.97 vs 5.68 close (regular, 13:55 ET) |  |
-| 12-28 13:55 | 1 | RIVN | Down 4.5% (regular) | RIVN -4.5% at 12.56 vs 13.15 close (regular, 13:55 ET) |  |
-| 12-28 13:55 | 1 | SOUN | Down 5.7% (regular) | SOUN -5.7% at 2.50 vs 2.65 close (regular, 13:55 ET) |  |
-| 12-28 13:55 | 1 | ACHR | Down 4.7% (regular) | ACHR -4.7% at 2.85 vs 2.99 close (regular, 13:55 ET) |  |
-| 12-28 13:55 | 2 | MSFT | Buyback/dividend | Will Dividends and Buybacks Keep Microsoft Stock Appealing Amid Capex? | [link](https://finnhub.io/api/news?id=e102cc85888c639e4d4039c9c966241a102b91f3b3712044922b07730d6914ee) |
-| 12-28 13:55 | 1 | NVDA | Legal/regulatory | US Stocks Fall In Morning Trade –  NVDA, INTC, USAR, CRML Shares In Focus Amid Chip Export Control, Cuba Strike | [link](https://finnhub.io/api/news?id=dab0772530e7984283932718d81585518cde9d516350275ffef1527103507005) |
-| 12-28 13:55 | 2 | AMZN | Restructuring | Claude AI Predicts 55% Chance of 10,000 Amazon Job Cuts | [link](https://finnhub.io/api/news?id=a9777d9dc0766b7e1cc17c113066441c32e1d8ed4df1e6fa5671f5f259fef9e4) |
-| 12-28 13:55 | 1 | JNJ | Deal | Johnson & Johnson Completes Acquisition of Ollin Biosciences Strengthening Ophthalmology Pipeline | [link](https://finnhub.io/api/news?id=60418092a5d9e5e2fb949a216174ece6a75812c59a34c80c5b800ae1fa192c10) |
-| 12-28 13:55 | 1 | GS | Deal | Update: Goldman Sachs Alternatives to Take Controlling Stake in Korean Navigation Service | [link](https://finnhub.io/api/news?id=3ad4cdc2e3a0ad2cc17e99b9021f8faab952857e3ad28c184b0f9ca146cf980c) |
-| 12-28 13:55 | 1 | T | Deal | Her Father Gave Her $6,626 of AT&T Stock Between 1955 and 1962. She Reinvested the Dividends and Kept Every Spinoff. By 1999 She Had 10 Stocks Worth More Than $1 Million | [link](https://finnhub.io/api/news?id=33cf1979cc58bd991835f400feadc0046fe18e3e8a0c9a85bcd4951427e37e29) |
-| 12-28 13:55 | 2 | MU | Analyst | Micron: This Is The Perfect Time To Sell (Rating Downgrade) | [link](https://finnhub.io/api/news?id=07a29f451190770357ddcd89bbc7c8358358bc6dfd509a883b93a05523ab0e3a) |
-| 12-28 13:55 | 2 | RBLX | Analyst | Roblox: Audience Growth Has Moderated, Now Is The Time To Sell (Rating Downgrade) | [link](https://finnhub.io/api/news?id=60bb012b0d07b6644b0f119dddb1ac0978da42ef78d5e8a5536893cd03147853) |
-| 12-28 13:55 | 1 | SMCI | Financing/distress | A 64-Year-Old Who Bought 1,000 Super Micro Shares at $4 Just Watched a Dilution Plan Send It Down 6%. Here’s What’s Left of His $23,000 Gain | [link](https://finnhub.io/api/news?id=f7a79a84c9d399a314d902a409b6b87bd6dfec3726a1d200df1686e702aae79b) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-31 16:29 | 2 | INTC | 8-K: 5.02 Executive/director change | 8-K - INTEL CORP (0000050863) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/50863/000005086326000199/0000050863-26-000199-index.htm) |
+| 12-31 16:29 | 2 | AON | 8-K: 5.02 Executive/director change | 8-K - Aon plc (0000315293) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/315293/000119312526516370/0001193125-26-516370-index.htm) |
+| 12-31 16:29 | 2 | AAL | 8-K: 5.02 Executive/director change | 8-K - American Airlines Group Inc. (0000006201) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/6201/000119312526516361/0001193125-26-516361-index.htm) |
+| 12-31 16:29 | 2 | TXRH | 8-K: 5.02 Executive/director change | 8-K - Texas Roadhouse, Inc. (0001289460) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1289460/000162828026081564/0001628280-26-081564-index.htm) |
 | 12-31 10:14 | 2 | FCX | Up 14.2% (regular) | FCX +14.2% at 57.14 vs 50.03 close (regular, 10:10 ET) |  |
 | 12-30 19:08 | 2 | GPC | 8-K: 1.01 Material agreement | 8-K - GENUINE PARTS CO (0000040987) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/40987/000119312526515311/0001193125-26-515311-index.htm) |
 | 12-30 19:08 | 2 | SANM | 8-K: 5.02 Executive/director change | 8-K - SANMINA CORP (0000897723) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/897723/000110465926141673/0001104659-26-141673-index.htm) |
@@ -92,7 +82,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-29 18:28 | 2 | PODD | 8-K: 1.01 Material agreement | 8-K - INSULET CORP (0001145197) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1145197/000114519726000231/0001145197-26-000231-index.htm) |
 | 12-29 12:55 | 2 | FLEX | 8-K: 1.01 Material agreement | 8-K - FLEX LTD. (0000866374) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866374/000110465926141180/0001104659-26-141180-index.htm) |
 | 12-28 21:20 | 2 | DVN | 8-K: 5.02 Executive/director change | 8-K - DEVON ENERGY CORP/DE (0001090012) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1090012/000119312526510730/0001193125-26-510730-index.htm) |
-| 12-28 13:55 | 2 | YUM | 8-K: 1.01 Material agreement | 8-K - YUM BRANDS INC (0001041061) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1041061/000110465926140715/0001104659-26-140715-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -106,8 +95,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-30 13:38 | 2 | — | Fed/rates | Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5) |
 | 12-30 06:22 | 2 | — | Market stress | UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5) |
 | 12-29 04:50 | 2 | — | Market stress | Truck crash kills at least 41 in Nigeria - Reuters | [link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHVlUWQyTTFUeWxHWWFHNG5odlMzTGhCejRvWm94ODRFM3cxMmNBLU9vYm9NWnlkTUp4WEMycmhacXRkdWxZZS15WFNOdmtnNUpMeU1LQVlsRkZEZEp3X1JHMHB6MXU2NWFXMXJ4OWhrZk1HeWxxZUlENUFMNmw5eUZMRVNROTM1dHow?oc=5) |
-| 12-28 13:55 | 2 | — | Policy/trade | Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 | [link](https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html) |
-| 12-28 13:55 | 2 | — | Policy/trade | Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters | [link](https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5) |
 
 ## Watcher health
 
