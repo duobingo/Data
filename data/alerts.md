@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-31 02:00 ET
+# Alerts — watcher run 2026-12-31 10:14 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,15 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-31 10:14 | 2 | NVDA | Legal/regulatory | Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers | [link](https://finnhub.io/api/news?id=2464e26279544c5a6cbe95ac6a20bc48d0d43560c8ded32f5bde4a720caaabc0) |
+| 12-31 10:14 | 1 | COST | Legal/regulatory | Costco to Pay $15M in Class Action Labor Settlement | [link](https://finnhub.io/api/news?id=6add71893e6b7a02d1ae2b614f1cd20a07b57b4a640d374daaa998f48b2288db) |
+| 12-31 10:14 | 1 | AMD | Legal/regulatory | AMD Stock Has a $17 Billion AI Opportunity, but Export Controls Just Hit the Brakes | [link](https://finnhub.io/api/news?id=ae003dd7f0675f0be9a99c211ad4e6308607dfba9f0754bb14bceec7450d7b19) |
+| 12-31 10:14 | 2 | PEP | Analyst | Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades | [link](https://finnhub.io/api/news?id=29f019ff13bed8ccc0bbc91168e46da94418c3d442551dd07face3a7c6bd9e7c) |
+| 12-31 10:14 | 2 | PANW | Analyst | Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades | [link](https://finnhub.io/api/news?id=29f019ff13bed8ccc0bbc91168e46da94418c3d442551dd07face3a7c6bd9e7c) |
+| 12-31 10:14 | 2 | SHOP | Analyst | Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades | [link](https://finnhub.io/api/news?id=29f019ff13bed8ccc0bbc91168e46da94418c3d442551dd07face3a7c6bd9e7c) |
+| 12-31 10:14 | 2 | SMCI | Legal/regulatory | Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers | [link](https://finnhub.io/api/news?id=2464e26279544c5a6cbe95ac6a20bc48d0d43560c8ded32f5bde4a720caaabc0) |
+| 12-31 10:14 | 1 | ASML | Legal/regulatory | ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says | [link](https://finnhub.io/api/news?id=4b6fdbe3b37ca651b9243a1e8d961d19ea45f50b062c0b116449d89d7bbcad11) |
+| 12-31 10:14 | 2 | SPCX | Analyst | Wall Street Wrap: Analysts Back SPCX, SHOP and ANT– GEV, PANW, PEP Draw Downgrades | [link](https://finnhub.io/api/news?id=29f019ff13bed8ccc0bbc91168e46da94418c3d442551dd07face3a7c6bd9e7c) |
 | 12-31 02:00 | 1 | UNH | Deal | ‘They Would Run Away From This Deal in a Second,’ Mark Cuban Just Wrote of UnitedHealth’s Latest Takeover Bid. Here’s the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed | [link](https://finnhub.io/api/news?id=6a740ff367761460c7af1f3ae6f5afe2db6fbe6d3fd526826b274b1beb732395) |
 | 12-30 19:08 | 1 | NFLX | Guidance | Netflix (NFLX) Cut Its 2026 Ad Revenue Forecast. Can 15 New Markets Help in 2027? | [link](https://finnhub.io/api/news?id=85a5c57d2dbf6c993a6aa1d549fa8753f4955dc8e70b0bf2a9426bc32df0c335) |
 | 12-30 19:08 | 1 | NKE | Financing/distress | Popular fitness brand, Nike partner faces Chapter 11 deadline | [link](https://finnhub.io/api/news?id=e18edc192d4b0d27d029fc996b17102a272c6057430c204b1765225b65daea3c) |
@@ -74,6 +83,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-31 10:14 | 2 | FCX | Up 14.2% (regular) | FCX +14.2% at 57.14 vs 50.03 close (regular, 10:10 ET) |  |
 | 12-30 19:08 | 2 | GPC | 8-K: 1.01 Material agreement | 8-K - GENUINE PARTS CO (0000040987) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/40987/000119312526515311/0001193125-26-515311-index.htm) |
 | 12-30 19:08 | 2 | SANM | 8-K: 5.02 Executive/director change | 8-K - SANMINA CORP (0000897723) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/897723/000110465926141673/0001104659-26-141673-index.htm) |
 | 12-30 19:08 | 2 | FISV | 8-K: 5.02 Executive/director change | 8-K - FISERV INC (0000798354) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/798354/000119312526515218/0001193125-26-515218-index.htm) |
@@ -88,6 +98,10 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-31 10:14 | 2 | — | Policy/trade | PODCAST: Luxury gaffes, copper tariffs, Epstein and Dune III - Reuters | [link](https://news.google.com/rss/articles/CBMilAFBVV95cUxNYVlLLTgtYlpCMDhHdUUwUmJuTElDcnM2NXhaTlpfbnlmQU01NnZFMWd5b3J6YV9FSm14UzlwMnJWNTJKMUFaRVJwcW1VZ0tFcjd1M3dQRFlqSGh1cXZvdHVHbThkV083UUNrTVQyekNqQ2tzR0lYdUxqd0xrMTZXaEtSMTNXc01DZ3ZIbFV5aVJ5RFpV?oc=5) |
+| 12-31 10:14 | 2 | — | Policy/trade | Oil and copper jump as Trump imposes new tariffs and speculation grows over Iran - Reuters | [link](https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5) |
+| 12-31 10:14 | 2 | — | Policy/trade | Copper miners rise as Trump announces tariffs on refined copper imports - Reuters | [link](https://news.google.com/rss/articles/CBMiswFBVV95cUxQWXpIMlZpQVJEd0Z3Rm10UmxQY3Awd2JFejFxdHR3cTlrazg3VzdGMjFFRzhVcDU5M2xWOWVjbHdFekhRb2dQSDFUNllibXBBWWNCX3cyaTJKakYyWlJIMWFaTzVRdURSLUhoNDg5amh2Q29XZHdiRGljY0hFQWhCM2hpWGlWSVE2alljVkhsZUF4UjZEVFJZdHFmRlhsbG1YUXhYRDVMMUtYNjVOR1ZUQVd6MA?oc=5) |
+| 12-31 10:14 | 2 | — | Policy/trade | Reaction to US imposing import tariffs on refined copper - Reuters | [link](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5) |
 | 12-30 19:08 | 2 | — | Fed/rates | World shares stay down after hawkish Fed minutes, oil drops - Reuters | [link](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5) |
 | 12-30 13:38 | 2 | — | Fed/rates | Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5) |
 | 12-30 06:22 | 2 | — | Market stress | UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5) |
