@@ -1,51 +1,6 @@
 {
  "alerts": [
   {
-   "id": "949c9718f5c0a0af",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "META",
-   "name": "Meta Platforms",
-   "sector": "Communication Services",
-   "severity": 2,
-   "category": "Legal/regulatory",
-   "title": "Meta Stock: What the EU's TikTok Addictive-Design Fine Means for Meta Platforms",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=cbb6d105a03b3b870dfe379251071d97182ba84fb1f229233ba32fe49d644180",
-   "published": "2026-12-23 17:20",
-   "first_seen": "2026-12-23T21:51-05:00"
-  },
-  {
-   "id": "81d75439cd0e917c",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "AMAT",
-   "name": "Applied Materials",
-   "sector": "Information Technology",
-   "severity": 2,
-   "category": "Analyst",
-   "title": "Why Applied Materials (AMAT) Drew a Downgrade After Record Sales",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=9b203c37d81158ba5fda63c8994e2aea37cdd1117ab6137b3c3472914281bf5f",
-   "published": "2026-12-23 18:30",
-   "first_seen": "2026-12-23T21:51-05:00"
-  },
-  {
-   "id": "53d524d5c05e77de",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "ASML",
-   "name": "",
-   "sector": "",
-   "severity": 2,
-   "category": "Analyst",
-   "title": "ASML Holding (ASML) Sees Demand Outpacing Supply. Can Upgrades Help?",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=e42b8891a2f083397f5fc4dfd17ab62c151dbc0b2153ff988c66ee59568ceaf4",
-   "published": "2026-12-23 18:32",
-   "first_seen": "2026-12-23T21:51-05:00"
-  },
-  {
    "id": "6fe2e04bad35e213",
    "kind": "news",
    "group": "tracked",
@@ -1710,8 +1665,23 @@
    "url": "https://www.sec.gov/Archives/edgar/data/798354/000119312526515218/0001193125-26-515218-index.htm",
    "published": "2026-12-30 16:01",
    "first_seen": "2026-12-30T19:08-05:00"
+  },
+  {
+   "id": "1911e1dba6a8f30e",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "UNH",
+   "name": "UnitedHealth Group",
+   "sector": "Health Care",
+   "severity": 1,
+   "category": "Deal",
+   "title": "\u2018They Would Run Away From This Deal in a Second,\u2019 Mark Cuban Just Wrote of UnitedHealth\u2019s Latest Takeover Bid. Here\u2019s the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=6a740ff367761460c7af1f3ae6f5afe2db6fbe6d3fd526826b274b1beb732395",
+   "published": "2026-12-30 20:17",
+   "first_seen": "2026-12-31T02:00-05:00"
   }
  ],
- "last_run": "2026-12-30T19:08-05:00",
+ "last_run": "2026-12-31T02:00-05:00",
  "errors": []
 }

@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-30 19:08 ET
+# Alerts — watcher run 2026-12-31 02:00 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-31 02:00 | 1 | UNH | Deal | ‘They Would Run Away From This Deal in a Second,’ Mark Cuban Just Wrote of UnitedHealth’s Latest Takeover Bid. Here’s the Math for a 71-Year-Old Retiree on One of Its Medicare Plans Who Needs Both Cataracts Removed | [link](https://finnhub.io/api/news?id=6a740ff367761460c7af1f3ae6f5afe2db6fbe6d3fd526826b274b1beb732395) |
 | 12-30 19:08 | 1 | NFLX | Guidance | Netflix (NFLX) Cut Its 2026 Ad Revenue Forecast. Can 15 New Markets Help in 2027? | [link](https://finnhub.io/api/news?id=85a5c57d2dbf6c993a6aa1d549fa8753f4955dc8e70b0bf2a9426bc32df0c335) |
 | 12-30 19:08 | 1 | NKE | Financing/distress | Popular fitness brand, Nike partner faces Chapter 11 deadline | [link](https://finnhub.io/api/news?id=e18edc192d4b0d27d029fc996b17102a272c6057430c204b1765225b65daea3c) |
 | 12-30 19:08 | 2 | ASML | Contract/customer | ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028 | [link](https://finnhub.io/api/news?id=7cbd251be81fd6192c7e2fd12ea46805116ce2db520c82daeceb9d3f926137ae) |
