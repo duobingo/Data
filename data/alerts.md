@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-30 13:38 ET
+# Alerts — watcher run 2026-12-30 19:08 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,9 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-30 19:08 | 1 | NFLX | Guidance | Netflix (NFLX) Cut Its 2026 Ad Revenue Forecast. Can 15 New Markets Help in 2027? | [link](https://finnhub.io/api/news?id=85a5c57d2dbf6c993a6aa1d549fa8753f4955dc8e70b0bf2a9426bc32df0c335) |
+| 12-30 19:08 | 1 | NKE | Financing/distress | Popular fitness brand, Nike partner faces Chapter 11 deadline | [link](https://finnhub.io/api/news?id=e18edc192d4b0d27d029fc996b17102a272c6057430c204b1765225b65daea3c) |
+| 12-30 19:08 | 2 | ASML | Contract/customer | ASML Wins $6.9 Billion SK hynix Order With Deliveries Through 2028 | [link](https://finnhub.io/api/news?id=7cbd251be81fd6192c7e2fd12ea46805116ce2db520c82daeceb9d3f926137ae) |
 | 12-30 13:38 | 1 | CRWD | Up 4.5% (regular) | CRWD +4.5% at 274.94 vs 263.13 close (regular, 13:35 ET) |  |
 | 12-30 13:38 | 1 | IONQ | Up 6.1% (regular) | IONQ +6.1% at 34.02 vs 32.05 close (regular, 13:35 ET) |  |
 | 12-30 13:38 | 1 | BFLY | Down 5.4% (regular) | BFLY -5.4% at 4.84 vs 5.11 close (regular, 13:35 ET) |  |
@@ -65,12 +68,14 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-28 13:55 | 2 | MU | Analyst | Micron: This Is The Perfect Time To Sell (Rating Downgrade) | [link](https://finnhub.io/api/news?id=07a29f451190770357ddcd89bbc7c8358358bc6dfd509a883b93a05523ab0e3a) |
 | 12-28 13:55 | 2 | RBLX | Analyst | Roblox: Audience Growth Has Moderated, Now Is The Time To Sell (Rating Downgrade) | [link](https://finnhub.io/api/news?id=60bb012b0d07b6644b0f119dddb1ac0978da42ef78d5e8a5536893cd03147853) |
 | 12-28 13:55 | 1 | SMCI | Financing/distress | A 64-Year-Old Who Bought 1,000 Super Micro Shares at $4 Just Watched a Dilution Plan Send It Down 6%. Here’s What’s Left of His $23,000 Gain | [link](https://finnhub.io/api/news?id=f7a79a84c9d399a314d902a409b6b87bd6dfec3726a1d200df1686e702aae79b) |
-| 12-27 16:06 | 2 | META | Contract/customer | Pixelworks Signs TrueCut Licensing Deal With Meta | [link](https://finnhub.io/api/news?id=c82d103b69c9c93159d2f815773b46844e9daa129d0d77e14f415f30bedf6fed) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-30 19:08 | 2 | GPC | 8-K: 1.01 Material agreement | 8-K - GENUINE PARTS CO (0000040987) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/40987/000119312526515311/0001193125-26-515311-index.htm) |
+| 12-30 19:08 | 2 | SANM | 8-K: 5.02 Executive/director change | 8-K - SANMINA CORP (0000897723) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/897723/000110465926141673/0001104659-26-141673-index.htm) |
+| 12-30 19:08 | 2 | FISV | 8-K: 5.02 Executive/director change | 8-K - FISERV INC (0000798354) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/798354/000119312526515218/0001193125-26-515218-index.htm) |
 | 12-29 18:28 | 2 | CLF | 8-K: 5.02 Executive/director change | 8-K/A - CLEVELAND-CLIFFS INC. (0000764065) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764065/000076406526000132/0000764065-26-000132-index.htm) |
 | 12-29 18:28 | 2 | AXON | 8-K: 2.01 Acquisition/disposition completed | 8-K - AXON ENTERPRISE, INC. (0001069183) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/0001628280-26-081411-index.htm) |
 | 12-29 18:28 | 2 | PODD | 8-K: 1.01 Material agreement | 8-K - INSULET CORP (0001145197) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1145197/000114519726000231/0001145197-26-000231-index.htm) |
@@ -82,6 +87,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-30 19:08 | 2 | — | Fed/rates | World shares stay down after hawkish Fed minutes, oil drops - Reuters | [link](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5) |
 | 12-30 13:38 | 2 | — | Fed/rates | Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5) |
 | 12-30 06:22 | 2 | — | Market stress | UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5) |
 | 12-29 04:50 | 2 | — | Market stress | Truck crash kills at least 41 in Nigeria - Reuters | [link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHVlUWQyTTFUeWxHWWFHNG5odlMzTGhCejRvWm94ODRFM3cxMmNBLU9vYm9NWnlkTUp4WEMycmhacXRkdWxZZS15WFNOdmtnNUpMeU1LQVlsRkZEZEp3X1JHMHB6MXU2NWFXMXJ4OWhrZk1HeWxxZUlENUFMNmw5eUZMRVNROTM1dHow?oc=5) |
