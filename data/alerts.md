@@ -1,4 +1,4 @@
-# Alerts — watcher run 2027-01-01 13:07 ET
+# Alerts — watcher run 2027-01-01 18:56 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,7 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 01-01 18:56 | 2 | META | Legal/regulatory | What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal? | [link](https://finnhub.io/api/news?id=1290ea4170ce059d054460d49611b07e8fdea2a083de7250eb1fcdf074612923) |
 | 01-01 04:59 | 2 | PEP | Analyst | The Founder of Fritos Borrowed $100 From His Mother in 1932 and Cooked the First Batches in Her Kitchen. PepsiCo Was Just Downgraded Over Weight-Loss Drugs, and a 70-Year-Old With 1,000 Shares Still Collects $5,920 a Yea | [link](https://finnhub.io/api/news?id=3643cc3292df205cb94895044828e50652b146d867b30a1a7829bad7e62a9c98) |
 | 01-01 04:59 | 1 | MU | Legal/regulatory | Did AI Demand And Export Curbs Just Shift Micron's (MU) Investment Narrative? | [link](https://finnhub.io/api/news?id=8a3366bd9cd0426174a28ab48c2fa503fc61936888e4928f62d08fb2bf7b9fbd) |
 | 12-31 21:13 | 2 | NVDA | Legal/regulatory | Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout | [link](https://finnhub.io/api/news?id=ff72043794762ca1ad8e43805f302bd917eac7c19bd5cad44e2dab291d6e0ca6) |
@@ -45,15 +46,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-30 06:22 | 2 | WMT | Buyback/dividend | Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity | [link](https://finnhub.io/api/news?id=36cfc23edb75a89f90098732cb9c7fa83cac2636f8dce9d98a2cc1746786f779) |
 | 12-30 06:22 | 2 | MU | Buyback/dividend | Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity | [link](https://finnhub.io/api/news?id=36cfc23edb75a89f90098732cb9c7fa83cac2636f8dce9d98a2cc1746786f779) |
 | 12-30 06:22 | 2 | MO | Buyback/dividend | Altria Group (MO) Dividend Raise And Deal Talk Put Valuation Back In Focus | [link](https://finnhub.io/api/news?id=f7dfa2bd6e5f28a5b53985f48ad70dfb25377daa63b9c60777ce00c840dd763f) |
-| 12-29 18:28 | 2 | AVGO | Analyst | Erste Upgrades Broadcom Stock to Buy as Contracted Revenue Reaches $186 Billion | [link](https://finnhub.io/api/news?id=156260b6d0640e9e7829ca49be00c1d254652e1a189eb762b568e6dec188415d) |
-| 12-29 18:28 | 2 | TSLA | Legal/regulatory | Tesla Stock Dips as NHTSA Expands Door Handle Probe to 3.7 Million Vehicles | [link](https://finnhub.io/api/news?id=81b49abedfaac43e54b866d8d033881a09109b3c89ac668cdec52132185f9f0c) |
-| 12-29 18:28 | 2 | TSLA | Legal/regulatory | Tesla Stock Faces a Fresh Multimillion-Vehicle Recall Risk | [link](https://finnhub.io/api/news?id=c5d3b6bb95539b0a0ea00481ce2697890d2d911a249e4f1c2d56987925783df0) |
-| 12-29 18:28 | 2 | TSLA | Legal/regulatory | Tesla Door-Handle Probe Grows to 3.7 Million Vehicles From 174,000 | [link](https://finnhub.io/api/news?id=3ba8edd3e1f3a40cb877a590eda53e8f322071c51929c6a20316b2a2b5135a22) |
-| 12-29 18:28 | 2 | PEP | Analyst | PepsiCo Stock Gets a Downgrade amid ‘Expanding Adoption of GLP-1 Medications’ | [link](https://finnhub.io/api/news?id=30a574a3993dd8a7d3201c095cf5ea231c6e4f507af546fc1f4d82e0dfba155d) |
-| 12-29 18:28 | 2 | PEP | Analyst | PepsiCo Stock Has Little Room to Run -- Wall Street Slaps It With a Downgrade | [link](https://finnhub.io/api/news?id=7ac40e63c5d821766a975f7ecab0385259bd9b00570b539aaf6ae5109817e526) |
-| 12-29 18:28 | 2 | NOW | Legal/regulatory | ServiceNow (NOW) Stock May Be Overvalued On AI Lawsuit Claims | [link](https://finnhub.io/api/news?id=3cab0247041a7db0650cdecc098158d91f548c628c7dcedecfbe5c9dec8ee8c4) |
-| 12-29 18:28 | 1 | MU | Financing/distress | Micron Falls 5% on Softer Memory Price Outlook as Pentagon Delists China Rival | [link](https://finnhub.io/api/news?id=e2a7b772863e4d32055e185dab7056d05d0bc14c2921fb3f3125ee38364ff40c) |
-| 12-29 18:28 | 1 | LRCX | Legal/regulatory | Lam Research (LRCX) Stock May Be Near Fair Value After Export Control Law | [link](https://finnhub.io/api/news?id=5c503932fb2bc426150550662c320de46403f82506793752f0125a14c01a0bb4) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -67,9 +59,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-30 19:08 | 2 | GPC | 8-K: 1.01 Material agreement | 8-K - GENUINE PARTS CO (0000040987) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/40987/000119312526515311/0001193125-26-515311-index.htm) |
 | 12-30 19:08 | 2 | SANM | 8-K: 5.02 Executive/director change | 8-K - SANMINA CORP (0000897723) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/897723/000110465926141673/0001104659-26-141673-index.htm) |
 | 12-30 19:08 | 2 | FISV | 8-K: 5.02 Executive/director change | 8-K - FISERV INC (0000798354) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/798354/000119312526515218/0001193125-26-515218-index.htm) |
-| 12-29 18:28 | 2 | CLF | 8-K: 5.02 Executive/director change | 8-K/A - CLEVELAND-CLIFFS INC. (0000764065) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764065/000076406526000132/0000764065-26-000132-index.htm) |
-| 12-29 18:28 | 2 | AXON | 8-K: 2.01 Acquisition/disposition completed | 8-K - AXON ENTERPRISE, INC. (0001069183) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/0001628280-26-081411-index.htm) |
-| 12-29 18:28 | 2 | PODD | 8-K: 1.01 Material agreement | 8-K - INSULET CORP (0001145197) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1145197/000114519726000231/0001145197-26-000231-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 

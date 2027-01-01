@@ -1,35 +1,6 @@
 {
  "alerts": [
   {
-   "id": "91ab7f5c1e3e843e",
-   "kind": "price",
-   "group": "tracked",
-   "ticker": "KKR",
-   "name": "KKR & Co.",
-   "sector": "Financials",
-   "severity": 1,
-   "category": "Down 5.4% (after-hours)",
-   "title": "KKR -5.4% at 89.06 vs 94.18 close (after-hours, 14:00 ET)",
-   "url": "",
-   "move_pct": -5.44,
-   "first_seen": "2026-12-25T16:55-05:00"
-  },
-  {
-   "id": "16f8633d69cb4d0f",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "NEE",
-   "name": "NextEra Energy",
-   "sector": "Utilities",
-   "severity": 1,
-   "category": "Deal",
-   "title": "NextEra Is the Quiet Winner in Ares\u2019 $11-a-Unit XPLR Buyout",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=819e157d162b79684b0ebe122941a7558c5244ca35e6628f7e34ec3614d86b96",
-   "published": "2026-12-25 12:58",
-   "first_seen": "2026-12-25T16:55-05:00"
-  },
-  {
    "id": "d6c5b4b260470819",
    "kind": "news",
    "group": "tracked",
@@ -1709,8 +1680,23 @@
    "url": "https://finnhub.io/api/news?id=8a3366bd9cd0426174a28ab48c2fa503fc61936888e4928f62d08fb2bf7b9fbd",
    "published": "2027-01-01 00:09",
    "first_seen": "2027-01-01T04:59-05:00"
+  },
+  {
+   "id": "984585c9ec0e73ef",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "META",
+   "name": "Meta Platforms",
+   "sector": "Communication Services",
+   "severity": 2,
+   "category": "Legal/regulatory",
+   "title": "What Could Meta Platforms (META) Discovery In California Scam Ad Lawsuit Reveal?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=1290ea4170ce059d054460d49611b07e8fdea2a083de7250eb1fcdf074612923",
+   "published": "2027-01-01 15:07",
+   "first_seen": "2027-01-01T18:56-05:00"
   }
  ],
- "last_run": "2027-01-01T13:07-05:00",
+ "last_run": "2027-01-01T18:56-05:00",
  "errors": []
 }
