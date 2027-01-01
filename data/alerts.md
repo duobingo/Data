@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-31 16:29 ET
+# Alerts — watcher run 2026-12-31 21:13 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 12-31 21:13 | 2 | NVDA | Legal/regulatory | Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout | [link](https://finnhub.io/api/news?id=ff72043794762ca1ad8e43805f302bd917eac7c19bd5cad44e2dab291d6e0ca6) |
+| 12-31 21:13 | 1 | AMZN | Deal | Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60% | [link](https://finnhub.io/api/news?id=d12573f5f308d3d70eeca7c448597a3a54e8fcd12533eba24a0cdfbc8c0cbb3e) |
 | 12-31 16:29 | 2 | WFC | Analyst | Wells Fargo Downgraded Freeport and Its Chairman Filed to Sell | [link](https://finnhub.io/api/news?id=113c6c52a5bdd1442ddd87a10eb9b5fcc77bc3321045db83e90ab544fc956ed5) |
 | 12-31 10:14 | 2 | NVDA | Legal/regulatory | Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers | [link](https://finnhub.io/api/news?id=2464e26279544c5a6cbe95ac6a20bc48d0d43560c8ded32f5bde4a720caaabc0) |
 | 12-31 10:14 | 1 | COST | Legal/regulatory | Costco to Pay $15M in Class Action Labor Settlement | [link](https://finnhub.io/api/news?id=6add71893e6b7a02d1ae2b614f1cd20a07b57b4a640d374daaa998f48b2288db) |
