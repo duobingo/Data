@@ -1,4 +1,4 @@
-# Alerts — watcher run 2027-01-01 04:59 ET
+# Alerts — watcher run 2027-01-01 13:07 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -54,18 +54,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-29 18:28 | 2 | NOW | Legal/regulatory | ServiceNow (NOW) Stock May Be Overvalued On AI Lawsuit Claims | [link](https://finnhub.io/api/news?id=3cab0247041a7db0650cdecc098158d91f548c628c7dcedecfbe5c9dec8ee8c4) |
 | 12-29 18:28 | 1 | MU | Financing/distress | Micron Falls 5% on Softer Memory Price Outlook as Pentagon Delists China Rival | [link](https://finnhub.io/api/news?id=e2a7b772863e4d32055e185dab7056d05d0bc14c2921fb3f3125ee38364ff40c) |
 | 12-29 18:28 | 1 | LRCX | Legal/regulatory | Lam Research (LRCX) Stock May Be Near Fair Value After Export Control Law | [link](https://finnhub.io/api/news?id=5c503932fb2bc426150550662c320de46403f82506793752f0125a14c01a0bb4) |
-| 12-29 12:55 | 1 | IONQ | Up 8.9% (regular) | IONQ +8.9% at 32.21 vs 29.57 close (regular, 12:55 ET) |  |
-| 12-29 12:55 | 1 | TSLA | Deal | ‘Combined They Would Be a More Powerful Force,’ Says ARK’s Brett Winton. Tesla Has Sunk 14% This Year. Here’s When He Expects Merger Talks to Resume | [link](https://finnhub.io/api/news?id=7bd1cd4624937780e317dfc2c2eb72fdd54394bf99cb2c268fc0b6ed3c72821c) |
-| 12-29 12:55 | 2 | TSLA | Legal/regulatory | Tesla faces possible US recall as door probe reaches five models | [link](https://finnhub.io/api/news?id=e712a04a874a706d1f83702a6fc8aac72d45442bc4e56bbfc69b5973b142ddcf) |
-| 12-29 12:55 | 2 | TSLA | Legal/regulatory | US dramatically expands Tesla door handle investigation to include all 5 models | [link](https://finnhub.io/api/news?id=ff0e51b98ff27e180f1de6d855f4c3b47d40bc47e69fd959aef332ad8cbfa00a) |
-| 12-29 12:55 | 2 | TSLA | Legal/regulatory | Update: Tesla Faces NHTSA Engineering Probe Over Door Handle Failures Affecting 3.7 Million Vehicles | [link](https://finnhub.io/api/news?id=fb8a4ff45b31832834af258cfae765677a6d6ee6ae73788a4b67852cbc6d43bc) |
-| 12-29 12:55 | 2 | TSLA | Legal/regulatory | Tesla Faces NHTSA Engineering Probe Over Electronic Door Handle Malfunctions | [link](https://finnhub.io/api/news?id=8b9df4285e27317231eed2aeadc1fca38516639f61243596cf6b415f1e618048) |
-| 12-29 12:55 | 2 | V | Analyst | Visa: The Upside Is Already Priced In (Rating Downgrade) | [link](https://finnhub.io/api/news?id=d063219f4bf90abe6a62ef11b3d8d0ab24b7dfce736420cd79205a6f0d727d95) |
-| 12-29 12:55 | 2 | PEP | Analyst | PepsiCo Trades at 17x Earnings, Below Its 21x Average. Is Freedom Broker Wrong to Downgrade It? | [link](https://finnhub.io/api/news?id=a346a74982590402f049eb506e3745ae91ba8e8882cf12f5167181da318071fe) |
-| 12-29 12:55 | 1 | GS | Deal | Merger Backlogs Are at “Record Levels,” Says Evercore’s CEO. That’s Great News for Goldman Sachs and Morgan Stanley | [link](https://finnhub.io/api/news?id=9557f7a70216186c9a3874bfdb95c9d92afa436ee6733349e0da2da6643b4a53) |
-| 12-29 12:55 | 2 | NKE | Analyst | Nike: After Years Of Price Decline, Valuation Shoe Now Fits (Rating Upgrade) | [link](https://finnhub.io/api/news?id=bd6b5babc56c2bc64d0bc35c3bd4230db78b4b52fab06c041ba1455bff1b53a0) |
-| 12-29 12:55 | 2 | COIN | Analyst | Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I’m Buying | [link](https://finnhub.io/api/news?id=07e89ec8263ce29af4506feeef40be00cb27a20fbe0cb6a102ac43043ab84f0d) |
-| 12-29 12:55 | 2 | COIN | Analyst | Quantum Means “a Weakening of Elliptic Curve Cryptography,” Not a Break. Coinbase Still Has Time to Upgrade | [link](https://finnhub.io/api/news?id=34956cee0e462a342bc930a6701e24de4d1e6133649585e7a0e5177c52906e30) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -82,7 +70,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-29 18:28 | 2 | CLF | 8-K: 5.02 Executive/director change | 8-K/A - CLEVELAND-CLIFFS INC. (0000764065) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/764065/000076406526000132/0000764065-26-000132-index.htm) |
 | 12-29 18:28 | 2 | AXON | 8-K: 2.01 Acquisition/disposition completed | 8-K - AXON ENTERPRISE, INC. (0001069183) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/0001628280-26-081411-index.htm) |
 | 12-29 18:28 | 2 | PODD | 8-K: 1.01 Material agreement | 8-K - INSULET CORP (0001145197) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1145197/000114519726000231/0001145197-26-000231-index.htm) |
-| 12-29 12:55 | 2 | FLEX | 8-K: 1.01 Material agreement | 8-K - FLEX LTD. (0000866374) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866374/000110465926141180/0001104659-26-141180-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 

@@ -1,65 +1,6 @@
 {
  "alerts": [
   {
-   "id": "1f5fb808a0ed6743",
-   "kind": "price",
-   "group": "tracked",
-   "ticker": "KKR",
-   "name": "KKR & Co.",
-   "sector": "Financials",
-   "severity": 1,
-   "category": "Down 5.4% (regular)",
-   "title": "KKR -5.4% at 89.06 vs 94.18 close (regular, 14:00 ET)",
-   "url": "",
-   "move_pct": -5.44,
-   "first_seen": "2026-12-25T11:53-05:00"
-  },
-  {
-   "id": "effc42531006b21d",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "GOOGL",
-   "name": "Alphabet Inc. (Class A)",
-   "sector": "Communication Services",
-   "severity": 2,
-   "category": "Buyback/dividend",
-   "title": "NIQ Q3: Google Partnership and a New Buyback",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=32fca14a3bc73cc21f243db595be225fdeff5809044346349462b3a169a341ad",
-   "published": "2026-12-25 09:42",
-   "first_seen": "2026-12-25T11:53-05:00"
-  },
-  {
-   "id": "9f0ae12897b93647",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "MU",
-   "name": "Micron Technology",
-   "sector": "Information Technology",
-   "severity": 1,
-   "category": "Deal",
-   "title": "Micron Now Holds a 9.6% Stake in Wolfspeed After Its $600 Million Deal. Memory Profits Are Buying Into Silicon Carbide",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=5d54374d208e53a87bfa88fd93353a7ee8bb180a975b593e007fd524cc6d72d6",
-   "published": "2026-12-25 09:37",
-   "first_seen": "2026-12-25T11:53-05:00"
-  },
-  {
-   "id": "9737f8ca3d0550ba",
-   "kind": "news",
-   "group": "tracked",
-   "ticker": "DASH",
-   "name": "DoorDash",
-   "sector": "Consumer Discretionary",
-   "severity": 1,
-   "category": "Legal/regulatory",
-   "title": "DoorDash Is Down 19% in 2026. The DOJ Just Made Its $17 Billion Instacart Deal a Longer Wait",
-   "source": "Yahoo",
-   "url": "https://finnhub.io/api/news?id=44f64112bc0a1a462c92414fc0949254244962c4e2f51437521ce247cea874c7",
-   "published": "2026-12-25 06:16",
-   "first_seen": "2026-12-25T11:53-05:00"
-  },
-  {
    "id": "91ab7f5c1e3e843e",
    "kind": "price",
    "group": "tracked",
@@ -1770,6 +1711,6 @@
    "first_seen": "2027-01-01T04:59-05:00"
   }
  ],
- "last_run": "2027-01-01T04:59-05:00",
+ "last_run": "2027-01-01T13:07-05:00",
  "errors": []
 }
