@@ -1,4 +1,4 @@
-# Alerts — watcher run 2026-12-31 21:13 ET
+# Alerts — watcher run 2027-01-01 04:59 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -6,6 +6,8 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 
 | First seen (ET) | Sev | Ticker | Type | What | Link |
 |---|---|---|---|---|---|
+| 01-01 04:59 | 2 | PEP | Analyst | The Founder of Fritos Borrowed $100 From His Mother in 1932 and Cooked the First Batches in Her Kitchen. PepsiCo Was Just Downgraded Over Weight-Loss Drugs, and a 70-Year-Old With 1,000 Shares Still Collects $5,920 a Yea | [link](https://finnhub.io/api/news?id=3643cc3292df205cb94895044828e50652b146d867b30a1a7829bad7e62a9c98) |
+| 01-01 04:59 | 1 | MU | Legal/regulatory | Did AI Demand And Export Curbs Just Shift Micron's (MU) Investment Narrative? | [link](https://finnhub.io/api/news?id=8a3366bd9cd0426174a28ab48c2fa503fc61936888e4928f62d08fb2bf7b9fbd) |
 | 12-31 21:13 | 2 | NVDA | Legal/regulatory | Stock Market Today, Dec. 31: Nvidia Ends 2026 Down Amid AI Chip Probe Fallout | [link](https://finnhub.io/api/news?id=ff72043794762ca1ad8e43805f302bd917eac7c19bd5cad44e2dab291d6e0ca6) |
 | 12-31 21:13 | 1 | AMZN | Deal | Billionaire Chase Coleman’s Fund Cut Its Stake in One Amazon Rival by 43% and Increased Another by Nearly 60% | [link](https://finnhub.io/api/news?id=d12573f5f308d3d70eeca7c448597a3a54e8fcd12533eba24a0cdfbc8c0cbb3e) |
 | 12-31 16:29 | 2 | WFC | Analyst | Wells Fargo Downgraded Freeport and Its Chairman Filed to Sell | [link](https://finnhub.io/api/news?id=113c6c52a5bdd1442ddd87a10eb9b5fcc77bc3321045db83e90ab544fc956ed5) |
@@ -64,8 +66,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-29 12:55 | 2 | NKE | Analyst | Nike: After Years Of Price Decline, Valuation Shoe Now Fits (Rating Upgrade) | [link](https://finnhub.io/api/news?id=bd6b5babc56c2bc64d0bc35c3bd4230db78b4b52fab06c041ba1455bff1b53a0) |
 | 12-29 12:55 | 2 | COIN | Analyst | Wall Street Downgraded Coinbase Right After It Landed a Bank Charter. I’m Buying | [link](https://finnhub.io/api/news?id=07e89ec8263ce29af4506feeef40be00cb27a20fbe0cb6a102ac43043ab84f0d) |
 | 12-29 12:55 | 2 | COIN | Analyst | Quantum Means “a Weakening of Elliptic Curve Cryptography,” Not a Break. Coinbase Still Has Time to Upgrade | [link](https://finnhub.io/api/news?id=34956cee0e462a342bc930a6701e24de4d1e6133649585e7a0e5177c52906e30) |
-| 12-29 04:50 | 1 | IONQ | Up 5.1% (premarket) | IONQ +5.1% at 31.08 vs 29.57 close (premarket, 04:50 ET) |  |
-| 12-28 21:20 | 2 | VZ | Buyback/dividend | Verizon's stock buyback has a perk for dividend investors | [link](https://finnhub.io/api/news?id=1ba3d096d4fd1fa8c559764644d8e096f045bf9847b467773b93b311f9f7ff1c) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -83,7 +83,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-29 18:28 | 2 | AXON | 8-K: 2.01 Acquisition/disposition completed | 8-K - AXON ENTERPRISE, INC. (0001069183) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1069183/000162828026081411/0001628280-26-081411-index.htm) |
 | 12-29 18:28 | 2 | PODD | 8-K: 1.01 Material agreement | 8-K - INSULET CORP (0001145197) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1145197/000114519726000231/0001145197-26-000231-index.htm) |
 | 12-29 12:55 | 2 | FLEX | 8-K: 1.01 Material agreement | 8-K - FLEX LTD. (0000866374) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/866374/000110465926141180/0001104659-26-141180-index.htm) |
-| 12-28 21:20 | 2 | DVN | 8-K: 5.02 Executive/director change | 8-K - DEVON ENERGY CORP/DE (0001090012) (Filer) | [link](https://www.sec.gov/Archives/edgar/data/1090012/000119312526510730/0001193125-26-510730-index.htm) |
 
 ## Market-wide news (Fed, data, policy)
 
@@ -96,7 +95,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-30 19:08 | 2 | — | Fed/rates | World shares stay down after hawkish Fed minutes, oil drops - Reuters | [link](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5) |
 | 12-30 13:38 | 2 | — | Fed/rates | Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5) |
 | 12-30 06:22 | 2 | — | Market stress | UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5) |
-| 12-29 04:50 | 2 | — | Market stress | Truck crash kills at least 41 in Nigeria - Reuters | [link](https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZHVlUWQyTTFUeWxHWWFHNG5odlMzTGhCejRvWm94ODRFM3cxMmNBLU9vYm9NWnlkTUp4WEMycmhacXRkdWxZZS15WFNOdmtnNUpMeU1LQVlsRkZEZEp3X1JHMHB6MXU2NWFXMXJ4OWhrZk1HeWxxZUlENUFMNmw5eUZMRVNROTM1dHow?oc=5) |
 
 ## Watcher health
 

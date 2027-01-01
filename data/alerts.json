@@ -1,20 +1,6 @@
 {
  "alerts": [
   {
-   "id": "aefc0451eccafa15",
-   "kind": "price",
-   "group": "tracked",
-   "ticker": "KKR",
-   "name": "KKR & Co.",
-   "sector": "Financials",
-   "severity": 1,
-   "category": "Down 5.4% (premarket)",
-   "title": "KKR -5.4% at 89.06 vs 94.18 close (premarket, 14:00 ET)",
-   "url": "",
-   "move_pct": -5.44,
-   "first_seen": "2026-12-25T04:33-05:00"
-  },
-  {
    "id": "1f5fb808a0ed6743",
    "kind": "price",
    "group": "tracked",
@@ -1752,8 +1738,38 @@
    "url": "https://finnhub.io/api/news?id=d12573f5f308d3d70eeca7c448597a3a54e8fcd12533eba24a0cdfbc8c0cbb3e",
    "published": "2026-12-31 16:24",
    "first_seen": "2026-12-31T21:13-05:00"
+  },
+  {
+   "id": "27838747f4ea1abc",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "PEP",
+   "name": "PepsiCo",
+   "sector": "Consumer Staples",
+   "severity": 2,
+   "category": "Analyst",
+   "title": "The Founder of Fritos Borrowed $100 From His Mother in 1932 and Cooked the First Batches in Her Kitchen. PepsiCo Was Just Downgraded Over Weight-Loss Drugs, and a 70-Year-Old With 1,000 Shares Still Collects $5,920 a Yea",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=3643cc3292df205cb94895044828e50652b146d867b30a1a7829bad7e62a9c98",
+   "published": "2026-12-31 21:47",
+   "first_seen": "2027-01-01T04:59-05:00"
+  },
+  {
+   "id": "b8e3b60a5dbaf454",
+   "kind": "news",
+   "group": "tracked",
+   "ticker": "MU",
+   "name": "Micron Technology",
+   "sector": "Information Technology",
+   "severity": 1,
+   "category": "Legal/regulatory",
+   "title": "Did AI Demand And Export Curbs Just Shift Micron's (MU) Investment Narrative?",
+   "source": "Yahoo",
+   "url": "https://finnhub.io/api/news?id=8a3366bd9cd0426174a28ab48c2fa503fc61936888e4928f62d08fb2bf7b9fbd",
+   "published": "2027-01-01 00:09",
+   "first_seen": "2027-01-01T04:59-05:00"
   }
  ],
- "last_run": "2026-12-31T21:13-05:00",
+ "last_run": "2027-01-01T04:59-05:00",
  "errors": []
 }
