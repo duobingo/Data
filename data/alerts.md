@@ -1,4 +1,4 @@
-# Alerts — watcher run 2027-01-02 00:55 ET
+# Alerts — watcher run 2027-01-02 08:30 ET
 
 Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headlines, SEC 8-Ks). Last 72 hours, newest first. 'First seen' = when the watcher caught it. Severity 1 = know now; 2 = worth a look. Desk runs: read everything first seen since your last run.
 
@@ -42,10 +42,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-30 13:38 | 2 | PANW | Analyst | Palo Alto Networks gets a rare downgrade amid "increasingly demanding valuation" | [link](https://finnhub.io/api/news?id=b64fa6cc791ee6278c9c97a693cc73e29ccb4503e500e622f85e127f0df2e947) |
 | 12-30 13:38 | 2 | PANW | Analyst | PANW Stock Hits Record High In Premarket — StoneX Downgrades Shares Over Capital Allocation Strategy | [link](https://finnhub.io/api/news?id=83d28e45f112aaded8a5dcaff2f5dad4b6c53f68cb455eae4b67a0044244d438) |
 | 12-30 13:38 | 2 | ORLY | Analyst | O'Reilly Automotive (ORLY) Upgraded to Buy: Here's What You Should Know | [link](https://finnhub.io/api/news?id=4de380c5adad29e305e29a32a1fd9e212b4129f925883e645351c3141b19def8) |
-| 12-30 06:22 | 1 | IONQ | Up 4.1% (premarket) | IONQ +4.1% at 33.37 vs 32.05 close (premarket, 06:20 ET) |  |
-| 12-30 06:22 | 2 | WMT | Buyback/dividend | Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity | [link](https://finnhub.io/api/news?id=36cfc23edb75a89f90098732cb9c7fa83cac2636f8dce9d98a2cc1746786f779) |
-| 12-30 06:22 | 2 | MU | Buyback/dividend | Micron's Deep Discount to Walmart Baffles Ross Gerber, Who Sees a Massive Buyback Opportunity | [link](https://finnhub.io/api/news?id=36cfc23edb75a89f90098732cb9c7fa83cac2636f8dce9d98a2cc1746786f779) |
-| 12-30 06:22 | 2 | MO | Buyback/dividend | Altria Group (MO) Dividend Raise And Deal Talk Put Valuation Back In Focus | [link](https://finnhub.io/api/news?id=f7dfa2bd6e5f28a5b53985f48ad70dfb25377daa63b9c60777ce00c840dd763f) |
 
 ## Market radar (S&P 500/400 movers, news, filings)
 
@@ -70,7 +66,6 @@ Rule-based hits from the 20-minute watcher (prices incl. pre/after-hours, headli
 | 12-31 10:14 | 2 | — | Policy/trade | Reaction to US imposing import tariffs on refined copper - Reuters | [link](https://news.google.com/rss/articles/CBMiowFBVV95cUxQYXZ1OV8tQXdCVlppMldZTXpOc2UwQWFWMnI3TlcwWEhTOE9pRXpTWWNMa1hhWlJSaUJNT2Jtd0VFY1VLbXE1QUpvaTlQWG1pc0RLQXNYeGRUX1pQa193RlI5VEZaUThDeDV0QlhxUElKUzRMYVo4a2xRQnZ0d3lVOUdFSUtBZkZ4ak5EUUFKMnk5V3NFdUZhOWwtRGpURURSMUJv?oc=5) |
 | 12-30 19:08 | 2 | — | Fed/rates | World shares stay down after hawkish Fed minutes, oil drops - Reuters | [link](https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5) |
 | 12-30 13:38 | 2 | — | Fed/rates | Gold nears one-month low as dollar firms ahead of Fed minutes - Reuters | [link](https://news.google.com/rss/articles/CBMipAFBVV95cUxNMkRPS2diRjlvVkpKdlBydDFvbkxaSDEta00xOFJqa2tMVHM0TC1vMFJHX3FsLTJ6RlF5RzZrLVNxNFlERGlRZVY5VWtraWFwSXlzS0RiRjVyenVXU1R0UmhTY1p6WGtTczdrTS1Ga0txQUNsUzNUZXBXUTdSWFhPYnNHM3BOZWRLM216RjJnVUJDbDZfSnZtRER5bllxanhodWllcg?oc=5) |
-| 12-30 06:22 | 2 | — | Market stress | UAE orders trial of flydubai co-pilot over suicide crash plan in Israel - Reuters | [link](https://news.google.com/rss/articles/CBMiwAFBVV95cUxONTc4dkRfNFN5N2h4cDR2WjQ3MWg3WEk4cVBKaFZFYWM5RTktVzNrWDE5d2l3bjlhdWlhM1hETmN0OGNvRElma0pOZFFVamJOUlRIS1VqUlMxbVFhNnlON0hOYXdzSjExRjVNU2lQR2tpTW5GaU1TRTFoVnRKX3V4N3dLOU82V08wRkVsdzctVGxaVVJ5SmVxU3RrenBrYk1aYTdKRTNGaGNYeGt4RExCWXNqa2Zsd3dtbXFDTkVIeG4?oc=5) |
 
 ## Watcher health
 
